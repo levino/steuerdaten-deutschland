@@ -15,6 +15,7 @@ liegen in `archiv/` (Git LFS).
 | `data/grundsteuer-b/gemeinden/<AGS>.json` | **maßgebliche Daten** je Gemeinde: Belege mit Fundstelle, Abgleich, Protokoll (Schema in `src/lib/schema.ts`, als Astro Content Collection nutzbar) |
 | `data/grundsteuer-b/ausgangsdaten.json` | Ausgangsdatensatz (Erwartungswerte) mit Quelle |
 | `data/websites.json` | offizielle Websites der Gemeinden (Wikidata) |
+| `data/lsn/` | Abzug von LSN-Online (amtliche Statistik Niedersachsen): Katalog und Tabellen je Stichtag |
 | `archiv/` | belegende Dokumente, benannt nach SHA-256 |
 
 ## Benutzung
@@ -32,6 +33,8 @@ pnpm validieren                   # Schema und Archiv prüfen
 pnpm db                           # lokale SQLite unter .cache/ für Abfragen
 pnpm aktualisieren                # alles neu: Websites, alle Gemeinden, Bericht, Prüfung
 pnpm text <pdf-url> [begriff]     # Hilfe: Text eines PDFs seitenweise ansehen
+pnpm lsn abruf --tabelle K9200002 # LSN-Online: Hebesätze je Gemeinde (alle Jahre)
+pnpm lsn abruf --alle             # LSN-Online komplett (fortsetzbar, rate-limitiert)
 pnpm test
 ```
 

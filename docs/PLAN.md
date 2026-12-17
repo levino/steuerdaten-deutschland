@@ -47,6 +47,17 @@ Reihenfolge der Steuerarten:
    Widersprechen sich zwei Dokumente für dasselbe Jahr, wird kein Wert übernommen
    und der Fall in `STAND.md` zur Prüfung ausgewiesen.
 
+## Amtliche Statistik (LSN-Online)
+
+Das Landesamt für Statistik Niedersachsen veröffentlicht in LSN-Online u. a. den
+Realsteuervergleich (Statistik 920): Hebesätze Grundsteuer A/B und Gewerbesteuer je
+Gemeinde, jährlich zum 30.06., derzeit bis 2025. Eine API gibt es nicht; `pnpm lsn`
+bedient die Formulare und legt jede Rohantwort mit Hash ab. Der Komplettabzug aller
+1.301 Tabellen läuft fortsetzbar und langsam auf einem Dauerrechner.
+
+Damit gibt es zwei unabhängige Quellen: die Satzung (aktuell, auch 2026) und die
+amtliche Statistik (Historie, Gegenprobe). Abweichungen werden ausgewiesen.
+
 ## Nächste Schritte
 
 - **Amtsblätter der Landkreise** als zweite Quelle: Viele Landkreise veröffentlichen
