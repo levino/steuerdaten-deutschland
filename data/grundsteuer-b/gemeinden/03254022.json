@@ -1,0 +1,226 @@
+{
+  "gemeinde": {
+    "ags": "03254022",
+    "name": "Holle",
+    "landkreis": "Hildesheim"
+  },
+  "websites": [
+    "https://www.holle.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03254022",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 385,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1890_1.PDF%3F1733916452&fn=Haushalt_2025",
+          "abgerufen": "2026-12-17T12:15:24.223Z",
+          "sha256": "6038f27082732451f277271a795fa2f2f33afa741bb44fc40ed8d2ddb17e4d5e",
+          "mime": "application/pdf",
+          "bytes": 7552548,
+          "archivpfad": "archiv/8c/8cd99d60fa32e966f0910ba3b74df6477de7275f5b25b1ddbf1009cc7f45ef19.pdf",
+          "auszug": {
+            "seiten": [
+              10
+            ],
+            "sha256": "8cd99d60fa32e966f0910ba3b74df6477de7275f5b25b1ddbf1009cc7f45ef19"
+          }
+        },
+        "seite": 10,
+        "zitat": "Grundsteuer A (Hebesatz 385%",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03254022",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 385,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1958_1.PDF%3F1765357176&fn=Haushalt_2026",
+          "abgerufen": "2026-12-17T12:15:32.049Z",
+          "sha256": "2be6996430a5c5fffeab611ddd533e3b15126aaa7113a8cfe32be9318c2ea1ba",
+          "mime": "application/pdf",
+          "bytes": 7636385,
+          "archivpfad": "archiv/52/52dc515e4d08906a32de68c9003b5d69ef73ac0430d1b4c96b42e4ded3cc3db6.pdf",
+          "auszug": {
+            "seiten": [
+              10
+            ],
+            "sha256": "52dc515e4d08906a32de68c9003b5d69ef73ac0430d1b4c96b42e4ded3cc3db6"
+          }
+        },
+        "seite": 10,
+        "zitat": "Grundsteuer A (Hebesatz 385%",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03254022",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1890_1.PDF%3F1733916452&fn=Haushalt_2025",
+          "abgerufen": "2026-12-17T12:15:24.223Z",
+          "sha256": "6038f27082732451f277271a795fa2f2f33afa741bb44fc40ed8d2ddb17e4d5e",
+          "mime": "application/pdf",
+          "bytes": 7552548,
+          "archivpfad": "archiv/8c/8cd99d60fa32e966f0910ba3b74df6477de7275f5b25b1ddbf1009cc7f45ef19.pdf",
+          "auszug": {
+            "seiten": [
+              10
+            ],
+            "sha256": "8cd99d60fa32e966f0910ba3b74df6477de7275f5b25b1ddbf1009cc7f45ef19"
+          }
+        },
+        "seite": 10,
+        "zitat": "Grundsteuer B (Hebesatz 400%",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03254022",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1958_1.PDF%3F1765357176&fn=Haushalt_2026",
+          "abgerufen": "2026-12-17T12:15:32.049Z",
+          "sha256": "2be6996430a5c5fffeab611ddd533e3b15126aaa7113a8cfe32be9318c2ea1ba",
+          "mime": "application/pdf",
+          "bytes": 7636385,
+          "archivpfad": "archiv/52/52dc515e4d08906a32de68c9003b5d69ef73ac0430d1b4c96b42e4ded3cc3db6.pdf",
+          "auszug": {
+            "seiten": [
+              10
+            ],
+            "sha256": "52dc515e4d08906a32de68c9003b5d69ef73ac0430d1b4c96b42e4ded3cc3db6"
+          }
+        },
+        "seite": 10,
+        "zitat": "Grundsteuer B (Hebesatz 400%",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.holle.de/",
+      "ergebnis": "20 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1893_1.PDF%3F1733919029&fn=Bekanntmachung_Hebesatz_2025",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1895_1.PDF%3F1736336555&fn=Pr&uuml;fschema_Grundsteuerbescheid",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1907_1.PDF%3F1736927178&fn=Antrag_auf_&Auml;nderung_der_Grundsteuererkl&auml;rung_zur_Einreichung_beim_Finanzamt",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1890_1.PDF%3F1733916452&fn=Haushalt_2025",
+      "ergebnis": "Regel: GrSt B 2025: 400"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1958_1.PDF%3F1765357176&fn=Haushalt_2026",
+      "ergebnis": "Regel: GrSt B 2026: 400"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F1740_2121_1.PDF%3F1311096582&fn=abwasserbeseitigungsrecht.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1985_1.PDF%3F1784876891&fn=260717_Bekanntmachung_zugelassene_Wahlvorschl&auml;ge_KW_2026",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1963_1.PDF%3F1769154857&fn=Bekanntmachung_zur_Bildung_des_Gemeindewahlausschuss_f&uuml;r_die_Kommunalwahlen_2026",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1962_1.PDF%3F1769153096&fn=Bekanntmachung_der_Gemeindwahlleitung_f&uuml;r_die_Kommunalwahlen_2026",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_2012_1.PDF%3F1789644880&fn=260914_Bekanntmachung_Abschluss_WVZ_Stichwahl",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_2011_1.PDF%3F1789644856&fn=260914_Wahlbekanntmachung_Stichwahl_",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1994_1.PDF%3F1787311166&fn=Wahlbekanntmachung",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1993_1.PDF%3F1787310484&fn=Bekanntmachung_Sitzung_GWA_Ergebnisfeststellung",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1992_1.PDF%3F1787310345&fn=Bekanntmachung_Abschluss_W&auml;hlerverzeichnis",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1986_1.PDF%3F1784812752&fn=260720_Bekanntmachung_Einsichtnahme_W&auml;hlerverzeichnis",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1979_1.PDF%3F1781853147&fn=Bekanntmachung_Sitzung_GWA_Zulassung",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1975_1.PDF%3F1778236701&fn=Bekanntmachung_Zusammensetzung_Gemeindewahlausschuss",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1968_1.PDF%3F1773907398&fn=Bekanntmachung_zur_Aufforderung_der_Parteien_zur_Meldung_von_Wahlvorstandsmitgliedern",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1967_1.PDF%3F1773907282&fn=Wahlbekanntmachung_der_Gemeindewahlleitung_-_Rat_und_Ortsrat",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.holle.de/output/download.php?file=%2Fmedia%2Fcustom%2F2731_1974_1.PDF%3F1778236430&fn=Wahlbekanntmachung_der_Gemeindewahlleitung_-_Direktwahl_1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:15:38.618Z",
+  "abgleich": [
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 400
+    },
+    {
+      "jahr": 2026,
+      "status": "bestaetigt",
+      "gefunden": 400
+    }
+  ]
+}

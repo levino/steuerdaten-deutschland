@@ -1,0 +1,200 @@
+{
+  "gemeinde": {
+    "ags": "03254020",
+    "name": "Harsum",
+    "landkreis": "Hildesheim"
+  },
+  "websites": [
+    "https://www.harsum.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03254020",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.harsum.de/pdf-dokumente/finanzen/haushaltsplan-2026.pdf?cid=cum",
+          "abgerufen": "2026-12-17T12:15:25.802Z",
+          "sha256": "531178ab665a3ff02f8b02246d6afe7902fe4de1b15795ba7d79f23d7bec3595",
+          "mime": "application/pdf",
+          "bytes": 3837589,
+          "archivpfad": "archiv/05/05caea625bee997a88e171ed202c98cf64940cc1c187efaf28e9f24ffa60ffdf.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "05caea625bee997a88e171ed202c98cf64940cc1c187efaf28e9f24ffa60ffdf"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03254020",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 610,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.harsum.de/pdf-dokumente/finanzen/haushaltsplan-2026.pdf?cid=cum",
+          "abgerufen": "2026-12-17T12:15:25.802Z",
+          "sha256": "531178ab665a3ff02f8b02246d6afe7902fe4de1b15795ba7d79f23d7bec3595",
+          "mime": "application/pdf",
+          "bytes": 3837589,
+          "archivpfad": "archiv/05/05caea625bee997a88e171ed202c98cf64940cc1c187efaf28e9f24ffa60ffdf.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "05caea625bee997a88e171ed202c98cf64940cc1c187efaf28e9f24ffa60ffdf"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 610 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03254020",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.harsum.de/pdf-dokumente/finanzen/haushaltsplan-2026.pdf?cid=cum",
+          "abgerufen": "2026-12-17T12:15:25.802Z",
+          "sha256": "531178ab665a3ff02f8b02246d6afe7902fe4de1b15795ba7d79f23d7bec3595",
+          "mime": "application/pdf",
+          "bytes": 3837589,
+          "archivpfad": "archiv/05/05caea625bee997a88e171ed202c98cf64940cc1c187efaf28e9f24ffa60ffdf.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "05caea625bee997a88e171ed202c98cf64940cc1c187efaf28e9f24ffa60ffdf"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.harsum.de/",
+      "ergebnis": "20 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.harsum.de/pdf-dokumente/satzungen-richtlinien-verordnungen/abwasser/4.-aenderungssatzung-abwasserabgaben-ab-01.01.2026-gmeinde-harsum.pdf?cid=cnr",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.harsum.de/pdf-dokumente/satzungen-richtlinien-verordnungen/abwasser/wasserabgaben-satzung-ab-01.01.2026-gemeinde-harsum.pdf?cid=cnq",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harsum.de/politik/satzungen-und-richtlinien/2025-10-17-erschliessungsbeitragssatzung.pdf?cid=ce1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harsum.de/pdf-dokumente/satzungen-richtlinien-verordnungen/geschaeftsordnung/2025-05-15-go-1.aend.pdf?cid=cpq",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harsum.de/pdf-dokumente/satzungen-richtlinien-verordnungen/richtlinien/richtlinien-verwaltung-2026-20260217-123218.pdf?cid=ct9",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.harsum.de/politik/satzungen-und-richtlinien/2025-04-10-gebuehrensatzung-obdl-unterk.pdf?cid=bme",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harsum.de/politik/satzungen-und-richtlinien/satzung-der-gemeinde-harsum-ueber-die-erhebung-von-vergnuegungssteuer.pdf?cid=61g",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harsum.de/pdf-dokumente/satzungen-richtlinien-verordnungen/abwasser/abwasserbeseitigungsabgabensatzung.pdf?cid=5h1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harsum.de/pdf-dokumente/satzungen-richtlinien-verordnungen/sicherheit-und-ordnung/2026-05-29-npog-vo-aktuelle-fassung-2.-aenderung.pdf?cid=db1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harsum.de/pdf-dokumente/satzungen-richtlinien-verordnungen/feuerwehr/feuerwehrgebuehrens-in-form-der-6.-aenderungss-stand-17.03.2026-1.pdf?cid=d6s",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harsum.de/pdf-dokumente/satzungen-richtlinien-verordnungen/friedhof/2025-08-25-friedhofssatzung-5-aenderung.pdf?cid=d6q",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harsum.de/pdf-dokumente/satzungen-richtlinien-verordnungen/geschaeftsordnung/2025-08-15-hauptsatzung-aktuelle-fassung.pdf?cid=cru",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harsum.de/pdf-dokumente/finanzen/haushaltsplan-2026.pdf?cid=cum",
+      "ergebnis": "Regel: GrSt B 2026: 420"
+    },
+    {
+      "url": "https://www.harsum.de/politik/satzungen-und-richtlinien/satzung-der-gemeinde-harsum-ueber-den-anschluss-der-grundstuecke-an-die-oeffentliche-wasserleitung-und-ueber-die-abgabe-von-wasser-wasserversorgungssatzung.pdf?cid=647",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harsum.de/politik/satzungen-und-richtlinien/satzung-zum-schutz-der-tonkuhle-asel-gemeinde-harsum.pdf?cid=5j7",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harsum.de/politik/satzungen-und-richtlinien/auszug-aus-der-benutzungsordnung-fuer-die-benutzung-der-in-der-gemeinde-harsum-vorhandenen-dorfgemeinschaftshauser-bzw-rauume.pdf?cid=5js",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harsum.de/politik/satzungen-und-richtlinien/benutzungsordnung-fuer-die-benutzung-der-schutzhuette-am-kinderspielplatz-in-der-ortschaft-adlum.pdf?cid=5jy",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harsum.de/politik/satzungen-und-richtlinien/satzung-ueber-die-benutzung-von-dorfgemeinschaftseinrichtungen.pdf?cid=5ka",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harsum.de/politik/satzungen-und-richtlinien/grillhuettenbenutzungsordnung.pdf?cid=5kp",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harsum.de/politik/satzungen-und-richtlinien/benutzungsordnung-jugendheim-borsum-17-12-2020.pdf?cid=6vm",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:15:31.523Z",
+  "abgleich": [
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2026,
+      "status": "bestaetigt",
+      "gefunden": 420
+    }
+  ]
+}

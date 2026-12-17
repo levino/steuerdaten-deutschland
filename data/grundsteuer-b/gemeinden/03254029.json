@@ -1,0 +1,416 @@
+{
+  "gemeinde": {
+    "ags": "03254029",
+    "name": "Schellerten",
+    "landkreis": "Hildesheim"
+  },
+  "websites": [
+    "https://www.schellerten.info/"
+  ],
+  "belege": [
+    {
+      "ags": "03254029",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 355,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schellerten.info/media/custom/3072_1083_1.PDF?1675152574",
+          "abgerufen": "2026-12-17T12:15:28.957Z",
+          "sha256": "14d6abf03862ce5d5fe1bb3790ec31994d989a23c6f9a7728f56848bff75cda3",
+          "mime": "application/pdf",
+          "bytes": 9395851,
+          "archivpfad": "archiv/1e/1e0dfec51f6e6d15dddb38610e941c07aff0f0ad88ef1ac8b307129b08f2d007.pdf",
+          "auszug": {
+            "seiten": [
+              11
+            ],
+            "sha256": "1e0dfec51f6e6d15dddb38610e941c07aff0f0ad88ef1ac8b307129b08f2d007"
+          }
+        },
+        "seite": 11,
+        "zitat": "Gewerbesteuer 355 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03254029",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 355,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schellerten.info/media/custom/3072_1310_1.PDF?1705481376",
+          "abgerufen": "2026-12-17T12:15:31.896Z",
+          "sha256": "edaee341fdaaf834b5113d60ab2475312e5a8ab42556195cf46853891ff121a5",
+          "mime": "application/pdf",
+          "bytes": 9521800,
+          "archivpfad": "archiv/83/838905da709bb62454f5331ee73e3f9e9d8c7d0197bcace8d44464d0a0814c04.pdf",
+          "auszug": {
+            "seiten": [
+              11
+            ],
+            "sha256": "838905da709bb62454f5331ee73e3f9e9d8c7d0197bcace8d44464d0a0814c04"
+          }
+        },
+        "seite": 11,
+        "zitat": "Gewerbesteuer 355 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03254029",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 355,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schellerten.info/media/custom/3072_1523_1.PDF?1735806855",
+          "abgerufen": "2026-12-17T12:15:26.879Z",
+          "sha256": "14e5fc67e3874fb558ddf5702ae3fd2042f8c79f84b32cd052533555ca55fe40",
+          "mime": "application/pdf",
+          "bytes": 7964,
+          "archivpfad": "archiv/14/14e5fc67e3874fb558ddf5702ae3fd2042f8c79f84b32cd052533555ca55fe40.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 355 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03254029",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 355,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schellerten.info/media/custom/3072_1862_1.PDF?1770194247",
+          "abgerufen": "2026-12-17T12:15:36.921Z",
+          "sha256": "bba514881a98e5f8a8b362161fd75645d19cf4df579993fc32988e9d44ebf133",
+          "mime": "application/pdf",
+          "bytes": 7446397,
+          "archivpfad": "archiv/0f/0f1d39cd7f49c6456ad987683eed9a8c56d2f729c2b74ead7aca4bbaba37c5be.pdf",
+          "auszug": {
+            "seiten": [
+              10
+            ],
+            "sha256": "0f1d39cd7f49c6456ad987683eed9a8c56d2f729c2b74ead7aca4bbaba37c5be"
+          }
+        },
+        "seite": 10,
+        "zitat": "Gewerbesteuer 355 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03254029",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 355,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schellerten.info/media/custom/3072_1083_1.PDF?1675152574",
+          "abgerufen": "2026-12-17T12:15:28.957Z",
+          "sha256": "14d6abf03862ce5d5fe1bb3790ec31994d989a23c6f9a7728f56848bff75cda3",
+          "mime": "application/pdf",
+          "bytes": 9395851,
+          "archivpfad": "archiv/1e/1e0dfec51f6e6d15dddb38610e941c07aff0f0ad88ef1ac8b307129b08f2d007.pdf",
+          "auszug": {
+            "seiten": [
+              11
+            ],
+            "sha256": "1e0dfec51f6e6d15dddb38610e941c07aff0f0ad88ef1ac8b307129b08f2d007"
+          }
+        },
+        "seite": 11,
+        "zitat": "Grundsteuer A) 355 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03254029",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schellerten.info/media/custom/3072_1310_1.PDF?1705481376",
+          "abgerufen": "2026-12-17T12:15:31.896Z",
+          "sha256": "edaee341fdaaf834b5113d60ab2475312e5a8ab42556195cf46853891ff121a5",
+          "mime": "application/pdf",
+          "bytes": 9521800,
+          "archivpfad": "archiv/83/838905da709bb62454f5331ee73e3f9e9d8c7d0197bcace8d44464d0a0814c04.pdf",
+          "auszug": {
+            "seiten": [
+              11
+            ],
+            "sha256": "838905da709bb62454f5331ee73e3f9e9d8c7d0197bcace8d44464d0a0814c04"
+          }
+        },
+        "seite": 11,
+        "zitat": "Grundsteuer A) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03254029",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 393,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schellerten.info/media/custom/3072_1523_1.PDF?1735806855",
+          "abgerufen": "2026-12-17T12:15:26.879Z",
+          "sha256": "14e5fc67e3874fb558ddf5702ae3fd2042f8c79f84b32cd052533555ca55fe40",
+          "mime": "application/pdf",
+          "bytes": 7964,
+          "archivpfad": "archiv/14/14e5fc67e3874fb558ddf5702ae3fd2042f8c79f84b32cd052533555ca55fe40.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 393 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03254029",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 393,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schellerten.info/media/custom/3072_1862_1.PDF?1770194247",
+          "abgerufen": "2026-12-17T12:15:36.921Z",
+          "sha256": "bba514881a98e5f8a8b362161fd75645d19cf4df579993fc32988e9d44ebf133",
+          "mime": "application/pdf",
+          "bytes": 7446397,
+          "archivpfad": "archiv/0f/0f1d39cd7f49c6456ad987683eed9a8c56d2f729c2b74ead7aca4bbaba37c5be.pdf",
+          "auszug": {
+            "seiten": [
+              10
+            ],
+            "sha256": "0f1d39cd7f49c6456ad987683eed9a8c56d2f729c2b74ead7aca4bbaba37c5be"
+          }
+        },
+        "seite": 10,
+        "zitat": "Grundsteuer A) 393 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03254029",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 345,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schellerten.info/media/custom/3072_1083_1.PDF?1675152574",
+          "abgerufen": "2026-12-17T12:15:28.957Z",
+          "sha256": "14d6abf03862ce5d5fe1bb3790ec31994d989a23c6f9a7728f56848bff75cda3",
+          "mime": "application/pdf",
+          "bytes": 9395851,
+          "archivpfad": "archiv/1e/1e0dfec51f6e6d15dddb38610e941c07aff0f0ad88ef1ac8b307129b08f2d007.pdf",
+          "auszug": {
+            "seiten": [
+              11
+            ],
+            "sha256": "1e0dfec51f6e6d15dddb38610e941c07aff0f0ad88ef1ac8b307129b08f2d007"
+          }
+        },
+        "seite": 11,
+        "zitat": "(Grundsteuer B) 345 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03254029",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schellerten.info/media/custom/3072_1310_1.PDF?1705481376",
+          "abgerufen": "2026-12-17T12:15:31.896Z",
+          "sha256": "edaee341fdaaf834b5113d60ab2475312e5a8ab42556195cf46853891ff121a5",
+          "mime": "application/pdf",
+          "bytes": 9521800,
+          "archivpfad": "archiv/83/838905da709bb62454f5331ee73e3f9e9d8c7d0197bcace8d44464d0a0814c04.pdf",
+          "auszug": {
+            "seiten": [
+              11
+            ],
+            "sha256": "838905da709bb62454f5331ee73e3f9e9d8c7d0197bcace8d44464d0a0814c04"
+          }
+        },
+        "seite": 11,
+        "zitat": "(Grundsteuer B) 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03254029",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 393,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schellerten.info/media/custom/3072_1523_1.PDF?1735806855",
+          "abgerufen": "2026-12-17T12:15:26.879Z",
+          "sha256": "14e5fc67e3874fb558ddf5702ae3fd2042f8c79f84b32cd052533555ca55fe40",
+          "mime": "application/pdf",
+          "bytes": 7964,
+          "archivpfad": "archiv/14/14e5fc67e3874fb558ddf5702ae3fd2042f8c79f84b32cd052533555ca55fe40.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 393 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03254029",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 393,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schellerten.info/media/custom/3072_1862_1.PDF?1770194247",
+          "abgerufen": "2026-12-17T12:15:36.921Z",
+          "sha256": "bba514881a98e5f8a8b362161fd75645d19cf4df579993fc32988e9d44ebf133",
+          "mime": "application/pdf",
+          "bytes": 7446397,
+          "archivpfad": "archiv/0f/0f1d39cd7f49c6456ad987683eed9a8c56d2f729c2b74ead7aca4bbaba37c5be.pdf",
+          "auszug": {
+            "seiten": [
+              10
+            ],
+            "sha256": "0f1d39cd7f49c6456ad987683eed9a8c56d2f729c2b74ead7aca4bbaba37c5be"
+          }
+        },
+        "seite": 10,
+        "zitat": "(Grundsteuer B) 393 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.schellerten.info/",
+      "ergebnis": "20 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.schellerten.info/media/custom/3072_1523_1.PDF?1735806855",
+      "ergebnis": "Regel: GrSt B 2025: 393"
+    },
+    {
+      "url": "https://www.schellerten.info/B%C3%BCrger/B%C3%BCrgerservice/Satzungen/index.php?La=1&NavID=1736.65&object=med,1736.1832.1.PDF",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.schellerten.info/B%C3%BCrger/B%C3%BCrgerservice/Satzungen/index.php?La=1&NavID=1736.65&object=med,1736.166.1.PDF",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.schellerten.info/B%C3%BCrger/B%C3%BCrgerservice/Satzungen/index.php?La=1&NavID=1736.65&object=med,1736.339.1.PDF",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.schellerten.info/B%C3%BCrger/B%C3%BCrgerservice/Satzungen/index.php?La=1&NavID=1736.65&object=med,1736.168.1.PDF",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.schellerten.info/B%C3%BCrger/B%C3%BCrgerservice/Satzungen/index.php?La=1&NavID=1736.65&object=med,1736.180.1.PDF",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.schellerten.info/B%C3%BCrger/B%C3%BCrgerservice/Satzungen/index.php?La=1&NavID=1736.65&object=med,1736.181.1.PDF",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.schellerten.info/B%C3%BCrger/B%C3%BCrgerservice/Satzungen/index.php?La=1&NavID=1736.65&object=med,1736.340.1.PDF",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.schellerten.info/B%C3%BCrger/B%C3%BCrgerservice/Satzungen/index.php?La=1&NavID=1736.65&object=med,1736.341.1.PDF",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.schellerten.info/B%C3%BCrger/B%C3%BCrgerservice/Satzungen/index.php?La=1&NavID=1736.65&object=med,1736.167.1.PDF",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.schellerten.info/B%C3%BCrger/B%C3%BCrgerservice/Satzungen/index.php?La=1&NavID=1736.65&object=med,1736.172.1.PDF",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.schellerten.info/B%C3%BCrger/B%C3%BCrgerservice/Satzungen/index.php?La=1&NavID=1736.65&object=med,1736.184.1.PDF",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.schellerten.info/B%C3%BCrger/B%C3%BCrgerservice/Satzungen/index.php?La=1&NavID=1736.65&object=med,1736.1494.1.PDF",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.schellerten.info/B%C3%BCrger/B%C3%BCrgerservice/Satzungen/index.php?La=1&NavID=1736.65&object=med,1736.173.1.PDF",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.schellerten.info/B%C3%BCrger/B%C3%BCrgerservice/Satzungen/index.php?La=1&NavID=1736.65&object=med,1736.174.1.PDF",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.schellerten.info/B%C3%BCrger/B%C3%BCrgerservice/Satzungen/index.php?La=1&NavID=1736.65&object=med,1736.169.1.PDF",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.schellerten.info/media/custom/3072_1083_1.PDF?1675152574",
+      "ergebnis": "Regel: GrSt B 2023: 345"
+    },
+    {
+      "url": "https://www.schellerten.info/media/custom/3072_1310_1.PDF?1705481376",
+      "ergebnis": "Regel: GrSt B 2024: 370"
+    },
+    {
+      "url": "https://www.schellerten.info/media/custom/3072_1541_1.PDF?1738136776",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schellerten.info/media/custom/3072_1862_1.PDF?1770194247",
+      "ergebnis": "Regel: GrSt B 2026: 393"
+    }
+  ],
+  "lauf": "2026-12-17T12:15:39.431Z",
+  "abgleich": [
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 345
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 370
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 393
+    },
+    {
+      "jahr": 2026,
+      "status": "bestaetigt",
+      "gefunden": 393
+    }
+  ]
+}

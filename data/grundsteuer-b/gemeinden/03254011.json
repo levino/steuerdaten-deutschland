@@ -1,0 +1,318 @@
+{
+  "gemeinde": {
+    "ags": "03254011",
+    "name": "Diekholzen",
+    "landkreis": "Hildesheim"
+  },
+  "websites": [
+    "https://www.diekholzen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03254011",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.diekholzen.de/media/custom/2608_1166_1.PDF?1709634239",
+          "abgerufen": "2026-12-17T12:14:59.436Z",
+          "sha256": "2b89cecbdef250e2a810af6d5c1f7b782495cfd525268cd06dd796797f13648d",
+          "mime": "application/pdf",
+          "bytes": 3482395,
+          "archivpfad": "archiv/60/60e5c439ce8960d5c9055b006a88b8ee867cdde816945f9f251864eae183deb6.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "60e5c439ce8960d5c9055b006a88b8ee867cdde816945f9f251864eae183deb6"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 410 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03254011",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.diekholzen.de/media/custom/2608_1443_1.PDF?1768483483",
+          "abgerufen": "2026-12-17T12:15:01.212Z",
+          "sha256": "2922baeaa5d0ab5d6ddb285061d77523d457a9148bd3d09de07a137b0b028ab6",
+          "mime": "application/pdf",
+          "bytes": 6982251,
+          "archivpfad": "archiv/93/93767249a41f3bcd3c5a765d0ef65cf2ffb56c175b141e34300da2599e673448.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "93767249a41f3bcd3c5a765d0ef65cf2ffb56c175b141e34300da2599e673448"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 410 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03254011",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.diekholzen.de/media/custom/2608_1166_1.PDF?1709634239",
+          "abgerufen": "2026-12-17T12:14:59.436Z",
+          "sha256": "2b89cecbdef250e2a810af6d5c1f7b782495cfd525268cd06dd796797f13648d",
+          "mime": "application/pdf",
+          "bytes": 3482395,
+          "archivpfad": "archiv/60/60e5c439ce8960d5c9055b006a88b8ee867cdde816945f9f251864eae183deb6.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "60e5c439ce8960d5c9055b006a88b8ee867cdde816945f9f251864eae183deb6"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 440 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03254011",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.diekholzen.de/media/custom/2608_1327_1.PDF?1744191086",
+          "abgerufen": "2026-12-17T12:15:00.367Z",
+          "sha256": "d4a6d640ac322f6c098fb3aca6830655302058e6b2f95ddda49366fcfb52d655",
+          "mime": "application/pdf",
+          "bytes": 2906627,
+          "archivpfad": "archiv/d4/d4a6d640ac322f6c098fb3aca6830655302058e6b2f95ddda49366fcfb52d655.pdf"
+        },
+        "seite": 7,
+        "zitat": "Grundsteuer A auf 16.900 EUR (Hebesatz ab 2025: 300 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03254011",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.diekholzen.de/media/custom/2608_1443_1.PDF?1768483483",
+          "abgerufen": "2026-12-17T12:15:01.212Z",
+          "sha256": "2922baeaa5d0ab5d6ddb285061d77523d457a9148bd3d09de07a137b0b028ab6",
+          "mime": "application/pdf",
+          "bytes": 6982251,
+          "archivpfad": "archiv/93/93767249a41f3bcd3c5a765d0ef65cf2ffb56c175b141e34300da2599e673448.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "93767249a41f3bcd3c5a765d0ef65cf2ffb56c175b141e34300da2599e673448"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 300 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03254011",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.diekholzen.de/media/custom/2608_1166_1.PDF?1709634239",
+          "abgerufen": "2026-12-17T12:14:59.436Z",
+          "sha256": "2b89cecbdef250e2a810af6d5c1f7b782495cfd525268cd06dd796797f13648d",
+          "mime": "application/pdf",
+          "bytes": 3482395,
+          "archivpfad": "archiv/60/60e5c439ce8960d5c9055b006a88b8ee867cdde816945f9f251864eae183deb6.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "60e5c439ce8960d5c9055b006a88b8ee867cdde816945f9f251864eae183deb6"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 440 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03254011",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 470,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.diekholzen.de/media/custom/2608_1327_1.PDF?1744191086",
+          "abgerufen": "2026-12-17T12:15:00.367Z",
+          "sha256": "d4a6d640ac322f6c098fb3aca6830655302058e6b2f95ddda49366fcfb52d655",
+          "mime": "application/pdf",
+          "bytes": 2906627,
+          "archivpfad": "archiv/d4/d4a6d640ac322f6c098fb3aca6830655302058e6b2f95ddda49366fcfb52d655.pdf"
+        },
+        "seite": 7,
+        "zitat": "Grundsteuer B auf 1.385.800 EUR (Hebesatz ab 2025: 470 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03254011",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 470,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.diekholzen.de/media/custom/2608_1443_1.PDF?1768483483",
+          "abgerufen": "2026-12-17T12:15:01.212Z",
+          "sha256": "2922baeaa5d0ab5d6ddb285061d77523d457a9148bd3d09de07a137b0b028ab6",
+          "mime": "application/pdf",
+          "bytes": 6982251,
+          "archivpfad": "archiv/93/93767249a41f3bcd3c5a765d0ef65cf2ffb56c175b141e34300da2599e673448.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "93767249a41f3bcd3c5a765d0ef65cf2ffb56c175b141e34300da2599e673448"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 470 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.diekholzen.de/",
+      "ergebnis": "20 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_1280_1.PDF?1737037791",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_1524_1.PDF?1790071960",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_1525_1.PDF?1790071968",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_1505_1.PDF?1785830746",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_1166_1.PDF?1709634239",
+      "ergebnis": "Regel: GrSt B 2024: 440"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_1327_1.PDF?1744191086",
+      "ergebnis": "Regel: GrSt B 2025: 470"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_1443_1.PDF?1768483483",
+      "ergebnis": "Regel: GrSt B 2026: 470"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_1120_1.PDF?1692171622",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_1277_1.PDF?1735823243",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_1291_1.PDF?1738241282",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_1522_1.PDF?1788788240",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_1445_1.PDF?1768485133",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_1526_1.PDF?1790591065",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_1191_1.PDF?1715774044",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_1192_1.PDF?1715774089",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_1297_1.PDF?1739529127",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_524_1.PDF?1506058064",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_526_1.PDF?1506666077",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_1447_1.PDF?1768832795",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.diekholzen.de/media/custom/2608_1448_1.PDF?1768833803",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:15:05.061Z",
+  "abgleich": [
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 405
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 470
+    },
+    {
+      "jahr": 2026,
+      "status": "bestaetigt",
+      "gefunden": 470
+    }
+  ]
+}

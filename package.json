@@ -1,0 +1,29 @@
+{
+  "name": "steuerdaten-deutschland",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Kommunale Steuerdaten automatisch sammeln und jede Zahl mit Quelle belegen",
+  "scripts": {
+    "seed": "NODE_USE_ENV_PROXY=1 tsx src/cli/seed.ts",
+    "websites": "NODE_USE_ENV_PROXY=1 tsx src/cli/websites.ts",
+    "sammeln": "NODE_USE_ENV_PROXY=1 tsx src/cli/sammeln.ts",
+    "text": "NODE_USE_ENV_PROXY=1 tsx src/cli/text.ts",
+    "bericht": "tsx src/cli/bericht.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "packageManager": "pnpm@10.28.0",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "csv-parse": "^7.0.3",
+    "playwright-core": "^1.66.0",
+    "zod": "^4.6.7"
+  }
+}

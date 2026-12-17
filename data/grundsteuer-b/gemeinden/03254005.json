@@ -1,0 +1,182 @@
+{
+  "gemeinde": {
+    "ags": "03254005",
+    "name": "Bad Salzdetfurth",
+    "landkreis": "Hildesheim"
+  },
+  "websites": [
+    "https://www.bad-salzdetfurth.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03254005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bad-salzdetfurth.de/PDF/Haushaltsplan_Stadt_Bad_Salzdetfurth_2026.PDF?ObjSvrID=3812&ObjID=876&ObjLa=1&Ext=PDF&WTR=1&_ts=1769596792",
+          "abgerufen": "2026-12-17T12:15:17.360Z",
+          "sha256": "bee1e2d5ea556a942cda62923d014e15182fc4c3d6bb809319b33204706e8ef8",
+          "mime": "application/pdf",
+          "bytes": 1535160,
+          "archivpfad": "archiv/be/bee1e2d5ea556a942cda62923d014e15182fc4c3d6bb809319b33204706e8ef8.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03254005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 435,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bad-salzdetfurth.de/PDF/Haushaltsplan_Stadt_Bad_Salzdetfurth_2026.PDF?ObjSvrID=3812&ObjID=876&ObjLa=1&Ext=PDF&WTR=1&_ts=1769596792",
+          "abgerufen": "2026-12-17T12:15:17.360Z",
+          "sha256": "bee1e2d5ea556a942cda62923d014e15182fc4c3d6bb809319b33204706e8ef8",
+          "mime": "application/pdf",
+          "bytes": 1535160,
+          "archivpfad": "archiv/be/bee1e2d5ea556a942cda62923d014e15182fc4c3d6bb809319b33204706e8ef8.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 435 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03254005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 532,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bad-salzdetfurth.de/PDF/Haushaltsplan_Stadt_Bad_Salzdetfurth_2026.PDF?ObjSvrID=3812&ObjID=876&ObjLa=1&Ext=PDF&WTR=1&_ts=1769596792",
+          "abgerufen": "2026-12-17T12:15:17.360Z",
+          "sha256": "bee1e2d5ea556a942cda62923d014e15182fc4c3d6bb809319b33204706e8ef8",
+          "mime": "application/pdf",
+          "bytes": 1535160,
+          "archivpfad": "archiv/be/bee1e2d5ea556a942cda62923d014e15182fc4c3d6bb809319b33204706e8ef8.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 532 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.bad-salzdetfurth.de/",
+      "ergebnis": "20 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/loadDocument.phtml?FID=3812.1134.1&Ext=PDF",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/loadDocument.phtml?FID=3812.857.1&Ext=PDF",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/loadDocument.phtml?FID=3812.876.1&Ext=PDF",
+      "ergebnis": "Regel: GrSt B 2026: 532"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/loadDocument.phtml?FID=1885.507.1&Ext=PDF",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/output/download.php?fid=2560.1550.1.PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/output/download.php?fid=3812.338.1.PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/loadDocument.phtml?FID=3812.1175.1&Ext=PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/loadDocument.phtml?FID=3812.1133.1&Ext=PDF",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/loadDocument.phtml?FID=3812.1089.1&Ext=PDF",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/loadDocument.phtml?FID=3812.1078.1&Ext=PDF",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/loadDocument.phtml?FID=3812.1077.1&Ext=PDF",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/loadDocument.phtml?FID=3812.1061.1&Ext=PDF",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/loadDocument.phtml?FID=3812.1050.1&Ext=PDF",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/loadDocument.phtml?FID=3812.1039.1&Ext=PDF",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/loadDocument.phtml?FID=3812.975.1&Ext=PDF",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/loadDocument.phtml?FID=3812.974.1&Ext=PDF",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/loadDocument.phtml?FID=3812.909.1&Ext=PDF",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/loadDocument.phtml?FID=3812.868.1&Ext=PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/loadDocument.phtml?FID=3812.869.1&Ext=PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bad-salzdetfurth.de/loadDocument.phtml?FID=3812.811.1&Ext=PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:15:31.075Z",
+  "abgleich": [
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 470
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 540
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 532
+    },
+    {
+      "jahr": 2026,
+      "status": "bestaetigt",
+      "gefunden": 532
+    }
+  ]
+}

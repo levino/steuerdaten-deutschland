@@ -1,0 +1,320 @@
+{
+  "gemeinde": {
+    "ags": "03254026",
+    "name": "Nordstemmen",
+    "landkreis": "Hildesheim"
+  },
+  "websites": [
+    "https://www.nordstemmen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03254026",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.nordstemmen.de/rathaus-service/finanzen-steuern/haushaltsplaene/2023-12-22-haushalt-2024-gesamt-2.pdf?cid=77a",
+          "abgerufen": "2026-12-17T12:16:52.275Z",
+          "sha256": "ac38fbaa8c734dd4b54b66c1546c8b5326a661676876ac1dc8b1911a880645f2",
+          "mime": "application/pdf",
+          "bytes": 3049101,
+          "archivpfad": "archiv/ac/ac38fbaa8c734dd4b54b66c1546c8b5326a661676876ac1dc8b1911a880645f2.pdf"
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03254026",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.nordstemmen.de/rathaus-service/aktuelles/bekanntmachungen/haushalt-2025-gemeinde-nordstemmen.pdf?cid=8c1",
+          "abgerufen": "2026-12-17T12:16:49.081Z",
+          "sha256": "76e4f041f1494bf596a91f1807a4ea3f81eaf29a3a6a4fbbf4c27a51a89e4f01",
+          "mime": "application/pdf",
+          "bytes": 3321747,
+          "archivpfad": "archiv/68/684abc9c94ad8372bc9571ddc28a14224b1e70b01cfea080b506b351d905d4c4.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "684abc9c94ad8372bc9571ddc28a14224b1e70b01cfea080b506b351d905d4c4"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03254026",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.nordstemmen.de/rathaus-service/aktuelles/bekanntmachungen/2026-02-26-bekanntmachung-haushaltssatzung-presse.pdf?cid=nij",
+          "abgerufen": "2026-12-17T12:16:48.636Z",
+          "sha256": "af94a9fde610805d9f9d9ffc4a861d9fa4e3b30139b2b8322431034176918afc",
+          "mime": "application/pdf",
+          "bytes": 39648,
+          "archivpfad": "archiv/af/af94a9fde610805d9f9d9ffc4a861d9fa4e3b30139b2b8322431034176918afc.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03254026",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.nordstemmen.de/rathaus-service/finanzen-steuern/haushaltsplaene/2023-12-22-haushalt-2024-gesamt-2.pdf?cid=77a",
+          "abgerufen": "2026-12-17T12:16:52.275Z",
+          "sha256": "ac38fbaa8c734dd4b54b66c1546c8b5326a661676876ac1dc8b1911a880645f2",
+          "mime": "application/pdf",
+          "bytes": 3049101,
+          "archivpfad": "archiv/ac/ac38fbaa8c734dd4b54b66c1546c8b5326a661676876ac1dc8b1911a880645f2.pdf"
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03254026",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.nordstemmen.de/rathaus-service/aktuelles/bekanntmachungen/haushalt-2025-gemeinde-nordstemmen.pdf?cid=8c1",
+          "abgerufen": "2026-12-17T12:16:49.081Z",
+          "sha256": "76e4f041f1494bf596a91f1807a4ea3f81eaf29a3a6a4fbbf4c27a51a89e4f01",
+          "mime": "application/pdf",
+          "bytes": 3321747,
+          "archivpfad": "archiv/68/684abc9c94ad8372bc9571ddc28a14224b1e70b01cfea080b506b351d905d4c4.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "684abc9c94ad8372bc9571ddc28a14224b1e70b01cfea080b506b351d905d4c4"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03254026",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.nordstemmen.de/rathaus-service/aktuelles/bekanntmachungen/2026-02-26-bekanntmachung-haushaltssatzung-presse.pdf?cid=nij",
+          "abgerufen": "2026-12-17T12:16:48.636Z",
+          "sha256": "af94a9fde610805d9f9d9ffc4a861d9fa4e3b30139b2b8322431034176918afc",
+          "mime": "application/pdf",
+          "bytes": 39648,
+          "archivpfad": "archiv/af/af94a9fde610805d9f9d9ffc4a861d9fa4e3b30139b2b8322431034176918afc.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03254026",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.nordstemmen.de/rathaus-service/finanzen-steuern/haushaltsplaene/2023-12-22-haushalt-2024-gesamt-2.pdf?cid=77a",
+          "abgerufen": "2026-12-17T12:16:52.275Z",
+          "sha256": "ac38fbaa8c734dd4b54b66c1546c8b5326a661676876ac1dc8b1911a880645f2",
+          "mime": "application/pdf",
+          "bytes": 3049101,
+          "archivpfad": "archiv/ac/ac38fbaa8c734dd4b54b66c1546c8b5326a661676876ac1dc8b1911a880645f2.pdf"
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03254026",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.nordstemmen.de/rathaus-service/aktuelles/bekanntmachungen/haushalt-2025-gemeinde-nordstemmen.pdf?cid=8c1",
+          "abgerufen": "2026-12-17T12:16:49.081Z",
+          "sha256": "76e4f041f1494bf596a91f1807a4ea3f81eaf29a3a6a4fbbf4c27a51a89e4f01",
+          "mime": "application/pdf",
+          "bytes": 3321747,
+          "archivpfad": "archiv/68/684abc9c94ad8372bc9571ddc28a14224b1e70b01cfea080b506b351d905d4c4.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "684abc9c94ad8372bc9571ddc28a14224b1e70b01cfea080b506b351d905d4c4"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03254026",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.nordstemmen.de/rathaus-service/aktuelles/bekanntmachungen/2026-02-26-bekanntmachung-haushaltssatzung-presse.pdf?cid=nij",
+          "abgerufen": "2026-12-17T12:16:48.636Z",
+          "sha256": "af94a9fde610805d9f9d9ffc4a861d9fa4e3b30139b2b8322431034176918afc",
+          "mime": "application/pdf",
+          "bytes": 39648,
+          "archivpfad": "archiv/af/af94a9fde610805d9f9d9ffc4a861d9fa4e3b30139b2b8322431034176918afc.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.nordstemmen.de/",
+      "ergebnis": "20 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/aktuelles/bekanntmachungen/2026-02-26-bekanntmachung-haushaltssatzung-presse.pdf?cid=nij",
+      "ergebnis": "Regel: GrSt B 2026: 370"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/verwaltung/ortsrecht/2025-12-18-bk-satzung-festsetzung-hebesaetze-grundsteuer-ldz.pdf?cid=ndm",
+      "ergebnis": "Regel: GrSt B 2026: 370"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/aktuelles/bekanntmachungen/haushalt-2025-gemeinde-nordstemmen.pdf?cid=8c1",
+      "ergebnis": "Regel: GrSt B 2025: 370"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/verwaltung/ortsrecht/2024-07-24-1.-aenderungssatzung.pdf?cid=7l8",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/verwaltung/ortsrecht/2024-01-22-2.-aenderungssatzung-homepage.pdf?cid=7bp",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/finanzen-steuern/haushaltsplaene/50-haushalt-2026-gesamt.pdf?cid=nip",
+      "ergebnis": "Regel: GrSt B 2026: 370"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/finanzen-steuern/haushaltsplaene/2023-12-22-haushalt-2024-gesamt-2.pdf?cid=77a",
+      "ergebnis": "Regel: GrSt B 2024: 420"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/finanzen-steuern/haushaltsplaene/haushalt-2025-gemeinde-nordstemmen.pdf?cid=8c1",
+      "ergebnis": "Regel: GrSt B 2025: 370"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/verwaltung/ortsrecht/2025-12-01-geschaftsordnung-2025.pdf?cid=nby",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/verwaltung/ortsrecht/abwasserabgabensatzung-stand-01.01.2013.pdf?cid=8s",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/verwaltung/ortsrecht/abwasserabgabenssatzung-1.-ergaenzung-stand-01.01.2019.pdf?cid=8v",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/verwaltung/ortsrecht/abwasserabgabensatzung-2.-ergaenzung-vom-21.12.2021.pdf?cid=5jd",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/verwaltung/ortsrecht/2025-09-18-1.-aenderungssatzung-feuerwehrsatzung.pdf?cid=n9g",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/verwaltung/ortsrecht/2025-09-19-feuerwehrsatzung-lesefassung.pdf?cid=nba",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/verwaltung/ortsrecht/2024-12-16-3-satzung-aufwandsentschaedigung-feuerwehr.pdf?cid=7oj",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/verwaltung/ortsrecht/hundesteuersatzung-stand-01.01.2011.pdf?cid=9a",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/verwaltung/ortsrecht/vergnuegungssteuersatzung-stand-01.01.2019.pdf?cid=87",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/verwaltung/ortsrecht/vergnuegungssteuersatzung-1.-aenderung-stand-24.03.2020.pdf?cid=84",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/verwaltung/ortsrecht/2025-10-29-satzung-abwasserbeseitigungspflicht.pdf?cid=nas",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordstemmen.de/rathaus-service/verwaltung/ortsrecht/2024-03-12-verordnung-oeffentliche-sicherheit-mit-veroeffentlichungsvermerk.pdf?cid=7as",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:16:57.975Z",
+  "abgleich": [
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 420
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 370
+    },
+    {
+      "jahr": 2026,
+      "status": "bestaetigt",
+      "gefunden": 370
+    }
+  ]
+}
