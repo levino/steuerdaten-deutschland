@@ -39,7 +39,10 @@ bedient die ASP-Formulare mit Sitzungscookie (Ablauf in `src/lsn/sitzung.ts` und
 - Ablage als Text in Git (`src/lsn/tsv.ts`): `data/lsn/katalog.tsv`, je Tabelle und Stichtag
   `data/lsn/<CODE>/<YYYYMM>.tsv` (eine Zeile je Region: region, name, s0, s1, … als Rohtext wie veröffentlicht)
   und `data/lsn/<CODE>/meta.json` (Quelle, Kopfzeilen = Bedeutung der Spalten, Fußnoten).
-- `pnpm db` lädt alles in die SQLite (`lsn_werte` im Langformat, Sicht `lsn_hebesaetze`).
+- `pnpm db` normalisiert beim Laden in die SQLite: `lsn_regionen` (AGS, Typ, Kreis), `lsn_merkmale`
+  (maschinenlesbarer Schlüssel wie `hebesatz_grundsteuer_b`, Bezeichnung, Einheit) und `lsn_werte`; die Sicht
+  `lsn_daten` verbindet alles (Zahl als `zahl`, Statistikzeichen wie „-“ als `zeichen`). Schlüssel werden aus den
+  Spaltennamen gebildet; für wichtige Tabellen gepflegte Schlüssel in `data/lsn/merkmale.json`.
 - `pnpm lsn katalog`, `pnpm lsn abruf --tabelle K9200002`, `pnpm lsn abruf --alle` (Tage).
 - Rohantworten gzip-komprimiert in `archiv/lsn/` mit SHA-256.
 - Fortsetzbar: vorhandene Dateien werden übersprungen. Standardpause 3 s zwischen Anfragen (`--pause`);

@@ -18,6 +18,7 @@ import { neueSitzung, type Sitzung } from "../lsn/sitzung.ts";
 import {
   downloadAus,
   ergebnisAus,
+  spaltenAus,
   formularFuer,
   katalogAus,
   parameterseiteAus,
@@ -109,6 +110,7 @@ const abrufTabelle = async (s: Sitzung, t: Tabelle) => {
       ebene,
       tabellentitel: e.titel,
       kopf: e.kopf,
+      spalten: spaltenAus(a.text),
       fussnoten: e.fussnoten,
       auswahl: seite.auswahl,
     }));

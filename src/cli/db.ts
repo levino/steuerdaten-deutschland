@@ -5,8 +5,12 @@
  *   pnpm db            SQLite bauen
  *   pnpm db --dump     zusätzlich .cache/steuerdaten.sql (portables SQL, z. B. für Postgres: psql -f)
  *
- * Inhalt: Satzungsbelege (gemeinden, dokumente, belege, abgleich) und LSN-Online
- * (lsn_katalog, lsn_abrufe, lsn_zeilen, lsn_werte im Langformat, Sicht lsn_hebesaetze).
+ * Inhalt: Satzungsbelege (gemeinden, dokumente, belege, abgleich) und LSN-Online, normalisiert:
+ *   lsn_regionen  (region, ags, name, typ, kreis)
+ *   lsn_merkmale  (tabelle, spalte, schluessel, bezeichnung, einheit)
+ *   lsn_werte     (tabelle, zeit, region, spalte, wert = Rohtext, zahl)
+ *   lsn_daten     Sicht: ags, name, typ, kreis, tabelle, merkmal, einheit, jahr, stichtag, zahl, zeichen
+ * dazu lsn_katalog, lsn_abrufe (Quellen) und die Sicht lsn_hebesaetze.
  */
 import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
@@ -15,6 +19,7 @@ import { DatabaseSync } from "node:sqlite";
 import { gemeindeDatei } from "../lib/schema.ts";
 import { katalogAusTsv, zeilenAusTsv, type Tabellenmeta } from "../lsn/tsv.ts";
 import { zahl } from "../lsn/parse.ts";
+import { merkmaleAus, regionAus } from "../lsn/normalisieren.ts";
 import { DATEN, GSB, WURZEL, leseJson, schalter } from "./pfade.ts";
 
 const ziel = join(WURZEL, ".cache", "steuerdaten.sqlite");
@@ -30,16 +35,26 @@ CREATE TABLE abgleich (ags TEXT REFERENCES gemeinden, jahr INTEGER, status TEXT,
 CREATE TABLE lsn_katalog (code TEXT PRIMARY KEY, titel TEXT);
 CREATE TABLE lsn_abrufe (tabelle TEXT, zeit TEXT, abgerufen TEXT, url TEXT, sha256 TEXT, archivpfad TEXT, excel TEXT,
   ebene INTEGER, kopf TEXT, fussnoten TEXT, PRIMARY KEY (tabelle, zeit));
-CREATE TABLE lsn_zeilen (tabelle TEXT, zeit TEXT, region TEXT, name TEXT, PRIMARY KEY (tabelle, zeit, region));
+CREATE TABLE lsn_regionen (region TEXT PRIMARY KEY, ags TEXT, name TEXT, typ TEXT, kreis TEXT);
+CREATE TABLE lsn_merkmale (tabelle TEXT, spalte INTEGER, schluessel TEXT, bezeichnung TEXT, einheit TEXT,
+  PRIMARY KEY (tabelle, spalte), UNIQUE (tabelle, schluessel));
 CREATE TABLE lsn_werte (tabelle TEXT, zeit TEXT, region TEXT, spalte INTEGER, wert TEXT, zahl REAL,
   PRIMARY KEY (tabelle, zeit, region, spalte));
+CREATE INDEX lsn_werte_merkmal ON lsn_werte (tabelle, spalte, zeit);
+CREATE INDEX lsn_werte_region ON lsn_werte (region);
+CREATE VIEW lsn_daten AS
+  SELECT r.ags, r.name, r.typ, r.kreis, w.tabelle, m.schluessel AS merkmal, m.einheit,
+    CAST(substr(w.zeit, 1, 4) AS INTEGER) AS jahr, w.zeit AS stichtag, w.zahl,
+    CASE WHEN w.zahl IS NULL THEN w.wert END AS zeichen
+  FROM lsn_werte w JOIN lsn_regionen r ON r.region = w.region
+  LEFT JOIN lsn_merkmale m ON m.tabelle = w.tabelle AND m.spalte = w.spalte;
 CREATE VIEW lsn_hebesaetze AS
-  SELECT CAST(substr(zeit, 1, 4) AS INTEGER) AS jahr, region,
-    MAX(CASE WHEN spalte = 0 THEN zahl END) AS einwohner,
-    MAX(CASE WHEN spalte = 1 THEN zahl END) AS grundsteuer_a,
-    MAX(CASE WHEN spalte = 2 THEN zahl END) AS grundsteuer_b,
-    MAX(CASE WHEN spalte = 3 THEN zahl END) AS gewerbesteuer
-  FROM lsn_werte WHERE tabelle = 'K9200002' GROUP BY zeit, region;
+  SELECT ags, name, typ, jahr,
+    MAX(CASE WHEN merkmal = 'einwohner' THEN zahl END) AS einwohner,
+    MAX(CASE WHEN merkmal = 'hebesatz_grundsteuer_a' THEN zahl END) AS grundsteuer_a,
+    MAX(CASE WHEN merkmal = 'hebesatz_grundsteuer_b' THEN zahl END) AS grundsteuer_b,
+    MAX(CASE WHEN merkmal = 'hebesatz_gewerbesteuer' THEN zahl END) AS gewerbesteuer
+  FROM lsn_daten WHERE tabelle = 'K9200002' GROUP BY ags, name, typ, jahr;
 `);
 const insG = db.prepare("INSERT INTO gemeinden VALUES (?, ?, ?, ?)");
 const insD = db.prepare("INSERT OR IGNORE INTO dokumente VALUES (?, ?, ?, ?, ?, ?)");
@@ -70,16 +85,25 @@ if (existsSync(join(lsn, "katalog.tsv"))) {
   const insK = db.prepare("INSERT INTO lsn_katalog VALUES (?, ?)");
   for (const t of katalogAusTsv(await readFile(join(lsn, "katalog.tsv"), "utf8"))) insK.run(t.code, t.titel);
   const insAb = db.prepare("INSERT INTO lsn_abrufe VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)");
-  const insZ = db.prepare("INSERT INTO lsn_zeilen VALUES (?, ?, ?, ?)");
+  const insR = db.prepare("INSERT OR REPLACE INTO lsn_regionen VALUES (?, ?, ?, ?, ?)");
+  const insM = db.prepare("INSERT INTO lsn_merkmale VALUES (?, ?, ?, ?, ?)");
+  const gepflegt = existsSync(join(lsn, "merkmale.json"))
+    ? (await leseJson<{ tabellen: Record<string, string[]> }>(join(lsn, "merkmale.json"))).tabellen
+    : {};
   const insW = db.prepare("INSERT INTO lsn_werte VALUES (?, ?, ?, ?, ?, ?)");
   for (const code of (await readdir(lsn, { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name).sort()) {
     const meta = await leseJson<Tabellenmeta>(join(lsn, code, "meta.json"));
+    // Merkmale aus dem jüngsten Stichtag mit Spaltennamen
+    const juengster = Object.values(meta.abrufe).filter((a) => a.spalten?.length).at(-1);
+    for (const mk of merkmaleAus(juengster?.spalten ?? [], gepflegt[code] ?? [])) insM.run(code, mk.spalte, mk.schluessel, mk.bezeichnung, mk.einheit);
+    // Regionen: Zeilen in zeitlicher Reihenfolge, der jüngste Name gewinnt
     for (const [zeit, m] of Object.entries(meta.abrufe)) {
       const pfad = join(lsn, code, `${zeit}.tsv`);
       if (!existsSync(pfad)) continue;
       insAb.run(code, zeit, m.abgerufen, m.url, m.sha256, m.archivpfad, m.excel, m.ebene, JSON.stringify(m.kopf), JSON.stringify(m.fussnoten));
       for (const z of zeilenAusTsv(await readFile(pfad, "utf8"))) {
-        insZ.run(code, zeit, z.region, z.name);
+        const r = regionAus(z.region);
+        insR.run(r.region, r.ags, z.name.trim(), r.typ, r.kreis);
         z.werte.forEach((w, i) => {
           insW.run(code, zeit, z.region, i, w, zahl(w));
           zellen++;
@@ -108,4 +132,4 @@ if (schalter("dump")) {
   console.log(`${sql} geschrieben (Postgres: createdb steuerdaten && psql steuerdaten -f ${sql})`);
 }
 db.close();
-console.log(`${ziel}: ${n} Belege, ${zellen} LSN-Werte. Beispiel: sqlite3 ${ziel} "select * from lsn_hebesaetze where region = '254026' order by jahr desc"`);
+console.log(`${ziel}: ${n} Belege, ${zellen} LSN-Werte. Beispiel: sqlite3 ${ziel} "select merkmal, jahr, zahl from lsn_daten where ags = '03254026' and jahr = 2025"`);

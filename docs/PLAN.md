@@ -74,3 +74,9 @@ amtliche Statistik (Historie, Gegenprobe). Abweichungen werden ausgewiesen.
   regelmäßig (z. B. monatlich) neu abrufen und Änderungen als Diff sichtbar machen.
 - Auswertung: Erhöhungen 2025 gegenüber aufkommensneutralem Satz, Trend 2023/2024
   gegen Reformeffekt trennen, jede Aussage mit Belegtabelle.
+
+## Offen: Gebietsreformen
+
+LSN liefert jede Tabelle im aktuellen Gebietsstand (z. B. Langelsheim seit 2021 mit Lutter, Hahausen,
+Wallmoden). Für Zeitreihen über Fusionen hinweg fehlt noch eine Tabelle der Gebietsänderungen
+(Quelle: Destatis-Gemeindeverzeichnis, Änderungslisten).

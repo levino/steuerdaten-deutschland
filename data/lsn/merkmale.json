@@ -1,0 +1,13 @@
+{
+  "beschreibung": "Gepflegte Schlüssel für die Spalten s0, s1, … einzelner Tabellen. Fehlt eine Tabelle, wird der Schlüssel aus dem Spaltennamen gebildet.",
+  "tabellen": {
+    "K9200002": [
+      "einwohner",
+      "hebesatz_grundsteuer_a",
+      "hebesatz_grundsteuer_b",
+      "hebesatz_gewerbesteuer",
+      "realsteueraufbringungskraft_je_einwohner",
+      "steuereinnahmekraft_je_einwohner"
+    ]
+  }
+}
