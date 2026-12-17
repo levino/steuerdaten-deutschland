@@ -10,14 +10,14 @@ Es läuft **lokal**, nicht in CI. Ergebnisse und Quellen werden committet.
 - **Widersprüche nicht auflösen durch Raten.** Wenn Dokumente sich widersprechen, bleibt der Wert offen
   und steht in `STAND.md`. Ein Mensch entscheidet.
 - **Maßgeblich sind die JSON-Dateien** unter `data/grundsteuer-b/gemeinden/<AGS>.json` (Schema: `src/lib/schema.ts`).
-  Keine CSV, keine committete Datenbank. `pnpm db` baut eine lokale SQLite unter `.cache/` für Abfragen.
+  Keine committete Datenbank: `pnpm db` baut in Sekunden eine lokale SQLite unter `.cache/` (mit `--dump` auch SQL für Postgres).
 - **Quellen liegen in `archiv/`** (Git LFS), benannt nach SHA-256. Nie löschen, nur ergänzen.
 - Öffentliches Repo: keine Namen von Auftraggebern oder Privatpersonen, nur öffentliche Quellen.
 - Code: TypeScript, funktional (reine Funktionen in `src/lib/`, Effekte in `src/cli/`), Tests mit Vitest.
 
 ## „Mach ein Update“
 
-1. `git checkout main && git pull && git lfs pull`, außerdem `cd lsn-dolt && dolt pull` (Einrichtung: `docs/DOLT.md`)
+1. `git checkout main && git pull && git lfs pull`
 2. `git checkout -b update-$(date +%Y-%m-%d)`
 3. `pnpm install`
 4. `pnpm aktualisieren`
@@ -25,25 +25,24 @@ Es läuft **lokal**, nicht in CI. Ergebnisse und Quellen werden committet.
    Zum Fortsetzen nach Abbruch: `pnpm sammeln --alle --offen` und danach `pnpm bericht && pnpm validieren`.)
 5. Commit mit Zusammenfassung aus `data/grundsteuer-b/STAND.md` (neu belegt, geändert, Abweichungen, Widersprüche).
 6. Push (Forge: `forge.levinkeller.de/levino/steuerdaten-deutschland`), PR öffnen und **direkt mergen**.
-   Danach `main` zusätzlich auf den GitHub-Spiegel pushen. Neue LSN-Daten: `pnpm lsn commit` und in `lsn-dolt/` `dolt push`.
+   Danach `main` zusätzlich auf den GitHub-Spiegel pushen.
 
 Für einzelne Gemeinden oder Kreise: `pnpm sammeln --ags 03254026` bzw. `pnpm sammeln --kreis Hildesheim`.
 Um in ein PDF zu schauen: `pnpm text <url> [suchbegriff]`.
 
-## Amtliche Statistik: LSN-Online (Dolt)
+## Amtliche Statistik: LSN-Online
 
 `pnpm lsn` zieht die Regionaldatenbank des Landesamts für Statistik Niedersachsen ab
 (rund 960 Tabellen, viele je Gemeinde und seit den 1980ern). Es gibt keine API; das Skript
 bedient die ASP-Formulare mit Sitzungscookie (Ablauf in `src/lsn/sitzung.ts` und `src/lsn/parse.ts`).
 
-- Die Daten liegen in einer **Dolt-Datenbank** (versioniertes SQL, eigenes Repo) unter `lsn-dolt/`
-  (oder `LSN_DOLT`), nicht in Git. Einrichten, Schema und Abfragen: `docs/DOLT.md`.
-  Ohne geklonte Datenbank laufen `pnpm seed`, `pnpm sammeln` und `pnpm bericht` nicht.
-- `pnpm lsn katalog` aktualisiert die Tabelle `katalog`.
-- `pnpm lsn abruf --tabelle K9200002` holt eine Tabelle, `pnpm lsn abruf --alle` alles (Tage).
-- `pnpm lsn commit` committet in Dolt; danach `dolt push` im Ordner `lsn-dolt/`.
-- Rohantworten gzip-komprimiert in `archiv/lsn/` (Git LFS) mit SHA-256; die Datenbank verweist darauf.
-- Fortsetzbar: bereits abgerufene Stichtage werden übersprungen. Standardpause 3 s zwischen Anfragen (`--pause`);
+- Ablage als Text in Git (`src/lsn/tsv.ts`): `data/lsn/katalog.tsv`, je Tabelle und Stichtag
+  `data/lsn/<CODE>/<YYYYMM>.tsv` (eine Zeile je Region: region, name, s0, s1, … als Rohtext wie veröffentlicht)
+  und `data/lsn/<CODE>/meta.json` (Quelle, Kopfzeilen = Bedeutung der Spalten, Fußnoten).
+- `pnpm db` lädt alles in die SQLite (`lsn_werte` im Langformat, Sicht `lsn_hebesaetze`).
+- `pnpm lsn katalog`, `pnpm lsn abruf --tabelle K9200002`, `pnpm lsn abruf --alle` (Tage).
+- Rohantworten gzip-komprimiert in `archiv/lsn/` mit SHA-256.
+- Fortsetzbar: vorhandene Dateien werden übersprungen. Standardpause 3 s zwischen Anfragen (`--pause`);
   nicht verkürzen, der Server ist alt.
 - Der Daueranlauf läuft auf dem Mac Studio (tmux). Ablauf Schritt für Schritt: `docs/MAC-STUDIO.md`.
 
