@@ -4,7 +4,7 @@
 set -euo pipefail
 API="https://forge.levinkeller.de/api/v3/repos/levino/steuerdaten-deutschland"
 : "${FORGE_TOKEN:?FORGE_TOKEN fehlt}"
-tag="daten-$(date +%Y-%m-%d)"
+tag="daten-$(date -u +%Y-%m-%d-%H%M)"
 sha="$(git rev-parse HEAD)"
 
 pnpm -s db --dump
