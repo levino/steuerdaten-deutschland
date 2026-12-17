@@ -1,0 +1,243 @@
+{
+  "gemeinde": {
+    "ags": "03359003",
+    "name": "Apensen",
+    "landkreis": "Stade"
+  },
+  "websites": [
+    "http://www.apensen.de/",
+    "https://www.apensen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03359003",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.apensen.de/downloads/datei/NWEyZDFlNjkwMzQ1MjUzNFdjSEhEUE01Qml5eU51Zit4WlYydGljOExwZmtPUXgwenU3WnVON1pjb1NGYmxSUnpyUGJlUENlcXlTVVQ5bnorRE82TmViZW53akFmditObGtDM0QzcUVvUnNFenR3NDNBS1hIOHpRZzR4NFJZUEFYV09wblBrNjN2Q0NEbUlGVVU3bHdyZlM5dEZTVk52bDc0aWFJa2k3eUdHOGF2QzdsRDNnWGVGQkQ2OD0",
+          "abgerufen": "2026-12-17T13:03:48.871Z",
+          "sha256": "3981571c56a05ea0cffa015a63c346a3aad17357a7ee7b72bd5350fb763cd8bb",
+          "mime": "application/pdf",
+          "bytes": 47249,
+          "archivpfad": "archiv/39/3981571c56a05ea0cffa015a63c346a3aad17357a7ee7b72bd5350fb763cd8bb.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 450 v.H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    },
+    {
+      "ags": "03359003",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 640,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.apensen.de/downloads/datei/NWEyZDFlNjkwMzQ1MjUzNFdjSEhEUE01Qml5eU51Zit4WlYydGljOExwZmtPUXgwenU3WnVON1pjb1NGYmxSUnpyUGJlUENlcXlTVVQ5bnorRE82TmViZW53akFmditObGtDM0QzcUVvUnNFenR3NDNBS1hIOHpRZzR4NFJZUEFYV09wblBrNjN2Q0NEbUlGVVU3bHdyZlM5dEZTVk52bDc0aWFJa2k3eUdHOGF2QzdsRDNnWGVGQkQ2OD0",
+          "abgerufen": "2026-12-17T13:03:48.871Z",
+          "sha256": "3981571c56a05ea0cffa015a63c346a3aad17357a7ee7b72bd5350fb763cd8bb",
+          "mime": "application/pdf",
+          "bytes": 47249,
+          "archivpfad": "archiv/39/3981571c56a05ea0cffa015a63c346a3aad17357a7ee7b72bd5350fb763cd8bb.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 640 v.H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    },
+    {
+      "ags": "03359003",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.apensen.de/downloads/datei/NWEyZDFlNjkwMzQ1MjUzNFdjSEhEUE01Qml5eU51Zit4WlYydGljOExwZmtPUXgwenU3WnVON1pjb1NGYmxSUnpyUGJlUENlcXlTVVQ5bnorRE82TmViZW53akFmditObGtDM0QzcUVvUnNFenR3NDNBS1hIOHpRZzR4NFJZUEFYV09wblBrNjN2Q0NEbUlGVVU3bHdyZlM5dEZTVk52bDc0aWFJa2k3eUdHOGF2QzdsRDNnWGVGQkQ2OD0",
+          "abgerufen": "2026-12-17T13:03:48.871Z",
+          "sha256": "3981571c56a05ea0cffa015a63c346a3aad17357a7ee7b72bd5350fb763cd8bb",
+          "mime": "application/pdf",
+          "bytes": 47249,
+          "archivpfad": "archiv/39/3981571c56a05ea0cffa015a63c346a3aad17357a7ee7b72bd5350fb763cd8bb.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 420 v.H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.apensen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.apensen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.apensen.de/downloads/datei/NWEyZDFlNjkwMzQ1MjUzNFdjSEhEUE01Qml5eU51Zit4WlYydGljOExwZmtPUXgwenU3WnVON1pjb1NGYmxSUnpyUGJlUENlcXlTVVQ5bnorRE82TmViZW53akFmditObGtDM0QzcUVvUnNFenR3NDNBS1hIOHpRZzR4NFJZUEFYV09wblBrNjN2Q0NEbUlGVVU3bHdyZlM5dEZTVk52bDc0aWFJa2k3eUdHOGF2QzdsRDNnWGVGQkQ2OD0",
+      "ergebnis": "Regel: GrSt B 2025: 420"
+    },
+    {
+      "url": "https://www.apensen.de/downloads/datei/Y2Q3YzgxYWVhMmZmNjJiN21hMkl0OHlxVGdXUlRYWllkYWNqM29qWE9uVE1zWGFGWjFuT2FPTWpLL3dON0RJWkR0VWFlSzJ2TVZQWFBtOEd1b1o4U0licnBJNGxmdUJIS0JiZ3dJbXBrZjc2dWRzeVprL0FZRk02OUllU1EydVhFYThrNzlxQVQwcjdxNE1CWUVZUk1RREVCM2ZyVnNMTjcvTkQxVFlyVnlGaVFTUG03UlFVTVAxWURIL0J5OEI5SUt4ZWx0dFhkOHZyN3RXMg",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.apensen.de/downloads/datei/ZTAxZWFkOWM4NzRkMzYzMVhuSUtiSGltU2NCOGlXU1dnd2l4bmsxODN0cW4rMmlvWFNtckhUdS9jdUdpWU80OVNlL0JhSmNaVnRMQUFyWFhqR1ptT0l5bGtjOFl1MGJXM0UwaldzQ0pLeTcwS2NDWXdGYjBIdnpFY2x3cjRDeGpEZ1g4YmR1TUswTUtZeHJnWHZEV08zOElWRzYzMk1SZjRRNmhDUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.apensen.de/downloads/datei/YmE1MjlkYmQ0NjY1NGI2OE4wOUdTY2xtVFBUZU1zVkNQQjR3R1R5a0NlR21vT1RoMjRqanVranEzV3htNHRCM3ljbkhNb0hNWlBWb0lJVlFPNE9td1JCUGpwMkNGRi9Ob0FqZk5Ja3l6ZmhWeEtlam1jVk9LSVNaZlZzQ2NOTkxjWkNGRmFXZ00yT3J2ZWdzaDhUa3N0SWdpOG9rV2phWjIwVkFEUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.apensen.de/downloads/datei/ZjliNjg3YjllMzFlZDYzMFRxWG50VnlETlR1WVlqODJRN2xDWXRaby9rNkdVaDRLZ0xpNXBIUDY3Q0lXOVBKQ1ZSL1kxS0tRTlREQVRmK2pwdHhmNkZWQWdCUXE3THBPTzZBYWRkQTMzaHlvQjVRWnFDa1hHTUZEcTc5czRXQTdIbFN6OUs3UGRuSTVwV1JC",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.apensen.de/downloads/datei/ODBiZWM5Y2Q0ZDliYTE4YjY2RjZ2WGFVVTlVWk9JVFYvbWRxMzQ1dlBMQ3VGaVFCN1kzc3ZpZUlYd0lRQTcvUkhCVkNhOHY1d3lvMWQzRmZ3Z0RyV1g2aitLb25aSStSQlZaS1ZOSzBFZDdISllrZUZ1VktyZU43TnExMExyUEcyWGxzOWE3ZkpMeklPM0hucU1PZjY0bURCdW15ZGU0Njlsems3RGUwaFBDbkt5TW9lbDVzaVFZTUVwZz0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.apensen.de/downloads/datei/YmYyYzRkODA5MmIyMGE5OXJETGdGYWdXajJMTWVDY1ZjVFFGR0VQSmFrRWk4UzBkMlVzWVJEOWNFaC80bWQwbktTWEhMN0ZzMnIxZ0VYeFlDaGZlTmNSMXF1eExtaUl3TU1Kb3pRczNiRHBZMHUrS2VLZDNzMWlqUGVlWlFzL1pKd0NGRjl0WDdELzRqSHZZY2J6U01lMGNtMmttdDNUejI0V0FGUFZGcS8yUk1yR1ZrTllwS1ZsNGM3WWxuejMvUE82RkdiSWhKcVR2RWdWOFZzM1podXh1Yk8yRFdXK1JpNnVYV1E9PQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.apensen.de/downloads/datei/ODQ5MjJlMWFmZjM1MjRmMXF2Tk1yWmVHNVZrVWREK2RFWFRyOStRVFcrL295eXFPcy9FZFlyUnlyZUp6djlhcHk1c1hWZkZWSVJqYnhrT3BZT01BQmlLZ1EzUGhJekpUVVY3U3ZhVytwNythOWNFcFBmbmV3Z3NXTTdUdXBFcldmcGpsVExSNVVkOXM0Z0Zib042cEZsNlRxSEFQMEoxSjZzbmltSjJKZEhzZm14cThReHBQc3dvOXVDcW9nUmw4cmdCM1ozRWp6K1N0QWZ0NQ",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.apensen.de/downloads/datei/NTczNzcxMGVhMjg0OGE2YVAvWHFUVjh1cGRPWkZSWmNmTU8yYXozMCtBakczcURkRWNkYk5nZEovMlRGQ3owaXMrMDRYeW5ibUhWMmF1cTZlRGlybmJZdkhBdlpKQU9LTU1RMlE0aVAvWEdzZ0NQbDBwelpiZnZ2K0V3UGt6Wmw3a0tqOFo1cFZzVGsxK21RWVZQT0w5RGlJb016Z2s5VDN1eEdQWUVMd2NrMkl6aVhjV2ZjckN6NkxUck1NeWloYkM0NjhPU0RNcFZBamtkRElpSWdZZ2Y5dEQzd2NUTnR3NGNSd0E9PQ",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.apensen.de/downloads/datei/YzIzZDU5M2FmOTBlOTM1NCtQblFYRXBHVzBXMGp2cXNUVDZZUk9xVnc4bC9rV1BIT1RHMXZPaTlvNEZSVEZVY3RZKzl1ZG1xbS91UThmQnRPNi9sRmlGdWZ0RUVHN2F0Z2pSaGRYU2ZKQzVha0IwdFBMU3N4Q1RtcXhDcFcvQSt4cHVXV1VWVUN3RnJZUW54TWRaM0lZVlI4Vjc2VUo2VUpsNXBQTkZ5TDUraUUvclBuS2JZc0tNVHUwMmhZN28rVWJubHh2c3lNNWlRak1kUg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.apensen.de/downloads/datei/OTkwNzA2NjI2NWRmMTg3OUlIdWtOZ3NXQ0hQWTZ4NUFNL0lpK0NLcEdTZ2V1UkZqWGRYQ0t6dUtoWkgzazlyeExrWFFLMktUYkpmcFVhSXUwTFhxVE1lUGxDMjlqRkhFUHlsQTg1d3N1UEZrVFI4Um5LaWdHNDZhWXVJRnYrU2lsUHlmM0NmdW1BcVJGa0dxbHoyb2hWVk1DMGJmWE5zeDhYQkpQS21xSzNPUzg3cTdueWRqNnJJcVNKN01ubWtOQ3dISWt4NGxCdWRXa0V6dU1KQ01pbEZYK3FiME1qMUxtWHZ3d0E9PQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.apensen.de/downloads/datei/OWVkNDM4MjViN2EyNTg1YTRobU1ETnFBNFIvOXVveEZGRFYra1ZWRElSRUdjOHFFWjJyR3NOTHlLbE80SFdRWm56WmxMdDV6UXBGR1hvNzdkS2xXaDljTk15R3ZIRUl6WUtXZThKajY2RzRFb0NvRlEyMUFiSFhoZi9UQStuV3ZmOEhvRDNiTjN6RGtTR25SREhOdlJzVFlobTZYTW5RdEcwVXNFdzVMY0h6dndnZGcrSm9zd0lUa0RxYXRmME1Oa2V0Q1BKNnF3eUlhWUpmdQ",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://www.apensen.de/downloads/datei/NWVjNjIzM2EwMWJkMTRjNVlWYkJxK09sbHhlT25KWXNCMFV0ZjdJTUdGWnlWY1huTGx2eVRxTjFBQjBTdUwwZnF2cUtibVRCaFVLa0laTDdjWHR1OWpzR0UyUk1OdDZ5UXFsZU5TK3ZsTWRxSHZuRDNjNHlEK3ZiT3czYU5rRUplOEpuNDJzYkR1dzgzelplUTJNdU1saUZMTEJIRWcwdW44MnFpbGlmWDdhbjVYYTJFckRDTWx4NzRJcEFxbGxYanQwODN5NExBS3NvQWN4RA",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.apensen.de/downloads/datei/NDc2N2E2YzBmNjY1ZmVhOExMMkRGOUw3V2hlYkx4Nzdma0dobGpRL1BjTEloZEdJdVQydkRhZlREeUhwMDNLWldJZi8zTHplV1hBdEI2dUwrMlREU0hiNlEwY1pEWHo0cmdrZlZiZUFjNDQ5RytFOVUyOUJ5bVFQVUFCMWExcFBkTllNNTdHMll4Yk1yRDBBb0lyUmFSZ2gxWmZJZ1NLa1NacHo2R2VUSlRodjZTYzE1R0V3ZWtmSit1cjFRRzFMNXgyWGkxdlQzSnE3Y3RrLw",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.apensen.de/downloads/datei/M2RkZDA0NzNkMzZkNjU1Mk4vSzhYVG5IYkJLaGtOUGNqWGc2eG9hVFRta01CNFQ2ZVR2ejFKU3gyR3RvRlBncGpNRC9BNXBqZkYxNUwzb1pzbHBCVVNNbExsMDhSbTllOVFqeHFkdVBCUmwzNjFKdXpKdDlEZTJROWlJTXhIaG5LVmxVRk1JaVdwZGZmVi9IS0xqSTlMQnJYZkZuejhzWjBUb00yNmJTZzNnZmdHd05UN1Y3SFJlNHVrUT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:05:12.172Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 435
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 435
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 435
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 435
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 435
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 435
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 435
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 435
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 435
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 435
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 435
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 435
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2025,
+      "status": "abweichend",
+      "erwartet": 463,
+      "gefunden": 420
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "gemeinde": {
+    "ags": "03452013",
+    "name": "Juist",
+    "landkreis": "Aurich"
+  },
+  "websites": [
+    "https://www.gemeinde-juist.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03452013",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-juist.de/gemeindeinfo/ortsrecht/hebesatzsatzung.pdf?cid=94",
+          "abgerufen": "2026-12-17T13:09:02.187Z",
+          "sha256": "746351f6397455a4e2f138bef65d9a60323c91f1c1d185717f3bce02af9c62f9",
+          "mime": "application/pdf",
+          "bytes": 81539,
+          "archivpfad": "archiv/74/746351f6397455a4e2f138bef65d9a60323c91f1c1d185717f3bce02af9c62f9.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 380 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03452013",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 100,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-juist.de/gemeindeinfo/ortsrecht/hebesatzsatzung.pdf?cid=94",
+          "abgerufen": "2026-12-17T13:09:02.187Z",
+          "sha256": "746351f6397455a4e2f138bef65d9a60323c91f1c1d185717f3bce02af9c62f9",
+          "mime": "application/pdf",
+          "bytes": 81539,
+          "archivpfad": "archiv/74/746351f6397455a4e2f138bef65d9a60323c91f1c1d185717f3bce02af9c62f9.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 100 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03452013",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-juist.de/gemeindeinfo/ortsrecht/hebesatzsatzung.pdf?cid=94",
+          "abgerufen": "2026-12-17T13:09:02.187Z",
+          "sha256": "746351f6397455a4e2f138bef65d9a60323c91f1c1d185717f3bce02af9c62f9",
+          "mime": "application/pdf",
+          "bytes": 81539,
+          "archivpfad": "archiv/74/746351f6397455a4e2f138bef65d9a60323c91f1c1d185717f3bce02af9c62f9.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 390 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.gemeinde-juist.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.gemeinde-juist.de/gemeindeinfo/ortsrecht/hebesatzsatzung.pdf?cid=94",
+      "ergebnis": "Regel: GrSt B 2025: 390"
+    },
+    {
+      "url": "https://www.gemeinde-juist.de/gemeindeinfo/ortsrecht/zweitwohnungssteuersatzung-2023.pdf?cid=8a",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-juist.de/gemeindeinfo/ortsrecht/geschaeftsordnung-des-rates-der-inselgemeinde-juist-05.11.2026.pdf?cid=1lv",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-juist.de/gemeindeinfo/ortsrecht/juister-gefahrenabwehrverordnung-jgefavo-13.01.2023.pdf?cid=9g",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-juist.de/gemeindeinfo/ortsrecht/abgabensatzung-fuer-die-abwasserbeseitigung.pdf?cid=gp",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-juist.de/gemeindeinfo/ortsrecht/1-nachtrag-abwasserabgabensatzung.pdf?cid=1mg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-juist.de/gemeindeinfo/ortsrecht/hundesteuersatzung.pdf?cid=8y",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-juist.de/gemeindeinfo/ortsrecht/vergnuegungssteuersatzung.pdf?cid=9a",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-juist.de/gemeindeinfo/ortsrecht/1.-nachtrag-vergnuegungssteuersatzung.pdf?cid=8p",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-juist.de/gemeindeinfo/ortsrecht/wasserabgabensatzung.pdf?cid=e7",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-juist.de/gemeindeinfo/ortsrecht/1-nachtrag-wasserabgabensatzung.pdf?cid=1md",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-juist.de/gemeindeinfo/ortsrecht/verwaltungskostensatzung-und-verwaltungskostentarif-1.-aenderung.pdf?cid=7d",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-juist.de/gemeindeinfo/ortsrecht/betriebssatzung-kurverwaltung-inkl.-1.-nachtrag.pdf?cid=ej",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-juist.de/gemeindeinfo/ortsrecht/aufwandsentschaedigungssatzung.pdf?cid=7p",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-juist.de/gemeindeinfo/ortsrecht/hauptsatzung-der-inselgemeinde-juist-inkl.-5.-aenderung.pdf?cid=6y",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:09:06.770Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 390
+    }
+  ]
+}

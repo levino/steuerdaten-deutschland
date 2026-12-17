@@ -1,0 +1,788 @@
+{
+  "gemeinde": {
+    "ags": "03454035",
+    "name": "Meppen",
+    "landkreis": "Emsland"
+  },
+  "websites": [
+    "https://www.meppen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03454035",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2018,
+      "wert": 345,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/ZWNkMTMzYjEwZjMxYjNjODJHTkN6OS9kd1Nmd1BjZHBHdWx1UnBaT2xUQnFsdmY1czc0Tmg0YlZUTzE3YUFteW9LNjBwK3NPSmdmL3hjWFRmQmg1SURoR082aHczb1dOTDZ3dXVYN2JPVnVKVlhqSVJrV3JBRmxJUjJ6bCttYURVNXBlTTV3QmVxSG9Hc2hi",
+          "abgerufen": "2026-12-17T13:13:29.826Z",
+          "sha256": "609e0e3c260beea14b7760a9afc4d7eaff10ecbe7659bd33765f417c2a3ad0cd",
+          "mime": "application/pdf",
+          "bytes": 3788825,
+          "archivpfad": "archiv/00/00338685ed05dd2d998858f6c0ecc96547d8d56885f053557c1b9059dc58706c.pdf",
+          "auszug": {
+            "seiten": [
+              34
+            ],
+            "sha256": "00338685ed05dd2d998858f6c0ecc96547d8d56885f053557c1b9059dc58706c"
+          }
+        },
+        "seite": 34,
+        "zitat": "Gewerbesteuer (bei 345 v. H.",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2020,
+      "wert": 345,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/YWJhOGM4MzcwMTNlMTRmNHczdUFORnJvKzVMdG1jNVdCM1Bxb0ZHWnkvSzNGekdqUm00MzBhQk5tYmVpZmxmdk1FcC9la2N2L25pQmtzbEhSL0dOYXhtckNJS0dnZ1dSaUZWMEhVMkpEeGFhc3RSaTV6SVQzV0wxMlozMktMTUdYWmw4Nk5qRFljUEkvSUx3TnhpSFNhZkk2S3ZJaXNQQkIveEVqdz09",
+          "abgerufen": "2026-12-17T13:13:00.162Z",
+          "sha256": "c3ca699658d58c8587ea5586d114dbd3142c4aa901f8a034e441820e25f3050f",
+          "mime": "application/pdf",
+          "bytes": 8598125,
+          "archivpfad": "archiv/60/60a2cd526ad1b7a3272b04a13c9775de56b7c7942cd76c606156dbbd7af15e5e.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "60a2cd526ad1b7a3272b04a13c9775de56b7c7942cd76c606156dbbd7af15e5e"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 345 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 345,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/ZjQzYTQ3NmM4OTAwNWJmYzFKUHErM0E3RWFkallMTENiazhJOXpPSmM0YThab2twaWJxam5YWVNOSjRGbkFMOFZSa2hrMFRwV0ZUK1pURXh5cFFHcGFudm5BRERzem9qMVpiRzFyMDNDdnJCRlRXTVNiUGM0NHplcEFOV2dHVitBQTdmUmNpUXdnc3J5Ukhv",
+          "abgerufen": "2026-12-17T13:12:52.303Z",
+          "sha256": "fc3c09ad06f562b8682c67732a6fc159b7b8827d04a0dfebeb2b35a0365d39c6",
+          "mime": "application/pdf",
+          "bytes": 6889658,
+          "archivpfad": "archiv/9b/9b85157fc0f6458f8d2f96bba219573b0d1b3a6905549aa9e0a73f9510b80bc0.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "9b85157fc0f6458f8d2f96bba219573b0d1b3a6905549aa9e0a73f9510b80bc0"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 345 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2022,
+      "wert": 345,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/N2Q4MjIzNGFjYTQ4MmNhNDhheU1pUW5qeHpWNEpGN0ZYRWlFcXJoZlN6dnFWdkhCdFVMZHUzaE16SWFYUkVOVlRucHVwdi9VOTBiMVFRL21YeHJTcU8wYmFEd1lKY0hoUm4vcGtSalJjYTZvSmM1MnZFVDN2eDA2anpIUHpyQVlBVHQxS0dZckNPLzdlQ1ZN",
+          "abgerufen": "2026-12-17T13:12:45.434Z",
+          "sha256": "2c37e51cab53620052030a991d3111c653d5b117daa2c3b96c3ac96ec0a4e101",
+          "mime": "application/pdf",
+          "bytes": 12297473,
+          "archivpfad": "archiv/cf/cff7743900d76774a8d985130d84e2c213667a6687c46cee8b9b4d83217a136a.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "cff7743900d76774a8d985130d84e2c213667a6687c46cee8b9b4d83217a136a"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 345 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 345,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/Yzc4OWIwNmZiOGE2ZDYxMzR3ZG14MGpSNytzOU1naGlUOFpsdnZrOUtERHYxTXltWVgzZ0gxUHlkcklscWZjQXpSaGJGb2J4dXMxUUhNb28vMkdIMEl4NlNLeFNCRWNidEF5d0NSOVpzUktUN2xBTUdlWDRlS2NSRkhVSWhMdW1BYlZXTFhCd3hsekZvMVZKUldJVXFXcXBBcTcrY2YxelVNQ0FGSVlFazFzWVpOdFVoWVUxMkhNRUlMcz0",
+          "abgerufen": "2026-12-17T13:12:15.706Z",
+          "sha256": "c5dd9435d74d19de53076471760e139c65709674d01fb494d7685da6a3654ed6",
+          "mime": "application/pdf",
+          "bytes": 13765388,
+          "archivpfad": "archiv/fb/fbe4f1c6fa8fadd5968698c475fed4ac68005e0bc1944052e13265a086a14c71.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "fbe4f1c6fa8fadd5968698c475fed4ac68005e0bc1944052e13265a086a14c71"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 345 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 345,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/ZjVkNDBhMDNkMTExMzk1OVVaMkhDRVU5Vm1PMkxKWENXakVRYm44WTNFL0FRZnRuQ1F1bW43azQxdnZGQS9HY0IrVmR0OUg3RW8vdVdmUHRHSGpSU1hla2hDSTBxRXE2b21FbjFvYjRuaXVWNVljakV1QVVXbkNjRXpqdlJkN3hOV0pJT2V3Nm9nbHpwTkNF",
+          "abgerufen": "2026-12-17T13:12:03.745Z",
+          "sha256": "d8560b60cbad4f5b63a04e788a159b49df9dce2f3b042daa0819dee5fe297748",
+          "mime": "application/pdf",
+          "bytes": 8796787,
+          "archivpfad": "archiv/9d/9df5af1de14b7790a460dc55d4964e50bd148355362834eb0c246daa205aa995.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "9df5af1de14b7790a460dc55d4964e50bd148355362834eb0c246daa205aa995"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 345 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 345,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/YmEwZTcxYWNhMmRjMWI5YVF1U2RqRmRlWjE2WHJCeWtFcndtRzNkc1NLd0pTRGNlOXcxNG1GZmtMT0x6V0pEMStZbHVYV1c2UWtkV3BrdWk4ODFMUXEzQWZqR0pveDlpN21UWUlZR3IyMUpVRGJ2dksrZm5hMnd4MG9ZOXRNb1ZGaTVOZ3hPT0RpVGZ1OUdPQ2x1QnBzQlUwa3BLYjN4bzArRXZEOVF6bVlTamp4YlpaaFNaQVlCUkYvOD0",
+          "abgerufen": "2026-12-17T13:11:41.521Z",
+          "sha256": "d4a6a4c0a9f0755e58e7f17c756c0db6c1b15449d44e9b06f06da8470587576a",
+          "mime": "application/pdf",
+          "bytes": 45897,
+          "archivpfad": "archiv/d4/d4a6a4c0a9f0755e58e7f17c756c0db6c1b15449d44e9b06f06da8470587576a.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer auf ........................................................................... 345 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 345,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/MDU2N2JjMmUxYjRjZmE3OEYwQ0VHdmdUa0F1ZDhoU2dzWmdFdkw3R1kvc3FUdVlQK3d5bzF0bkMyWmh4ZS9vZEJ3L0pJV2l0azI5U2duMzNLV2k0QmQwazMxdkpyTWh3S0x2SjR2bFVEdkhlZmZ5U0lKQlVUdFdIWkYzZTNWclg0WEtsdGdiZjVLVHpIL3dm",
+          "abgerufen": "2026-12-17T13:11:43.281Z",
+          "sha256": "f8e46ee7112091f75b8719eccb5344b7984afd9d3c95b61fcfb16babae8d2dfc",
+          "mime": "application/pdf",
+          "bytes": 13058572,
+          "archivpfad": "archiv/de/de2c320a85635b585309bec002b26583f51232d96ac19732050bbef71ed1ae34.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "de2c320a85635b585309bec002b26583f51232d96ac19732050bbef71ed1ae34"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 345 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2018,
+      "wert": 295,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/ZWNkMTMzYjEwZjMxYjNjODJHTkN6OS9kd1Nmd1BjZHBHdWx1UnBaT2xUQnFsdmY1czc0Tmg0YlZUTzE3YUFteW9LNjBwK3NPSmdmL3hjWFRmQmg1SURoR082aHczb1dOTDZ3dXVYN2JPVnVKVlhqSVJrV3JBRmxJUjJ6bCttYURVNXBlTTV3QmVxSG9Hc2hi",
+          "abgerufen": "2026-12-17T13:13:29.826Z",
+          "sha256": "609e0e3c260beea14b7760a9afc4d7eaff10ecbe7659bd33765f417c2a3ad0cd",
+          "mime": "application/pdf",
+          "bytes": 3788825,
+          "archivpfad": "archiv/00/00338685ed05dd2d998858f6c0ecc96547d8d56885f053557c1b9059dc58706c.pdf",
+          "auszug": {
+            "seiten": [
+              34
+            ],
+            "sha256": "00338685ed05dd2d998858f6c0ecc96547d8d56885f053557c1b9059dc58706c"
+          }
+        },
+        "seite": 34,
+        "zitat": "Grundsteuer A für land- und forstwirtschaftliche Betriebe bei 295 v. H.",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2020,
+      "wert": 295,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/YWJhOGM4MzcwMTNlMTRmNHczdUFORnJvKzVMdG1jNVdCM1Bxb0ZHWnkvSzNGekdqUm00MzBhQk5tYmVpZmxmdk1FcC9la2N2L25pQmtzbEhSL0dOYXhtckNJS0dnZ1dSaUZWMEhVMkpEeGFhc3RSaTV6SVQzV0wxMlozMktMTUdYWmw4Nk5qRFljUEkvSUx3TnhpSFNhZkk2S3ZJaXNQQkIveEVqdz09",
+          "abgerufen": "2026-12-17T13:13:00.162Z",
+          "sha256": "c3ca699658d58c8587ea5586d114dbd3142c4aa901f8a034e441820e25f3050f",
+          "mime": "application/pdf",
+          "bytes": 8598125,
+          "archivpfad": "archiv/60/60a2cd526ad1b7a3272b04a13c9775de56b7c7942cd76c606156dbbd7af15e5e.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "60a2cd526ad1b7a3272b04a13c9775de56b7c7942cd76c606156dbbd7af15e5e"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 295 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 295,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/ZjQzYTQ3NmM4OTAwNWJmYzFKUHErM0E3RWFkallMTENiazhJOXpPSmM0YThab2twaWJxam5YWVNOSjRGbkFMOFZSa2hrMFRwV0ZUK1pURXh5cFFHcGFudm5BRERzem9qMVpiRzFyMDNDdnJCRlRXTVNiUGM0NHplcEFOV2dHVitBQTdmUmNpUXdnc3J5Ukhv",
+          "abgerufen": "2026-12-17T13:12:52.303Z",
+          "sha256": "fc3c09ad06f562b8682c67732a6fc159b7b8827d04a0dfebeb2b35a0365d39c6",
+          "mime": "application/pdf",
+          "bytes": 6889658,
+          "archivpfad": "archiv/9b/9b85157fc0f6458f8d2f96bba219573b0d1b3a6905549aa9e0a73f9510b80bc0.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "9b85157fc0f6458f8d2f96bba219573b0d1b3a6905549aa9e0a73f9510b80bc0"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 295 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2022,
+      "wert": 295,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/N2Q4MjIzNGFjYTQ4MmNhNDhheU1pUW5qeHpWNEpGN0ZYRWlFcXJoZlN6dnFWdkhCdFVMZHUzaE16SWFYUkVOVlRucHVwdi9VOTBiMVFRL21YeHJTcU8wYmFEd1lKY0hoUm4vcGtSalJjYTZvSmM1MnZFVDN2eDA2anpIUHpyQVlBVHQxS0dZckNPLzdlQ1ZN",
+          "abgerufen": "2026-12-17T13:12:45.434Z",
+          "sha256": "2c37e51cab53620052030a991d3111c653d5b117daa2c3b96c3ac96ec0a4e101",
+          "mime": "application/pdf",
+          "bytes": 12297473,
+          "archivpfad": "archiv/cf/cff7743900d76774a8d985130d84e2c213667a6687c46cee8b9b4d83217a136a.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "cff7743900d76774a8d985130d84e2c213667a6687c46cee8b9b4d83217a136a"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 295 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 295,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/Yzc4OWIwNmZiOGE2ZDYxMzR3ZG14MGpSNytzOU1naGlUOFpsdnZrOUtERHYxTXltWVgzZ0gxUHlkcklscWZjQXpSaGJGb2J4dXMxUUhNb28vMkdIMEl4NlNLeFNCRWNidEF5d0NSOVpzUktUN2xBTUdlWDRlS2NSRkhVSWhMdW1BYlZXTFhCd3hsekZvMVZKUldJVXFXcXBBcTcrY2YxelVNQ0FGSVlFazFzWVpOdFVoWVUxMkhNRUlMcz0",
+          "abgerufen": "2026-12-17T13:12:15.706Z",
+          "sha256": "c5dd9435d74d19de53076471760e139c65709674d01fb494d7685da6a3654ed6",
+          "mime": "application/pdf",
+          "bytes": 13765388,
+          "archivpfad": "archiv/fb/fbe4f1c6fa8fadd5968698c475fed4ac68005e0bc1944052e13265a086a14c71.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "fbe4f1c6fa8fadd5968698c475fed4ac68005e0bc1944052e13265a086a14c71"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 295 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 295,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/ZjVkNDBhMDNkMTExMzk1OVVaMkhDRVU5Vm1PMkxKWENXakVRYm44WTNFL0FRZnRuQ1F1bW43azQxdnZGQS9HY0IrVmR0OUg3RW8vdVdmUHRHSGpSU1hla2hDSTBxRXE2b21FbjFvYjRuaXVWNVljakV1QVVXbkNjRXpqdlJkN3hOV0pJT2V3Nm9nbHpwTkNF",
+          "abgerufen": "2026-12-17T13:12:03.745Z",
+          "sha256": "d8560b60cbad4f5b63a04e788a159b49df9dce2f3b042daa0819dee5fe297748",
+          "mime": "application/pdf",
+          "bytes": 8796787,
+          "archivpfad": "archiv/9d/9df5af1de14b7790a460dc55d4964e50bd148355362834eb0c246daa205aa995.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "9df5af1de14b7790a460dc55d4964e50bd148355362834eb0c246daa205aa995"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 295 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 332,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/YmEwZTcxYWNhMmRjMWI5YVF1U2RqRmRlWjE2WHJCeWtFcndtRzNkc1NLd0pTRGNlOXcxNG1GZmtMT0x6V0pEMStZbHVYV1c2UWtkV3BrdWk4ODFMUXEzQWZqR0pveDlpN21UWUlZR3IyMUpVRGJ2dksrZm5hMnd4MG9ZOXRNb1ZGaTVOZ3hPT0RpVGZ1OUdPQ2x1QnBzQlUwa3BLYjN4bzArRXZEOVF6bVlTamp4YlpaaFNaQVlCUkYvOD0",
+          "abgerufen": "2026-12-17T13:11:41.521Z",
+          "sha256": "d4a6a4c0a9f0755e58e7f17c756c0db6c1b15449d44e9b06f06da8470587576a",
+          "mime": "application/pdf",
+          "bytes": 45897,
+          "archivpfad": "archiv/d4/d4a6a4c0a9f0755e58e7f17c756c0db6c1b15449d44e9b06f06da8470587576a.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) auf ....... 332 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 332,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/MDU2N2JjMmUxYjRjZmE3OEYwQ0VHdmdUa0F1ZDhoU2dzWmdFdkw3R1kvc3FUdVlQK3d5bzF0bkMyWmh4ZS9vZEJ3L0pJV2l0azI5U2duMzNLV2k0QmQwazMxdkpyTWh3S0x2SjR2bFVEdkhlZmZ5U0lKQlVUdFdIWkYzZTNWclg0WEtsdGdiZjVLVHpIL3dm",
+          "abgerufen": "2026-12-17T13:11:43.281Z",
+          "sha256": "f8e46ee7112091f75b8719eccb5344b7984afd9d3c95b61fcfb16babae8d2dfc",
+          "mime": "application/pdf",
+          "bytes": 13058572,
+          "archivpfad": "archiv/de/de2c320a85635b585309bec002b26583f51232d96ac19732050bbef71ed1ae34.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "de2c320a85635b585309bec002b26583f51232d96ac19732050bbef71ed1ae34"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 332 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2018,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/ZWNkMTMzYjEwZjMxYjNjODJHTkN6OS9kd1Nmd1BjZHBHdWx1UnBaT2xUQnFsdmY1czc0Tmg0YlZUTzE3YUFteW9LNjBwK3NPSmdmL3hjWFRmQmg1SURoR082aHczb1dOTDZ3dXVYN2JPVnVKVlhqSVJrV3JBRmxJUjJ6bCttYURVNXBlTTV3QmVxSG9Hc2hi",
+          "abgerufen": "2026-12-17T13:13:29.826Z",
+          "sha256": "609e0e3c260beea14b7760a9afc4d7eaff10ecbe7659bd33765f417c2a3ad0cd",
+          "mime": "application/pdf",
+          "bytes": 3788825,
+          "archivpfad": "archiv/00/00338685ed05dd2d998858f6c0ecc96547d8d56885f053557c1b9059dc58706c.pdf",
+          "auszug": {
+            "seiten": [
+              34
+            ],
+            "sha256": "00338685ed05dd2d998858f6c0ecc96547d8d56885f053557c1b9059dc58706c"
+          }
+        },
+        "seite": 34,
+        "zitat": "Grundsteuer B für Grundstücke bei 310 v. H.",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2020,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/YWJhOGM4MzcwMTNlMTRmNHczdUFORnJvKzVMdG1jNVdCM1Bxb0ZHWnkvSzNGekdqUm00MzBhQk5tYmVpZmxmdk1FcC9la2N2L25pQmtzbEhSL0dOYXhtckNJS0dnZ1dSaUZWMEhVMkpEeGFhc3RSaTV6SVQzV0wxMlozMktMTUdYWmw4Nk5qRFljUEkvSUx3TnhpSFNhZkk2S3ZJaXNQQkIveEVqdz09",
+          "abgerufen": "2026-12-17T13:13:00.162Z",
+          "sha256": "c3ca699658d58c8587ea5586d114dbd3142c4aa901f8a034e441820e25f3050f",
+          "mime": "application/pdf",
+          "bytes": 8598125,
+          "archivpfad": "archiv/60/60a2cd526ad1b7a3272b04a13c9775de56b7c7942cd76c606156dbbd7af15e5e.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "60a2cd526ad1b7a3272b04a13c9775de56b7c7942cd76c606156dbbd7af15e5e"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 310 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/ZjQzYTQ3NmM4OTAwNWJmYzFKUHErM0E3RWFkallMTENiazhJOXpPSmM0YThab2twaWJxam5YWVNOSjRGbkFMOFZSa2hrMFRwV0ZUK1pURXh5cFFHcGFudm5BRERzem9qMVpiRzFyMDNDdnJCRlRXTVNiUGM0NHplcEFOV2dHVitBQTdmUmNpUXdnc3J5Ukhv",
+          "abgerufen": "2026-12-17T13:12:52.303Z",
+          "sha256": "fc3c09ad06f562b8682c67732a6fc159b7b8827d04a0dfebeb2b35a0365d39c6",
+          "mime": "application/pdf",
+          "bytes": 6889658,
+          "archivpfad": "archiv/9b/9b85157fc0f6458f8d2f96bba219573b0d1b3a6905549aa9e0a73f9510b80bc0.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "9b85157fc0f6458f8d2f96bba219573b0d1b3a6905549aa9e0a73f9510b80bc0"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 310 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2022,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/N2Q4MjIzNGFjYTQ4MmNhNDhheU1pUW5qeHpWNEpGN0ZYRWlFcXJoZlN6dnFWdkhCdFVMZHUzaE16SWFYUkVOVlRucHVwdi9VOTBiMVFRL21YeHJTcU8wYmFEd1lKY0hoUm4vcGtSalJjYTZvSmM1MnZFVDN2eDA2anpIUHpyQVlBVHQxS0dZckNPLzdlQ1ZN",
+          "abgerufen": "2026-12-17T13:12:45.434Z",
+          "sha256": "2c37e51cab53620052030a991d3111c653d5b117daa2c3b96c3ac96ec0a4e101",
+          "mime": "application/pdf",
+          "bytes": 12297473,
+          "archivpfad": "archiv/cf/cff7743900d76774a8d985130d84e2c213667a6687c46cee8b9b4d83217a136a.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "cff7743900d76774a8d985130d84e2c213667a6687c46cee8b9b4d83217a136a"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 310 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/Yzc4OWIwNmZiOGE2ZDYxMzR3ZG14MGpSNytzOU1naGlUOFpsdnZrOUtERHYxTXltWVgzZ0gxUHlkcklscWZjQXpSaGJGb2J4dXMxUUhNb28vMkdIMEl4NlNLeFNCRWNidEF5d0NSOVpzUktUN2xBTUdlWDRlS2NSRkhVSWhMdW1BYlZXTFhCd3hsekZvMVZKUldJVXFXcXBBcTcrY2YxelVNQ0FGSVlFazFzWVpOdFVoWVUxMkhNRUlMcz0",
+          "abgerufen": "2026-12-17T13:12:15.706Z",
+          "sha256": "c5dd9435d74d19de53076471760e139c65709674d01fb494d7685da6a3654ed6",
+          "mime": "application/pdf",
+          "bytes": 13765388,
+          "archivpfad": "archiv/fb/fbe4f1c6fa8fadd5968698c475fed4ac68005e0bc1944052e13265a086a14c71.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "fbe4f1c6fa8fadd5968698c475fed4ac68005e0bc1944052e13265a086a14c71"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 310 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/ZjVkNDBhMDNkMTExMzk1OVVaMkhDRVU5Vm1PMkxKWENXakVRYm44WTNFL0FRZnRuQ1F1bW43azQxdnZGQS9HY0IrVmR0OUg3RW8vdVdmUHRHSGpSU1hla2hDSTBxRXE2b21FbjFvYjRuaXVWNVljakV1QVVXbkNjRXpqdlJkN3hOV0pJT2V3Nm9nbHpwTkNF",
+          "abgerufen": "2026-12-17T13:12:03.745Z",
+          "sha256": "d8560b60cbad4f5b63a04e788a159b49df9dce2f3b042daa0819dee5fe297748",
+          "mime": "application/pdf",
+          "bytes": 8796787,
+          "archivpfad": "archiv/9d/9df5af1de14b7790a460dc55d4964e50bd148355362834eb0c246daa205aa995.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "9df5af1de14b7790a460dc55d4964e50bd148355362834eb0c246daa205aa995"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 310 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 332,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/YmEwZTcxYWNhMmRjMWI5YVF1U2RqRmRlWjE2WHJCeWtFcndtRzNkc1NLd0pTRGNlOXcxNG1GZmtMT0x6V0pEMStZbHVYV1c2UWtkV3BrdWk4ODFMUXEzQWZqR0pveDlpN21UWUlZR3IyMUpVRGJ2dksrZm5hMnd4MG9ZOXRNb1ZGaTVOZ3hPT0RpVGZ1OUdPQ2x1QnBzQlUwa3BLYjN4bzArRXZEOVF6bVlTamp4YlpaaFNaQVlCUkYvOD0",
+          "abgerufen": "2026-12-17T13:11:41.521Z",
+          "sha256": "d4a6a4c0a9f0755e58e7f17c756c0db6c1b15449d44e9b06f06da8470587576a",
+          "mime": "application/pdf",
+          "bytes": 45897,
+          "archivpfad": "archiv/d4/d4a6a4c0a9f0755e58e7f17c756c0db6c1b15449d44e9b06f06da8470587576a.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) auf ................................................ 332 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03454035",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 332,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.meppen.de/downloads/datei/MDU2N2JjMmUxYjRjZmE3OEYwQ0VHdmdUa0F1ZDhoU2dzWmdFdkw3R1kvc3FUdVlQK3d5bzF0bkMyWmh4ZS9vZEJ3L0pJV2l0azI5U2duMzNLV2k0QmQwazMxdkpyTWh3S0x2SjR2bFVEdkhlZmZ5U0lKQlVUdFdIWkYzZTNWclg0WEtsdGdiZjVLVHpIL3dm",
+          "abgerufen": "2026-12-17T13:11:43.281Z",
+          "sha256": "f8e46ee7112091f75b8719eccb5344b7984afd9d3c95b61fcfb16babae8d2dfc",
+          "mime": "application/pdf",
+          "bytes": 13058572,
+          "archivpfad": "archiv/de/de2c320a85635b585309bec002b26583f51232d96ac19732050bbef71ed1ae34.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "de2c320a85635b585309bec002b26583f51232d96ac19732050bbef71ed1ae34"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 332 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.meppen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.meppen.de/downloads/datei/YmEwZTcxYWNhMmRjMWI5YVF1U2RqRmRlWjE2WHJCeWtFcndtRzNkc1NLd0pTRGNlOXcxNG1GZmtMT0x6V0pEMStZbHVYV1c2UWtkV3BrdWk4ODFMUXEzQWZqR0pveDlpN21UWUlZR3IyMUpVRGJ2dksrZm5hMnd4MG9ZOXRNb1ZGaTVOZ3hPT0RpVGZ1OUdPQ2x1QnBzQlUwa3BLYjN4bzArRXZEOVF6bVlTamp4YlpaaFNaQVlCUkYvOD0",
+      "ergebnis": "Regel: GrSt B 2025: 332"
+    },
+    {
+      "url": "https://www.meppen.de/downloads/datei/MjI2NDQzZjViNjNhMDQxNkFFZ1N2c2NVb3ZZY21DNDFCOVVqQzlOS0xXV3l2eUpjWXBsWVpFbGFtQlN2K3BIU1hWRlk0dFJIU2hVNnRuZ1hBVzlHd3Jra1NEU2I4L2ZtV2FGQyt3Z29OTzdWZVByOXBuaEJzditNTE9HcFBWSkVqVFJReXdEcGtvdFd5YjVPNjFJaHdMd2NkbktVMm5zNXhwR2lpdFRMbVJ0RzRmSExDTzVRZi9QczAyRT0",
+      "ergebnis": "Regel: GrSt B 2025: 332"
+    },
+    {
+      "url": "https://www.meppen.de/downloads/datei/MDU2N2JjMmUxYjRjZmE3OEYwQ0VHdmdUa0F1ZDhoU2dzWmdFdkw3R1kvc3FUdVlQK3d5bzF0bkMyWmh4ZS9vZEJ3L0pJV2l0azI5U2duMzNLV2k0QmQwazMxdkpyTWh3S0x2SjR2bFVEdkhlZmZ5U0lKQlVUdFdIWkYzZTNWclg0WEtsdGdiZjVLVHpIL3dm",
+      "ergebnis": "Regel: GrSt B 2026: 332"
+    },
+    {
+      "url": "https://www.meppen.de/downloads/datei/ODA0YjE4YjI2YmU5ZjE5ZjVacXk3aHE1bk5FcTNoM1JqMElOd2VrS2kzS1NPZXhyek9lNnJteXQyeUtGYnZSUFlGc0RzV3ZZWUZRenhxenRPSEk2MTUwemF2N2pVaWdrLzE5YSt0RWNPOWhEZExUK2ZaMjRidnZPSzB2SVprMTNvbk1sdjhMNVZXZkFKUEdK",
+      "ergebnis": "Regel: GrSt B 2025: 332"
+    },
+    {
+      "url": "https://www.meppen.de/downloads/datei/ZjVkNDBhMDNkMTExMzk1OVVaMkhDRVU5Vm1PMkxKWENXakVRYm44WTNFL0FRZnRuQ1F1bW43azQxdnZGQS9HY0IrVmR0OUg3RW8vdVdmUHRHSGpSU1hla2hDSTBxRXE2b21FbjFvYjRuaXVWNVljakV1QVVXbkNjRXpqdlJkN3hOV0pJT2V3Nm9nbHpwTkNF",
+      "ergebnis": "Regel: GrSt B 2024: 310"
+    },
+    {
+      "url": "https://www.meppen.de/downloads/datei/Yzc4OWIwNmZiOGE2ZDYxMzR3ZG14MGpSNytzOU1naGlUOFpsdnZrOUtERHYxTXltWVgzZ0gxUHlkcklscWZjQXpSaGJGb2J4dXMxUUhNb28vMkdIMEl4NlNLeFNCRWNidEF5d0NSOVpzUktUN2xBTUdlWDRlS2NSRkhVSWhMdW1BYlZXTFhCd3hsekZvMVZKUldJVXFXcXBBcTcrY2YxelVNQ0FGSVlFazFzWVpOdFVoWVUxMkhNRUlMcz0",
+      "ergebnis": "Regel: GrSt B 2023: 310"
+    },
+    {
+      "url": "https://www.meppen.de/medien/dokumente/vergnuegungssteuersatzung.pdf?20230605115111",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.meppen.de/medien/dokumente/vergnuegungssteueranmeldung_fuer_geldspielgeraete_mit_gewinnmoeglichkeit_2025.pdf?20260626100006",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.meppen.de/medien/dokumente/spielgeraetesteuersatzung.pdf?20260626100006",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.meppen.de/downloads/datei/N2Q4MjIzNGFjYTQ4MmNhNDhheU1pUW5qeHpWNEpGN0ZYRWlFcXJoZlN6dnFWdkhCdFVMZHUzaE16SWFYUkVOVlRucHVwdi9VOTBiMVFRL21YeHJTcU8wYmFEd1lKY0hoUm4vcGtSalJjYTZvSmM1MnZFVDN2eDA2anpIUHpyQVlBVHQxS0dZckNPLzdlQ1ZN",
+      "ergebnis": "Regel: GrSt B 2022: 310"
+    },
+    {
+      "url": "https://www.meppen.de/downloads/datei/ZjQzYTQ3NmM4OTAwNWJmYzFKUHErM0E3RWFkallMTENiazhJOXpPSmM0YThab2twaWJxam5YWVNOSjRGbkFMOFZSa2hrMFRwV0ZUK1pURXh5cFFHcGFudm5BRERzem9qMVpiRzFyMDNDdnJCRlRXTVNiUGM0NHplcEFOV2dHVitBQTdmUmNpUXdnc3J5Ukhv",
+      "ergebnis": "Regel: GrSt B 2021: 310"
+    },
+    {
+      "url": "https://www.meppen.de/downloads/datei/YWJhOGM4MzcwMTNlMTRmNHczdUFORnJvKzVMdG1jNVdCM1Bxb0ZHWnkvSzNGekdqUm00MzBhQk5tYmVpZmxmdk1FcC9la2N2L25pQmtzbEhSL0dOYXhtckNJS0dnZ1dSaUZWMEhVMkpEeGFhc3RSaTV6SVQzV0wxMlozMktMTUdYWmw4Nk5qRFljUEkvSUx3TnhpSFNhZkk2S3ZJaXNQQkIveEVqdz09",
+      "ergebnis": "Regel: GrSt B 2020: 310"
+    },
+    {
+      "url": "https://www.meppen.de/downloads/datei/ZmVkNWEyNWEzMTRlZDQwM0hvV1N0R1Q4Y2RpVDlBWDVTNkxzckliTkN4QkJrRHlsSU9Fa1p6U1VnUjRLa0pQdDllcU9FcGt2ZFlWMXllK2lxQkZYV04wTGJ4MjVPaklPTlhObU0rL1dXdjlCRGVFTjIxRWtiTlgxT2toM3l3MFFoM2tZSThxeFhtSkMzbW9h",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://www.meppen.de/downloads/datei/ZTdmYWRiMzRmOTgwZjVkMncrcER3WWZxK3BWZ2t3L0dUTlpUZjE4RTQ0SjMvcENpbEE0MjBMdFY3a2Z4czdTbWRUanJkcjV2VzJMMlltZFBmcDlaN2tqa244b080ZzdpaHdwemErYnFlb2tKUktyTmdjUURpYUVsZXpFV29ZWFRQdEJFMXlnQjBqUDdTcGVF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.meppen.de/downloads/datei/ZWNkMTMzYjEwZjMxYjNjODJHTkN6OS9kd1Nmd1BjZHBHdWx1UnBaT2xUQnFsdmY1czc0Tmg0YlZUTzE3YUFteW9LNjBwK3NPSmdmL3hjWFRmQmg1SURoR082aHczb1dOTDZ3dXVYN2JPVnVKVlhqSVJrV3JBRmxJUjJ6bCttYURVNXBlTTV3QmVxSG9Hc2hi",
+      "ergebnis": "Regel: GrSt B 2018: 310"
+    }
+  ],
+  "lauf": "2026-12-17T13:13:33.247Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2018,
+      "status": "bestaetigt",
+      "gefunden": 310
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2020,
+      "status": "bestaetigt",
+      "gefunden": 310
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 310
+    },
+    {
+      "jahr": 2022,
+      "status": "bestaetigt",
+      "gefunden": 310
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 310
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 310
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 332
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 332
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "gemeinde": {
+    "ags": "03359013",
+    "name": "Drochtersen",
+    "landkreis": "Stade"
+  },
+  "websites": [
+    "https://www.drochtersen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03359013",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.drochtersen.de/medien/dokumente/bekanntmachung_nr._56_2024_hebesatzsatzung.pdf?20241216102416",
+          "abgerufen": "2026-12-17T13:04:13.940Z",
+          "sha256": "21217f743fe8c960ba6da5401f6d5b87dee9e82901f03a1b8895a8c8dc5d4059",
+          "mime": "application/pdf",
+          "bytes": 13761,
+          "archivpfad": "archiv/21/21217f743fe8c960ba6da5401f6d5b87dee9e82901f03a1b8895a8c8dc5d4059.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "tritt mit Wirkung vom 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03359013",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.drochtersen.de/medien/dokumente/bekanntmachung_nr._56_2024_hebesatzsatzung.pdf?20241216102416",
+          "abgerufen": "2026-12-17T13:04:13.940Z",
+          "sha256": "21217f743fe8c960ba6da5401f6d5b87dee9e82901f03a1b8895a8c8dc5d4059",
+          "mime": "application/pdf",
+          "bytes": 13761,
+          "archivpfad": "archiv/21/21217f743fe8c960ba6da5401f6d5b87dee9e82901f03a1b8895a8c8dc5d4059.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 450 v. H.",
+        "jahresangabe": "tritt mit Wirkung vom 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03359013",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 295,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.drochtersen.de/medien/dokumente/bekanntmachung_nr._56_2024_hebesatzsatzung.pdf?20241216102416",
+          "abgerufen": "2026-12-17T13:04:13.940Z",
+          "sha256": "21217f743fe8c960ba6da5401f6d5b87dee9e82901f03a1b8895a8c8dc5d4059",
+          "mime": "application/pdf",
+          "bytes": 13761,
+          "archivpfad": "archiv/21/21217f743fe8c960ba6da5401f6d5b87dee9e82901f03a1b8895a8c8dc5d4059.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 295 v. H.",
+        "jahresangabe": "tritt mit Wirkung vom 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.drochtersen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.drochtersen.de/medien/dokumente/bekanntmachung_nr._56_2024_hebesatzsatzung.pdf?20241216102416",
+      "ergebnis": "Regel: GrSt B 2025: 295"
+    },
+    {
+      "url": "https://www.drochtersen.de/downloads/datei/YjA5ZmU1MDljNDI0ZTQyY3J2NmRCbVJWenVORW1WNFlkcEZNZm9ialBCYW5PdzdKa3VWN0k4Zk9la3YrL2VJZ1h2ZU01aTZhVERLdithdG1mQmhvZlM4RzFPeWl0SkFFS1QxTmd5eDBTOUh6QW5RYUJUdzVEZFp2a0MxaWJsRmR5SnFFTldyVTI4RWJSY3hBNll0QktXb2lPeXJMRVV1eWNKWGhpUT09",
+      "ergebnis": "Regel: GrSt B 2025: 295"
+    },
+    {
+      "url": "https://www.drochtersen.de/medien/dokumente/bekanntmachung_hebesaetze_steuern_2026.pdf?20260122080600",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.drochtersen.de/medien/dokumente/bekanntmachung_nr._4_2024.pdf?20240208085537",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.drochtersen.de/medien/dokumente/bekanntmachung_3_2023.pdf?20230117161246",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.drochtersen.de/medien/dokumente/bekanntmachung_nr._12_2024_hebesaetze_.pdf?20240220120509",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.drochtersen.de/medien/dokumente/03_2026_haushaltssatzung_fuer_das_haushaltsjahr_2026.pdf?20260129135454",
+      "ergebnis": "Regel: GrSt B 2025: 295"
+    },
+    {
+      "url": "https://www.drochtersen.de/medien/dokumente/29_2025_1._nachtragshaushaltssatzung_2025.pdf?20250819140632",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.drochtersen.de/medien/dokumente/06_2025_haushaltssatzung_fuer_das_haushaltsjahr_2025.pdf?20250205120817",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.drochtersen.de/downloads/datei/M2RlOTAxODk2MjVjYjI1MG16WTV3cE1GUzdwQ2hmd3FvSTZ5NnRQT1JNS1ZxU0FIUFpyb3JqUGtsbHdjUWQvWHBlNTFza0FYTjFVTVBKSmkxUVA2NFIrekdGOVp4OFlTVUNOVjRjcUp2NExXSzFYWlhhWDUyeWkxMk1nVEdHM2RFaFN5STZmTzM1K1JqaVREL1dPeTZxYnA4NjBXdUo3M0dYdUFWUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.drochtersen.de/medien/dokumente/grundsteuerrefom_in_niedersachsen.pdf?20210917081847",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.drochtersen.de/downloads/datei/MmUxYjI4YTQ0MzkxNWViMkY2akkyWmRndHpLeUVrdDZ5MUVPeStPSkhuak4yVURBZVBrMHFyYkMrcXYwU3U2cm9neXdEdzlMbEhVOUhvUkI4QkphMllPREt5ZVNJdVFuYXhtRlIwdERZZ2VhRVUwdHBKOE42anFwdTZiaWZGZUJURVhQR1hMa2dPRlBabkJQTHcrQ01Vb2dOd0k4VjZWYVJpZkZCZ1RtWUJmdk00UlB4cUxVYWNWemowenlKSUxtZEZPNzljc3Bub3RBY0FJdnd1VXNHc0s3QlV6ZFZoVFVjcmtqcVBXSHQ3WWkyMWM5Uld3TjJsc2VxaTA9",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.drochtersen.de/medien/dokumente/bekanntmachung_31_2024_aenderung_und_neufassung_von_satzungen_in_der_gemeinde_drochtersen.pdf?20240718175341",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.drochtersen.de/medien/dokumente/43_2025_bekanntmachung_jahresabschluss_2024.pdf?20251204080655",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.drochtersen.de/medien/dokumente/ja_2021_2022_bekanntmachung_nr._39_2024_fuer_aushang_und_hp.pdf?20240927103216",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:04:23.683Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 295
+    }
+  ]
+}

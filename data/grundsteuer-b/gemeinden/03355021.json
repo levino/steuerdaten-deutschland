@@ -1,0 +1,242 @@
+{
+  "gemeinde": {
+    "ags": "03355021",
+    "name": "Lüdersburg",
+    "landkreis": "Lüneburg"
+  },
+  "websites": [
+    "http://www.scharnebeck.de/",
+    "https://www.gemeinde-luedersburg.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03355021",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-luedersburg.de/wp-content/uploads/Hebesatzung_20250101.pdf",
+          "abgerufen": "2026-12-17T13:00:16.057Z",
+          "sha256": "869e43a1b954620791229edcfb36adef1a3755708c823d69b516e54bd17b97c1",
+          "mime": "application/pdf",
+          "bytes": 10279,
+          "archivpfad": "archiv/86/869e43a1b954620791229edcfb36adef1a3755708c823d69b516e54bd17b97c1.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 350 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03355021",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-luedersburg.de/wp-content/uploads/Hebesatzung_20250101.pdf",
+          "abgerufen": "2026-12-17T13:00:16.057Z",
+          "sha256": "869e43a1b954620791229edcfb36adef1a3755708c823d69b516e54bd17b97c1",
+          "mime": "application/pdf",
+          "bytes": 10279,
+          "archivpfad": "archiv/86/869e43a1b954620791229edcfb36adef1a3755708c823d69b516e54bd17b97c1.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 350 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03355021",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-luedersburg.de/wp-content/uploads/Hebesatzung_20250101.pdf",
+          "abgerufen": "2026-12-17T13:00:16.057Z",
+          "sha256": "869e43a1b954620791229edcfb36adef1a3755708c823d69b516e54bd17b97c1",
+          "mime": "application/pdf",
+          "bytes": 10279,
+          "archivpfad": "archiv/86/869e43a1b954620791229edcfb36adef1a3755708c823d69b516e54bd17b97c1.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 350 v. H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.scharnebeck.de/",
+      "ergebnis": "2 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.gemeinde-luedersburg.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.gemeinde-luedersburg.de/wp-content/uploads/Bekanntmachung-Haushaltssatzung-1.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-luedersburg.de/wp-content/uploads/Hebesatzung_20250101.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 350"
+    },
+    {
+      "url": "https://www.gemeinde-luedersburg.de/pdf/2024/Bekanntmachung_Grundsteuer_2024.pdf?m=1705415698&",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.gemeinde-luedersburg.de/wp-content/uploads/10_Richtlinie_Aufnahme_Kredite_Luedersburg_2012.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.scharnebeck.de/desktopdefault.aspx/tabid-910/PortalData/7/Resources/ihre_samtgemeinde/wahlen/Bekanntmachung_Einsicht_Waehlerverzeichnis_23.02.2025.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.gemeinde-luedersburg.de/wp-content/uploads/Wahlbekanntmachung-Landrat-2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.gemeinde-luedersburg.de/wp-content/uploads/Bekanntmachung-Wahlausschuss-Sitzung-15.09.2026.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-luedersburg.de/wp-content/uploads/Bekanntmachung-SG-Ratssitzung-17.09.2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.gemeinde-luedersburg.de/wp-content/uploads/Bekanntmachung-Sitzung-27.03.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-luedersburg.de/pdf/2023/Bekanntmachung_Ratssitzung_20231207.pdf?m=1701172315&",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.gemeinde-luedersburg.de/wp-content/uploads/Bekanntmachung_Ratssitzung_20231207.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-luedersburg.de/wp-content/uploads/Bekanntmachung20230914.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-luedersburg.de/wp-content/uploads/Bekanntmachung_Sitzung_23_03_2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.scharnebeck.de/desktopdefault.aspx/tabid-910/PortalData/7/Resources/ihre_samtgemeinde/wahlen/Wahlbekanntmachung_30.05.24.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.gemeinde-luedersburg.de/wp-content/uploads/Bekanntmachung-Ratssitzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T13:00:25.013Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 350
+    }
+  ]
+}

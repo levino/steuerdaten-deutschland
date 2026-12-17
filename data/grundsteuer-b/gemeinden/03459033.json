@@ -1,0 +1,300 @@
+{
+  "gemeinde": {
+    "ags": "03459033",
+    "name": "Wallenhorst",
+    "landkreis": "Osnabrück"
+  },
+  "websites": [
+    "https://www.wallenhorst.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03459033",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/politik/ortsrecht/finanzen/haushaltsplan/haushaltsplan-2026.pdf",
+          "abgerufen": "2026-12-17T13:17:51.484Z",
+          "sha256": "90bce50550fd01a40ec0493b79e7aa4ba8e7041c7b2a710b5851e42968daea49",
+          "mime": "application/pdf",
+          "bytes": 7404661,
+          "archivpfad": "archiv/dd/ddb258871047069e4139fbb0be3d5789d563aa232d2b0c7fa58184b1985b173a.pdf",
+          "auszug": {
+            "seiten": [
+              15
+            ],
+            "sha256": "ddb258871047069e4139fbb0be3d5789d563aa232d2b0c7fa58184b1985b173a"
+          }
+        },
+        "seite": 15,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03459033",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/politik/ortsrecht/finanzen/steuern/hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T13:17:53.441Z",
+          "sha256": "3a8083b2ec50e25cc7a4237660c4be05198f34b8214c9780b6d7b3b05b9b17d1",
+          "mime": "application/pdf",
+          "bytes": 29122,
+          "archivpfad": "archiv/3a/3a8083b2ec50e25cc7a4237660c4be05198f34b8214c9780b6d7b3b05b9b17d1.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) auf 320 v.H.",
+        "jahresangabe": "Wirkung vom 01.01.2024"
+      }
+    },
+    {
+      "ags": "03459033",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/politik/ortsrecht/finanzen/haushaltsplan/haushaltsplan-2026.pdf",
+          "abgerufen": "2026-12-17T13:17:51.484Z",
+          "sha256": "90bce50550fd01a40ec0493b79e7aa4ba8e7041c7b2a710b5851e42968daea49",
+          "mime": "application/pdf",
+          "bytes": 7404661,
+          "archivpfad": "archiv/dd/ddb258871047069e4139fbb0be3d5789d563aa232d2b0c7fa58184b1985b173a.pdf",
+          "auszug": {
+            "seiten": [
+              15
+            ],
+            "sha256": "ddb258871047069e4139fbb0be3d5789d563aa232d2b0c7fa58184b1985b173a"
+          }
+        },
+        "seite": 15,
+        "zitat": "Grundsteuer A) 320 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03459033",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/politik/ortsrecht/finanzen/steuern/hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T13:17:53.441Z",
+          "sha256": "3a8083b2ec50e25cc7a4237660c4be05198f34b8214c9780b6d7b3b05b9b17d1",
+          "mime": "application/pdf",
+          "bytes": 29122,
+          "archivpfad": "archiv/3a/3a8083b2ec50e25cc7a4237660c4be05198f34b8214c9780b6d7b3b05b9b17d1.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) auf 320 v.H.",
+        "jahresangabe": "Wirkung vom 01.01.2024"
+      }
+    },
+    {
+      "ags": "03459033",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/politik/ortsrecht/finanzen/haushaltsplan/haushaltsplan-2026.pdf",
+          "abgerufen": "2026-12-17T13:17:51.484Z",
+          "sha256": "90bce50550fd01a40ec0493b79e7aa4ba8e7041c7b2a710b5851e42968daea49",
+          "mime": "application/pdf",
+          "bytes": 7404661,
+          "archivpfad": "archiv/dd/ddb258871047069e4139fbb0be3d5789d563aa232d2b0c7fa58184b1985b173a.pdf",
+          "auszug": {
+            "seiten": [
+              15
+            ],
+            "sha256": "ddb258871047069e4139fbb0be3d5789d563aa232d2b0c7fa58184b1985b173a"
+          }
+        },
+        "seite": 15,
+        "zitat": "(Grundsteuer B) 320 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.wallenhorst.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/politik/ortsrecht/finanzen/haushaltsplan/haushaltsplan-2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 320"
+    },
+    {
+      "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/politik/ortsrecht/finanzen/steuern/hebesatzsatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 320"
+    },
+    {
+      "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/politik/ortsrecht/planen-bauen-umwelt/grundstuecksvergabe/Vergaberichtlinie_Wohnbauland_2025-12.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/politik/ortsrecht/versorgung-entsorgung/abwasserbeseitigung/abwasserabgabensatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/politik/ortsrecht/finanzen/steuern/50_Hundesteuersatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/politik/ortsrecht/finanzen/steuern/51_Vergnuegungssteuersatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/politik/ortsrecht/finanzen/verwaltungskosten/48_Verwaltungskostensatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/politik/ortsrecht/finanzen/verwaltungskosten/49_Kostentarif-Verwaltungskostensatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/aktuelles/bekanntmachungen/20261215_verordnungsverfahren-wasserschutzgebiet.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/aktuelles/bekanntmachungen/20261215_Bekanntmachung_Baulueckenkataster.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/politik/ortsrecht/sicherheit-ordnung/friedhof/01_friedhofssatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/politik/ortsrecht/sicherheit-ordnung/friedhof/02_friedhof-gebuehrensatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/politik/ortsrecht/sicherheit-ordnung/marktwesen/satzung_volksfeste_marktordnung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/politik/ortsrecht/sicherheit-ordnung/marktwesen/08_marktgebuehrensatzung_volksfeste.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wallenhorst.de/fileadmin/dokumente/rathaus-politik/politik/ortsrecht/sicherheit-ordnung/marktwesen/53_vergaberichtlinien_schausteller.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:17:56.521Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 320
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 320
+    }
+  ]
+}

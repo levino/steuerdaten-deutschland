@@ -1,0 +1,307 @@
+{
+  "gemeinde": {
+    "ags": "03452016",
+    "name": "Lütetsburg",
+    "landkreis": "Aurich"
+  },
+  "websites": [
+    "http://www.luetetsburg.de/",
+    "http://www.sg-hage.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03452016",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-luetetsburg/11-realsteuerhebesatzung-2025-lue.pdf?cid=cc7",
+          "abgerufen": "2026-12-17T13:08:57.183Z",
+          "sha256": "1797d73503d1291e6132dbd666b82442f42e8389f7dd84e184b249eefb50c3ce",
+          "mime": "application/pdf",
+          "bytes": 61806,
+          "archivpfad": "archiv/17/1797d73503d1291e6132dbd666b82442f42e8389f7dd84e184b249eefb50c3ce.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03452016",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hage.de/dokumente/haushaltsplaene/2025/haushaltsplan-lue-homepage-2026.pdf?cid=fha",
+          "abgerufen": "2026-12-17T13:09:01.337Z",
+          "sha256": "35d6ab125822afe86e8d37d6b10524f085499764317c00f345503fb5cabd16ae",
+          "mime": "application/pdf",
+          "bytes": 772370,
+          "archivpfad": "archiv/35/35d6ab125822afe86e8d37d6b10524f085499764317c00f345503fb5cabd16ae.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03452016",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-luetetsburg/11-realsteuerhebesatzung-2025-lue.pdf?cid=cc7",
+          "abgerufen": "2026-12-17T13:08:57.183Z",
+          "sha256": "1797d73503d1291e6132dbd666b82442f42e8389f7dd84e184b249eefb50c3ce",
+          "mime": "application/pdf",
+          "bytes": 61806,
+          "archivpfad": "archiv/17/1797d73503d1291e6132dbd666b82442f42e8389f7dd84e184b249eefb50c3ce.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03452016",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hage.de/dokumente/haushaltsplaene/2025/haushaltsplan-lue-homepage-2026.pdf?cid=fha",
+          "abgerufen": "2026-12-17T13:09:01.337Z",
+          "sha256": "35d6ab125822afe86e8d37d6b10524f085499764317c00f345503fb5cabd16ae",
+          "mime": "application/pdf",
+          "bytes": 772370,
+          "archivpfad": "archiv/35/35d6ab125822afe86e8d37d6b10524f085499764317c00f345503fb5cabd16ae.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03452016",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-luetetsburg/11-realsteuerhebesatzung-2025-lue.pdf?cid=cc7",
+          "abgerufen": "2026-12-17T13:08:57.183Z",
+          "sha256": "1797d73503d1291e6132dbd666b82442f42e8389f7dd84e184b249eefb50c3ce",
+          "mime": "application/pdf",
+          "bytes": 61806,
+          "archivpfad": "archiv/17/1797d73503d1291e6132dbd666b82442f42e8389f7dd84e184b249eefb50c3ce.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 310 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03452016",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hage.de/dokumente/haushaltsplaene/2025/haushaltsplan-lue-homepage-2026.pdf?cid=fha",
+          "abgerufen": "2026-12-17T13:09:01.337Z",
+          "sha256": "35d6ab125822afe86e8d37d6b10524f085499764317c00f345503fb5cabd16ae",
+          "mime": "application/pdf",
+          "bytes": 772370,
+          "archivpfad": "archiv/35/35d6ab125822afe86e8d37d6b10524f085499764317c00f345503fb5cabd16ae.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 330 v. H",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.luetetsburg.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.sg-hage.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-luetetsburg/11-realsteuerhebesatzung-2025-lue.pdf?cid=cc7",
+      "ergebnis": "Regel: GrSt B 2025: 310"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/bekanntmachungen/gemeinde-luetetsburg/oeffentliche-bekanntmachung-luetetsburg.pdf?cid=c7j",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-hage/11-realsteuerhebesatzung-2025-hage.pdf?cid=cbm",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-berumbur/09-realsteuerhebesatzung-2025-ber.pdf?cid=cbs",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-hagermarsch/06-realsteuerhebesatzung-2025-hagermarsch-003.pdf?cid=cbv",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-halbemond/07-realsteuerhebesatzung-2025-hal.pdf?cid=cc1",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/bekanntmachungen/gemeinde-berumbur/oeffentliche-bekanntmachung-berumbur.pdf?cid=c7y",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/bekanntmachungen/gemeinde-hagermarsch/oeffentliche-bekanntmachung-hagermarsch.pdf?cid=c7s",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/bekanntmachungen/gemeinde-halbemond/oeffentliche-bekanntmachung-halbemond.pdf?cid=c7p",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-luetetsburg/03-hundesteuersatzung-luetetsburg-lesefassung.pdf?cid=2y4",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-luetetsburg/09-vergnuegungssteuersatzung-luetetsburg-ab-2019.pdf?cid=2yg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-luetetsburg/10-zweitwohnungssteuersatzung-aend.2020-luetetsburg.pdf?cid=2yj",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/samtgemeinde-hage/17-friedhofssatzung-und-entgeltordnung-begraebniswald-waldfrieden-schloss-luetetesburg.pdf?cid=eua",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/haushaltsplaene/2025/haushaltsplan-lue-homepage-2026.pdf?cid=fha",
+      "ergebnis": "Regel: GrSt B 2026: 330"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/bekanntmachungen/gemeinde-luetetsburg/gemeinderatswahl-luetetsburg/bekanntmachung-ergebnis-gemeinderatswahl-luetetsburg-homepage.pdf?cid=g27",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:09:02.224Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 310
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 330
+    }
+  ]
+}

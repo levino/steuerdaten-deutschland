@@ -1,0 +1,315 @@
+{
+  "gemeinde": {
+    "ags": "03452020",
+    "name": "Norderney",
+    "landkreis": "Aurich"
+  },
+  "websites": [
+    "https://www.stadt-norderney.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03452020",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2012,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-norderney.de/buergerservice/ortsrecht/finanzen/satzung-hebesaetze-realsteuer-2011.pdf?cid=qm",
+          "abgerufen": "2026-12-17T13:09:03.387Z",
+          "sha256": "15fcf53c7ddc44cf663b6ce6f91d126fad287834261bdc935bcacf9c09fb59dc",
+          "mime": "application/pdf",
+          "bytes": 11964,
+          "archivpfad": "archiv/15/15fcf53c7ddc44cf663b6ce6f91d126fad287834261bdc935bcacf9c09fb59dc.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "tritt zum 01.01.2012 in Kraft"
+      }
+    },
+    {
+      "ags": "03452020",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-norderney.de/rathaus-politik/finanzen/dokumente/hh-2025.pdf?cid=46m",
+          "abgerufen": "2026-12-17T13:09:53.823Z",
+          "sha256": "da8dcc390afbefd2c88a205a55a8358c8590429e7397981299547cb46fb5deae",
+          "mime": "application/pdf",
+          "bytes": 30907016,
+          "archivpfad": "archiv/76/762a8d8fceb10615ccf41ab670b646b0215fedc7bbc4e4e5fcf1825bb36636d8.pdf",
+          "auszug": {
+            "seiten": [
+              51
+            ],
+            "sha256": "762a8d8fceb10615ccf41ab670b646b0215fedc7bbc4e4e5fcf1825bb36636d8"
+          }
+        },
+        "seite": 51,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03452020",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2012,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-norderney.de/buergerservice/ortsrecht/finanzen/satzung-hebesaetze-realsteuer-2011.pdf?cid=qm",
+          "abgerufen": "2026-12-17T13:09:03.387Z",
+          "sha256": "15fcf53c7ddc44cf663b6ce6f91d126fad287834261bdc935bcacf9c09fb59dc",
+          "mime": "application/pdf",
+          "bytes": 11964,
+          "archivpfad": "archiv/15/15fcf53c7ddc44cf663b6ce6f91d126fad287834261bdc935bcacf9c09fb59dc.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 380 v. H.",
+        "jahresangabe": "tritt zum 01.01.2012 in Kraft"
+      }
+    },
+    {
+      "ags": "03452020",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-norderney.de/rathaus-politik/finanzen/dokumente/hh-2025.pdf?cid=46m",
+          "abgerufen": "2026-12-17T13:09:53.823Z",
+          "sha256": "da8dcc390afbefd2c88a205a55a8358c8590429e7397981299547cb46fb5deae",
+          "mime": "application/pdf",
+          "bytes": 30907016,
+          "archivpfad": "archiv/76/762a8d8fceb10615ccf41ab670b646b0215fedc7bbc4e4e5fcf1825bb36636d8.pdf",
+          "auszug": {
+            "seiten": [
+              51
+            ],
+            "sha256": "762a8d8fceb10615ccf41ab670b646b0215fedc7bbc4e4e5fcf1825bb36636d8"
+          }
+        },
+        "seite": 51,
+        "zitat": "Grundsteuer A) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03452020",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2012,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-norderney.de/buergerservice/ortsrecht/finanzen/satzung-hebesaetze-realsteuer-2011.pdf?cid=qm",
+          "abgerufen": "2026-12-17T13:09:03.387Z",
+          "sha256": "15fcf53c7ddc44cf663b6ce6f91d126fad287834261bdc935bcacf9c09fb59dc",
+          "mime": "application/pdf",
+          "bytes": 11964,
+          "archivpfad": "archiv/15/15fcf53c7ddc44cf663b6ce6f91d126fad287834261bdc935bcacf9c09fb59dc.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 380 v. H.",
+        "jahresangabe": "tritt zum 01.01.2012 in Kraft"
+      }
+    },
+    {
+      "ags": "03452020",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-norderney.de/rathaus-politik/finanzen/dokumente/hh-2025.pdf?cid=46m",
+          "abgerufen": "2026-12-17T13:09:53.823Z",
+          "sha256": "da8dcc390afbefd2c88a205a55a8358c8590429e7397981299547cb46fb5deae",
+          "mime": "application/pdf",
+          "bytes": 30907016,
+          "archivpfad": "archiv/76/762a8d8fceb10615ccf41ab670b646b0215fedc7bbc4e4e5fcf1825bb36636d8.pdf",
+          "auszug": {
+            "seiten": [
+              51
+            ],
+            "sha256": "762a8d8fceb10615ccf41ab670b646b0215fedc7bbc4e4e5fcf1825bb36636d8"
+          }
+        },
+        "seite": 51,
+        "zitat": "(Grundsteuer B) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.stadt-norderney.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.stadt-norderney.de/buergerservice/ortsrecht/finanzen/satzung-hebesaetze-realsteuer-2011.pdf?cid=qm",
+      "ergebnis": "Regel: GrSt B 2012: 380"
+    },
+    {
+      "url": "https://www.stadt-norderney.de/buergerservice/ortsrecht/finanzen/hh-2023-1.pdf?cid=qa",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-norderney.de/buergerservice/ortsrecht/finanzen/hp-2026-gesamthaushalt-2026.pdf?cid=7y1",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.stadt-norderney.de/buergerservice/ortsrecht/finanzen/abwassergebuehrensatzung-23.-aenderung-02.12.2025-langfassung.pdf?cid=677",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-norderney.de/buergerservice/ortsrecht/finanzen/satzung-ueber-die-entwaesserung-der-grundstuecke-und-den-anschluss-an-die-oeffentlichen-abwasseranlagen-2025.pdf?cid=37y",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadt-norderney.de/buergerservice/ortsrecht/finanzen/9-aenderung-zur-gaestebeitragssatzung-2026-durchgeschriebene-fassung.pdf?cid=674",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-norderney.de/buergerservice/ortsrecht/finanzen/strassenreinigungsgebuehrensatzung-durchgeschriebene-fassung-2026.pdf?cid=671",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-norderney.de/buergerservice/ortsrecht/allgemeine-verwaltung/geschaeftsordnung-des-rates-der-stadt-norderney-2026.pdf?cid=7x1",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadt-norderney.de/rathaus-politik/finanzen/dokumente/gesamt-hh-2024-final.pdf?cid=1gd",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.stadt-norderney.de/rathaus-politik/finanzen/dokumente/hh-2025.pdf?cid=46m",
+      "ergebnis": "Regel: GrSt B 2025: 380"
+    },
+    {
+      "url": "https://www.stadt-norderney.de/buergerservice/ortsrecht/recht-sicherheit-und-ordnung/rattenbroschuere.pdf?cid=34k",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-norderney.de/buergerservice/ortsrecht/finanzen/24.-aenderung-abwassergebuehrensatzung-2027.pdf?cid=7xp",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-norderney.de/buergerservice/ortsrecht/finanzen/erschliessungsbeitragssatzung.pdf?cid=q7",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-norderney.de/buergerservice/ortsrecht/finanzen/hundesteuersatzung-2011.pdf?cid=qd",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-norderney.de/buergerservice/ortsrecht/finanzen/10-aenderung-zur-gaestebeitragssatzung-2027.pdf?cid=7xy",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:10:14.375Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2012,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 380
+    }
+  ]
+}

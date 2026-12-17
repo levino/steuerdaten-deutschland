@@ -1,0 +1,427 @@
+{
+  "gemeinde": {
+    "ags": "03360023",
+    "name": "Suderburg",
+    "landkreis": "Uelzen"
+  },
+  "websites": [
+    "http://www.suderburg.de",
+    "http://www.suderburg.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03360023",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 470,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/645dfbd24a7020a29c8b2750_Haushaltssatzung%202023%20Suderburg.pdf",
+          "abgerufen": "2026-12-17T13:06:00.653Z",
+          "sha256": "5d2a9e30dbaf5672f6d4b28cc5e29921703dd8b0da4a28df0683675afdb6bc65",
+          "mime": "application/pdf",
+          "bytes": 63029,
+          "archivpfad": "archiv/5d/5d2a9e30dbaf5672f6d4b28cc5e29921703dd8b0da4a28df0683675afdb6bc65.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 470 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360023",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 470,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/66c48ef255c803ccffd4f630_Haushaltssatzung%20und%20Haushaltsplan%202024.pdf",
+          "abgerufen": "2026-12-17T13:05:57.832Z",
+          "sha256": "ede715305718a0c6bf5e11f7247070eaa534a96dc552cf6121dfa14a7e289c08",
+          "mime": "application/pdf",
+          "bytes": 2987970,
+          "archivpfad": "archiv/ed/ede715305718a0c6bf5e11f7247070eaa534a96dc552cf6121dfa14a7e289c08.pdf"
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 470 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360023",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 470,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/68b045b3fe5a90cfc8c1f410_Haushaltssatzung%202025%20Suderburg.pdf",
+          "abgerufen": "2026-12-17T13:06:00.835Z",
+          "sha256": "16a67069cc199c531884451fd3efa9a3d737dfe5bb0789baccdf60ee1c3a2d4e",
+          "mime": "application/pdf",
+          "bytes": 63302,
+          "archivpfad": "archiv/16/16a67069cc199c531884451fd3efa9a3d737dfe5bb0789baccdf60ee1c3a2d4e.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 470 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360023",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 470,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/6a59f2b180ac081a21652c15_Haushaltssatzung%202026%20Suderburg.pdf",
+          "abgerufen": "2026-12-17T13:06:00.574Z",
+          "sha256": "7a9a66c1975c6f6ae4e07a6b6e1d356c2c4ed4eb9d1348866202c1b32b1bca5a",
+          "mime": "application/pdf",
+          "bytes": 62933,
+          "archivpfad": "archiv/7a/7a9a66c1975c6f6ae4e07a6b6e1d356c2c4ed4eb9d1348866202c1b32b1bca5a.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 470 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03360023",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 505,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/645dfbd24a7020a29c8b2750_Haushaltssatzung%202023%20Suderburg.pdf",
+          "abgerufen": "2026-12-17T13:06:00.653Z",
+          "sha256": "5d2a9e30dbaf5672f6d4b28cc5e29921703dd8b0da4a28df0683675afdb6bc65",
+          "mime": "application/pdf",
+          "bytes": 63029,
+          "archivpfad": "archiv/5d/5d2a9e30dbaf5672f6d4b28cc5e29921703dd8b0da4a28df0683675afdb6bc65.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 505 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360023",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 505,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/66c48ef255c803ccffd4f630_Haushaltssatzung%20und%20Haushaltsplan%202024.pdf",
+          "abgerufen": "2026-12-17T13:05:57.832Z",
+          "sha256": "ede715305718a0c6bf5e11f7247070eaa534a96dc552cf6121dfa14a7e289c08",
+          "mime": "application/pdf",
+          "bytes": 2987970,
+          "archivpfad": "archiv/ed/ede715305718a0c6bf5e11f7247070eaa534a96dc552cf6121dfa14a7e289c08.pdf"
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 505 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360023",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 505,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/68b045b3fe5a90cfc8c1f410_Haushaltssatzung%202025%20Suderburg.pdf",
+          "abgerufen": "2026-12-17T13:06:00.835Z",
+          "sha256": "16a67069cc199c531884451fd3efa9a3d737dfe5bb0789baccdf60ee1c3a2d4e",
+          "mime": "application/pdf",
+          "bytes": 63302,
+          "archivpfad": "archiv/16/16a67069cc199c531884451fd3efa9a3d737dfe5bb0789baccdf60ee1c3a2d4e.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 505 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360023",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 505,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/6a59f2b180ac081a21652c15_Haushaltssatzung%202026%20Suderburg.pdf",
+          "abgerufen": "2026-12-17T13:06:00.574Z",
+          "sha256": "7a9a66c1975c6f6ae4e07a6b6e1d356c2c4ed4eb9d1348866202c1b32b1bca5a",
+          "mime": "application/pdf",
+          "bytes": 62933,
+          "archivpfad": "archiv/7a/7a9a66c1975c6f6ae4e07a6b6e1d356c2c4ed4eb9d1348866202c1b32b1bca5a.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 505 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03360023",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 505,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/645dfbd24a7020a29c8b2750_Haushaltssatzung%202023%20Suderburg.pdf",
+          "abgerufen": "2026-12-17T13:06:00.653Z",
+          "sha256": "5d2a9e30dbaf5672f6d4b28cc5e29921703dd8b0da4a28df0683675afdb6bc65",
+          "mime": "application/pdf",
+          "bytes": 63029,
+          "archivpfad": "archiv/5d/5d2a9e30dbaf5672f6d4b28cc5e29921703dd8b0da4a28df0683675afdb6bc65.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 505 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360023",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 505,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/66c48ef255c803ccffd4f630_Haushaltssatzung%20und%20Haushaltsplan%202024.pdf",
+          "abgerufen": "2026-12-17T13:05:57.832Z",
+          "sha256": "ede715305718a0c6bf5e11f7247070eaa534a96dc552cf6121dfa14a7e289c08",
+          "mime": "application/pdf",
+          "bytes": 2987970,
+          "archivpfad": "archiv/ed/ede715305718a0c6bf5e11f7247070eaa534a96dc552cf6121dfa14a7e289c08.pdf"
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 505 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360023",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 303,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/68b045b3fe5a90cfc8c1f410_Haushaltssatzung%202025%20Suderburg.pdf",
+          "abgerufen": "2026-12-17T13:06:00.835Z",
+          "sha256": "16a67069cc199c531884451fd3efa9a3d737dfe5bb0789baccdf60ee1c3a2d4e",
+          "mime": "application/pdf",
+          "bytes": 63302,
+          "archivpfad": "archiv/16/16a67069cc199c531884451fd3efa9a3d737dfe5bb0789baccdf60ee1c3a2d4e.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 303 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360023",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 303,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/6a59f2b180ac081a21652c15_Haushaltssatzung%202026%20Suderburg.pdf",
+          "abgerufen": "2026-12-17T13:06:00.574Z",
+          "sha256": "7a9a66c1975c6f6ae4e07a6b6e1d356c2c4ed4eb9d1348866202c1b32b1bca5a",
+          "mime": "application/pdf",
+          "bytes": 62933,
+          "archivpfad": "archiv/7a/7a9a66c1975c6f6ae4e07a6b6e1d356c2c4ed4eb9d1348866202c1b32b1bca5a.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 303 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.suderburg.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.suderburg.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/6a59f195d484c2a6c3f30d59_Haushaltssatzung%20und%20Hauhaltsplan%20Gemeinde%20Suderburg%202026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/6a3d3f7f6cc0637b0d13bd9d_Haushaltssatzung%20und%20Haushaltsplan%202026%20Samtgemeinde%20Suderburg.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/649ad7efe589fff4665bef7f_Samtgemeinde%20Suderburg%20-%20Haushaltssatzung%20und%20Haushaltsplan%202023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/66c48c8b4a59787e2003977d_Haushaltssatzung%20u.%20Haushaltsplan%202024%20Samtgemeinde%20Suderburg.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/66c48ef255c803ccffd4f630_Haushaltssatzung%20und%20Haushaltsplan%202024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 505"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/6889b59d0f5026374f8cd11a_Haushaltssatzung%20und%20Haushaltsplan%20Samtgemeinde%20Suderburg%202025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/68b042ad7b3d621de61e0799_Haushaltssatzung%20und%20Haushaltsplan%202025%20Gemeinde%20Suderburg.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/6a3d3fc9a7ecd87dbebbd96c_Haushaltssatzung%202026%20SG%20Suderburg%20ohne%20Unterschrift.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/66c48d69360cc962655c2009_Haushaltssatzung%202024%20SG%20Suderburg_07.03.2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/6889b687de9f330d76260f1f_Haushaltssatzung%202025%20SG%20Suderburg.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/6a59f2b180ac081a21652c15_Haushaltssatzung%202026%20Suderburg.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 303"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/645dfbd24a7020a29c8b2750_Haushaltssatzung%202023%20Suderburg.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 505"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/68b045b3fe5a90cfc8c1f410_Haushaltssatzung%202025%20Suderburg.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 303"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/66c48f2f8d66c83e5a2c791c_Haushaltssatzung%202024%20Suderburg_14.03.2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 505"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/696e543ac316817df2427091_Unterschriebene%20Hebesatzsatzung%20Gemeinde%20Suderburg.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 303"
+    }
+  ],
+  "lauf": "2026-12-17T13:06:01.132Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 505
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 505
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 505
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 505
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 505
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 505
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 505
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 505
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 303
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 303
+    }
+  ]
+}

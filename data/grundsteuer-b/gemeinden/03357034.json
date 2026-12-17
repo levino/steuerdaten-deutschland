@@ -1,0 +1,416 @@
+{
+  "gemeinde": {
+    "ags": "03357034",
+    "name": "Lengenbostel",
+    "landkreis": "Rotenburg (Wümme)"
+  },
+  "websites": [
+    "http://www.sittensen.de",
+    "http://www.sittensen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03357034",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2020,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Lengenbostel-2020.pdf",
+          "abgerufen": "2026-12-17T13:01:05.630Z",
+          "sha256": "4a24060d0826c13f9c8e927cc0c3c9c89b12cfdc4520c3c902235970b0006e0f",
+          "mime": "application/pdf",
+          "bytes": 11820631,
+          "archivpfad": "archiv/99/99c1643fdebd02981109a61c417f37c75606d320cf95d7940014a8722ccda602.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "99c1643fdebd02981109a61c417f37c75606d320cf95d7940014a8722ccda602"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03357034",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Lengenbostel-2021.pdf",
+          "abgerufen": "2026-12-17T13:01:00.958Z",
+          "sha256": "d30ab4675396ad304add1d15b0eef219de82536d7084ac4d7f871d11981519a7",
+          "mime": "application/pdf",
+          "bytes": 15116228,
+          "archivpfad": "archiv/71/715139e08efd761f0926b8e20d4200bff16e0527969eb35954f76e261f6eb0f3.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "715139e08efd761f0926b8e20d4200bff16e0527969eb35954f76e261f6eb0f3"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03357034",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2025/09/Haushaltsplan-2025-Gemeinde-Lengenbostel.pdf",
+          "abgerufen": "2026-12-17T13:00:46.351Z",
+          "sha256": "2f348a84d4b6775e8e1880eb76cca3485b239a0626c7635f9561ff6d29ad132f",
+          "mime": "application/pdf",
+          "bytes": 11018620,
+          "archivpfad": "archiv/8e/8edfacd591cd21547c1e0fd1c10acc49994d1d7500e8954fde63fd13810ed102.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "8edfacd591cd21547c1e0fd1c10acc49994d1d7500e8954fde63fd13810ed102"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03357034",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2020,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Lengenbostel-2020.pdf",
+          "abgerufen": "2026-12-17T13:01:05.630Z",
+          "sha256": "4a24060d0826c13f9c8e927cc0c3c9c89b12cfdc4520c3c902235970b0006e0f",
+          "mime": "application/pdf",
+          "bytes": 11820631,
+          "archivpfad": "archiv/99/99c1643fdebd02981109a61c417f37c75606d320cf95d7940014a8722ccda602.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "99c1643fdebd02981109a61c417f37c75606d320cf95d7940014a8722ccda602"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03357034",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Lengenbostel-2021.pdf",
+          "abgerufen": "2026-12-17T13:01:00.958Z",
+          "sha256": "d30ab4675396ad304add1d15b0eef219de82536d7084ac4d7f871d11981519a7",
+          "mime": "application/pdf",
+          "bytes": 15116228,
+          "archivpfad": "archiv/71/715139e08efd761f0926b8e20d4200bff16e0527969eb35954f76e261f6eb0f3.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "715139e08efd761f0926b8e20d4200bff16e0527969eb35954f76e261f6eb0f3"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 410 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03357034",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 486,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2025/09/Haushaltsplan-2025-Gemeinde-Lengenbostel.pdf",
+          "abgerufen": "2026-12-17T13:00:46.351Z",
+          "sha256": "2f348a84d4b6775e8e1880eb76cca3485b239a0626c7635f9561ff6d29ad132f",
+          "mime": "application/pdf",
+          "bytes": 11018620,
+          "archivpfad": "archiv/8e/8edfacd591cd21547c1e0fd1c10acc49994d1d7500e8954fde63fd13810ed102.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "8edfacd591cd21547c1e0fd1c10acc49994d1d7500e8954fde63fd13810ed102"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 486 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03357034",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2020,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Lengenbostel-2020.pdf",
+          "abgerufen": "2026-12-17T13:01:05.630Z",
+          "sha256": "4a24060d0826c13f9c8e927cc0c3c9c89b12cfdc4520c3c902235970b0006e0f",
+          "mime": "application/pdf",
+          "bytes": 11820631,
+          "archivpfad": "archiv/99/99c1643fdebd02981109a61c417f37c75606d320cf95d7940014a8722ccda602.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "99c1643fdebd02981109a61c417f37c75606d320cf95d7940014a8722ccda602"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03357034",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Lengenbostel-2021.pdf",
+          "abgerufen": "2026-12-17T13:01:00.958Z",
+          "sha256": "d30ab4675396ad304add1d15b0eef219de82536d7084ac4d7f871d11981519a7",
+          "mime": "application/pdf",
+          "bytes": 15116228,
+          "archivpfad": "archiv/71/715139e08efd761f0926b8e20d4200bff16e0527969eb35954f76e261f6eb0f3.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "715139e08efd761f0926b8e20d4200bff16e0527969eb35954f76e261f6eb0f3"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 410 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03357034",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 210,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2025/09/Haushaltsplan-2025-Gemeinde-Lengenbostel.pdf",
+          "abgerufen": "2026-12-17T13:00:46.351Z",
+          "sha256": "2f348a84d4b6775e8e1880eb76cca3485b239a0626c7635f9561ff6d29ad132f",
+          "mime": "application/pdf",
+          "bytes": 11018620,
+          "archivpfad": "archiv/8e/8edfacd591cd21547c1e0fd1c10acc49994d1d7500e8954fde63fd13810ed102.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "8edfacd591cd21547c1e0fd1c10acc49994d1d7500e8954fde63fd13810ed102"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 210 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.sittensen.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.sittensen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Lengenbostel.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2026/07/Gross-Meckelsen_Hebesatzsatzung_2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2026/07/Kalbe_Hebesatzsatzung_2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2026/06/Haushaltsplan-2026-Gemeinde-Lengenbostel.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2025/09/Haushaltsplan-2025-Gemeinde-Lengenbostel.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 210"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-2024-Gemeinde-Lengenbostel.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Lengenbostel-2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Lengenbostel-2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Lengenbostel-2021.pdf",
+      "ergebnis": "Regel: GrSt B 2021: 410"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Lengenbostel-2020.pdf",
+      "ergebnis": "Regel: GrSt B 2020: 380"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Hamersen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Klein-Meckelsen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Sittensen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzatzung-Tiste.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Vierden-ab1_1_25.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:01:09.731Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 410
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 210
+    }
+  ]
+}

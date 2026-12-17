@@ -1,0 +1,315 @@
+{
+  "gemeinde": {
+    "ags": "03361012",
+    "name": "Verden (Aller)",
+    "landkreis": "Verden"
+  },
+  "websites": [
+    "https://www.verden.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03361012",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.verden.de/medien/dokumente/haushaltsplan_2024.pdf?20250526145848",
+          "abgerufen": "2026-12-17T13:07:02.915Z",
+          "sha256": "363b9a14d6575b96bbba4b1f7e26563f92d4de45deb1b4035868211ed33cc778",
+          "mime": "application/pdf",
+          "bytes": 12943508,
+          "archivpfad": "archiv/74/74ed267f62f1c39ea959e179f9953a08dd32794e5bbfb65fd887fffe95ab4247.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "74ed267f62f1c39ea959e179f9953a08dd32794e5bbfb65fd887fffe95ab4247"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03361012",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.verden.de/medien/dokumente/hebesatzsatzung_2025_amtsblatt_bekanntmachung_135_2024.pdf?20241223124429",
+          "abgerufen": "2026-12-17T13:06:59.296Z",
+          "sha256": "531665982c2d04edd5832c26e0d9978f7919adbe228a7d94e77b2b1892115cf7",
+          "mime": "application/pdf",
+          "bytes": 135286,
+          "archivpfad": "archiv/53/531665982c2d04edd5832c26e0d9978f7919adbe228a7d94e77b2b1892115cf7.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "tritt am 1. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03361012",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 475,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.verden.de/medien/dokumente/haushaltsplan_2024.pdf?20250526145848",
+          "abgerufen": "2026-12-17T13:07:02.915Z",
+          "sha256": "363b9a14d6575b96bbba4b1f7e26563f92d4de45deb1b4035868211ed33cc778",
+          "mime": "application/pdf",
+          "bytes": 12943508,
+          "archivpfad": "archiv/74/74ed267f62f1c39ea959e179f9953a08dd32794e5bbfb65fd887fffe95ab4247.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "74ed267f62f1c39ea959e179f9953a08dd32794e5bbfb65fd887fffe95ab4247"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 475 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03361012",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 548,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.verden.de/medien/dokumente/hebesatzsatzung_2025_amtsblatt_bekanntmachung_135_2024.pdf?20241223124429",
+          "abgerufen": "2026-12-17T13:06:59.296Z",
+          "sha256": "531665982c2d04edd5832c26e0d9978f7919adbe228a7d94e77b2b1892115cf7",
+          "mime": "application/pdf",
+          "bytes": 135286,
+          "archivpfad": "archiv/53/531665982c2d04edd5832c26e0d9978f7919adbe228a7d94e77b2b1892115cf7.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 548 v. H.",
+        "jahresangabe": "tritt am 1. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03361012",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 475,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.verden.de/medien/dokumente/haushaltsplan_2024.pdf?20250526145848",
+          "abgerufen": "2026-12-17T13:07:02.915Z",
+          "sha256": "363b9a14d6575b96bbba4b1f7e26563f92d4de45deb1b4035868211ed33cc778",
+          "mime": "application/pdf",
+          "bytes": 12943508,
+          "archivpfad": "archiv/74/74ed267f62f1c39ea959e179f9953a08dd32794e5bbfb65fd887fffe95ab4247.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "74ed267f62f1c39ea959e179f9953a08dd32794e5bbfb65fd887fffe95ab4247"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 475 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03361012",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 495,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.verden.de/medien/dokumente/hebesatzsatzung_2025_amtsblatt_bekanntmachung_135_2024.pdf?20241223124429",
+          "abgerufen": "2026-12-17T13:06:59.296Z",
+          "sha256": "531665982c2d04edd5832c26e0d9978f7919adbe228a7d94e77b2b1892115cf7",
+          "mime": "application/pdf",
+          "bytes": 135286,
+          "archivpfad": "archiv/53/531665982c2d04edd5832c26e0d9978f7919adbe228a7d94e77b2b1892115cf7.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 495 v. H.",
+        "jahresangabe": "tritt am 1. Januar 2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.verden.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.verden.de/medien/dokumente/hebesatzsatzung_2025_amtsblatt_bekanntmachung_135_2024.pdf?20241223124429",
+      "ergebnis": "Regel: GrSt B 2025: 495"
+    },
+    {
+      "url": "https://www.verden.de/medien/dokumente/erlaeuterungen_zur_grundsteuerreform.pdf?20241129094710",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.verden.de/medien/dokumente/haushaltsplan_2024.pdf?20250526145848",
+      "ergebnis": "Regel: GrSt B 2024: 475"
+    },
+    {
+      "url": "https://www.verden.de/downloads/datei/NDVlMzI0OTIwMzUxODE4ZWZsTFNUSEdqbFlHditHRk4wQXFXS25XMFRUUXdiZXFvWTlrYmVndnBSbzhjZyswYlF3V1g4b0lhUUd5YStQL3A5N2pZZGhFWUhHQ012MDRaSG15QWIrQlFabERJamtPSnZlVUFXLzJMdG5nQm83OTNXRzc0T2NNa2s1dmduSGdRcmdHS0Q0ZDlFc0tvdXAwYytYbEhwQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.verden.de/downloads/datei/ZmEzMWUyZTA5M2EyYjNiN29VRjZwaTU3NTJ4cDZzRkE1eXBveDZ2clFZOEVLajlsYklnb01XNjBvdUNjYkR3aGVzUjUrbzBWMGc4S2RnQ2ZvbGxKbXpwNTUxQVlQK0dVaVlPQ2xadk1RdkJRbGllRnlDZzhHYi9vdzJQcVR1VUdVQkFTcWw3T3hsY0hiZkdxNkdxVHZ3MWw1YVJNdUsxYzhBcS85akg2VkEvL1RxWkRJTktQVTdzRkRLNWlCSGxDWHdTUWE2Z1RBTW9YSEhvRDdsVDQwWWU2T1ppelFjZkxRUVpSOUlvdnh4N3F6SU0xRnVNbFhUSTFlRkE9",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.verden.de/downloads/datei/NmRiMDI4OTNjMTZjN2NhOHlZRnVNMk9GdUJZK0YwQTdSMjhPZ1NnYmh0YlpTbzJRT0dOZ3JhMndzUExpcVJVbk95ZlJlNTJjTGIzcVh1bGNJRFVDVjJJaTJrZUdGUzI5MWVYV3pvV2gxNnQzcWczcHFCMjBYV2VUVG9oUGlINGx6WkVlcVNaZEkwUHBuU01YTjlBNlhnQzhoWGIzZkxTRDcvcUw1N1o3SVhibUkyMjBHY21PZVFpcFJoVT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.verden.de/downloads/datei/MTkwYmI5ODI3ZTMwMmRiYzR5NUpyN0M0Q0tMMkltWG5PWmkzSHZXRWtvWmV5VXV3RzRrS0c1WUNmc09rVlZ0NklySkZtVFIzL3NLNVdwZVJmLzVXV3NqZ1hBVFRqcTZjTVd3VWx1RFdYYktnaDZGd2t1RmFYWVdYa2JUQ2hhVU5kSjBmcGo4WTRBVDRsbDBDUVZHYUNXVWZuRTdmdU5BTURDN3BGZzJHSGQ0bUROZ2x0TTBOZXBWRU5NTVVHcGFyNHl0am1sOE54YnEyOVUrSg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.verden.de/downloads/datei/ZTQ1YTBmN2M3YTZkOWVjYkZoNGt1ZnZiMzkzZEd0bGd0SUIwNWhRWW1wQkdZRmFqNG5GdTNxSFVXdVQ2Zm1HSTM4OEk4YnU0bUpyTTlCWUpqWFUvZHZ0a1JhMnJKU0FFOW1HZjU4NWhKSG5rSGFlNDI3dXhaSXltL055WkVXN3liNHFLYnVVVXVPV053MDVqZWVsN1l6RG5BTXVDc1hkQUZDTXhKMXo0S3lEUnNJL09pRVA2QkdHQUJmcnM2NEJKZFJqMUpqaTFWd2tLZUZjUTZyQkhEMFk4ZXUxbTBVU0x3Z2FObWc9PQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.verden.de/downloads/datei/YmJiNDRiZWI0ZDJjN2QyM2g1cmhleTFNaGh1WHlBWUhKUThPZHhXVk1ya0dPdU9TQ2NFN2hpNVg3aUo3ODZGNkZzMjU5UUJ5V3QrbElHaG1qSE1YK0cxY084TW5ibDFWOXlxQkVNMVdORHkreHNpaEIrZEcreDhOSEtDakNqZEtNWGhnUjJpZHFEczg0bjUxSUZ1SjZxNkVrZVFOVHp3eWh5dURmQzgxVGZFT3R2MlBFTUtHZGVBVWRZQT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.verden.de/downloads/datei/N2I0ZjYyNzYyNmNhZDU4YUFBYUlOeHFiWURVaEJvUGR5QmtnNWdtc1JyQnRvTWFxT0E1MzZXZHJUbStsYkpkSnU4OXhPUW9OcGdIQTFWK1c1dkFQU2I4MWhVeDZTWW5JM01tNFJkSkNkWU9mUmN6R2FpbTNnODA2SXB4TzVQTmpiMFZSbi8rdFFBRGttUFVsTGVtRVVnTkI1VUhnckVCeEVTVUlYMVQ5ejY2SGFYa0wzak5JSnZBcDZMc1RBSnhCd05oanlGZllkN3JjZE9mcw",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.verden.de/downloads/datei/YjUxN2Y4NjI1MDk0NDA0OWJMQ3c4ZDNNMk9mbW5JN1NkTHBzTHYvTXA1U1I3V2tPenQvLzdZNzE3VHlGZUhOb3FxVHk4N3JvYWdROEJvWkNPRHBkU2w3c0Y0eUpxR3h0QUhQdkVqbTdOcnBwQ1ZFV2xFWXZJMVlLaWFsTGJ4SE1NQVhtL2JLd1dhVzl2cThGemVrejFPZ21TZEpuODBCak9OOUlTVDJkMlhvd0pDVHhuRy96b0ZKaGJvRzhXTGp4RFdCWDRtd1EwRTN3OUYwLw",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.verden.de/downloads/datei/NGQ4NjUyNjg4Njc3NmY5NmdES2dueFJOa1cvcVVBN3ZHUHJUZnVHOEpjUWFTN2FlRHNJU0krUm9HdDAyVmFMSlRWM0xpc0p4UWFWOGZodElCeGhNcXJwRnNRK3JVMjRSUHgyOWtRRFZXQTQ0aThoVFFtZmlCeml3dWdDdk9LcXBDbHExa0VRM3Y1cnNmVEdRZ1RMMTNBc0xDMktFQzFaeGoybEhNK05GOVVJR1R1UzRYb3VlK0NLVUdWTT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.verden.de/downloads/datei/NjZkNTA5NWNjMmVjZTgxZTUyd2tyZFFJOUoxbngyK3JORW53NnN2RnlacTI3b2JNb1IvSGdTMkV2aU5zWEhoUUhlNmRHekE4OHJSTFYzY1Rna1B0YVpTNkRsVGxkYkYwbk5JbGFIQmpsb0xxWVpoZnE2T3UyNHU0V05UNGJVSU1pSFZPTW5XTDVpUXlZcjVlUW10WW8wKytYLzBRV3dEUUhWM0c0TVUyYXhIczJtcVhMbGt4amhHVVhWVT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.verden.de/downloads/datei/OGY2N2UzZGMxYjQ3ZjU5NEJlMGhPL1ljYWtEellRR3FvNzlhUnV1eDBrcDNIamRIMm5rYkVJdVU2cVlBbUNtejltcUJXRlBFWFJJWDkvSjBFYWNDWXJBeHE2eGxreDJLdnNZSXY4WjB4SHU0WGFubFpGQ2ZGSGxIZlZqTjltb0FkM0ZqSS9VR3E3Qy9SdkJ1eDJ5MXYrWTFpZzc4TC9xNGZiTWpGQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.verden.de/downloads/datei/MjRmY2E2YWM4ZDBmZDBkMlNZcG1ldEhSMW5HbzVtQVVrTUprL2hrU1NOS3Q4cUc1S05XOVZWWnJHYlhYcnRPekhQSU5idWVERnNoNEM5bjlUbHNvcXpVNW45V3hPekl3ZnYwTmZpV1VRaW9lRHByNmZNUG4wSGd1NWJJRTBWYXI4NDF0VmptQWJ3Vk5hS054R211cENpbU9uVGZvODV0aFNqN0xkb0pFVHRZRSt5ZkZuSEtsWHhKNnhzWT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:07:20.119Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 385
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 385
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 367
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 367
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 367
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 367
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 367
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 367
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 367
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 367
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 367
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 367
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 367
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 367
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 475
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 495
+    }
+  ]
+}

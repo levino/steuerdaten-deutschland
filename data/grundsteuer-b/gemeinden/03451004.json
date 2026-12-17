@@ -1,0 +1,312 @@
+{
+  "gemeinde": {
+    "ags": "03451004",
+    "name": "Edewecht",
+    "landkreis": "Ammerland"
+  },
+  "websites": [
+    "https://edewecht.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03451004",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://edewecht.de/wp-content/uploads/2025/01/Gem.-Edewecht-Haushaltsplan-2025.pdf",
+          "abgerufen": "2026-12-17T13:09:25.883Z",
+          "sha256": "55605d646595b4bde6da59d54d22cabb4170ae7eaea16af8a3e6478f1a8b28da",
+          "mime": "application/pdf",
+          "bytes": 4314363,
+          "archivpfad": "archiv/cc/ccec30d9c2916de1d12dc536a088d2686c7d8072b46858417495615f1c93ae29.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "ccec30d9c2916de1d12dc536a088d2686c7d8072b46858417495615f1c93ae29"
+          }
+        },
+        "seite": 7,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03451004",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://edewecht.de/wp-content/uploads/2026/02/Gemeinde-Edewecht-Haushaltsplan-2026.pdf",
+          "abgerufen": "2026-12-17T13:09:20.269Z",
+          "sha256": "66129655d0753199ab6dac27c587ea31699552291febe827b77aabc87a7ca10a",
+          "mime": "application/pdf",
+          "bytes": 5348067,
+          "archivpfad": "archiv/f5/f59625181a3c22ec5240ae292892044df0c5a4e8dc3075fee703c78087bb4bcd.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "f59625181a3c22ec5240ae292892044df0c5a4e8dc3075fee703c78087bb4bcd"
+          }
+        },
+        "seite": 7,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03451004",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://edewecht.de/wp-content/uploads/2026/02/Gemeinde-Edewecht-Haushaltsplan-2026.pdf",
+          "abgerufen": "2026-12-17T13:09:20.269Z",
+          "sha256": "66129655d0753199ab6dac27c587ea31699552291febe827b77aabc87a7ca10a",
+          "mime": "application/pdf",
+          "bytes": 5348067,
+          "archivpfad": "archiv/f5/f59625181a3c22ec5240ae292892044df0c5a4e8dc3075fee703c78087bb4bcd.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "f59625181a3c22ec5240ae292892044df0c5a4e8dc3075fee703c78087bb4bcd"
+          }
+        },
+        "seite": 7,
+        "zitat": "Grundsteuer A) 300 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03451004",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://edewecht.de/wp-content/uploads/2025/01/Gem.-Edewecht-Haushaltsplan-2025.pdf",
+          "abgerufen": "2026-12-17T13:09:25.883Z",
+          "sha256": "55605d646595b4bde6da59d54d22cabb4170ae7eaea16af8a3e6478f1a8b28da",
+          "mime": "application/pdf",
+          "bytes": 4314363,
+          "archivpfad": "archiv/cc/ccec30d9c2916de1d12dc536a088d2686c7d8072b46858417495615f1c93ae29.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "ccec30d9c2916de1d12dc536a088d2686c7d8072b46858417495615f1c93ae29"
+          }
+        },
+        "seite": 7,
+        "zitat": "(Grundsteuer B) 300 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03451004",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://edewecht.de/wp-content/uploads/2026/02/Gemeinde-Edewecht-Haushaltsplan-2026.pdf",
+          "abgerufen": "2026-12-17T13:09:20.269Z",
+          "sha256": "66129655d0753199ab6dac27c587ea31699552291febe827b77aabc87a7ca10a",
+          "mime": "application/pdf",
+          "bytes": 5348067,
+          "archivpfad": "archiv/f5/f59625181a3c22ec5240ae292892044df0c5a4e8dc3075fee703c78087bb4bcd.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "f59625181a3c22ec5240ae292892044df0c5a4e8dc3075fee703c78087bb4bcd"
+          }
+        },
+        "seite": 7,
+        "zitat": "(Grundsteuer B) 300 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://edewecht.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://edewecht.de/wp-content/uploads/2024/12/Infoblatt_Grundsteuerbescheid.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://edewecht.de/wp-content/uploads/2026/02/Gemeinde-Edewecht-Haushaltsplan-2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 300"
+    },
+    {
+      "url": "https://edewecht.de/wp-content/uploads/2025/10/Nachtraghaushalt-2025-Gem.-Edewecht.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://edewecht.de/wp-content/uploads/2025/01/Gem.-Edewecht-Haushaltsplan-2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 300"
+    },
+    {
+      "url": "https://edewecht.de/wp-content/uploads/2024/01/Gem-Edewecht-Haushaltsplan-2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://edewecht.de/wp-content/uploads/2026/12/Amtsblatt_56-2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://edewecht.de/wp-content/uploads/2026/12/Amtsblatt-55-2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://edewecht.de/wp-content/uploads/2026/12/Amtsblatt_53-2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://edewecht.de/wp-content/uploads/2026/12/Amtsblatt-Edewecht-61.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://edewecht.de/wp-content/uploads/2026/12/Amtsblatt-Edewecht-60.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://edewecht.de/wp-content/uploads/2026/12/Amtsblatt-Edewecht-59.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://edewecht.de/wp-content/uploads/2026/12/Amtsblatt-Edewecht-58.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://edewecht.de/wp-content/uploads/2026/11/Amtsblatt-Edewecht-57.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://edewecht.de/wp-content/uploads/2026/11/Amtsblatt-Edewecht-56.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://edewecht.de/wp-content/uploads/2026/11/Amtsblatt-Edewecht-55.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:09:40.591Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 335
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 335
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 335
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 335
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 300
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 300
+    }
+  ]
+}

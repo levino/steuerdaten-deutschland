@@ -1,0 +1,230 @@
+{
+  "gemeinde": {
+    "ags": "03355019",
+    "name": "Hohnstorf (Elbe)",
+    "landkreis": "Lüneburg"
+  },
+  "websites": [
+    "http://www.scharnebeck.de/",
+    "https://www.hohnstorf.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03355019",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hohnstorf.de/wp-content/uploads/2024/12/2025-Hebesatzsatzung-Grund-und-Gewerbesteuer.pdf",
+          "abgerufen": "2026-12-17T13:02:18.509Z",
+          "sha256": "0bded41784875132ab2a160d7aead6711f9f23e889c361cf7d2311c010e35c6f",
+          "mime": "application/pdf",
+          "bytes": 435480,
+          "archivpfad": "archiv/0b/0bded41784875132ab2a160d7aead6711f9f23e889c361cf7d2311c010e35c6f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 360 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03355019",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hohnstorf.de/wp-content/uploads/2024/12/2025-Hebesatzsatzung-Grund-und-Gewerbesteuer.pdf",
+          "abgerufen": "2026-12-17T13:02:18.509Z",
+          "sha256": "0bded41784875132ab2a160d7aead6711f9f23e889c361cf7d2311c010e35c6f",
+          "mime": "application/pdf",
+          "bytes": 435480,
+          "archivpfad": "archiv/0b/0bded41784875132ab2a160d7aead6711f9f23e889c361cf7d2311c010e35c6f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 500 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03355019",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hohnstorf.de/wp-content/uploads/2024/12/2025-Hebesatzsatzung-Grund-und-Gewerbesteuer.pdf",
+          "abgerufen": "2026-12-17T13:02:18.509Z",
+          "sha256": "0bded41784875132ab2a160d7aead6711f9f23e889c361cf7d2311c010e35c6f",
+          "mime": "application/pdf",
+          "bytes": 435480,
+          "archivpfad": "archiv/0b/0bded41784875132ab2a160d7aead6711f9f23e889c361cf7d2311c010e35c6f.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 450 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.scharnebeck.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.hohnstorf.de/",
+      "ergebnis": "12 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.hohnstorf.de/wp-content/uploads/2024/12/2025-Hebesatzsatzung-Grund-und-Gewerbesteuer.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 450"
+    },
+    {
+      "url": "https://www.hohnstorf.de/wp-content/uploads/2026/08/2026B00405_1w.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hohnstorf.de/wp-content/uploads/2026/08/2026B00405_2w.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.hohnstorf.de/wp-content/uploads/2026/08/2026b00405_rethscheuerweg-sandhagen_.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.hohnstorf.de/wp-content/uploads/2026/08/2026B00405_1VG.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hohnstorf.de/wp-content/uploads/2026/03/Ausgabestellen-hvv-Prepaid-Card.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.hohnstorf.de/wp-content/uploads/2024/01/Flyer-Strassenreinigung_2.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.hohnstorf.de/wp-content/uploads/2024/06/Entschaedigungssatzung-2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hohnstorf.de/wp-content/uploads/2025/04/Laermaktionsplan-2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hohnstorf.de/wp-content/uploads/2024/01/DRK-Aufnahmeantra-2024.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.scharnebeck.de/PortalData/7/Resources/ihre_samtgemeinde/ortsrecht/Strassenreinigungssatzung_13.09.2023_(PDF).pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.scharnebeck.de/PortalData/7/Resources/ihre_samtgemeinde/ortsrecht/Strassenreinigungsverordnung_13.09.2023_(PDF).pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:02:23.863Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 450
+    }
+  ]
+}

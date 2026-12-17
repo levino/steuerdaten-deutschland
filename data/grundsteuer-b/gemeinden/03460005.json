@@ -1,0 +1,542 @@
+{
+  "gemeinde": {
+    "ags": "03460005",
+    "name": "Holdorf",
+    "landkreis": "Vechta"
+  },
+  "websites": [
+    "https://www.holdorf.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03460005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2017,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holdorf.de/cms/upload/Dokumente/Bekanntmachungen/Haushaltsplan-2018.pdf",
+          "abgerufen": "2026-12-17T13:19:05.843Z",
+          "sha256": "742105cef1bfadfa1efe5101ac0580559cc0b39ed08ed9c734ba4f55bc6dd646",
+          "mime": "application/pdf",
+          "bytes": 1425960,
+          "archivpfad": "archiv/74/742105cef1bfadfa1efe5101ac0580559cc0b39ed08ed9c734ba4f55bc6dd646.pdf"
+        },
+        "seite": 8,
+        "zitat": "Gewerbesteuer 330 v. H.",
+        "jahresangabe": "Haushaltsjahres 2017"
+      }
+    },
+    {
+      "ags": "03460005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2018,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holdorf.de/cms/upload/Dokumente/Bekanntmachungen/Haushaltsplan-2018.pdf",
+          "abgerufen": "2026-12-17T13:19:05.843Z",
+          "sha256": "742105cef1bfadfa1efe5101ac0580559cc0b39ed08ed9c734ba4f55bc6dd646",
+          "mime": "application/pdf",
+          "bytes": 1425960,
+          "archivpfad": "archiv/74/742105cef1bfadfa1efe5101ac0580559cc0b39ed08ed9c734ba4f55bc6dd646.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 330 v. H.",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03460005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holdorf.de/cms/upload/Dokumente/Amtsblatt/Amtsblatt_2023-05-Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T13:19:01.732Z",
+          "sha256": "138d73c0f5c5654d42e58ebfa50f8ebd6641e31bf87d3dc3b730a5fefaf25cce",
+          "mime": "application/pdf",
+          "bytes": 153150,
+          "archivpfad": "archiv/13/138d73c0f5c5654d42e58ebfa50f8ebd6641e31bf87d3dc3b730a5fefaf25cce.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 330 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03460005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holdorf.de/cms/upload/Dokumente/Amtsblatt/Amtsblatt_2023-17.pdf",
+          "abgerufen": "2026-12-17T13:18:52.268Z",
+          "sha256": "8bf3328d2fe19d8890375d0e91a4fc4302c4cb6b5d3481e15ee90b3325df0449",
+          "mime": "application/pdf",
+          "bytes": 154436,
+          "archivpfad": "archiv/8b/8bf3328d2fe19d8890375d0e91a4fc4302c4cb6b5d3481e15ee90b3325df0449.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 350 v.H.",
+        "jahresangabe": "tritt am 01.01.2024 in Kraft"
+      }
+    },
+    {
+      "ags": "03460005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holdorf.de/cms/upload/Dokumente/Amtsblatt/Amtsblatt_2025-07-Haushaltssatzung-2025.pdf",
+          "abgerufen": "2026-12-17T13:18:53.006Z",
+          "sha256": "46c23a465480fa46f077e9ef9259f1b16392f270177c7b59a0b89c00852f6c56",
+          "mime": "application/pdf",
+          "bytes": 129521,
+          "archivpfad": "archiv/46/46c23a465480fa46f077e9ef9259f1b16392f270177c7b59a0b89c00852f6c56.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03460005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holdorf.de/cms/upload/Dokumente/Amtsblatt/Amtsblatt_2026-04.pdf",
+          "abgerufen": "2026-12-17T13:18:53.368Z",
+          "sha256": "e727d490ce73328c7819d0c059c01bdb340d0f55d832cfee4b8a956beeb9edb1",
+          "mime": "application/pdf",
+          "bytes": 198472,
+          "archivpfad": "archiv/e7/e727d490ce73328c7819d0c059c01bdb340d0f55d832cfee4b8a956beeb9edb1.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03460005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2017,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holdorf.de/cms/upload/Dokumente/Bekanntmachungen/Haushaltsplan-2018.pdf",
+          "abgerufen": "2026-12-17T13:19:05.843Z",
+          "sha256": "742105cef1bfadfa1efe5101ac0580559cc0b39ed08ed9c734ba4f55bc6dd646",
+          "mime": "application/pdf",
+          "bytes": 1425960,
+          "archivpfad": "archiv/74/742105cef1bfadfa1efe5101ac0580559cc0b39ed08ed9c734ba4f55bc6dd646.pdf"
+        },
+        "seite": 8,
+        "zitat": "Grundsteuer A 320 v. H.",
+        "jahresangabe": "Haushaltsjahres 2017"
+      }
+    },
+    {
+      "ags": "03460005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2018,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holdorf.de/cms/upload/Dokumente/Bekanntmachungen/Haushaltsplan-2018.pdf",
+          "abgerufen": "2026-12-17T13:19:05.843Z",
+          "sha256": "742105cef1bfadfa1efe5101ac0580559cc0b39ed08ed9c734ba4f55bc6dd646",
+          "mime": "application/pdf",
+          "bytes": 1425960,
+          "archivpfad": "archiv/74/742105cef1bfadfa1efe5101ac0580559cc0b39ed08ed9c734ba4f55bc6dd646.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 320 v. H.",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03460005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holdorf.de/cms/upload/Dokumente/Amtsblatt/Amtsblatt_2023-05-Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T13:19:01.732Z",
+          "sha256": "138d73c0f5c5654d42e58ebfa50f8ebd6641e31bf87d3dc3b730a5fefaf25cce",
+          "mime": "application/pdf",
+          "bytes": 153150,
+          "archivpfad": "archiv/13/138d73c0f5c5654d42e58ebfa50f8ebd6641e31bf87d3dc3b730a5fefaf25cce.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 320 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03460005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holdorf.de/cms/upload/Dokumente/Amtsblatt/Amtsblatt_2023-17.pdf",
+          "abgerufen": "2026-12-17T13:18:52.268Z",
+          "sha256": "8bf3328d2fe19d8890375d0e91a4fc4302c4cb6b5d3481e15ee90b3325df0449",
+          "mime": "application/pdf",
+          "bytes": 154436,
+          "archivpfad": "archiv/8b/8bf3328d2fe19d8890375d0e91a4fc4302c4cb6b5d3481e15ee90b3325df0449.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 320 v.H.",
+        "jahresangabe": "tritt am 01.01.2024 in Kraft"
+      }
+    },
+    {
+      "ags": "03460005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holdorf.de/cms/upload/Dokumente/Amtsblatt/Amtsblatt_2025-07-Haushaltssatzung-2025.pdf",
+          "abgerufen": "2026-12-17T13:18:53.006Z",
+          "sha256": "46c23a465480fa46f077e9ef9259f1b16392f270177c7b59a0b89c00852f6c56",
+          "mime": "application/pdf",
+          "bytes": 129521,
+          "archivpfad": "archiv/46/46c23a465480fa46f077e9ef9259f1b16392f270177c7b59a0b89c00852f6c56.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 320 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03460005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holdorf.de/cms/upload/Dokumente/Amtsblatt/Amtsblatt_2026-04.pdf",
+          "abgerufen": "2026-12-17T13:18:53.368Z",
+          "sha256": "e727d490ce73328c7819d0c059c01bdb340d0f55d832cfee4b8a956beeb9edb1",
+          "mime": "application/pdf",
+          "bytes": 198472,
+          "archivpfad": "archiv/e7/e727d490ce73328c7819d0c059c01bdb340d0f55d832cfee4b8a956beeb9edb1.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 320 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03460005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2017,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holdorf.de/cms/upload/Dokumente/Bekanntmachungen/Haushaltsplan-2018.pdf",
+          "abgerufen": "2026-12-17T13:19:05.843Z",
+          "sha256": "742105cef1bfadfa1efe5101ac0580559cc0b39ed08ed9c734ba4f55bc6dd646",
+          "mime": "application/pdf",
+          "bytes": 1425960,
+          "archivpfad": "archiv/74/742105cef1bfadfa1efe5101ac0580559cc0b39ed08ed9c734ba4f55bc6dd646.pdf"
+        },
+        "seite": 8,
+        "zitat": "Grundsteuer B 330 v. H.",
+        "jahresangabe": "Haushaltsjahres 2017"
+      }
+    },
+    {
+      "ags": "03460005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2018,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holdorf.de/cms/upload/Dokumente/Bekanntmachungen/Haushaltsplan-2018.pdf",
+          "abgerufen": "2026-12-17T13:19:05.843Z",
+          "sha256": "742105cef1bfadfa1efe5101ac0580559cc0b39ed08ed9c734ba4f55bc6dd646",
+          "mime": "application/pdf",
+          "bytes": 1425960,
+          "archivpfad": "archiv/74/742105cef1bfadfa1efe5101ac0580559cc0b39ed08ed9c734ba4f55bc6dd646.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 330 v. H.",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03460005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holdorf.de/cms/upload/Dokumente/Amtsblatt/Amtsblatt_2023-05-Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T13:19:01.732Z",
+          "sha256": "138d73c0f5c5654d42e58ebfa50f8ebd6641e31bf87d3dc3b730a5fefaf25cce",
+          "mime": "application/pdf",
+          "bytes": 153150,
+          "archivpfad": "archiv/13/138d73c0f5c5654d42e58ebfa50f8ebd6641e31bf87d3dc3b730a5fefaf25cce.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 330 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03460005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holdorf.de/cms/upload/Dokumente/Amtsblatt/Amtsblatt_2023-17.pdf",
+          "abgerufen": "2026-12-17T13:18:52.268Z",
+          "sha256": "8bf3328d2fe19d8890375d0e91a4fc4302c4cb6b5d3481e15ee90b3325df0449",
+          "mime": "application/pdf",
+          "bytes": 154436,
+          "archivpfad": "archiv/8b/8bf3328d2fe19d8890375d0e91a4fc4302c4cb6b5d3481e15ee90b3325df0449.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 330 v.H.",
+        "jahresangabe": "tritt am 01.01.2024 in Kraft"
+      }
+    },
+    {
+      "ags": "03460005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 260,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holdorf.de/cms/upload/Dokumente/Amtsblatt/Amtsblatt_2025-07-Haushaltssatzung-2025.pdf",
+          "abgerufen": "2026-12-17T13:18:53.006Z",
+          "sha256": "46c23a465480fa46f077e9ef9259f1b16392f270177c7b59a0b89c00852f6c56",
+          "mime": "application/pdf",
+          "bytes": 129521,
+          "archivpfad": "archiv/46/46c23a465480fa46f077e9ef9259f1b16392f270177c7b59a0b89c00852f6c56.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 260 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03460005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 260,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.holdorf.de/cms/upload/Dokumente/Amtsblatt/Amtsblatt_2026-04.pdf",
+          "abgerufen": "2026-12-17T13:18:53.368Z",
+          "sha256": "e727d490ce73328c7819d0c059c01bdb340d0f55d832cfee4b8a956beeb9edb1",
+          "mime": "application/pdf",
+          "bytes": 198472,
+          "archivpfad": "archiv/e7/e727d490ce73328c7819d0c059c01bdb340d0f55d832cfee4b8a956beeb9edb1.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 260 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.holdorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.holdorf.de/cms/upload/Dokumente/Amtsblatt/Amtsblatt_2023-17.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 330"
+    },
+    {
+      "url": "https://www.holdorf.de/cms/upload/Dokumente/Amtsblatt/Amtsblatt_2025-07-Haushaltssatzung-2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 260"
+    },
+    {
+      "url": "https://www.holdorf.de/cms/upload/Dokumente/Amtsblatt/Amtsblatt_2026-04.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 260"
+    },
+    {
+      "url": "https://www.holdorf.de/cms/upload/Dokumente/Verordnungen/Haushaltsplan_2026_Bekanntmachung.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 260"
+    },
+    {
+      "url": "https://www.holdorf.de/cms/upload/Dokumente/Verordnungen/Haushaltsplan_2026_Nachtrag1_Bekanntmachung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.holdorf.de/cms/upload/Dokumente/Amtsblatt/Amtsblatt_2024-02.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 330"
+    },
+    {
+      "url": "https://www.holdorf.de/cms/upload/Dokumente/Amtsblatt/Amtsblatt_2023-05-Haushaltssatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 330"
+    },
+    {
+      "url": "https://www.holdorf.de/cms/upload/Dokumente/Amtsblatt/Amtsblatt_2024-27.pdf",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://www.holdorf.de/cms/upload/Dokumente/Bekanntmachungen/Haushaltsplan_2020_Nachtrag.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.holdorf.de/cms/upload/Dokumente/Bekanntmachungen/Nachtragssatzung_2018.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.holdorf.de/cms/upload/Dokumente/Bekanntmachungen/Haushaltsplan-2018.pdf",
+      "ergebnis": "Regel: GrSt B 2018: 330, 2017: 330"
+    },
+    {
+      "url": "https://www.holdorf.de/cms/upload/Dokumente/Bekanntmachungen/Nachtragssatzung_2017.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.holdorf.de/cms/upload/Dokumente/Verordnungen/Haushaltsplan_2022.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.holdorf.de/cms/upload/Dokumente/Verordnungen/Haushaltsplan_2021_Nachtrag.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.holdorf.de/cms/upload/Dokumente/Verordnungen/Haushaltsplan_2021.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    }
+  ],
+  "lauf": "2026-12-17T13:19:09.952Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2017,
+      "status": "bestaetigt",
+      "gefunden": 330
+    },
+    {
+      "jahr": 2018,
+      "status": "bestaetigt",
+      "gefunden": 330
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 330
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 330
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 260
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 260
+    }
+  ]
+}

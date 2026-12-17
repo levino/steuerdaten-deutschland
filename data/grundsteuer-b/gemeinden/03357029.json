@@ -1,0 +1,338 @@
+{
+  "gemeinde": {
+    "ags": "03357029",
+    "name": "Kalbe",
+    "landkreis": "Rotenburg (Wümme)"
+  },
+  "websites": [
+    "http://www.sittensen.de",
+    "http://www.sittensen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03357029",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2020,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Kalbe-2020.pdf",
+          "abgerufen": "2026-12-17T13:00:45.392Z",
+          "sha256": "1fd462281d4d7a45822f2701947e1642140b104d1d6d034756ef477737d8d5a5",
+          "mime": "application/pdf",
+          "bytes": 11824809,
+          "archivpfad": "archiv/15/156ec3ed6f8bd51633b6a3a8d27534494a575a7ac1ccf3f8bfbd2b79282b1f5d.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "156ec3ed6f8bd51633b6a3a8d27534494a575a7ac1ccf3f8bfbd2b79282b1f5d"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 350 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03357029",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Kalbe-2021.pdf",
+          "abgerufen": "2026-12-17T13:00:41.230Z",
+          "sha256": "96de2c2017ef065d30abd08df7df9224e0e2c5d5e7e1b0a7395c603d5698f319",
+          "mime": "application/pdf",
+          "bytes": 14847349,
+          "archivpfad": "archiv/17/170b0468a48d24f153ead32c454a642d40943d388ad828e9e5189626de0e9f3d.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "170b0468a48d24f153ead32c454a642d40943d388ad828e9e5189626de0e9f3d"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 350 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03357029",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2020,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Kalbe-2020.pdf",
+          "abgerufen": "2026-12-17T13:00:45.392Z",
+          "sha256": "1fd462281d4d7a45822f2701947e1642140b104d1d6d034756ef477737d8d5a5",
+          "mime": "application/pdf",
+          "bytes": 11824809,
+          "archivpfad": "archiv/15/156ec3ed6f8bd51633b6a3a8d27534494a575a7ac1ccf3f8bfbd2b79282b1f5d.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "156ec3ed6f8bd51633b6a3a8d27534494a575a7ac1ccf3f8bfbd2b79282b1f5d"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03357029",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Kalbe-2021.pdf",
+          "abgerufen": "2026-12-17T13:00:41.230Z",
+          "sha256": "96de2c2017ef065d30abd08df7df9224e0e2c5d5e7e1b0a7395c603d5698f319",
+          "mime": "application/pdf",
+          "bytes": 14847349,
+          "archivpfad": "archiv/17/170b0468a48d24f153ead32c454a642d40943d388ad828e9e5189626de0e9f3d.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "170b0468a48d24f153ead32c454a642d40943d388ad828e9e5189626de0e9f3d"
+          }
+        },
+        "seite": 5,
+        "zitat": "GrundsteuerA) 430 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03357029",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2020,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Kalbe-2020.pdf",
+          "abgerufen": "2026-12-17T13:00:45.392Z",
+          "sha256": "1fd462281d4d7a45822f2701947e1642140b104d1d6d034756ef477737d8d5a5",
+          "mime": "application/pdf",
+          "bytes": 11824809,
+          "archivpfad": "archiv/15/156ec3ed6f8bd51633b6a3a8d27534494a575a7ac1ccf3f8bfbd2b79282b1f5d.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "156ec3ed6f8bd51633b6a3a8d27534494a575a7ac1ccf3f8bfbd2b79282b1f5d"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03357029",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Kalbe-2021.pdf",
+          "abgerufen": "2026-12-17T13:00:41.230Z",
+          "sha256": "96de2c2017ef065d30abd08df7df9224e0e2c5d5e7e1b0a7395c603d5698f319",
+          "mime": "application/pdf",
+          "bytes": 14847349,
+          "archivpfad": "archiv/17/170b0468a48d24f153ead32c454a642d40943d388ad828e9e5189626de0e9f3d.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "170b0468a48d24f153ead32c454a642d40943d388ad828e9e5189626de0e9f3d"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 430 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.sittensen.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.sittensen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2026/07/Kalbe_Hebesatzsatzung_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2026/07/Gross-Meckelsen_Hebesatzsatzung_2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2026/06/Haushaltsplan-2026-Gemeinde-Kalbe.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2025/09/Haushaltsplan-2025-Gemeinde-Kalbe.pdf",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-2024-Gemeinde-Kalbe.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Kalbe-2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Kalbe-2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Kalbe-2021.pdf",
+      "ergebnis": "Regel: GrSt B 2021: 430"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Kalbe-2020.pdf",
+      "ergebnis": "Regel: GrSt B 2020: 400"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Hamersen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Klein-Meckelsen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Lengenbostel.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Sittensen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzatzung-Tiste.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Vierden-ab1_1_25.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:00:50.695Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "bestaetigt",
+      "gefunden": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 430
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 223
+    }
+  ]
+}

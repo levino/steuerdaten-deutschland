@@ -1,0 +1,302 @@
+{
+  "gemeinde": {
+    "ags": "03402000",
+    "name": "Emden",
+    "landkreis": "kreisfrei"
+  },
+  "websites": [
+    "https://www.emden.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03402000",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/Verwaltung/Ortsrecht/20_1_haushaltsatzung_2025_2026.pdf",
+          "abgerufen": "2026-12-17T13:07:44.940Z",
+          "sha256": "67e78450dc701c5b2031a0926a0c54f08422f16733890e7dd2271b919c6e631a",
+          "mime": "application/pdf",
+          "bytes": 172135,
+          "archivpfad": "archiv/67/67e78450dc701c5b2031a0926a0c54f08422f16733890e7dd2271b919c6e631a.pdf"
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03402000",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/FB_200/FD_220_Finanzen_und_Abgaben/Haushaltssatzung_2025_und_2026.pdf",
+          "abgerufen": "2026-12-17T13:07:46.013Z",
+          "sha256": "cb36f9bb81ed176827bdd1653811d8473c0f81bae71391535690513410a0524f",
+          "mime": "application/pdf",
+          "bytes": 114276,
+          "archivpfad": "archiv/cb/cb36f9bb81ed176827bdd1653811d8473c0f81bae71391535690513410a0524f.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03402000",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 425,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/Verwaltung/Ortsrecht/20_1_haushaltsatzung_2025_2026.pdf",
+          "abgerufen": "2026-12-17T13:07:44.940Z",
+          "sha256": "67e78450dc701c5b2031a0926a0c54f08422f16733890e7dd2271b919c6e631a",
+          "mime": "application/pdf",
+          "bytes": 172135,
+          "archivpfad": "archiv/67/67e78450dc701c5b2031a0926a0c54f08422f16733890e7dd2271b919c6e631a.pdf"
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 425 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03402000",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/FB_200/FD_220_Finanzen_und_Abgaben/Haushaltssatzung_2025_und_2026.pdf",
+          "abgerufen": "2026-12-17T13:07:46.013Z",
+          "sha256": "cb36f9bb81ed176827bdd1653811d8473c0f81bae71391535690513410a0524f",
+          "mime": "application/pdf",
+          "bytes": 114276,
+          "archivpfad": "archiv/cb/cb36f9bb81ed176827bdd1653811d8473c0f81bae71391535690513410a0524f.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03402000",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/Verwaltung/Ortsrecht/20_1_haushaltsatzung_2025_2026.pdf",
+          "abgerufen": "2026-12-17T13:07:44.940Z",
+          "sha256": "67e78450dc701c5b2031a0926a0c54f08422f16733890e7dd2271b919c6e631a",
+          "mime": "application/pdf",
+          "bytes": 172135,
+          "archivpfad": "archiv/67/67e78450dc701c5b2031a0926a0c54f08422f16733890e7dd2271b919c6e631a.pdf"
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 480 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03402000",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/FB_200/FD_220_Finanzen_und_Abgaben/Haushaltssatzung_2025_und_2026.pdf",
+          "abgerufen": "2026-12-17T13:07:46.013Z",
+          "sha256": "cb36f9bb81ed176827bdd1653811d8473c0f81bae71391535690513410a0524f",
+          "mime": "application/pdf",
+          "bytes": 114276,
+          "archivpfad": "archiv/cb/cb36f9bb81ed176827bdd1653811d8473c0f81bae71391535690513410a0524f.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 480 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.emden.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/Verwaltung/Ortsrecht/22_3_hebesatzung.pdf",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/Verwaltung/Ortsrecht/20_1_haushaltsatzung_2025_2026.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 480"
+    },
+    {
+      "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/Verwaltung/Ortsrecht/22_3_hebesatzsatzung.pdf",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/FB_200/FD_220_Finanzen_und_Abgaben/Haushaltssatzung_2024.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/FB_200/FD_220_Finanzen_und_Abgaben/Haushaltssatzung_2025_und_2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 480"
+    },
+    {
+      "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/Verwaltung/Ortsrecht/22_1__vergnuegungssteuersatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/Verwaltung/Ortsrecht/22_2_hundesteuersatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/Verwaltung/Ortsrecht/22_4_uebernachtungssteuer.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/Verwaltung/Ortsrecht/66_3_abwasserbeseitigungssatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/Allgemein/Bekanntmachungen/Steuern_und_Abgaben_2026_2.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/Allgemein/Bekanntmachungen/%C3%96ffentliche_Bekanntmachung_Hundesteuer.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/Verwaltung/Ortsrecht/10_1_hauptsatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/Verwaltung/Ortsrecht/10_2_richtlinie.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/Verwaltung/Ortsrecht/10_3_geschaeftsordnung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emden.de/fileadmin/media/stadtemden/PDF/Verwaltung/Ortsrecht/10_4_entschaedigungssatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:07:48.281Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 480
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 480
+    }
+  ]
+}

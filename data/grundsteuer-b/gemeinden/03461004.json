@@ -17,7 +17,7 @@
       "fundstelle": {
         "dokument": {
           "url": "https://www.elsfleth.de/wp-content/uploads/2022/06/2015-12-03_satzung_ueber_die_festsetzung_der_realsteuerhebesaetze_der_stadt_elsfleth_hebesatzsatzung_inkrafttreten_am_01.01.2016.pdf",
-          "abgerufen": "2026-12-17T12:54:32.991Z",
+          "abgerufen": "2026-12-17T13:18:37.914Z",
           "sha256": "9730be42c02f2be5c6d23f6038341a7f02f3e8ba0b591aa2e1c3fbf322897303",
           "mime": "application/pdf",
           "bytes": 10416,
@@ -37,7 +37,7 @@
       "fundstelle": {
         "dokument": {
           "url": "https://www.elsfleth.de/wp-content/uploads/2026/05/Nr.-16.pdf",
-          "abgerufen": "2026-12-17T12:54:33.144Z",
+          "abgerufen": "2026-12-17T13:18:38.123Z",
           "sha256": "59b550509cf0141976d4324c22ed048a1c4a54059bc9a9092266a5198dfa0113",
           "mime": "application/pdf",
           "bytes": 241570,
@@ -57,7 +57,7 @@
       "fundstelle": {
         "dokument": {
           "url": "https://www.elsfleth.de/wp-content/uploads/2022/06/2015-12-03_satzung_ueber_die_festsetzung_der_realsteuerhebesaetze_der_stadt_elsfleth_hebesatzsatzung_inkrafttreten_am_01.01.2016.pdf",
-          "abgerufen": "2026-12-17T12:54:32.991Z",
+          "abgerufen": "2026-12-17T13:18:37.914Z",
           "sha256": "9730be42c02f2be5c6d23f6038341a7f02f3e8ba0b591aa2e1c3fbf322897303",
           "mime": "application/pdf",
           "bytes": 10416,
@@ -77,7 +77,7 @@
       "fundstelle": {
         "dokument": {
           "url": "https://www.elsfleth.de/wp-content/uploads/2026/05/Nr.-16.pdf",
-          "abgerufen": "2026-12-17T12:54:33.144Z",
+          "abgerufen": "2026-12-17T13:18:38.123Z",
           "sha256": "59b550509cf0141976d4324c22ed048a1c4a54059bc9a9092266a5198dfa0113",
           "mime": "application/pdf",
           "bytes": 241570,
@@ -97,7 +97,7 @@
       "fundstelle": {
         "dokument": {
           "url": "https://www.elsfleth.de/wp-content/uploads/2022/06/2015-12-03_satzung_ueber_die_festsetzung_der_realsteuerhebesaetze_der_stadt_elsfleth_hebesatzsatzung_inkrafttreten_am_01.01.2016.pdf",
-          "abgerufen": "2026-12-17T12:54:32.991Z",
+          "abgerufen": "2026-12-17T13:18:37.914Z",
           "sha256": "9730be42c02f2be5c6d23f6038341a7f02f3e8ba0b591aa2e1c3fbf322897303",
           "mime": "application/pdf",
           "bytes": 10416,
@@ -117,7 +117,7 @@
       "fundstelle": {
         "dokument": {
           "url": "https://www.elsfleth.de/wp-content/uploads/2026/05/Nr.-16.pdf",
-          "abgerufen": "2026-12-17T12:54:33.144Z",
+          "abgerufen": "2026-12-17T13:18:38.123Z",
           "sha256": "59b550509cf0141976d4324c22ed048a1c4a54059bc9a9092266a5198dfa0113",
           "mime": "application/pdf",
           "bytes": 241570,
@@ -196,12 +196,62 @@
       "ergebnis": "keine Festsetzung mit Jahr gefunden"
     }
   ],
-  "lauf": "2026-12-17T12:54:34.460Z",
+  "lauf": "2026-12-17T13:18:39.782Z",
   "abgleich": [
     {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
       "jahr": 2016,
-      "status": "neu",
+      "status": "bestaetigt",
       "gefunden": 420
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 420
     },
     {
       "jahr": 2018,

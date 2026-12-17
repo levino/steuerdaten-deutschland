@@ -1,0 +1,670 @@
+{
+  "gemeinde": {
+    "ags": "03456020",
+    "name": "Samern",
+    "landkreis": "Grafschaft Bentheim"
+  },
+  "websites": [
+    "http://www.schuettorf.de/",
+    "https://www.samern.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03456020",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2020,
+      "wert": 335,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2015/04/Haushaltssatzung-2020-Bekanntmachung.pdf",
+          "abgerufen": "2026-12-17T13:15:00.798Z",
+          "sha256": "d1de766ef579661d55a102eb621ca3255bbc1508f1d9ee1e94f957763ea61716",
+          "mime": "application/pdf",
+          "bytes": 131930,
+          "archivpfad": "archiv/d1/d1de766ef579661d55a102eb621ca3255bbc1508f1d9ee1e94f957763ea61716.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 335 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03456020",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 335,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2015/04/Bekanntmachung-Haushaltssatzung-Samern-Internet.pdf",
+          "abgerufen": "2026-12-17T13:15:01.554Z",
+          "sha256": "a0b088e4be4f29dca0a63010c07de67d293d1cd7bdbf28e3aaaadab5ed2d8e02",
+          "mime": "application/pdf",
+          "bytes": 131959,
+          "archivpfad": "archiv/a0/a0b088e4be4f29dca0a63010c07de67d293d1cd7bdbf28e3aaaadab5ed2d8e02.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 335 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03456020",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2022,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2016/11/2023_03_27_Bekanntmachung-Haushaltssatzung-Samern-2023.pdf",
+          "abgerufen": "2026-12-17T13:14:58.311Z",
+          "sha256": "806c0268b9d6481bd7ec6cf3af96f1718dc9b6fcc7c939f63fbb3b8ce2214546",
+          "mime": "application/pdf",
+          "bytes": 208340,
+          "archivpfad": "archiv/80/806c0268b9d6481bd7ec6cf3af96f1718dc9b6fcc7c939f63fbb3b8ce2214546.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03456020",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2016/11/Haushaltsplan-Samern-2023.pdf",
+          "abgerufen": "2026-12-17T13:15:03.330Z",
+          "sha256": "94e54180f809645a9c989734441f5264dce2dcead4e9fad802fbe074f3a3b07e",
+          "mime": "application/pdf",
+          "bytes": 3196601,
+          "archivpfad": "archiv/0b/0bb4ccf57041264a8c4e96d1499444281acd48fb66731745bbde401c87f70803.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "0bb4ccf57041264a8c4e96d1499444281acd48fb66731745bbde401c87f70803"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03456020",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2015/04/2024_03_08_Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T13:14:59.140Z",
+          "sha256": "17d91f58d85d82186bd2d9f4fd6b485ab319b3b30727d62f74dec5d5ecb31de4",
+          "mime": "application/pdf",
+          "bytes": 208488,
+          "archivpfad": "archiv/17/17d91f58d85d82186bd2d9f4fd6b485ab319b3b30727d62f74dec5d5ecb31de4.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03456020",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2015/04/Bekanntmachung-Haushaltssatzung-2025.pdf",
+          "abgerufen": "2026-12-17T13:14:59.872Z",
+          "sha256": "6844e21fe42d50f4cf35740885c249363ba8e1451e4a4639b5faad23bddac49e",
+          "mime": "application/pdf",
+          "bytes": 28467,
+          "archivpfad": "archiv/68/6844e21fe42d50f4cf35740885c249363ba8e1451e4a4639b5faad23bddac49e.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03456020",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2015/04/Haushaltssatzung-Samern-2026-Bekanntmachung.pdf",
+          "abgerufen": "2026-12-17T13:15:00.354Z",
+          "sha256": "05992d6ae3113e88a132be67a808f1aaf38c11269e330bd11c44f8ac58aae204",
+          "mime": "application/pdf",
+          "bytes": 28526,
+          "archivpfad": "archiv/05/05992d6ae3113e88a132be67a808f1aaf38c11269e330bd11c44f8ac58aae204.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03456020",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2020,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2015/04/Haushaltssatzung-2020-Bekanntmachung.pdf",
+          "abgerufen": "2026-12-17T13:15:00.798Z",
+          "sha256": "d1de766ef579661d55a102eb621ca3255bbc1508f1d9ee1e94f957763ea61716",
+          "mime": "application/pdf",
+          "bytes": 131930,
+          "archivpfad": "archiv/d1/d1de766ef579661d55a102eb621ca3255bbc1508f1d9ee1e94f957763ea61716.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 330 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03456020",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2015/04/Bekanntmachung-Haushaltssatzung-Samern-Internet.pdf",
+          "abgerufen": "2026-12-17T13:15:01.554Z",
+          "sha256": "a0b088e4be4f29dca0a63010c07de67d293d1cd7bdbf28e3aaaadab5ed2d8e02",
+          "mime": "application/pdf",
+          "bytes": 131959,
+          "archivpfad": "archiv/a0/a0b088e4be4f29dca0a63010c07de67d293d1cd7bdbf28e3aaaadab5ed2d8e02.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 330 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03456020",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2016/11/Haushaltsplan-Samern-2023.pdf",
+          "abgerufen": "2026-12-17T13:15:03.330Z",
+          "sha256": "94e54180f809645a9c989734441f5264dce2dcead4e9fad802fbe074f3a3b07e",
+          "mime": "application/pdf",
+          "bytes": 3196601,
+          "archivpfad": "archiv/0b/0bb4ccf57041264a8c4e96d1499444281acd48fb66731745bbde401c87f70803.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "0bb4ccf57041264a8c4e96d1499444281acd48fb66731745bbde401c87f70803"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03456020",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2015/04/2024_03_08_Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T13:14:59.140Z",
+          "sha256": "17d91f58d85d82186bd2d9f4fd6b485ab319b3b30727d62f74dec5d5ecb31de4",
+          "mime": "application/pdf",
+          "bytes": 208488,
+          "archivpfad": "archiv/17/17d91f58d85d82186bd2d9f4fd6b485ab319b3b30727d62f74dec5d5ecb31de4.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03456020",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 267,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2015/04/Bekanntmachung-Haushaltssatzung-2025.pdf",
+          "abgerufen": "2026-12-17T13:14:59.872Z",
+          "sha256": "6844e21fe42d50f4cf35740885c249363ba8e1451e4a4639b5faad23bddac49e",
+          "mime": "application/pdf",
+          "bytes": 28467,
+          "archivpfad": "archiv/68/6844e21fe42d50f4cf35740885c249363ba8e1451e4a4639b5faad23bddac49e.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 267 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03456020",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 287,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2015/04/Haushaltssatzung-Samern-2026-Bekanntmachung.pdf",
+          "abgerufen": "2026-12-17T13:15:00.354Z",
+          "sha256": "05992d6ae3113e88a132be67a808f1aaf38c11269e330bd11c44f8ac58aae204",
+          "mime": "application/pdf",
+          "bytes": 28526,
+          "archivpfad": "archiv/05/05992d6ae3113e88a132be67a808f1aaf38c11269e330bd11c44f8ac58aae204.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 287 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03456020",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2020,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2015/04/Haushaltssatzung-2020-Bekanntmachung.pdf",
+          "abgerufen": "2026-12-17T13:15:00.798Z",
+          "sha256": "d1de766ef579661d55a102eb621ca3255bbc1508f1d9ee1e94f957763ea61716",
+          "mime": "application/pdf",
+          "bytes": 131930,
+          "archivpfad": "archiv/d1/d1de766ef579661d55a102eb621ca3255bbc1508f1d9ee1e94f957763ea61716.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 330 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03456020",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2015/04/Bekanntmachung-Haushaltssatzung-Samern-Internet.pdf",
+          "abgerufen": "2026-12-17T13:15:01.554Z",
+          "sha256": "a0b088e4be4f29dca0a63010c07de67d293d1cd7bdbf28e3aaaadab5ed2d8e02",
+          "mime": "application/pdf",
+          "bytes": 131959,
+          "archivpfad": "archiv/a0/a0b088e4be4f29dca0a63010c07de67d293d1cd7bdbf28e3aaaadab5ed2d8e02.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 330 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03456020",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2016/11/Haushaltsplan-Samern-2023.pdf",
+          "abgerufen": "2026-12-17T13:15:03.330Z",
+          "sha256": "94e54180f809645a9c989734441f5264dce2dcead4e9fad802fbe074f3a3b07e",
+          "mime": "application/pdf",
+          "bytes": 3196601,
+          "archivpfad": "archiv/0b/0bb4ccf57041264a8c4e96d1499444281acd48fb66731745bbde401c87f70803.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "0bb4ccf57041264a8c4e96d1499444281acd48fb66731745bbde401c87f70803"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03456020",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2015/04/2024_03_08_Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T13:14:59.140Z",
+          "sha256": "17d91f58d85d82186bd2d9f4fd6b485ab319b3b30727d62f74dec5d5ecb31de4",
+          "mime": "application/pdf",
+          "bytes": 208488,
+          "archivpfad": "archiv/17/17d91f58d85d82186bd2d9f4fd6b485ab319b3b30727d62f74dec5d5ecb31de4.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03456020",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 267,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2015/04/Bekanntmachung-Haushaltssatzung-2025.pdf",
+          "abgerufen": "2026-12-17T13:14:59.872Z",
+          "sha256": "6844e21fe42d50f4cf35740885c249363ba8e1451e4a4639b5faad23bddac49e",
+          "mime": "application/pdf",
+          "bytes": 28467,
+          "archivpfad": "archiv/68/6844e21fe42d50f4cf35740885c249363ba8e1451e4a4639b5faad23bddac49e.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 267 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03456020",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 287,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.samern.de/wp-content/uploads/2015/04/Haushaltssatzung-Samern-2026-Bekanntmachung.pdf",
+          "abgerufen": "2026-12-17T13:15:00.354Z",
+          "sha256": "05992d6ae3113e88a132be67a808f1aaf38c11269e330bd11c44f8ac58aae204",
+          "mime": "application/pdf",
+          "bytes": 28526,
+          "archivpfad": "archiv/05/05992d6ae3113e88a132be67a808f1aaf38c11269e330bd11c44f8ac58aae204.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 287 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03456020",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2022,
+        "wert": 350,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "http://www.samern.de/wp-content/uploads/2016/11/2023_03_27_Bekanntmachung-Haushaltssatzung-Samern-2023.pdf",
+            "abgerufen": "2026-12-17T13:14:58.311Z",
+            "sha256": "806c0268b9d6481bd7ec6cf3af96f1718dc9b6fcc7c939f63fbb3b8ce2214546",
+            "mime": "application/pdf",
+            "bytes": 208340,
+            "archivpfad": "archiv/80/806c0268b9d6481bd7ec6cf3af96f1718dc9b6fcc7c939f63fbb3b8ce2214546.pdf"
+          },
+          "seite": 2,
+          "zitat": "(Grundsteuer B) 350 v. H.",
+          "jahresangabe": "Haushaltsjahr 2022"
+        }
+      },
+      {
+        "ags": "03456020",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2022,
+        "wert": 330,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "http://www.samern.de/wp-content/uploads/2016/11/Bekanntmachung-Haushaltssatzung-Samern-2022.pdf",
+            "abgerufen": "2026-12-17T13:15:02.443Z",
+            "sha256": "d9c11da0ab26390ad6477565c683fefd765b074d65e307b92dd49c8aa4f29f12",
+            "mime": "application/pdf",
+            "bytes": 207371,
+            "archivpfad": "archiv/d9/d9c11da0ab26390ad6477565c683fefd765b074d65e307b92dd49c8aa4f29f12.pdf"
+          },
+          "seite": 2,
+          "zitat": "(Grundsteuer B) 330 v. H.",
+          "jahresangabe": "Haushaltsjahr 2022"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03456020",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2022,
+        "wert": 350,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "http://www.samern.de/wp-content/uploads/2016/11/2023_03_27_Bekanntmachung-Haushaltssatzung-Samern-2023.pdf",
+            "abgerufen": "2026-12-17T13:14:58.311Z",
+            "sha256": "806c0268b9d6481bd7ec6cf3af96f1718dc9b6fcc7c939f63fbb3b8ce2214546",
+            "mime": "application/pdf",
+            "bytes": 208340,
+            "archivpfad": "archiv/80/806c0268b9d6481bd7ec6cf3af96f1718dc9b6fcc7c939f63fbb3b8ce2214546.pdf"
+          },
+          "seite": 2,
+          "zitat": "Grundsteuer A) 350 v. H.",
+          "jahresangabe": "Haushaltsjahr 2022"
+        }
+      },
+      {
+        "ags": "03456020",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2022,
+        "wert": 330,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "http://www.samern.de/wp-content/uploads/2016/11/Bekanntmachung-Haushaltssatzung-Samern-2022.pdf",
+            "abgerufen": "2026-12-17T13:15:02.443Z",
+            "sha256": "d9c11da0ab26390ad6477565c683fefd765b074d65e307b92dd49c8aa4f29f12",
+            "mime": "application/pdf",
+            "bytes": 207371,
+            "archivpfad": "archiv/d9/d9c11da0ab26390ad6477565c683fefd765b074d65e307b92dd49c8aa4f29f12.pdf"
+          },
+          "seite": 2,
+          "zitat": "Grundsteuer A) 330 v. H.",
+          "jahresangabe": "Haushaltsjahr 2022"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "http://www.schuettorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samern.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.samern.de/wp-content/uploads/2016/11/2023_03_27_Bekanntmachung-Haushaltssatzung-Samern-2023.pdf",
+      "ergebnis": "Regel: GrSt B 2022: 350"
+    },
+    {
+      "url": "http://www.samern.de/wp-content/uploads/2015/04/2024_03_08_Haushaltssatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 350"
+    },
+    {
+      "url": "http://www.samern.de/wp-content/uploads/2015/04/Bekanntmachung-Haushaltssatzung-2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 267"
+    },
+    {
+      "url": "http://www.samern.de/wp-content/uploads/2015/04/Haushaltssatzung-Samern-2026-Bekanntmachung.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 287"
+    },
+    {
+      "url": "http://www.samern.de/wp-content/uploads/2015/04/Haushaltssatzung-2020-Bekanntmachung.pdf",
+      "ergebnis": "Regel: GrSt B 2020: 330"
+    },
+    {
+      "url": "http://www.samern.de/wp-content/uploads/2015/04/Bekanntmachung-Haushaltssatzung-Samern-Internet.pdf",
+      "ergebnis": "Regel: GrSt B 2021: 330"
+    },
+    {
+      "url": "http://www.samern.de/wp-content/uploads/2016/11/Bekanntmachung-Haushaltssatzung-Samern-2022.pdf",
+      "ergebnis": "Regel: GrSt B 2022: 330"
+    },
+    {
+      "url": "http://www.samern.de/wp-content/uploads/2016/11/Haushaltsplan-Samern-2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 350"
+    },
+    {
+      "url": "http://www.samern.de/wp-content/uploads/2015/04/2024_03_08_Gemeinde-Samern-Haushalt-2024-21.02.2024-Haushaltsplan-Haushaltsplan-Sam.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "http://www.samern.de/wp-content/uploads/2015/04/Gemeinde-Samern-Haushalt-2025-07.03.2025-Haushaltsplan.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 267"
+    },
+    {
+      "url": "http://www.samern.de/wp-content/uploads/2015/04/Haushaltsplan-2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 287"
+    },
+    {
+      "url": "http://www.samern.de/wp-content/uploads/2015/04/Haushaltsplan-2020.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "http://www.samern.de/wp-content/uploads/2015/04/Haushaltsplan-komplett-2021.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "http://www.samern.de/wp-content/uploads/2015/04/Haushaltsplan-komplett-2022-Gemeinde-Samern.pdf",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "http://www.samern.de/wp-content/uploads/2015/04/Hundesteuersatzung_Samern.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T13:15:23.075Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 260
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 260
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 260
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 260
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2020,
+      "status": "bestaetigt",
+      "gefunden": 330
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 330
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 350
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 350
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 267
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 287
+    }
+  ]
+}

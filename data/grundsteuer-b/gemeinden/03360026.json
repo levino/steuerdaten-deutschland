@@ -1,0 +1,353 @@
+{
+  "gemeinde": {
+    "ags": "03360026",
+    "name": "Weste",
+    "landkreis": "Uelzen"
+  },
+  "websites": [
+    "http://www.bad-bevensen.de/",
+    "http://www.bevensen-ebstorf.de/desktopdefault.aspx",
+    "https://www.bevensen-ebstorf.de/home/verwaltung-und-politik/politik/mitgliedsgemeinden/weste.aspx"
+  ],
+  "belege": [
+    {
+      "ags": "03360026",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Weste_2023.pdf",
+          "abgerufen": "2026-12-17T13:06:17.830Z",
+          "sha256": "39a02dad333e5768d2204f7f187d7511ef27d85ebab3f1dea70129d99a235aa4",
+          "mime": "application/pdf",
+          "bytes": 1768333,
+          "archivpfad": "archiv/39/39a02dad333e5768d2204f7f187d7511ef27d85ebab3f1dea70129d99a235aa4.pdf"
+        },
+        "seite": 22,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360026",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Weste_2024.pdf",
+          "abgerufen": "2026-12-17T13:06:15.094Z",
+          "sha256": "8bda1709f1ea98a0792e5c9f4162f73eb6af0f033dd8254099afa9df31679a8f",
+          "mime": "application/pdf",
+          "bytes": 2559777,
+          "archivpfad": "archiv/8b/8bda1709f1ea98a0792e5c9f4162f73eb6af0f033dd8254099afa9df31679a8f.pdf"
+        },
+        "seite": 22,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360026",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Weste_2025.pdf",
+          "abgerufen": "2026-12-17T13:06:12.008Z",
+          "sha256": "5333934538f5256aebe4dc336d421f0b43c6528c7687871503afa2a34ce9c9f7",
+          "mime": "application/pdf",
+          "bytes": 3964725,
+          "archivpfad": "archiv/c5/c5dad9672b704578eff706927e803086cd4205ea5ad5b1f3658849671be24d01.pdf",
+          "auszug": {
+            "seiten": [
+              22
+            ],
+            "sha256": "c5dad9672b704578eff706927e803086cd4205ea5ad5b1f3658849671be24d01"
+          }
+        },
+        "seite": 22,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360026",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Weste_2023.pdf",
+          "abgerufen": "2026-12-17T13:06:17.830Z",
+          "sha256": "39a02dad333e5768d2204f7f187d7511ef27d85ebab3f1dea70129d99a235aa4",
+          "mime": "application/pdf",
+          "bytes": 1768333,
+          "archivpfad": "archiv/39/39a02dad333e5768d2204f7f187d7511ef27d85ebab3f1dea70129d99a235aa4.pdf"
+        },
+        "seite": 22,
+        "zitat": "Grundsteuer A) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360026",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Weste_2024.pdf",
+          "abgerufen": "2026-12-17T13:06:15.094Z",
+          "sha256": "8bda1709f1ea98a0792e5c9f4162f73eb6af0f033dd8254099afa9df31679a8f",
+          "mime": "application/pdf",
+          "bytes": 2559777,
+          "archivpfad": "archiv/8b/8bda1709f1ea98a0792e5c9f4162f73eb6af0f033dd8254099afa9df31679a8f.pdf"
+        },
+        "seite": 22,
+        "zitat": "Grundsteuer A) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360026",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Weste_2025.pdf",
+          "abgerufen": "2026-12-17T13:06:12.008Z",
+          "sha256": "5333934538f5256aebe4dc336d421f0b43c6528c7687871503afa2a34ce9c9f7",
+          "mime": "application/pdf",
+          "bytes": 3964725,
+          "archivpfad": "archiv/c5/c5dad9672b704578eff706927e803086cd4205ea5ad5b1f3658849671be24d01.pdf",
+          "auszug": {
+            "seiten": [
+              22
+            ],
+            "sha256": "c5dad9672b704578eff706927e803086cd4205ea5ad5b1f3658849671be24d01"
+          }
+        },
+        "seite": 22,
+        "zitat": "Grundsteuer A) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360026",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Weste_2023.pdf",
+          "abgerufen": "2026-12-17T13:06:17.830Z",
+          "sha256": "39a02dad333e5768d2204f7f187d7511ef27d85ebab3f1dea70129d99a235aa4",
+          "mime": "application/pdf",
+          "bytes": 1768333,
+          "archivpfad": "archiv/39/39a02dad333e5768d2204f7f187d7511ef27d85ebab3f1dea70129d99a235aa4.pdf"
+        },
+        "seite": 22,
+        "zitat": "(Grundsteuer B) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360026",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Weste_2024.pdf",
+          "abgerufen": "2026-12-17T13:06:15.094Z",
+          "sha256": "8bda1709f1ea98a0792e5c9f4162f73eb6af0f033dd8254099afa9df31679a8f",
+          "mime": "application/pdf",
+          "bytes": 2559777,
+          "archivpfad": "archiv/8b/8bda1709f1ea98a0792e5c9f4162f73eb6af0f033dd8254099afa9df31679a8f.pdf"
+        },
+        "seite": 22,
+        "zitat": "(Grundsteuer B) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360026",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 195,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Weste_2025.pdf",
+          "abgerufen": "2026-12-17T13:06:12.008Z",
+          "sha256": "5333934538f5256aebe4dc336d421f0b43c6528c7687871503afa2a34ce9c9f7",
+          "mime": "application/pdf",
+          "bytes": 3964725,
+          "archivpfad": "archiv/c5/c5dad9672b704578eff706927e803086cd4205ea5ad5b1f3658849671be24d01.pdf",
+          "auszug": {
+            "seiten": [
+              22
+            ],
+            "sha256": "c5dad9672b704578eff706927e803086cd4205ea5ad5b1f3658849671be24d01"
+          }
+        },
+        "seite": 22,
+        "zitat": "(Grundsteuer B) 195 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.bad-bevensen.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.bevensen-ebstorf.de/desktopdefault.aspx",
+      "ergebnis": "4 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/home/verwaltung-und-politik/politik/mitgliedsgemeinden/weste.aspx",
+      "ergebnis": "3 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Homepage_Sitzungsuebersicht_beschlossene_Hebesaetze.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Weste_2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 195"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Weste_2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 380"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Weste_2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 380"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/2024.12.20_Beiblatt_Grundsteuerreform.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Kommunen_Fragen_Antwort_Katalog_Landesamt_fuer_Steuern_Nds_Stand_Juni_2024.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://lstn.niedersachsen.de/download/207909/Fragen-_Antwort-Katalog.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:06:21.862Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 195
+    }
+  ]
+}

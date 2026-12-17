@@ -1,0 +1,422 @@
+{
+  "gemeinde": {
+    "ags": "03358021",
+    "name": "Soltau",
+    "landkreis": "Heidekreis"
+  },
+  "websites": [
+    "https://www.soltau.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03358021",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2023/Amtsblatt_Nr_2_2023.pdf",
+          "abgerufen": "2026-12-17T13:04:13.636Z",
+          "sha256": "93b693ce07656f0d08d9f57c49b10b5d2be9b0268cfbad18bb96c836d0f485d8",
+          "mime": "application/pdf",
+          "bytes": 406054,
+          "archivpfad": "archiv/93/93b693ce07656f0d08d9f57c49b10b5d2be9b0268cfbad18bb96c836d0f485d8.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03358021",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2024/Amtsblatt_Nr_3_2024.pdf",
+          "abgerufen": "2026-12-17T13:04:11.331Z",
+          "sha256": "6bd076e0519b145712eb4e651aa72e1e013c5876444d5ae522b0716566d18f7d",
+          "mime": "application/pdf",
+          "bytes": 849972,
+          "archivpfad": "archiv/6b/6bd076e0519b145712eb4e651aa72e1e013c5876444d5ae522b0716566d18f7d.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03358021",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2024/Amtsblatt_Nr_47_2024.pdf",
+          "abgerufen": "2026-12-17T13:04:12.315Z",
+          "sha256": "99c2d5eb696bd3041b29e6b0644efe48f051d5524e50c42dd8ef0a8742bc8b98",
+          "mime": "application/pdf",
+          "bytes": 592622,
+          "archivpfad": "archiv/99/99c2d5eb696bd3041b29e6b0644efe48f051d5524e50c42dd8ef0a8742bc8b98.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 420 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03358021",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2027,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2026/Amtsblatt_Nr_42_2026.pdf",
+          "abgerufen": "2026-12-17T13:04:09.251Z",
+          "sha256": "ca1695ee0d2e99e7c5a395bbbf787eee4e26cb077628b887c88f28a1c4bf6ed9",
+          "mime": "application/pdf",
+          "bytes": 316471,
+          "archivpfad": "archiv/ca/ca1695ee0d2e99e7c5a395bbbf787eee4e26cb077628b887c88f28a1c4bf6ed9.pdf"
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v.H.",
+        "jahresangabe": "tritt am 01.01.2027 in Kraft"
+      }
+    },
+    {
+      "ags": "03358021",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2023/Amtsblatt_Nr_2_2023.pdf",
+          "abgerufen": "2026-12-17T13:04:13.636Z",
+          "sha256": "93b693ce07656f0d08d9f57c49b10b5d2be9b0268cfbad18bb96c836d0f485d8",
+          "mime": "application/pdf",
+          "bytes": 406054,
+          "archivpfad": "archiv/93/93b693ce07656f0d08d9f57c49b10b5d2be9b0268cfbad18bb96c836d0f485d8.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03358021",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2024/Amtsblatt_Nr_3_2024.pdf",
+          "abgerufen": "2026-12-17T13:04:11.331Z",
+          "sha256": "6bd076e0519b145712eb4e651aa72e1e013c5876444d5ae522b0716566d18f7d",
+          "mime": "application/pdf",
+          "bytes": 849972,
+          "archivpfad": "archiv/6b/6bd076e0519b145712eb4e651aa72e1e013c5876444d5ae522b0716566d18f7d.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03358021",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2024/Amtsblatt_Nr_47_2024.pdf",
+          "abgerufen": "2026-12-17T13:04:12.315Z",
+          "sha256": "99c2d5eb696bd3041b29e6b0644efe48f051d5524e50c42dd8ef0a8742bc8b98",
+          "mime": "application/pdf",
+          "bytes": 592622,
+          "archivpfad": "archiv/99/99c2d5eb696bd3041b29e6b0644efe48f051d5524e50c42dd8ef0a8742bc8b98.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 450 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03358021",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2027,
+      "wert": 580,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2026/Amtsblatt_Nr_42_2026.pdf",
+          "abgerufen": "2026-12-17T13:04:09.251Z",
+          "sha256": "ca1695ee0d2e99e7c5a395bbbf787eee4e26cb077628b887c88f28a1c4bf6ed9",
+          "mime": "application/pdf",
+          "bytes": 316471,
+          "archivpfad": "archiv/ca/ca1695ee0d2e99e7c5a395bbbf787eee4e26cb077628b887c88f28a1c4bf6ed9.pdf"
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 580 v.H.",
+        "jahresangabe": "tritt am 01.01.2027 in Kraft"
+      }
+    },
+    {
+      "ags": "03358021",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2023/Amtsblatt_Nr_2_2023.pdf",
+          "abgerufen": "2026-12-17T13:04:13.636Z",
+          "sha256": "93b693ce07656f0d08d9f57c49b10b5d2be9b0268cfbad18bb96c836d0f485d8",
+          "mime": "application/pdf",
+          "bytes": 406054,
+          "archivpfad": "archiv/93/93b693ce07656f0d08d9f57c49b10b5d2be9b0268cfbad18bb96c836d0f485d8.pdf"
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03358021",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2024/Amtsblatt_Nr_3_2024.pdf",
+          "abgerufen": "2026-12-17T13:04:11.331Z",
+          "sha256": "6bd076e0519b145712eb4e651aa72e1e013c5876444d5ae522b0716566d18f7d",
+          "mime": "application/pdf",
+          "bytes": 849972,
+          "archivpfad": "archiv/6b/6bd076e0519b145712eb4e651aa72e1e013c5876444d5ae522b0716566d18f7d.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03358021",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2024/Amtsblatt_Nr_47_2024.pdf",
+          "abgerufen": "2026-12-17T13:04:12.315Z",
+          "sha256": "99c2d5eb696bd3041b29e6b0644efe48f051d5524e50c42dd8ef0a8742bc8b98",
+          "mime": "application/pdf",
+          "bytes": 592622,
+          "archivpfad": "archiv/99/99c2d5eb696bd3041b29e6b0644efe48f051d5524e50c42dd8ef0a8742bc8b98.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 450 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03358021",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2027,
+      "wert": 580,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2026/Amtsblatt_Nr_42_2026.pdf",
+          "abgerufen": "2026-12-17T13:04:09.251Z",
+          "sha256": "ca1695ee0d2e99e7c5a395bbbf787eee4e26cb077628b887c88f28a1c4bf6ed9",
+          "mime": "application/pdf",
+          "bytes": 316471,
+          "archivpfad": "archiv/ca/ca1695ee0d2e99e7c5a395bbbf787eee4e26cb077628b887c88f28a1c4bf6ed9.pdf"
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 580 v.H.",
+        "jahresangabe": "tritt am 01.01.2027 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.soltau.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.soltau.de/DownloadCount.aspx?raid=59741&docid=5532&rn=219938c0-8df2-4d64-901d-e28699e333a6",
+      "ergebnis": "Regel: GrSt B 2027: 580"
+    },
+    {
+      "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2025/Amtsblatt_Nr_1_2025.pdf",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://www.soltau.de/PortalData/3/Resources/ortsrecht/Satzung_zur_Aufhebung_der_Hebesatzsatzung_u_ber_die_Erhebung_der_Grundsteuer_und_Gewerbesteuer.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2024/Amtsblatt_Nr_3_2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 460"
+    },
+    {
+      "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2024/Amtsblatt_Nr_47_2024.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 450"
+    },
+    {
+      "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2026/Amtsblatt_Nr_5_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2025/Amtsblatt_Nr_7_2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2023/Amtsblatt_Nr_2_2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 380"
+    },
+    {
+      "url": "https://www.soltau.de/PortalData/3/Resources/ortsrecht/20.12.2024_-_Hebesatzsatzung_Stadt_Soltau_-_Satzung.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 450"
+    },
+    {
+      "url": "https://www.soltau.de/PortalData/3/Resources/ortsrecht/Satzung_u_ber_die_Festsetzung_der_Hebesa_tze_fu_r_die_Grund-_und_Gewerbesteuer_(Hebesatzsatzung).pdf",
+      "ergebnis": "Regel: GrSt B 2027: 580"
+    },
+    {
+      "url": "https://www.soltau.de/DownloadCount.aspx?raid=58662&docid=5464&rn=bf0fceb4-90a6-4850-b059-fb2165df60e9",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.soltau.de/DownloadCount.aspx?raid=57064&docid=5376&rn=c3eb1851-9f63-41c2-a0e8-be65d67e3f42",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2026/Amtsblatt_Nr_2_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2025/Amtsblatt_Nr_2_2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.soltau.de/PortalData/3/Resources/amtsblatt_2024/Amtsblatt_Nr_9_2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:04:20.807Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 460
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 450
+    },
+    {
+      "jahr": 2027,
+      "status": "neu",
+      "gefunden": 580
+    }
+  ]
+}

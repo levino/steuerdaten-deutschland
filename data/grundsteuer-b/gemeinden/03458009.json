@@ -1,0 +1,242 @@
+{
+  "gemeinde": {
+    "ags": "03458009",
+    "name": "Hatten",
+    "landkreis": "Oldenburg"
+  },
+  "websites": [
+    "https://hatten.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03458009",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://hatten.de/uploads/client/pms/files/haushaltssatzung-2026.pdf?ft=cd4fc28aad77b5f97ff9552172af501a0127f4da8d91a781782cdd775362e004&expires=1797519600&signature=23708b3e284a2b7227959d5a3a0cc4ef16bd7092d082d0b5a108a46591d16149",
+          "abgerufen": "2026-12-17T13:15:55.137Z",
+          "sha256": "126e0e003f3f3f0fbb17d4d1aab326d9e70a4a917a734259aa6f94e5004950a3",
+          "mime": "application/pdf",
+          "bytes": 17572,
+          "archivpfad": "archiv/12/126e0e003f3f3f0fbb17d4d1aab326d9e70a4a917a734259aa6f94e5004950a3.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03458009",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 272,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://hatten.de/uploads/client/pms/files/haushaltssatzung-2026.pdf?ft=cd4fc28aad77b5f97ff9552172af501a0127f4da8d91a781782cdd775362e004&expires=1797519600&signature=23708b3e284a2b7227959d5a3a0cc4ef16bd7092d082d0b5a108a46591d16149",
+          "abgerufen": "2026-12-17T13:15:55.137Z",
+          "sha256": "126e0e003f3f3f0fbb17d4d1aab326d9e70a4a917a734259aa6f94e5004950a3",
+          "mime": "application/pdf",
+          "bytes": 17572,
+          "archivpfad": "archiv/12/126e0e003f3f3f0fbb17d4d1aab326d9e70a4a917a734259aa6f94e5004950a3.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 272 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03458009",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 272,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://hatten.de/uploads/client/pms/files/haushaltssatzung-2026.pdf?ft=cd4fc28aad77b5f97ff9552172af501a0127f4da8d91a781782cdd775362e004&expires=1797519600&signature=23708b3e284a2b7227959d5a3a0cc4ef16bd7092d082d0b5a108a46591d16149",
+          "abgerufen": "2026-12-17T13:15:55.137Z",
+          "sha256": "126e0e003f3f3f0fbb17d4d1aab326d9e70a4a917a734259aa6f94e5004950a3",
+          "mime": "application/pdf",
+          "bytes": 17572,
+          "archivpfad": "archiv/12/126e0e003f3f3f0fbb17d4d1aab326d9e70a4a917a734259aa6f94e5004950a3.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 272 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://hatten.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://hatten.de/uploads/client/pms/files/haushaltssatzung-2026.pdf?ft=cd4fc28aad77b5f97ff9552172af501a0127f4da8d91a781782cdd775362e004&expires=1797519600&signature=23708b3e284a2b7227959d5a3a0cc4ef16bd7092d082d0b5a108a46591d16149",
+      "ergebnis": "Regel: GrSt B 2026: 272"
+    },
+    {
+      "url": "https://hatten.de/uploads/client/pms/files/bekanntmachung-auftragsvergabe_sportplaetze_renovationsarbeiten-2026.pdf?ft=6932ea9642a00dfd6d424c8a828f31d0036c719ce967840a308e159811c45e36&expires=1797519600&signature=e18177634cb086a4fe5284d27d337520d5404adaa6bad36a2ba778657126db4d",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://hatten.de/uploads/client/pms/files/bekanntmachung-auftragsvergabe_pv-anlagen-auf-gemeindeeigenen-daechern-rathausgebaeude_zimmer-und-dachdeckerarbeiten_.pdf?ft=06d3b6ac676d3bb34b55b72bde2d089090290df5c515729f81dcdd73ac41ada3&expires=1797519600&signature=37a9f8f620df74a384c39f9b14406bfd098f5e7f0046da9585fb0b75a335d258",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://hatten.de/uploads/client/pms/files/1-hauptsatzung-der-gemeinde-hatten-05-2025.pdf?ft=5cb664af37a2a5dde8909e6b591c05d53b19cd94a23f0652f91026ece5b60e5e&expires=1797519600&signature=b546610673639f93d2886963a8608250104d8618027e3d86323ed3ac852c268f",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://hatten.de/uploads/client/pms/files/2-satzung-ueber-die-gewaehrung-von-aufwandsentschaedigung-auslagenersatz-und-verdienstausfall-ab-1-01-2026.pdf?ft=78e11fa98eac28b8ca96a766d2c8c486c272a56b8781cd7411813d3efc25ad61&expires=1797519600&signature=f1b87aa77ac282ae333b461f7eb804f3643854a90adca55113bf277b570124f4",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://hatten.de/uploads/client/pms/files/4-gebuehrensatzung-ffw-ab-2025.pdf?ft=7efb8e73dad240f1ab45499e873ff6c0b80937600b1b2fbefb825f6450e25a11&expires=1797519600&signature=2e129f38d739f6c24289f90b2ff35f40ccf223d7150dba2be147d02ba7137fac",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://hatten.de/uploads/client/pms/files/hundesteuersatzung.pdf?ft=2f479566a6dc315fbf5b190067e79798a129bb5a5bd222e09bb4e2979fee955f&expires=1797519600&signature=d1c622767c3ff549b9aa18cb19aed2b5dbcd1028f5309886679981e7d2a0042c",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://hatten.de/uploads/client/pms/files/vergnuegungssteuersatzung.pdf?ft=ffe079a06f0e5c16422a88d2562e9213a2b7e6e001c0729646eb5c36aa181da8&expires=1797519600&signature=6c64e1f4e975b497495ba54a35c82f3cc3212afda187593c51e7e194496517fd",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://hatten.de/uploads/client/pms/files/bauturbo_kriterienkatalog_20260617.pdf?ft=feae0263c5e61cbe0437a634894221d25d4be16f8f57c962a41e771e0b9af972&expires=1797519600&signature=3ef7ab62a7879b0b7332be785e2e74e8aed8e5dcb59b84669fee6b8687d96a54",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://hatten.de/uploads/client/pms/files/organigramm-gemeindeverwaltung-stand-04-12-2026.pdf?ft=3ce551daf984b916d35ff4d3c15195a8b7d0334d886b2de781e867b04636009c&expires=1797519600&signature=d2dbbabf87d1569225e8fb484006ed882016ad255c1fe6c91f030c0ea91d096f",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://hatten.de/uploads/client/pms/files/bekanntmachung-auftragsvergabe_neubau-einer-kindertagesstaette-bernhard-mueller-weg_dachdeckerarbeiten.pdf?ft=9c32cd3f0e60dbaf12b37798404e1a73dde030e25120584154998733066a16ef&expires=1797519600&signature=94870675491ca99e3501b71c8d3ccb5f5bdf874e572783f620acffe238ce539b",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://hatten.de/uploads/client/pms/files/bekanntmachung-auftragsvergabe_neubau-einer-kindertagesstaette-bernhard-mueller-weg_heizung_lueftung_sanitaer.pdf?ft=cec17924f5baee8f57e4977844fa007ac61981ded9e8c1dd1539178c447ae6f1&expires=1797519600&signature=3b75b953e04a3e8b4123388546571a3bed58b18f2902265dfce23e764f1e9546",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://hatten.de/uploads/client/pms/files/bekanntmachung-auftragsvergabe_neubau-einer-kindertagesstaette-bernhard-mueller-weg_rohbauarbeiten.pdf?ft=8fbff2c0748d48498f4e7bc6a0306a782eb594f33374d1fc8033ee0c4e69327d&expires=1797519600&signature=2c77251e0e868d89e9d55ca518517438e062fac2bbf9b2c2f55880d37230bc02",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://hatten.de/uploads/client/pms/files/bekanntmachung-auftragsvergabe_neubau-einer-kindertagesstaette-bernhard-mueller-weg_tischlerarbeiten-aussen.pdf?ft=c20ecf2af91cefed31d4eb36ba27c306a9d121d162f8f9178f8c0dbe6dfc4600&expires=1797519600&signature=c3c1d9037659c50e3d563f925d1aea134de0121392c39dff9b189af2c2cd68e3",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://hatten.de/uploads/client/pms/files/bekanntmachung-auftragsvergabe_neubau-einer-kindertagesstaette-bernhard-mueller-weg_verglasungsarb-glasdaecher.pdf?ft=fac2359a3e796f369c5c2ab4dabf41df7429057faf636b076222003ef595a81a&expires=1797519600&signature=c69d40945d65b872db6b0562fba5e61c52a734403ef51b0eb36f1f77948c874c",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:15:59.301Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 272
+    }
+  ]
+}

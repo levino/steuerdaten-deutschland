@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Tagesabschluss für den LSN-Daueranlauf: neue Tabellen committen, PR öffnen, direkt mergen, spiegeln.
+# Tagesabschluss für den LSN-Daueranlauf: Dolt committen und pushen, neue Rohantworten per PR ins Git-Repo.
 # Aufruf aus der Repo-Wurzel:  FORGE_TOKEN=... scripts/lsn-tagesabschluss.sh
 # FORGE_TOKEN: kurzlebiges Token der Forge (scope repo:write für levino/steuerdaten-deutschland).
 set -euo pipefail
@@ -9,20 +9,24 @@ API="https://forge.levinkeller.de/api/v3/repos/levino/steuerdaten-deutschland"
 heute="$(date +%Y-%m-%d)"
 zweig="lsn-abzug-$heute"
 
-if [ -z "$(git status --porcelain -- data/lsn archiv/lsn)" ]; then
-  echo "Keine neuen LSN-Dateien."; exit 0
-fi
+# 1. Datenbank: committen und pushen
+pnpm -s lsn commit
+( cd "${LSN_DOLT:-lsn-dolt}" && if dolt remote | grep -qx origin; then dolt push origin main; else echo "Dolt: kein Remote origin, nur lokal committet"; fi )
 
-anzahl="$(git status --porcelain -- data/lsn/tabellen | grep -c '\.json' || true)"
-tabellen="$(git status --porcelain -uall -- data/lsn/tabellen | sed -E 's#.*data/lsn/tabellen/([^/]+)/.*#\1#' | sort -u | wc -l | tr -d ' ')"
+# 2. Rohantworten im Git-Archiv
+if [ -z "$(git status --porcelain -- archiv/lsn)" ]; then
+  echo "Keine neuen Rohantworten."; exit 0
+fi
+anzahl="$(git status --porcelain -uall -- archiv/lsn | wc -l | tr -d ' ')"
+tabellen="$(cd "${LSN_DOLT:-lsn-dolt}" && dolt sql -r csv -q 'SELECT COUNT(DISTINCT tabelle) FROM abrufe' | tail -1)"
 
 git fetch origin main
 git switch -c "$zweig" origin/main 2>/dev/null || git switch "$zweig"
-git add data/lsn archiv/lsn
-git commit -q -m "LSN-Abzug $heute: $anzahl neue Tabellendateien aus $tabellen Tabellen"
+git add archiv/lsn
+git commit -q -m "LSN-Abzug $heute: $anzahl neue Rohantworten (Datenbank: $tabellen Tabellen)"
 git push -q -u origin "$zweig"
 
-body="$(printf 'Automatischer Tagesabschluss des LSN-Daueranlaufs (Mac Studio).\\n\\n- %s neue Tabellendateien\\n- %s Tabellen betroffen\\n- Rohantworten gzip-komprimiert in archiv/lsn/ (SHA-256)' "$anzahl" "$tabellen")"
+body="$(printf 'Automatischer Tagesabschluss des LSN-Daueranlaufs (Mac Studio).\\n\\n- %s neue Rohantworten in archiv/lsn/ (gzip, SHA-256)\\n- Datenbank (Dolt, levino/lsn-niedersachsen): %s Tabellen\\n' "$anzahl" "$tabellen")"
 nummer="$(curl -fsS -X POST "$API/pulls" -H "Authorization: Bearer $FORGE_TOKEN" -H 'content-type: application/json' \
   -d "{\"title\":\"LSN-Abzug $heute\",\"head\":\"$zweig\",\"base\":\"main\",\"body\":\"$body\"}" | sed -nE 's/.*"number": *([0-9]+).*/\1/p' | head -1)"
 [ -n "$nummer" ] || { echo "PR konnte nicht angelegt werden"; exit 1; }

@@ -1,13 +1,15 @@
 /**
  * Abzug von LSN-Online (Landesamt für Statistik Niedersachsen).
  *
- *   pnpm lsn katalog                         Tabellenverzeichnis nach data/lsn/katalog.json
+ *   pnpm lsn katalog                         Tabellenverzeichnis in die Datenbank (Tabelle katalog)
  *   pnpm lsn abruf --tabelle K9200002        eine oder mehrere Tabellen (Komma-getrennt)
  *   pnpm lsn abruf --alle                    alle Tabellen des Katalogs (dauert Tage)
+ *   pnpm lsn commit                          neue Daten in der Datenbank committen
  *   Optionen: --pause 3000 (ms zwischen Anfragen), --max-zeiten 5 (nur die neuesten n)
  *
+ * Die Daten landen in einer Dolt-Datenbank (src/lsn/dolt.ts, docs/DOLT.md).
  * Fortsetzbar: Bereits abgerufene Tabelle/Zeitpunkt-Paare werden übersprungen.
- * Jede Rohantwort wird gzip-komprimiert mit SHA-256 im Archiv abgelegt.
+ * Jede Rohantwort wird gzip-komprimiert mit SHA-256 im Git-Archiv abgelegt.
  */
 import { access, mkdir, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
@@ -24,18 +26,10 @@ import {
   zeitenAus,
   type Tabelle,
 } from "../lsn/parse.ts";
-import { DATEN, WURZEL, argument, leseJson, schalter, schreibeJson } from "./pfade.ts";
+import { oeffneDolt, type Dolt } from "../lsn/dolt.ts";
+import { abrufSql, katalogSql } from "../lsn/sql.ts";
+import { WURZEL, argument, schalter } from "./pfade.ts";
 
-/** Wie schreibeJson, aber jede Tabellenzeile in einer Zeile (kleinere Dateien, lesbare Diffs). */
-const schreibeTabelle = async (p: string, x: { zeilen: unknown[] } & Record<string, unknown>) => {
-  const { zeilen, ...rest } = x;
-  const kopf = JSON.stringify(rest, null, 2).replace(/\n}$/, "");
-  const body = zeilen.map((z) => `    ${JSON.stringify(z)}`).join(",\n");
-  await mkdir(dirname(p), { recursive: true });
-  await writeFile(p, `${kopf},\n  "zeilen": [\n${body}\n  ]\n}\n`);
-};
-
-const LSN = join(DATEN, "lsn");
 const pause = Number(argument("pause") ?? "3000");
 const maxZeiten = Number(argument("max-zeiten") ?? "1000");
 const existiert = (p: string) => access(p).then(() => true, () => false);
@@ -51,12 +45,12 @@ const archiviereRoh = async (url: string, bytes: Uint8Array, abgerufen: Date) =>
   return { url, abgerufen: abgerufen.toISOString(), sha256: hash, bytes: bytes.byteLength, archivpfad: pfad, kodierung: "gzip" };
 };
 
-const katalog = async (s: Sitzung) => {
+const katalog = async (s: Sitzung, db: Dolt) => {
   const a = await s.get("/statistik/html/haupt_neu.asp");
   const tabellen = katalogAus(a.text);
   const quelle = await archiviereRoh(a.url, a.bytes, new Date());
-  await schreibeJson(join(LSN, "katalog.json"), { quelle, tabellen });
-  console.log(`${tabellen.length} Tabellen im Katalog`);
+  await db.ausfuehren(katalogSql(tabellen));
+  console.log(`${tabellen.length} Tabellen im Katalog (Rohantwort ${quelle.archivpfad})`);
   return tabellen;
 };
 
@@ -72,8 +66,7 @@ const holeErgebnis = async (s: Sitzung, formular: URLSearchParams) => {
   return a;
 };
 
-const abrufTabelle = async (s: Sitzung, t: Tabelle) => {
-  const ziel = join(LSN, "tabellen", t.code);
+const abrufTabelle = async (s: Sitzung, db: Dolt, t: Tabelle, erledigt: ReadonlySet<string>) => {
   const start = parameterseiteAus((await s.get(`/statistik/html/param_haupt.asp?DT=${t.code}&IFR=1`)).text);
   const ebene = start.tiefsteEbene;
   const seite = ebene > 0
@@ -86,8 +79,8 @@ const abrufTabelle = async (s: Sitzung, t: Tabelle) => {
   }
   let neu = 0;
   for (const zeit of zeiten) {
-    const datei = join(ziel, `${zeit ? zeitSchluessel(zeit) : "ohne-zeit"}.json`);
-    if (await existiert(datei)) continue;
+    const schluessel = zeit ? zeitSchluessel(zeit) : "ohne";
+    if (erledigt.has(`${t.code}/${schluessel}`)) continue;
     const abgerufen = new Date();
     const formular = formularFuer(seite, zeit);
     if (!zeit) formular.delete("ZEIT");
@@ -98,46 +91,46 @@ const abrufTabelle = async (s: Sitzung, t: Tabelle) => {
     }
     const e = ergebnisAus(a.text);
     const quelle = await archiviereRoh(a.url, a.bytes, abgerufen);
-    await schreibeTabelle(datei, {
+    const excel = downloadAus(a.text);
+    await db.ausfuehren(abrufSql({
       tabelle: t.code,
-      titel: t.titel,
-      zeit: zeit ? zeitSchluessel(zeit) : null,
+      zeit: schluessel,
       ebene,
-      quelle,
-      excel: downloadAus(a.text) ? new URL(downloadAus(a.text)!, a.url).toString() : null,
       auswahl: seite.auswahl,
-      kopf: e.kopf,
-      tabellentitel: e.titel,
-      spalten: e.spalten,
-      fussnoten: e.fussnoten,
-      // kompakt: [Regionalschlüssel, Name, Werte …] als Rohtext, wie veröffentlicht
-      zeilen: e.zeilen.map((z) => [z.region, z.name, ...z.werte]),
-    });
+      excel: excel ? new URL(excel, a.url).toString() : null,
+      quelle,
+      ergebnis: e,
+    }));
     neu++;
-    console.log(`  ${t.code} ${zeit ? zeitSchluessel(zeit) : "-"}: ${e.zeilen.length} Zeilen`);
+    console.log(`  ${t.code} ${schluessel}: ${e.zeilen.length} Zeilen`);
   }
   return neu;
 };
 
 const befehl = process.argv[2];
-const s = await neueSitzung(pause);
-if (befehl === "katalog") {
-  await katalog(s);
+const db = await oeffneDolt(WURZEL);
+if (befehl === "commit") {
+  const [z] = await db.abfrage<{ abrufe: number; tabellen: number }>("SELECT COUNT(*) AS abrufe, COUNT(DISTINCT tabelle) AS tabellen FROM abrufe");
+  const ok = await db.commit(argument("m") ?? `LSN-Abzug ${new Date().toISOString().slice(0, 10)}: ${z?.abrufe ?? 0} Abrufe aus ${z?.tabellen ?? 0} Tabellen`);
+  console.log(ok ? "committet" : "nichts zu committen");
+} else if (befehl === "katalog") {
+  await katalog(await neueSitzung(pause), db);
 } else if (befehl === "abruf") {
-  const kat = (await existiert(join(LSN, "katalog.json")))
-    ? (await leseJson<{ tabellen: Tabelle[] }>(join(LSN, "katalog.json"))).tabellen
-    : await katalog(s);
+  const s = await neueSitzung(pause);
+  const imKatalog = await db.abfrage<Tabelle>("SELECT code, titel FROM katalog ORDER BY code");
+  const kat = imKatalog.length > 0 ? imKatalog : await katalog(s, db);
   const wahl = argument("tabelle")?.split(",");
   const liste = schalter("alle") ? kat : kat.filter((t) => wahl?.includes(t.code));
   if (liste.length === 0) throw new Error("Keine Tabelle gewählt (--tabelle CODE oder --alle)");
+  const erledigt = new Set((await db.abfrage<{ tabelle: string; zeit: string }>("SELECT tabelle, zeit FROM abrufe")).map((r) => `${r.tabelle}/${r.zeit}`));
   for (const [i, t] of liste.entries()) {
     console.log(`[${i + 1}/${liste.length}] ${t.code} ${t.titel}`);
     try {
-      await abrufTabelle(s, t);
+      await abrufTabelle(s, db, t, erledigt);
     } catch (e) {
       console.error(`  Fehler: ${(e as Error).message}`);
     }
   }
 } else {
-  console.log("Befehle: katalog | abruf --tabelle CODE[,CODE] | abruf --alle");
+  console.log("Befehle: katalog | abruf --tabelle CODE[,CODE] | abruf --alle | commit [--m Nachricht]");
 }

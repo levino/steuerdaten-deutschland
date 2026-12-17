@@ -1,0 +1,411 @@
+{
+  "gemeinde": {
+    "ags": "03361009",
+    "name": "Oyten",
+    "landkreis": "Verden"
+  },
+  "websites": [
+    "https://www.oyten.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03361009",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2019,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.oyten.de/downloads/datei/ZGY3YmJmMTY1NDRlNWZlZFRGcEZ6N1NUalgvbWowWDZZS29IUE1yYWxpSksxS3FvMDF3VzBTdG9XKzdNZEpka2MyUVVLcVVLeU42eUNPMFdkVkZSblFlV1RLTDdDN3MyNjJaR1NabnV4OEZ5V1FQdjZzdlkxTG9laEtKbngwWXR3OXJGeVdrWXVxYm9BTW9JYy9yL2tJWWlXVDd1U2dLekNuMC9KUT09",
+          "abgerufen": "2026-12-17T13:07:35.862Z",
+          "sha256": "8717c2f17fcb983243ac34d93637fe0837d80e2ce0277adf02e7252ef13a68b2",
+          "mime": "application/pdf",
+          "bytes": 6535521,
+          "archivpfad": "archiv/65/65b11f47a0723cd496ee166009963aa9e98310c05ed5de1372341d2d131c7000.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "65b11f47a0723cd496ee166009963aa9e98310c05ed5de1372341d2d131c7000"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03361009",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2020,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.oyten.de/downloads/datei/ZWY1MGQ5YmJlMTgxNzg1N0U1TlM2UExja0ZZSUJzTDd1aGRtYm9zYWdsR0x3Sjc0UTV0RDZaT29lbldlZjhueXQzV3pPTk51RUxMSzdPNkVyNWdRMitIOEZhb0I2OWFxYUlWTHJyMDFHTUF3V3dFcWlvNzJ1RE9BWE4vdWw0YXVzMk0wb0FHcHdEY3VNNmdX",
+          "abgerufen": "2026-12-17T13:07:30.820Z",
+          "sha256": "3628561f647528607d3b4c1997fba3f49cb11027994541eeaaf23599fe82f854",
+          "mime": "application/pdf",
+          "bytes": 8268954,
+          "archivpfad": "archiv/09/09d899e9d317e14d037ff13da7374485dd8a03734fcb23f5ea69089209247553.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "09d899e9d317e14d037ff13da7374485dd8a03734fcb23f5ea69089209247553"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03361009",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.oyten.de/downloads/datei/YWY4NzA2ODk1NDUzMmZlZWVqZFlNZVFpWW5jd1FFSnh5UGdFSHF1eG9uWUM3TVVma2laN01iYjA3d2hRR1ozd0VXNVRtQTU2WjBiMFVPaUpobUlpSUxYcWZyeXYzZnRaZTZMeFZqR3lRdFpORXB4VmswbnFLdW5TTi9XdWdMblZ3MWdLU0pIcFM1TW93bk12VWhBTXpZNkVCSytpZFZ0TUNpTjRlZz09",
+          "abgerufen": "2026-12-17T13:07:12.843Z",
+          "sha256": "7f6a88ace6e9c3987066205219536d97684e00b7be7487495c72ce5fd989b291",
+          "mime": "application/pdf",
+          "bytes": 6855106,
+          "archivpfad": "archiv/c0/c0db16829c9cf68e652a56d7ee060edd7e2a6752cf3bb12f6d766cc2e7164d6f.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "c0db16829c9cf68e652a56d7ee060edd7e2a6752cf3bb12f6d766cc2e7164d6f"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03361009",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2019,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.oyten.de/downloads/datei/ZGY3YmJmMTY1NDRlNWZlZFRGcEZ6N1NUalgvbWowWDZZS29IUE1yYWxpSksxS3FvMDF3VzBTdG9XKzdNZEpka2MyUVVLcVVLeU42eUNPMFdkVkZSblFlV1RLTDdDN3MyNjJaR1NabnV4OEZ5V1FQdjZzdlkxTG9laEtKbngwWXR3OXJGeVdrWXVxYm9BTW9JYy9yL2tJWWlXVDd1U2dLekNuMC9KUT09",
+          "abgerufen": "2026-12-17T13:07:35.862Z",
+          "sha256": "8717c2f17fcb983243ac34d93637fe0837d80e2ce0277adf02e7252ef13a68b2",
+          "mime": "application/pdf",
+          "bytes": 6535521,
+          "archivpfad": "archiv/65/65b11f47a0723cd496ee166009963aa9e98310c05ed5de1372341d2d131c7000.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "65b11f47a0723cd496ee166009963aa9e98310c05ed5de1372341d2d131c7000"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03361009",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2020,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.oyten.de/downloads/datei/ZWY1MGQ5YmJlMTgxNzg1N0U1TlM2UExja0ZZSUJzTDd1aGRtYm9zYWdsR0x3Sjc0UTV0RDZaT29lbldlZjhueXQzV3pPTk51RUxMSzdPNkVyNWdRMitIOEZhb0I2OWFxYUlWTHJyMDFHTUF3V3dFcWlvNzJ1RE9BWE4vdWw0YXVzMk0wb0FHcHdEY3VNNmdX",
+          "abgerufen": "2026-12-17T13:07:30.820Z",
+          "sha256": "3628561f647528607d3b4c1997fba3f49cb11027994541eeaaf23599fe82f854",
+          "mime": "application/pdf",
+          "bytes": 8268954,
+          "archivpfad": "archiv/09/09d899e9d317e14d037ff13da7374485dd8a03734fcb23f5ea69089209247553.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "09d899e9d317e14d037ff13da7374485dd8a03734fcb23f5ea69089209247553"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03361009",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.oyten.de/downloads/datei/YWY4NzA2ODk1NDUzMmZlZWVqZFlNZVFpWW5jd1FFSnh5UGdFSHF1eG9uWUM3TVVma2laN01iYjA3d2hRR1ozd0VXNVRtQTU2WjBiMFVPaUpobUlpSUxYcWZyeXYzZnRaZTZMeFZqR3lRdFpORXB4VmswbnFLdW5TTi9XdWdMblZ3MWdLU0pIcFM1TW93bk12VWhBTXpZNkVCSytpZFZ0TUNpTjRlZz09",
+          "abgerufen": "2026-12-17T13:07:12.843Z",
+          "sha256": "7f6a88ace6e9c3987066205219536d97684e00b7be7487495c72ce5fd989b291",
+          "mime": "application/pdf",
+          "bytes": 6855106,
+          "archivpfad": "archiv/c0/c0db16829c9cf68e652a56d7ee060edd7e2a6752cf3bb12f6d766cc2e7164d6f.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "c0db16829c9cf68e652a56d7ee060edd7e2a6752cf3bb12f6d766cc2e7164d6f"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03361009",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2019,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.oyten.de/downloads/datei/ZGY3YmJmMTY1NDRlNWZlZFRGcEZ6N1NUalgvbWowWDZZS29IUE1yYWxpSksxS3FvMDF3VzBTdG9XKzdNZEpka2MyUVVLcVVLeU42eUNPMFdkVkZSblFlV1RLTDdDN3MyNjJaR1NabnV4OEZ5V1FQdjZzdlkxTG9laEtKbngwWXR3OXJGeVdrWXVxYm9BTW9JYy9yL2tJWWlXVDd1U2dLekNuMC9KUT09",
+          "abgerufen": "2026-12-17T13:07:35.862Z",
+          "sha256": "8717c2f17fcb983243ac34d93637fe0837d80e2ce0277adf02e7252ef13a68b2",
+          "mime": "application/pdf",
+          "bytes": 6535521,
+          "archivpfad": "archiv/65/65b11f47a0723cd496ee166009963aa9e98310c05ed5de1372341d2d131c7000.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "65b11f47a0723cd496ee166009963aa9e98310c05ed5de1372341d2d131c7000"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03361009",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2020,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.oyten.de/downloads/datei/ZWY1MGQ5YmJlMTgxNzg1N0U1TlM2UExja0ZZSUJzTDd1aGRtYm9zYWdsR0x3Sjc0UTV0RDZaT29lbldlZjhueXQzV3pPTk51RUxMSzdPNkVyNWdRMitIOEZhb0I2OWFxYUlWTHJyMDFHTUF3V3dFcWlvNzJ1RE9BWE4vdWw0YXVzMk0wb0FHcHdEY3VNNmdX",
+          "abgerufen": "2026-12-17T13:07:30.820Z",
+          "sha256": "3628561f647528607d3b4c1997fba3f49cb11027994541eeaaf23599fe82f854",
+          "mime": "application/pdf",
+          "bytes": 8268954,
+          "archivpfad": "archiv/09/09d899e9d317e14d037ff13da7374485dd8a03734fcb23f5ea69089209247553.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "09d899e9d317e14d037ff13da7374485dd8a03734fcb23f5ea69089209247553"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03361009",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.oyten.de/downloads/datei/YWY4NzA2ODk1NDUzMmZlZWVqZFlNZVFpWW5jd1FFSnh5UGdFSHF1eG9uWUM3TVVma2laN01iYjA3d2hRR1ozd0VXNVRtQTU2WjBiMFVPaUpobUlpSUxYcWZyeXYzZnRaZTZMeFZqR3lRdFpORXB4VmswbnFLdW5TTi9XdWdMblZ3MWdLU0pIcFM1TW93bk12VWhBTXpZNkVCSytpZFZ0TUNpTjRlZz09",
+          "abgerufen": "2026-12-17T13:07:12.843Z",
+          "sha256": "7f6a88ace6e9c3987066205219536d97684e00b7be7487495c72ce5fd989b291",
+          "mime": "application/pdf",
+          "bytes": 6855106,
+          "archivpfad": "archiv/c0/c0db16829c9cf68e652a56d7ee060edd7e2a6752cf3bb12f6d766cc2e7164d6f.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "c0db16829c9cf68e652a56d7ee060edd7e2a6752cf3bb12f6d766cc2e7164d6f"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.oyten.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.oyten.de/downloads/datei/MTE4OTk2NmVkMjg2YTQ0YzRESVplaVBXZlp1WitmUjVFVDNtYXY2eFd0ZG1sMk5RalFmV1hmNE5yY00waEwxR01RRjJQQjdXQU5vMnlveUgwV1liVm1IYTFIZ1Z0VEhPVXJyc0RGWjV1NkNPcyt6TE5wclowSm5lbW5SSm9iUndFd1lacG9JSTFPRXFCRUY4L3lQWTJZdjRoUlQ3aGhRRmF1VDRZdz09",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.oyten.de/downloads/datei/YjBhODZhODUwOGU4NTZlYnRIOTB3SEdFSmZrcmNIaVJzY1FoZjN2NjN2dmJaaWlRNXNVUjlKM243R1lwNllsd1p4VnZMYjJmM3NSd2FwVHlvRERReTRDOFAyWmlKTFM5VjA1UkpvWEhTM1hQanBXWEFuZEVFdjU0MnZHTmdNZ2hHUFhWL3NkdWgrcnlzYVdvand4Y1Zqczh5Q1hzdjZON0VJbGxtUT09",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.oyten.de/downloads/datei/YWY4NzA2ODk1NDUzMmZlZWVqZFlNZVFpWW5jd1FFSnh5UGdFSHF1eG9uWUM3TVVma2laN01iYjA3d2hRR1ozd0VXNVRtQTU2WjBiMFVPaUpobUlpSUxYcWZyeXYzZnRaZTZMeFZqR3lRdFpORXB4VmswbnFLdW5TTi9XdWdMblZ3MWdLU0pIcFM1TW93bk12VWhBTXpZNkVCSytpZFZ0TUNpTjRlZz09",
+      "ergebnis": "Regel: GrSt B 2024: 460"
+    },
+    {
+      "url": "https://www.oyten.de/downloads/datei/OTQwODQ0YjIyM2Q0ODFmOUhpMnV0K0VJQi9TVWpCcFJNcy9CQWhuQ0pFeHdaRVRtTklJUHJWVzl6Q0FkeEFzMCt1RE1iazNDS2ZkZ1h4R0s1ZFVGdE1MRE1yeG5VSVA4NkkydXloQUxHL1VaSHBoZnJHdTc1NTFvTUFYNXNkbmNwYVNIZEE3a2VqWG0rYnBBZ1JvMnFTMXlwd3hFMzh2MzhMVXlZUT09",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.oyten.de/downloads/datei/ZTM1ZDkyYmQ2NzY0ZDVjNVpkZGhtcTdiMnZKT0xCUGJYa0NSUE5kRXpoNXcwWnJPUy9iR29OSXBLT0xrL0hFMWVaejZReEpOY2pZVmFTMXlSMWU1bXF1VktYbXB6d0YrQ1Bmam5YWXM2c0ppUEZacHp2TU4vcC9hRzRRYTQxTGlFY0tsOVZxSFlBZnBzdi84ZUpvZUlHR3dwMzZCeUpPQk45VjRLUT09",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.oyten.de/downloads/datei/Zjk3NGM3ODdiNDZiY2NhYzNmTjNjOVB2SGF3R3IyKzZteHR0YlRXYmhRL1Z1Q2xTb2laZEhlaWhaUDducE9SMGtCckZwL21veHM1L2NUWU5GZnpsbEVyQVZ2VWRiWGQ5WWlpaEVDRXJXbXJTdGZwZmVlUTFNU1pveGpWYjM1bkhkVzUzTUlvZmIxOURqVTM5T2VrYTFDcVZydWhFcTk3Y3dKTEcrQT09",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.oyten.de/downloads/datei/MWU3MWY2YmM1YzZlNTViZWs5clY1YlgvOWlWeVFnU0RpZjZWMVdPQ3NzUEJIV2JqMVFNUnkyanA1L1RGempEemoxNnVCUWdXTkJ6eThoeGhieDVMRmNmQjBzVTdieVRnRFB2dE9tTFRhbDVkN01EVUdESzJXRjlUV2U3QVBlTkk3aDNMYUdYdzdpMjFGMmhabExReTV0WWhqTUtSaFMxYldQMk45Zz09",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.oyten.de/downloads/datei/ZWY1MGQ5YmJlMTgxNzg1N0U1TlM2UExja0ZZSUJzTDd1aGRtYm9zYWdsR0x3Sjc0UTV0RDZaT29lbldlZjhueXQzV3pPTk51RUxMSzdPNkVyNWdRMitIOEZhb0I2OWFxYUlWTHJyMDFHTUF3V3dFcWlvNzJ1RE9BWE4vdWw0YXVzMk0wb0FHcHdEY3VNNmdX",
+      "ergebnis": "Regel: GrSt B 2020: 460"
+    },
+    {
+      "url": "https://www.oyten.de/downloads/datei/ZGY3YmJmMTY1NDRlNWZlZFRGcEZ6N1NUalgvbWowWDZZS29IUE1yYWxpSksxS3FvMDF3VzBTdG9XKzdNZEpka2MyUVVLcVVLeU42eUNPMFdkVkZSblFlV1RLTDdDN3MyNjJaR1NabnV4OEZ5V1FQdjZzdlkxTG9laEtKbngwWXR3OXJGeVdrWXVxYm9BTW9JYy9yL2tJWWlXVDd1U2dLekNuMC9KUT09",
+      "ergebnis": "Regel: GrSt B 2019: 340"
+    },
+    {
+      "url": "https://www.oyten.de/downloads/datei/Y2FlOTM2NDEyYzU5MjMzMjQyMkJzd0ZzaEovc29EVGt6Z3o3Y291ZENmNUQwUENPMEh2TVpabGt4U1ZvOHIzVzBWQlN1TzlmN3hGaUJJVzZaWlFsQXViNytxd3piOUFGbm1vOUFGcHN5NHBRSkdJakpPeVlwQjBIZUpndlhXZ2xSTTJxbFlxMjRjV1VIZEZPSzZYMU0vSFlaM2JhRjdoaGg2UmlPdz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.oyten.de/downloads/datei/ZTgyZThlOWNkMTVmZDMzZWFNYjNmdUh2aWp0V3IzaksrVlFYV0tQTkFMU0pHOVVvSURwUHpkUG5Db2N5YTFFL3RoR1JwTUJscnNKc3ZKeG0wUFl1VlY1UGJpbHgya1VOZ1Y1eVN2NFp0RUNLMU9TYlZRVy9wRHB5TGZuQkRmd1pPRDFQSHhXZDdxRFdZMVBrbG5QZGp5RWtjRGR3MmFqWWkvVnJpQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.oyten.de/downloads/datei/NDNjYWNhNTM0YTQ4MzhjNUNnM2hiRUE0ZFlDMFFmNk9ER3lidWptR1paNkYrdWIvb3FmZHZ1aTFDT1FXc0NjVnkwSWtlUmVNVGU2YW9sSVEzVjhza2FDamNJSjFxZzAzM1FXRUV3a3cvRCt0VmNPU1FTb29pcWt3anhudDNsQVpqcThhdlZPaHF0dnQ4YSthTDlmeE9qRmlwdEYxanpTNkVUSnB1Zz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.oyten.de/downloads/datei/OWQ1M2FlODJkYjdkOGViNXVSUkdtaGNGNFRZNDVwbno4ank1UzJSd2JOcnZqU0NqVWU5U2laNFdKT001MFVZYWNSSVFaRFJBK25tbXU4eGFMLy9nREY5UXhzNHV2RjVQS3Vsa1ZJbjBnN2dBTEIvVFBta2tGNXE0UHlaNW1HUk1RWm9oczlQSFE2Y0M5SUVTWHkxL08zY3JJVmVSWGJVNXRpSGtSdz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.oyten.de/downloads/datei/NjM5MWI5MjBjMTQ2YmY3Y1IxWklRTFpzZWpxVWhvU0FTOE92Y29EU2NiQ08xcmFobmtnMnVMMTBMWDRtQjJCTDBickREZlFYbDcycHdUN2lobWpPZnJxRW9oWmFyN0s4bTJReXdKeE9xVVA2eXhpaER0Y2krV3B2aDkwRGpDQXhmUXJlN1lTTEdBaDU3M0pMbFZZZTVBak14eUVpV3hJVWNGVDQydz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.oyten.de/downloads/datei/YjAwMGFmZDYxMTcwYzJjZmNvajRFaGZzRTh3U21tWnExSWxiSG1wQ3UzQmFMNUxkQWZsczlGeEVjQUgrYkdzcGpVOElEMVowTjJqdVdIYzBURTJyN2xtV2diRlNoZnRsa0hFZzRlV2EvZGlTM1NCTnErUEh6WW9pTmlwMVZkR3E0NVZ1WkJSSThNMFRPcFByaTZxNnBkalN4RC91QW1vVWFXUU03QT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:07:45.677Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2019,
+      "status": "bestaetigt",
+      "gefunden": 340
+    },
+    {
+      "jahr": 2020,
+      "status": "bestaetigt",
+      "gefunden": 460
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 460
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 460
+    }
+  ]
+}

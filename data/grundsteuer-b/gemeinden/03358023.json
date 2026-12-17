@@ -1,0 +1,237 @@
+{
+  "gemeinde": {
+    "ags": "03358023",
+    "name": "Wietzendorf",
+    "landkreis": "Heidekreis"
+  },
+  "websites": [
+    "https://www.wietzendorf.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03358023",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/4/4/1/9/7/Bekanntmachung_Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T13:03:27.355Z",
+          "sha256": "6506155390b62e2d35d776b1b2d704f3e384214ea428221c84f40e7a180d1cc6",
+          "mime": "application/pdf",
+          "bytes": 61726,
+          "archivpfad": "archiv/65/6506155390b62e2d35d776b1b2d704f3e384214ea428221c84f40e7a180d1cc6.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03358023",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 520,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/4/4/1/9/7/Bekanntmachung_Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T13:03:27.355Z",
+          "sha256": "6506155390b62e2d35d776b1b2d704f3e384214ea428221c84f40e7a180d1cc6",
+          "mime": "application/pdf",
+          "bytes": 61726,
+          "archivpfad": "archiv/65/6506155390b62e2d35d776b1b2d704f3e384214ea428221c84f40e7a180d1cc6.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 520 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03358023",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 580,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/4/4/1/9/7/Bekanntmachung_Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T13:03:27.355Z",
+          "sha256": "6506155390b62e2d35d776b1b2d704f3e384214ea428221c84f40e7a180d1cc6",
+          "mime": "application/pdf",
+          "bytes": 61726,
+          "archivpfad": "archiv/65/6506155390b62e2d35d776b1b2d704f3e384214ea428221c84f40e7a180d1cc6.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 580 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.wietzendorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/4/4/1/9/7/Bekanntmachung_Haushaltssatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 580"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/7/5/5/3/4/Bekanntmachung_des_Laermaktionsplanes_der_Gemeinde_Wietzendorf.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/6b5fced8c221973a720a43d8439ff62d93886/20251218_Abschlussbericht_KWP_Wietzendorf.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/4/4/1/9/7/Haushalt_2025_komprimiert.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/7/5/5/3/4/Entwurf_des_Laermaktionsplanes_der_Gemeinde_Wietzendorf.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/4/3/7/1/3/Information_an_Hundehalter.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/6b5fced8c221973a720a43d8439ff62d93886/Laermaktionsplan_der_Gemeinde_Wietzendorf.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/6b5fced8c221973a720a43d8439ff62d93886/Fahrplan_355_Fp.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/7/2/2/3/6/2024-05-22_Bekanntmachung_Teileinnziehung_Bahnhofstra_e_L_hrsbockel.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/7/2/2/3/4/2024-05-22_Bekanntmachung_Teileinnziehung_Hohes_Feld.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/7/2/2/3/5/2024-05-22_Bekanntmachung_Teileinnziehung_Reininger_Kirchweg.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/6b5fced8c221973a720a43d8439ff62d93886/2026-11-19_e-verkuendung_00097.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/4/3/7/1/2/Hundsteuer_Anmeldung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/4/3/7/1/1/Hundsteuer_Abmeldung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/4/2/2/9/7/C_1_Hundesteuersatzung.9.12.1974_1_.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:03:36.146Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 580
+    }
+  ]
+}

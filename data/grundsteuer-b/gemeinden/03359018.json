@@ -1,0 +1,290 @@
+{
+  "gemeinde": {
+    "ags": "03359018",
+    "name": "Freiburg (Elbe)",
+    "landkreis": "Stade"
+  },
+  "websites": [
+    "http://www.nordkehdingen.de/",
+    "https://www.nordkehdingen.de/index.php/flecken-freiburg-elbe.html"
+  ],
+  "belege": [
+    {
+      "ags": "03359018",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 405,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/8/6/1/haushaltssatzung_2024_freiburg.pdf",
+          "abgerufen": "2026-12-17T13:04:17.088Z",
+          "sha256": "9497a770121f3f1d828ab731e2436c1453dac58dc71775c5b2f55314107253fd",
+          "mime": "application/pdf",
+          "bytes": 195966,
+          "archivpfad": "archiv/94/9497a770121f3f1d828ab731e2436c1453dac58dc71775c5b2f55314107253fd.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 405 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03359018",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 405,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/7/2/3/Hebesatzsatzung_2025.pdf",
+          "abgerufen": "2026-12-17T13:04:20.606Z",
+          "sha256": "3f28b57a19336b37ab3093474ce3a82a85af382cd4bee77b264dc0c36a3e8420",
+          "mime": "application/pdf",
+          "bytes": 78048,
+          "archivpfad": "archiv/3f/3f28b57a19336b37ab3093474ce3a82a85af382cd4bee77b264dc0c36a3e8420.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 405 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03359018",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 425,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/8/6/1/haushaltssatzung_2024_freiburg.pdf",
+          "abgerufen": "2026-12-17T13:04:17.088Z",
+          "sha256": "9497a770121f3f1d828ab731e2436c1453dac58dc71775c5b2f55314107253fd",
+          "mime": "application/pdf",
+          "bytes": 195966,
+          "archivpfad": "archiv/94/9497a770121f3f1d828ab731e2436c1453dac58dc71775c5b2f55314107253fd.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 425 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03359018",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/7/2/3/Hebesatzsatzung_2025.pdf",
+          "abgerufen": "2026-12-17T13:04:20.606Z",
+          "sha256": "3f28b57a19336b37ab3093474ce3a82a85af382cd4bee77b264dc0c36a3e8420",
+          "mime": "application/pdf",
+          "bytes": 78048,
+          "archivpfad": "archiv/3f/3f28b57a19336b37ab3093474ce3a82a85af382cd4bee77b264dc0c36a3e8420.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 350 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03359018",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 425,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/8/6/1/haushaltssatzung_2024_freiburg.pdf",
+          "abgerufen": "2026-12-17T13:04:17.088Z",
+          "sha256": "9497a770121f3f1d828ab731e2436c1453dac58dc71775c5b2f55314107253fd",
+          "mime": "application/pdf",
+          "bytes": 195966,
+          "archivpfad": "archiv/94/9497a770121f3f1d828ab731e2436c1453dac58dc71775c5b2f55314107253fd.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 425 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03359018",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 268,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/7/2/3/Hebesatzsatzung_2025.pdf",
+          "abgerufen": "2026-12-17T13:04:20.606Z",
+          "sha256": "3f28b57a19336b37ab3093474ce3a82a85af382cd4bee77b264dc0c36a3e8420",
+          "mime": "application/pdf",
+          "bytes": 78048,
+          "archivpfad": "archiv/3f/3f28b57a19336b37ab3093474ce3a82a85af382cd4bee77b264dc0c36a3e8420.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 268 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.nordkehdingen.de/",
+      "ergebnis": "12 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.nordkehdingen.de/index.php/flecken-freiburg-elbe.html",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/8/6/1/haushaltssatzung_2024_freiburg.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 425"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/8/7/9/9/Satzung_ueber_die_Festsetzung_der_Realsteuerhebe_1.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/8/6/5/haushaltssatzung_2024_samtgemeinde.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/8/6/0/haushaltssatzung_2024_balje.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/8/6/2/haushaltssatzung_2024_krummendeich.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/8/6/3/haushaltssatzung_2024_oederquart.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/8/6/4/haushaltssatzung_2024_wischhafen.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/7/3/5/Hebesatzsatzung_2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/7/2/3/Hebesatzsatzung_2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 268"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/7/1/3/Hebesatzsatzung_2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/7/0/3/Hebesatzsatzung_2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/6/9/0/Hebesatzsatzung_2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:04:21.706Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 425
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 268
+    }
+  ]
+}

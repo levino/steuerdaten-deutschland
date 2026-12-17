@@ -1,0 +1,242 @@
+{
+  "gemeinde": {
+    "ags": "03451001",
+    "name": "Apen",
+    "landkreis": "Ammerland"
+  },
+  "websites": [
+    "https://www.apen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03451001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.apen.de/files/dokumente/ortsrecht/hebesatzung_01.01.2026.pdf",
+          "abgerufen": "2026-12-17T13:07:14.995Z",
+          "sha256": "828cfb60331cc7bad8eb3be7d3f03f05495fe667ab0742aa6e3d3aca4bfa34f2",
+          "mime": "application/pdf",
+          "bytes": 104227,
+          "archivpfad": "archiv/82/828cfb60331cc7bad8eb3be7d3f03f05495fe667ab0742aa6e3d3aca4bfa34f2.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03451001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 314,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.apen.de/files/dokumente/ortsrecht/hebesatzung_01.01.2026.pdf",
+          "abgerufen": "2026-12-17T13:07:14.995Z",
+          "sha256": "828cfb60331cc7bad8eb3be7d3f03f05495fe667ab0742aa6e3d3aca4bfa34f2",
+          "mime": "application/pdf",
+          "bytes": 104227,
+          "archivpfad": "archiv/82/828cfb60331cc7bad8eb3be7d3f03f05495fe667ab0742aa6e3d3aca4bfa34f2.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 314 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03451001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 314,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.apen.de/files/dokumente/ortsrecht/hebesatzung_01.01.2026.pdf",
+          "abgerufen": "2026-12-17T13:07:14.995Z",
+          "sha256": "828cfb60331cc7bad8eb3be7d3f03f05495fe667ab0742aa6e3d3aca4bfa34f2",
+          "mime": "application/pdf",
+          "bytes": 104227,
+          "archivpfad": "archiv/82/828cfb60331cc7bad8eb3be7d3f03f05495fe667ab0742aa6e3d3aca4bfa34f2.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 314 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.apen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.apen.de/files/dokumente/ortsrecht/hebesatzung_01.01.2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 314"
+    },
+    {
+      "url": "https://www.apen.de/files/dokumente/ortsrecht/aufwandsentschaedigungssatzung_01.01.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.apen.de/page/cms/files/dokumente/ortsrecht/30102202.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.apen.de/page/cms/files/dokumente/ortsrecht/30102201.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.apen.de/page/cms/files/dokumente/ortsrecht/30102203.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.apen.de/files/dokumente/ortsrecht/sportfoerderungsrichtlinie_01.01.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.apen.de/files/dokumente/ortsrecht/4.09_richtlinie_zur_nutzung_oeffentlichen_einrichtungen_09.04.2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.apen.de/files/dokumente/ortsrecht/30103206_friedhofs_und_bestattungswesen_10.12.2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.apen.de/files/dokumente/ortsrecht/satzung_fuer_die_freiwillige_feuerwehr_01.01.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.apen.de/page/cms/files/dokumente/ortsrecht/30101011.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.apen.de/files/politik_verwaltung/amtsblatt/amtsblatt_36_15.12.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.apen.de/files/politik_verwaltung/amtsblatt/amtsblatt_35_07.12.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.apen.de/files/politik_verwaltung/amtsblatt/amtsblatt_34_04.12.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.apen.de/files/politik_verwaltung/amtsblatt/amtsblatt_33_02.12.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.apen.de/files/politik_verwaltung/amtsblatt/amtsblatt_32_25.11.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:07:19.990Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 314
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 314
+    }
+  ]
+}

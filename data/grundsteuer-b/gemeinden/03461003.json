@@ -1,0 +1,422 @@
+{
+  "gemeinde": {
+    "ags": "03461003",
+    "name": "Butjadingen",
+    "landkreis": "Wesermarsch"
+  },
+  "websites": [
+    "https://www.gemeinde-butjadingen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03461003",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/7/1/3/2/Hebesatzsatzung_2023.pdf",
+          "abgerufen": "2026-12-17T13:18:22.723Z",
+          "sha256": "4bca5499d2838eed449e2d3487adf035f33b2ab0272c62548136775305bd3f34",
+          "mime": "application/pdf",
+          "bytes": 25049,
+          "archivpfad": "archiv/4b/4bca5499d2838eed449e2d3487adf035f33b2ab0272c62548136775305bd3f34.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 430 v. H.",
+        "jahresangabe": "tritt am 01.01.2023 in Kraft"
+      }
+    },
+    {
+      "ags": "03461003",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/3cc4cd6e30eaf210b68c6665a395af8a187998/2024_03_22_Haushaltssatzung_2024-2025_Gemeinde_But.pdf",
+          "abgerufen": "2026-12-17T13:18:21.761Z",
+          "sha256": "37dd11d9903312a0ed28dce601a438f3a945a2737b2a3f3c3a76d4d875a4f43d",
+          "mime": "application/pdf",
+          "bytes": 199978,
+          "archivpfad": "archiv/37/37dd11d9903312a0ed28dce601a438f3a945a2737b2a3f3c3a76d4d875a4f43d.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 430 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03461003",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/7/1/3/2/Hebesatzsatzung_FINAL_mit_Steuersaetzen_JKUE_Veroe.pdf",
+          "abgerufen": "2026-12-17T13:18:22.211Z",
+          "sha256": "9f1a67b4ae1bafd5f6e516bb95381078f822a43a62d57238a2552a6530b034bf",
+          "mime": "application/pdf",
+          "bytes": 196820,
+          "archivpfad": "archiv/9f/9f1a67b4ae1bafd5f6e516bb95381078f822a43a62d57238a2552a6530b034bf.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer auf 430 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03461003",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/8/9/5/3/Bekanntm_ABl_HH_2026.pdf",
+          "abgerufen": "2026-12-17T13:18:18.317Z",
+          "sha256": "3f1046f45438ff2f23d2d65187efff3b6bf37c4d811adb58441663adc3c3ad64",
+          "mime": "application/pdf",
+          "bytes": 215417,
+          "archivpfad": "archiv/3f/3f1046f45438ff2f23d2d65187efff3b6bf37c4d811adb58441663adc3c3ad64.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 430 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03461003",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/7/1/3/2/Hebesatzsatzung_2023.pdf",
+          "abgerufen": "2026-12-17T13:18:22.723Z",
+          "sha256": "4bca5499d2838eed449e2d3487adf035f33b2ab0272c62548136775305bd3f34",
+          "mime": "application/pdf",
+          "bytes": 25049,
+          "archivpfad": "archiv/4b/4bca5499d2838eed449e2d3487adf035f33b2ab0272c62548136775305bd3f34.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 420 v. H.",
+        "jahresangabe": "tritt am 01.01.2023 in Kraft"
+      }
+    },
+    {
+      "ags": "03461003",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/3cc4cd6e30eaf210b68c6665a395af8a187998/2024_03_22_Haushaltssatzung_2024-2025_Gemeinde_But.pdf",
+          "abgerufen": "2026-12-17T13:18:21.761Z",
+          "sha256": "37dd11d9903312a0ed28dce601a438f3a945a2737b2a3f3c3a76d4d875a4f43d",
+          "mime": "application/pdf",
+          "bytes": 199978,
+          "archivpfad": "archiv/37/37dd11d9903312a0ed28dce601a438f3a945a2737b2a3f3c3a76d4d875a4f43d.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 420 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03461003",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/7/1/3/2/Hebesatzsatzung_FINAL_mit_Steuersaetzen_JKUE_Veroe.pdf",
+          "abgerufen": "2026-12-17T13:18:22.211Z",
+          "sha256": "9f1a67b4ae1bafd5f6e516bb95381078f822a43a62d57238a2552a6530b034bf",
+          "mime": "application/pdf",
+          "bytes": 196820,
+          "archivpfad": "archiv/9f/9f1a67b4ae1bafd5f6e516bb95381078f822a43a62d57238a2552a6530b034bf.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) auf 460 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03461003",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/8/9/5/3/Bekanntm_ABl_HH_2026.pdf",
+          "abgerufen": "2026-12-17T13:18:18.317Z",
+          "sha256": "3f1046f45438ff2f23d2d65187efff3b6bf37c4d811adb58441663adc3c3ad64",
+          "mime": "application/pdf",
+          "bytes": 215417,
+          "archivpfad": "archiv/3f/3f1046f45438ff2f23d2d65187efff3b6bf37c4d811adb58441663adc3c3ad64.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03461003",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/7/1/3/2/Hebesatzsatzung_2023.pdf",
+          "abgerufen": "2026-12-17T13:18:22.723Z",
+          "sha256": "4bca5499d2838eed449e2d3487adf035f33b2ab0272c62548136775305bd3f34",
+          "mime": "application/pdf",
+          "bytes": 25049,
+          "archivpfad": "archiv/4b/4bca5499d2838eed449e2d3487adf035f33b2ab0272c62548136775305bd3f34.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 450 v. H.",
+        "jahresangabe": "tritt am 01.01.2023 in Kraft"
+      }
+    },
+    {
+      "ags": "03461003",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/3cc4cd6e30eaf210b68c6665a395af8a187998/2024_03_22_Haushaltssatzung_2024-2025_Gemeinde_But.pdf",
+          "abgerufen": "2026-12-17T13:18:21.761Z",
+          "sha256": "37dd11d9903312a0ed28dce601a438f3a945a2737b2a3f3c3a76d4d875a4f43d",
+          "mime": "application/pdf",
+          "bytes": 199978,
+          "archivpfad": "archiv/37/37dd11d9903312a0ed28dce601a438f3a945a2737b2a3f3c3a76d4d875a4f43d.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 450 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03461003",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/7/1/3/2/Hebesatzsatzung_FINAL_mit_Steuersaetzen_JKUE_Veroe.pdf",
+          "abgerufen": "2026-12-17T13:18:22.211Z",
+          "sha256": "9f1a67b4ae1bafd5f6e516bb95381078f822a43a62d57238a2552a6530b034bf",
+          "mime": "application/pdf",
+          "bytes": 196820,
+          "archivpfad": "archiv/9f/9f1a67b4ae1bafd5f6e516bb95381078f822a43a62d57238a2552a6530b034bf.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) auf 300 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03461003",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/8/9/5/3/Bekanntm_ABl_HH_2026.pdf",
+          "abgerufen": "2026-12-17T13:18:18.317Z",
+          "sha256": "3f1046f45438ff2f23d2d65187efff3b6bf37c4d811adb58441663adc3c3ad64",
+          "mime": "application/pdf",
+          "bytes": 215417,
+          "archivpfad": "archiv/3f/3f1046f45438ff2f23d2d65187efff3b6bf37c4d811adb58441663adc3c3ad64.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 300 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.gemeinde-butjadingen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/9/7/5/1/Bekanntmachung_1_NT_HH_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://wesermarsch.de/wp-content/uploads/2026/09/E-Amtsblatt_Nr_18.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/8/9/5/3/Bekanntm_ABl_HH_2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 300"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/3cc4cd6e30eaf210b68c6665a395af8a187998/Bekanntmachung_1_NT_HH_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/7/1/3/1/2024_03_22_N-Haushalt_2024_Gemeinde_Butjadingen_JK.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/7/1/3/1/2024_10_08_2._N-Haushalt_2024-2025_Gemeinde_Butjad.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/7/1/3/1/2025_05_16_3._Nachtragshaushaltssatzung_2025_Gemei.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/3cc4cd6e30eaf210b68c6665a395af8a187998/Bekanntm_ABl_HH_2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 300"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/3cc4cd6e30eaf210b68c6665a395af8a187998/2025_05_16_3._Nachtragshaushaltssatzung_2025_Gemei.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/3cc4cd6e30eaf210b68c6665a395af8a187998/2024_03_22_Haushaltssatzung_2024-2025_Gemeinde_But.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 450"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/3cc4cd6e30eaf210b68c6665a395af8a187998/2024_03_22_N-Haushalt_2024_Gemeinde_Butjadingen_JK.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/7/1/3/2/Hebesatzsatzung_FINAL_mit_Steuersaetzen_JKUE_Veroe.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 300"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/7/1/3/2/Hebesatzsatzung_2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 450"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/3cc4cd6e30eaf210b68c6665a395af8a187998/2026_08_28_Bekanntmachung_2._Sitzung_Gemeindewahla.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/3cc4cd6e30eaf210b68c6665a395af8a187998/2026_04_06_BekanntmAO_JA_2022_Amtsblatt.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:18:23.233Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 300
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 300
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "gemeinde": {
+    "ags": "03360009",
+    "name": "Gerdau",
+    "landkreis": "Uelzen"
+  },
+  "websites": [
+    "http://www.gerdau.de",
+    "http://www.suderburg.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03360009",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/63f3a64b803d5fc257af376b_Gemeinde%20Gerdau%20-%20Haushaltssatzung%20und%20Haushaltsplan%202023.pdf",
+          "abgerufen": "2026-12-17T13:05:23.326Z",
+          "sha256": "f024bf6b893fb8e80f25bf0adbec956d940d1ccd6ee9d315a5c74228c5c42cb9",
+          "mime": "application/pdf",
+          "bytes": 826892,
+          "archivpfad": "archiv/f0/f024bf6b893fb8e80f25bf0adbec956d940d1ccd6ee9d315a5c74228c5c42cb9.pdf"
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 360 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360009",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/65eb11e62187928073f06c6b_Haushaltssatzung%20und%20Haushaltsplan%202024.pdf",
+          "abgerufen": "2026-12-17T13:05:22.490Z",
+          "sha256": "05f711e5c63eb85cbebdcfdb743e64cc25964116f1d37bd3c6ef7ad1db9f10c5",
+          "mime": "application/pdf",
+          "bytes": 786011,
+          "archivpfad": "archiv/05/05f711e5c63eb85cbebdcfdb743e64cc25964116f1d37bd3c6ef7ad1db9f10c5.pdf"
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 360 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360009",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/67e6718e397e8bc172959331_Haushaltssatzung%202025%20Gerdau.pdf",
+          "abgerufen": "2026-12-17T13:05:23.829Z",
+          "sha256": "341a9e89ab92c46066c887e78ad01cda2410efe4e1e9442404f41cfd6cc378a6",
+          "mime": "application/pdf",
+          "bytes": 41392,
+          "archivpfad": "archiv/34/341a9e89ab92c46066c887e78ad01cda2410efe4e1e9442404f41cfd6cc378a6.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 360 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360009",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/69941be896d0bbb9eccb772a_Haushaltssatzung%202026%20Gerdau_20.11.2025.pdf",
+          "abgerufen": "2026-12-17T13:05:23.717Z",
+          "sha256": "6f1e2b8de7dc2f47205552314f623d129e90a5481937010814fcd38fe3da5b72",
+          "mime": "application/pdf",
+          "bytes": 41075,
+          "archivpfad": "archiv/6f/6f1e2b8de7dc2f47205552314f623d129e90a5481937010814fcd38fe3da5b72.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 360 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03360009",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/63f3a64b803d5fc257af376b_Gemeinde%20Gerdau%20-%20Haushaltssatzung%20und%20Haushaltsplan%202023.pdf",
+          "abgerufen": "2026-12-17T13:05:23.326Z",
+          "sha256": "f024bf6b893fb8e80f25bf0adbec956d940d1ccd6ee9d315a5c74228c5c42cb9",
+          "mime": "application/pdf",
+          "bytes": 826892,
+          "archivpfad": "archiv/f0/f024bf6b893fb8e80f25bf0adbec956d940d1ccd6ee9d315a5c74228c5c42cb9.pdf"
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A 360 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360009",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/65eb11e62187928073f06c6b_Haushaltssatzung%20und%20Haushaltsplan%202024.pdf",
+          "abgerufen": "2026-12-17T13:05:22.490Z",
+          "sha256": "05f711e5c63eb85cbebdcfdb743e64cc25964116f1d37bd3c6ef7ad1db9f10c5",
+          "mime": "application/pdf",
+          "bytes": 786011,
+          "archivpfad": "archiv/05/05f711e5c63eb85cbebdcfdb743e64cc25964116f1d37bd3c6ef7ad1db9f10c5.pdf"
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 360 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360009",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 200,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/67e6718e397e8bc172959331_Haushaltssatzung%202025%20Gerdau.pdf",
+          "abgerufen": "2026-12-17T13:05:23.829Z",
+          "sha256": "341a9e89ab92c46066c887e78ad01cda2410efe4e1e9442404f41cfd6cc378a6",
+          "mime": "application/pdf",
+          "bytes": 41392,
+          "archivpfad": "archiv/34/341a9e89ab92c46066c887e78ad01cda2410efe4e1e9442404f41cfd6cc378a6.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 200 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360009",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 200,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/69941be896d0bbb9eccb772a_Haushaltssatzung%202026%20Gerdau_20.11.2025.pdf",
+          "abgerufen": "2026-12-17T13:05:23.717Z",
+          "sha256": "6f1e2b8de7dc2f47205552314f623d129e90a5481937010814fcd38fe3da5b72",
+          "mime": "application/pdf",
+          "bytes": 41075,
+          "archivpfad": "archiv/6f/6f1e2b8de7dc2f47205552314f623d129e90a5481937010814fcd38fe3da5b72.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 200 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03360009",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/63f3a64b803d5fc257af376b_Gemeinde%20Gerdau%20-%20Haushaltssatzung%20und%20Haushaltsplan%202023.pdf",
+          "abgerufen": "2026-12-17T13:05:23.326Z",
+          "sha256": "f024bf6b893fb8e80f25bf0adbec956d940d1ccd6ee9d315a5c74228c5c42cb9",
+          "mime": "application/pdf",
+          "bytes": 826892,
+          "archivpfad": "archiv/f0/f024bf6b893fb8e80f25bf0adbec956d940d1ccd6ee9d315a5c74228c5c42cb9.pdf"
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer B 360 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360009",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/65eb11e62187928073f06c6b_Haushaltssatzung%20und%20Haushaltsplan%202024.pdf",
+          "abgerufen": "2026-12-17T13:05:22.490Z",
+          "sha256": "05f711e5c63eb85cbebdcfdb743e64cc25964116f1d37bd3c6ef7ad1db9f10c5",
+          "mime": "application/pdf",
+          "bytes": 786011,
+          "archivpfad": "archiv/05/05f711e5c63eb85cbebdcfdb743e64cc25964116f1d37bd3c6ef7ad1db9f10c5.pdf"
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 360 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360009",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 200,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/67e6718e397e8bc172959331_Haushaltssatzung%202025%20Gerdau.pdf",
+          "abgerufen": "2026-12-17T13:05:23.829Z",
+          "sha256": "341a9e89ab92c46066c887e78ad01cda2410efe4e1e9442404f41cfd6cc378a6",
+          "mime": "application/pdf",
+          "bytes": 41392,
+          "archivpfad": "archiv/34/341a9e89ab92c46066c887e78ad01cda2410efe4e1e9442404f41cfd6cc378a6.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 200 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360009",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 200,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/69941be896d0bbb9eccb772a_Haushaltssatzung%202026%20Gerdau_20.11.2025.pdf",
+          "abgerufen": "2026-12-17T13:05:23.717Z",
+          "sha256": "6f1e2b8de7dc2f47205552314f623d129e90a5481937010814fcd38fe3da5b72",
+          "mime": "application/pdf",
+          "bytes": 41075,
+          "archivpfad": "archiv/6f/6f1e2b8de7dc2f47205552314f623d129e90a5481937010814fcd38fe3da5b72.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 200 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.gerdau.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.suderburg.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/69941a20f75981c002bdb6b7_Haushaltssatzung%20und%20Haushaltsplan%202026%20Gemeinde%20Gerdau.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/65eb11e62187928073f06c6b_Haushaltssatzung%20und%20Haushaltsplan%202024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 360"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/67e67404ffe6062d0a5f8422_Haushaltssatzung%20und%20Haushaltsplan%20Gerdau%202025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/63f3a64b803d5fc257af376b_Gemeinde%20Gerdau%20-%20Haushaltssatzung%20und%20Haushaltsplan%202023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 360"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/68db7f510e4a6887bbf97485_Nachtragshaushaltssatzung%20mit%20Haushaltsplan%20der%20Gemeinde%20Gerdau%20f%C3%BCr%20das%20Haushaltsjahr%202025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/69941be896d0bbb9eccb772a_Haushaltssatzung%202026%20Gerdau_20.11.2025.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 200"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/67e6718e397e8bc172959331_Haushaltssatzung%202025%20Gerdau.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 200"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/68db7da517a69bef9bd677fe_Nachtragshaushaltssatzung%202025%20Gemeinde%20Gerdau.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/63f3a5edfd1c1d673d573232_Haushaltssatzung%202023%20Gerdau.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 360"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/65eb110ddede962e5af533e2_Haushaltssatzung%202024%20Gerdau.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 360"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/696e53ef5de455622eebd1e7_Unterschriebene%20Hebesatzsatzung%20Gemeinde%20Gerdau.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 200"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/675c047bc72b9dcfee6eeeb1_Hebesatzsatzung%202025%20Gemeinde%20Gerdau.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/695bbb9aaca97c3f73e13bc3_Bekanntmachung%20der%20Gemeinde%20Gerdau.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/65a6747cd24201379075e6e4_Bekanntmachung%20der%20Gemeinde%20Gerdau.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/63bd3bd5f9b813e010b0ea0a_Bekanntmachung%20der%20Gemeinde%20Gerdau.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:05:24.954Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 360
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 360
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 200
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 200
+    }
+  ]
+}

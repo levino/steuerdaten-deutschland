@@ -1,0 +1,290 @@
+{
+  "gemeinde": {
+    "ags": "03457024",
+    "name": "Bunde",
+    "landkreis": "Leer"
+  },
+  "websites": [
+    "https://www.gemeinde-bunde.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03457024",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2022,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Gemeinde/Bekanntmachungen/2026/HP_2026_wesentliche_Produkte_Urschrift_1.pdf",
+          "abgerufen": "2026-12-17T13:15:20.749Z",
+          "sha256": "296d6854fda6893f51c2d991c5c67f6df6a0770fb18748a02223220814a80c32",
+          "mime": "application/pdf",
+          "bytes": 7702113,
+          "archivpfad": "archiv/f8/f8fd52ef9a3ead4569f727a756aa419a6cf76d2bf9beb3cae0ae794207189579.pdf",
+          "auszug": {
+            "seiten": [
+              43,
+              171
+            ],
+            "sha256": "f8fd52ef9a3ead4569f727a756aa419a6cf76d2bf9beb3cae0ae794207189579"
+          }
+        },
+        "seite": 171,
+        "zitat": "Gewerbesteuer) ab dem Haushaltsjahr 2023 von 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03457024",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Gemeinde/Bekanntmachungen/2026/HP_2026_wesentliche_Produkte_Urschrift_1.pdf",
+          "abgerufen": "2026-12-17T13:15:20.749Z",
+          "sha256": "296d6854fda6893f51c2d991c5c67f6df6a0770fb18748a02223220814a80c32",
+          "mime": "application/pdf",
+          "bytes": 7702113,
+          "archivpfad": "archiv/f8/f8fd52ef9a3ead4569f727a756aa419a6cf76d2bf9beb3cae0ae794207189579.pdf",
+          "auszug": {
+            "seiten": [
+              43,
+              171
+            ],
+            "sha256": "f8fd52ef9a3ead4569f727a756aa419a6cf76d2bf9beb3cae0ae794207189579"
+          }
+        },
+        "seite": 43,
+        "zitat": "Gewerbesteuer 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03457024",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Gemeinde/Bekanntmachungen/2026/HP_2026_wesentliche_Produkte_Urschrift_1.pdf",
+          "abgerufen": "2026-12-17T13:15:20.749Z",
+          "sha256": "296d6854fda6893f51c2d991c5c67f6df6a0770fb18748a02223220814a80c32",
+          "mime": "application/pdf",
+          "bytes": 7702113,
+          "archivpfad": "archiv/f8/f8fd52ef9a3ead4569f727a756aa419a6cf76d2bf9beb3cae0ae794207189579.pdf",
+          "auszug": {
+            "seiten": [
+              43,
+              171
+            ],
+            "sha256": "f8fd52ef9a3ead4569f727a756aa419a6cf76d2bf9beb3cae0ae794207189579"
+          }
+        },
+        "seite": 43,
+        "zitat": "Grundsteuer A) 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03457024",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 247,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Gemeinde/Bekanntmachungen/2026/HP_2026_wesentliche_Produkte_Urschrift_1.pdf",
+          "abgerufen": "2026-12-17T13:15:20.749Z",
+          "sha256": "296d6854fda6893f51c2d991c5c67f6df6a0770fb18748a02223220814a80c32",
+          "mime": "application/pdf",
+          "bytes": 7702113,
+          "archivpfad": "archiv/f8/f8fd52ef9a3ead4569f727a756aa419a6cf76d2bf9beb3cae0ae794207189579.pdf",
+          "auszug": {
+            "seiten": [
+              43,
+              171
+            ],
+            "sha256": "f8fd52ef9a3ead4569f727a756aa419a6cf76d2bf9beb3cae0ae794207189579"
+          }
+        },
+        "seite": 43,
+        "zitat": "(Grundsteuer B) 247 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.gemeinde-bunde.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Politik/Ortsrecht/9._Hebesatzsatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Gemeinde/Bekanntmachungen/2026/HP_2026_wesentliche_Produkte_Urschrift_1.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 247"
+    },
+    {
+      "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Politik/Ortsrecht/20250903_Durchgeschriebene_Fassung_GO_2.AEnderung_.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Politik/Ortsrecht/4._Abwasserbeseitigungsabgabensatzung_mit_1._bis_7._AEnderung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Politik/Ortsrecht/6._Hundesteuersatzung_mit_1._bis_4._AEnderung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Politik/Ortsrecht/7._Vergnuegungssteuersatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Politik/Ortsrecht/8._Satzung_ueber_die_Erhebung_einer_Zweitwohnungssteuer_mit_1._und_2._AEnderung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Politik/Ortsrecht/23._Gefahrenabwehrverordnung_23.03.2023.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Politik/Ortsrecht/3._Satzung_der_Gemeinde_Bunde_fuer_Ratsfrauen_und_Ratsherren__Ortsvorsteherinnen_und_..._ueber_Aufwandsentschaedigungen_und_Auslagenersatz.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Politik/Ortsrecht/16._Satzung_ueber_die_Benutzung_und_die_Erhebung_von_Gebuehren_fuer_die_Mediothek_der_Gemeinde_Bunde_mit_1._u._2._AEnderung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Politik/Ortsrecht/25._Satzung_ueber_die_Rechtsstellung_der_Gleichstellungsbeauftragten_der_Gemeinde_Bunde.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Politik/Ortsrecht/46._Zustaendigkeitsverordnung_fuer_den_Rat_der_Gemeinde_Bunde_und_seine_Ausschuesse.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Politik/Ortsrecht/47._Gleichstellungsbeauftragtensatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Politik/Ortsrecht/48._Satzung_des_Jugendgemeinderates_der_Gemeinde_Bunde.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-bunde.de/fileadmin/co_system/bunde/media/Editorial/Politik/Ortsrecht/49._Wahlordnung_fuer_den_Jugendgemeinderat_der_Gemeinde_Bunde.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T13:15:32.077Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 247
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 247
+    }
+  ]
+}

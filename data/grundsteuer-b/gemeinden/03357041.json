@@ -1,0 +1,244 @@
+{
+  "gemeinde": {
+    "ags": "03357041",
+    "name": "Scheeßel",
+    "landkreis": "Rotenburg (Wümme)"
+  },
+  "websites": [
+    "https://www.scheessel.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03357041",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.scheessel.de/images/rathaus-service/haushalt/Haushaltsplan_2026_Endfassung.pdf",
+          "abgerufen": "2026-12-17T13:01:39.710Z",
+          "sha256": "59bd2cb2f870ce9a5ce72724249131b3397d1303c0054beac610e2cea157f67a",
+          "mime": "application/pdf",
+          "bytes": 9257647,
+          "archivpfad": "archiv/23/23126748b7ad3195c65e512116ba3d4cfc7c95596288e85763b918b4d85cea1b.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "23126748b7ad3195c65e512116ba3d4cfc7c95596288e85763b918b4d85cea1b"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03357041",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 405,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.scheessel.de/images/rathaus-service/haushalt/Haushaltsplan_2026_Endfassung.pdf",
+          "abgerufen": "2026-12-17T13:01:39.710Z",
+          "sha256": "59bd2cb2f870ce9a5ce72724249131b3397d1303c0054beac610e2cea157f67a",
+          "mime": "application/pdf",
+          "bytes": 9257647,
+          "archivpfad": "archiv/23/23126748b7ad3195c65e512116ba3d4cfc7c95596288e85763b918b4d85cea1b.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "23126748b7ad3195c65e512116ba3d4cfc7c95596288e85763b918b4d85cea1b"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 405 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03357041",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.scheessel.de/images/rathaus-service/haushalt/Haushaltsplan_2026_Endfassung.pdf",
+          "abgerufen": "2026-12-17T13:01:39.710Z",
+          "sha256": "59bd2cb2f870ce9a5ce72724249131b3397d1303c0054beac610e2cea157f67a",
+          "mime": "application/pdf",
+          "bytes": 9257647,
+          "archivpfad": "archiv/23/23126748b7ad3195c65e512116ba3d4cfc7c95596288e85763b918b4d85cea1b.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "23126748b7ad3195c65e512116ba3d4cfc7c95596288e85763b918b4d85cea1b"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.scheessel.de/",
+      "ergebnis": "11 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.scheessel.de/images/rathaus-service/haushalt/Haushaltsplan_2026_Endfassung.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 340"
+    },
+    {
+      "url": "https://www.scheessel.de/images/11110.02_-_Bekanntmachungen_im_Amtsblatt_au%C3%9Ferhalb_von_Satzungen_-_Amtliche_Bekanntmachung_-_Wahlb.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.scheessel.de/images/rathaus-service/amtliche-bekanntmachungen/2026/55500.05%20-%20Flurbereinigung%20-%20Schriftverkehr%20-%20Bekanntmachung%20002.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.scheessel.de/images/11110.02_-_Kommunalwahl_2026_-_Amtliche_Bekanntmachung_-_Wahlbekanntmachung_Ergebnis_B%C3%BCrgermeisterwa.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.scheessel.de/images/11110.02_-_Kommunalwahl_2026_-_Amtliche_Bekanntmachung_-_Wahlbekanntmachung_Ergebnis_Gemeinderatswah.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.scheessel.de/images/11110.02_-_Kommunalwahl_2026_-_Amtliche_Bekanntmachung_-_Wahlbekanntmachung_Ergebnis_Ortsratswahl_20.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.scheessel.de/images/Scheesseltag/ST_Programm_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.scheessel.de/images/Scheesseltag/ST_Buehnenprogramm__2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.scheessel.de/images/52100.29_-_Au%C3%9Fenbereich_Westervesede_Errichtung_und_Betrieb_20_WEA_-_Amtliche_Bekanntmachung_-_Bek.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.scheessel.de/images/52100.24_-_Au%C3%9Fenbereich_WP_Ostervesede-Nord_-_Schriftverkehr_-_Bekanntmachung_Auslegung_WP_Osterve.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.scheessel.de/images/soziales-bildung/Broschure-Bevolkerungsschutz-Landkreis-ROW.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:01:45.548Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 340
+    }
+  ]
+}

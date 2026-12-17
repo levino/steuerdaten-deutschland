@@ -1,0 +1,547 @@
+{
+  "gemeinde": {
+    "ags": "03360007",
+    "name": "Eimke",
+    "landkreis": "Uelzen"
+  },
+  "websites": [
+    "http://www.eimke.de/start_eimke.htm",
+    "http://www.suderburg.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03360007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2020,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/5eab068819c6a34243fd30b9_Haushaltssatzung-2020-Eimke.pdf",
+          "abgerufen": "2026-12-17T13:05:25.095Z",
+          "sha256": "e1c0ee42a90d441a9b1e427043e0f1fe49e48be5a5befe7a0a1b2ea652175c0f",
+          "mime": "application/pdf",
+          "bytes": 20045,
+          "archivpfad": "archiv/e1/e1c0ee42a90d441a9b1e427043e0f1fe49e48be5a5befe7a0a1b2ea652175c0f.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 370 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03360007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2022,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/62a1892b6ca0d1d6a900b818_Haushaltssatzung%202022%20Gemeinde%20Eimke.pdf",
+          "abgerufen": "2026-12-17T13:05:24.866Z",
+          "sha256": "40556ac5d7ba929dfe18252f009c16acc2ae110ffbd07d9cb94a8bf7f63b955f",
+          "mime": "application/pdf",
+          "bytes": 19928,
+          "archivpfad": "archiv/40/40556ac5d7ba929dfe18252f009c16acc2ae110ffbd07d9cb94a8bf7f63b955f.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 370 v.H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03360007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/642157ddb3ae3879c453447a_Gemeinde%20Eimke%20-%20Haushaltssatzung%20und%20Haushaltsplan%202023.pdf",
+          "abgerufen": "2026-12-17T13:05:22.369Z",
+          "sha256": "1a99a872917a69220896914e011f417f1f7a317ca3b5585e6a11179b611ff7e3",
+          "mime": "application/pdf",
+          "bytes": 497617,
+          "archivpfad": "archiv/1a/1a99a872917a69220896914e011f417f1f7a317ca3b5585e6a11179b611ff7e3.pdf"
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 370 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/66164b3843d855b0ac8df611_Haushaltssatzung%20und%20Haushaltsplan%202024%20-%20Endfassung.pdf",
+          "abgerufen": "2026-12-17T13:05:23.258Z",
+          "sha256": "b8dcd14600e5b6b5aa8f5ea9670ea61ef1646caae13d452ec37fabed5ad670e2",
+          "mime": "application/pdf",
+          "bytes": 608781,
+          "archivpfad": "archiv/b8/b8dcd14600e5b6b5aa8f5ea9670ea61ef1646caae13d452ec37fabed5ad670e2.pdf"
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 370 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/682af3ad2ff423a5f90be7ae_Haushaltssatzung%202025%20Eimke.pdf",
+          "abgerufen": "2026-12-17T13:05:23.846Z",
+          "sha256": "4e1c32eec5a69a6dfe273fdbfe6937eb4d559f6fc57c2ad5a2104f978a54a4cb",
+          "mime": "application/pdf",
+          "bytes": 39763,
+          "archivpfad": "archiv/4e/4e1c32eec5a69a6dfe273fdbfe6937eb4d559f6fc57c2ad5a2104f978a54a4cb.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 370 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/69941c63b3153cd0dec3da99_Haushaltssatzung%202026%20Eimke_08.12.2025.pdf",
+          "abgerufen": "2026-12-17T13:05:23.463Z",
+          "sha256": "9d18fb957a70d38bde1010f947f4f3d480f6c57e9a12d78a262332b492ecc0e6",
+          "mime": "application/pdf",
+          "bytes": 39436,
+          "archivpfad": "archiv/9d/9d18fb957a70d38bde1010f947f4f3d480f6c57e9a12d78a262332b492ecc0e6.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 370 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03360007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2020,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/5eab068819c6a34243fd30b9_Haushaltssatzung-2020-Eimke.pdf",
+          "abgerufen": "2026-12-17T13:05:25.095Z",
+          "sha256": "e1c0ee42a90d441a9b1e427043e0f1fe49e48be5a5befe7a0a1b2ea652175c0f",
+          "mime": "application/pdf",
+          "bytes": 20045,
+          "archivpfad": "archiv/e1/e1c0ee42a90d441a9b1e427043e0f1fe49e48be5a5befe7a0a1b2ea652175c0f.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03360007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2022,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/62a1892b6ca0d1d6a900b818_Haushaltssatzung%202022%20Gemeinde%20Eimke.pdf",
+          "abgerufen": "2026-12-17T13:05:24.866Z",
+          "sha256": "40556ac5d7ba929dfe18252f009c16acc2ae110ffbd07d9cb94a8bf7f63b955f",
+          "mime": "application/pdf",
+          "bytes": 19928,
+          "archivpfad": "archiv/40/40556ac5d7ba929dfe18252f009c16acc2ae110ffbd07d9cb94a8bf7f63b955f.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03360007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/642157ddb3ae3879c453447a_Gemeinde%20Eimke%20-%20Haushaltssatzung%20und%20Haushaltsplan%202023.pdf",
+          "abgerufen": "2026-12-17T13:05:22.369Z",
+          "sha256": "1a99a872917a69220896914e011f417f1f7a317ca3b5585e6a11179b611ff7e3",
+          "mime": "application/pdf",
+          "bytes": 497617,
+          "archivpfad": "archiv/1a/1a99a872917a69220896914e011f417f1f7a317ca3b5585e6a11179b611ff7e3.pdf"
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/66164b3843d855b0ac8df611_Haushaltssatzung%20und%20Haushaltsplan%202024%20-%20Endfassung.pdf",
+          "abgerufen": "2026-12-17T13:05:23.258Z",
+          "sha256": "b8dcd14600e5b6b5aa8f5ea9670ea61ef1646caae13d452ec37fabed5ad670e2",
+          "mime": "application/pdf",
+          "bytes": 608781,
+          "archivpfad": "archiv/b8/b8dcd14600e5b6b5aa8f5ea9670ea61ef1646caae13d452ec37fabed5ad670e2.pdf"
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/682af3ad2ff423a5f90be7ae_Haushaltssatzung%202025%20Eimke.pdf",
+          "abgerufen": "2026-12-17T13:05:23.846Z",
+          "sha256": "4e1c32eec5a69a6dfe273fdbfe6937eb4d559f6fc57c2ad5a2104f978a54a4cb",
+          "mime": "application/pdf",
+          "bytes": 39763,
+          "archivpfad": "archiv/4e/4e1c32eec5a69a6dfe273fdbfe6937eb4d559f6fc57c2ad5a2104f978a54a4cb.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/69941c63b3153cd0dec3da99_Haushaltssatzung%202026%20Eimke_08.12.2025.pdf",
+          "abgerufen": "2026-12-17T13:05:23.463Z",
+          "sha256": "9d18fb957a70d38bde1010f947f4f3d480f6c57e9a12d78a262332b492ecc0e6",
+          "mime": "application/pdf",
+          "bytes": 39436,
+          "archivpfad": "archiv/9d/9d18fb957a70d38bde1010f947f4f3d480f6c57e9a12d78a262332b492ecc0e6.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03360007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2020,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/5eab068819c6a34243fd30b9_Haushaltssatzung-2020-Eimke.pdf",
+          "abgerufen": "2026-12-17T13:05:25.095Z",
+          "sha256": "e1c0ee42a90d441a9b1e427043e0f1fe49e48be5a5befe7a0a1b2ea652175c0f",
+          "mime": "application/pdf",
+          "bytes": 20045,
+          "archivpfad": "archiv/e1/e1c0ee42a90d441a9b1e427043e0f1fe49e48be5a5befe7a0a1b2ea652175c0f.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer B 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03360007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2022,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/62a1892b6ca0d1d6a900b818_Haushaltssatzung%202022%20Gemeinde%20Eimke.pdf",
+          "abgerufen": "2026-12-17T13:05:24.866Z",
+          "sha256": "40556ac5d7ba929dfe18252f009c16acc2ae110ffbd07d9cb94a8bf7f63b955f",
+          "mime": "application/pdf",
+          "bytes": 19928,
+          "archivpfad": "archiv/40/40556ac5d7ba929dfe18252f009c16acc2ae110ffbd07d9cb94a8bf7f63b955f.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer B 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03360007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/642157ddb3ae3879c453447a_Gemeinde%20Eimke%20-%20Haushaltssatzung%20und%20Haushaltsplan%202023.pdf",
+          "abgerufen": "2026-12-17T13:05:22.369Z",
+          "sha256": "1a99a872917a69220896914e011f417f1f7a317ca3b5585e6a11179b611ff7e3",
+          "mime": "application/pdf",
+          "bytes": 497617,
+          "archivpfad": "archiv/1a/1a99a872917a69220896914e011f417f1f7a317ca3b5585e6a11179b611ff7e3.pdf"
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/66164b3843d855b0ac8df611_Haushaltssatzung%20und%20Haushaltsplan%202024%20-%20Endfassung.pdf",
+          "abgerufen": "2026-12-17T13:05:23.258Z",
+          "sha256": "b8dcd14600e5b6b5aa8f5ea9670ea61ef1646caae13d452ec37fabed5ad670e2",
+          "mime": "application/pdf",
+          "bytes": 608781,
+          "archivpfad": "archiv/b8/b8dcd14600e5b6b5aa8f5ea9670ea61ef1646caae13d452ec37fabed5ad670e2.pdf"
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 170,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/682af3ad2ff423a5f90be7ae_Haushaltssatzung%202025%20Eimke.pdf",
+          "abgerufen": "2026-12-17T13:05:23.846Z",
+          "sha256": "4e1c32eec5a69a6dfe273fdbfe6937eb4d559f6fc57c2ad5a2104f978a54a4cb",
+          "mime": "application/pdf",
+          "bytes": 39763,
+          "archivpfad": "archiv/4e/4e1c32eec5a69a6dfe273fdbfe6937eb4d559f6fc57c2ad5a2104f978a54a4cb.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 170 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 170,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/69941c63b3153cd0dec3da99_Haushaltssatzung%202026%20Eimke_08.12.2025.pdf",
+          "abgerufen": "2026-12-17T13:05:23.463Z",
+          "sha256": "9d18fb957a70d38bde1010f947f4f3d480f6c57e9a12d78a262332b492ecc0e6",
+          "mime": "application/pdf",
+          "bytes": 39436,
+          "archivpfad": "archiv/9d/9d18fb957a70d38bde1010f947f4f3d480f6c57e9a12d78a262332b492ecc0e6.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 170 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.eimke.de/start_eimke.htm",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.suderburg.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/6994172f0f4ea87e331ea8da_Haushaltssatzung%20und%20Haushaltsplan%202026%20Gemeinde%20Eimke.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/642157ddb3ae3879c453447a_Gemeinde%20Eimke%20-%20Haushaltssatzung%20und%20Haushaltsplan%202023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 390"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/682af2173e710975141b2bcc_Haushaltssatzung%20und%20Haushaltsplan%20Eimke%202025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/66164b3843d855b0ac8df611_Haushaltssatzung%20und%20Haushaltsplan%202024%20-%20Endfassung.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 390"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/69941c63b3153cd0dec3da99_Haushaltssatzung%202026%20Eimke_08.12.2025.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 170"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/642157cfe1991c08b0198d1d_Haushaltssatzung%202023%20Eimke.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 390"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/682af3ad2ff423a5f90be7ae_Haushaltssatzung%202025%20Eimke.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 170"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/66164a6903f89f0979f3eb10_Haushaltssatzung%202024%20Eimke.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 390"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/696e52fdd8e421031e584ead_Unterschriebene%20Hebesatzsatzung%20Gemeinde%20Eimke.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 170"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/675bfad7bc0eeda389ef61a3_Hebesatzsatzung%202025%20Gemeinde%20Eimke.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/695bbb6f6f580a270324e983_Bekanntmachung%20der%20Gemeinde%20Eimke.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/65a6749ef63e9bb185830de5_Bekanntmachung%20der%20Gemeinde%20Eimke.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/63bd3ba5607e1a196b282a69_Bekanntmachung%20der%20Gemeinde%20Eimke.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/62a1892b6ca0d1d6a900b818_Haushaltssatzung%202022%20Gemeinde%20Eimke.pdf",
+      "ergebnis": "Regel: GrSt B 2022: 390"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/5e5e35fb4fbf7dfcbceb72e1/5eab068819c6a34243fd30b9_Haushaltssatzung-2020-Eimke.pdf",
+      "ergebnis": "Regel: GrSt B 2020: 390"
+    }
+  ],
+  "lauf": "2026-12-17T13:05:25.320Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2020,
+      "status": "bestaetigt",
+      "gefunden": 390
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2022,
+      "status": "bestaetigt",
+      "gefunden": 390
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 390
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 390
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 170
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 170
+    }
+  ]
+}

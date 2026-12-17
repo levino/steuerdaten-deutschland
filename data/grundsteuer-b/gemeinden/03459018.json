@@ -1,0 +1,242 @@
+{
+  "gemeinde": {
+    "ags": "03459018",
+    "name": "Gehrde",
+    "landkreis": "Osnabrück"
+  },
+  "websites": [
+    "http://www.gehrde.de",
+    "https://www.bersenbrueck.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03459018",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sgbsb.de/wp-content/uploads/2024/12/Satzung-Hebesatzsatzung-ab-01.01.25-Gem.-Gehrde.pdf",
+          "abgerufen": "2026-12-17T13:17:05.302Z",
+          "sha256": "5c2f50c21b543fb3d6b78132845ad579d0d4e90928da7df1035c94d9361966f5",
+          "mime": "application/pdf",
+          "bytes": 108673,
+          "archivpfad": "archiv/5c/5c2f50c21b543fb3d6b78132845ad579d0d4e90928da7df1035c94d9361966f5.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer auf 420 v.H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    },
+    {
+      "ags": "03459018",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sgbsb.de/wp-content/uploads/2024/12/Satzung-Hebesatzsatzung-ab-01.01.25-Gem.-Gehrde.pdf",
+          "abgerufen": "2026-12-17T13:17:05.302Z",
+          "sha256": "5c2f50c21b543fb3d6b78132845ad579d0d4e90928da7df1035c94d9361966f5",
+          "mime": "application/pdf",
+          "bytes": 108673,
+          "archivpfad": "archiv/5c/5c2f50c21b543fb3d6b78132845ad579d0d4e90928da7df1035c94d9361966f5.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) auf 420 v.H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    },
+    {
+      "ags": "03459018",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 250,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sgbsb.de/wp-content/uploads/2024/12/Satzung-Hebesatzsatzung-ab-01.01.25-Gem.-Gehrde.pdf",
+          "abgerufen": "2026-12-17T13:17:05.302Z",
+          "sha256": "5c2f50c21b543fb3d6b78132845ad579d0d4e90928da7df1035c94d9361966f5",
+          "mime": "application/pdf",
+          "bytes": 108673,
+          "archivpfad": "archiv/5c/5c2f50c21b543fb3d6b78132845ad579d0d4e90928da7df1035c94d9361966f5.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) auf 250 v.H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.gehrde.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bersenbrueck.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://sgbsb.de/wp-content/uploads/2024/12/Satzung-Hebesatzsatzung-ab-01.01.25-Gem.-Gehrde.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 250"
+    },
+    {
+      "url": "https://sgbsb.de/wp-content/uploads/2024/12/Satzung-Hebesatzsatzung-ab-01.01.25-Gem.-Alfhausen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sgbsb.de/wp-content/uploads/2024/12/Satzung-Hebesatzsatzung-ab-01.01.25-Gem.-Ankum.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sgbsb.de/wp-content/uploads/2024/12/Satzung-Hebesatzsatzung-ab-01.01.25-Stadt-BSB.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sgbsb.de/wp-content/uploads/2024/12/Satzung-Hebesatzsatzung-ab-01.01.2025-Gem.-Eggermuehlen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sgbsb.de/wp-content/uploads/2024/12/Satzung-Hebesatzsatzung-ab-01.01.25-Gem.-Kettenkamp.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sgbsb.de/wp-content/uploads/2024/12/Satzung-Hebesatzsatzung-ab-01.01.25-Gem.-Rieste.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sgbsb.de/wp-content/uploads/2022/02/1.-Aenderungssatzung-zur-Satzung-ueber-die-Festsetzung-der-Hebesaetze-der-Realsteuern-der-Gemeinde-Kettenkamp-Hebesatzsatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sgbsb.de/wp-content/uploads/2022/02/Richtlinie-Kriterien-zur-planerischen-Steuerung-von-Freiflaechenphotovoltaikanlagen-in-der-Gemeinde-Gehrde.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://sgbsb.de/wp-content/uploads/2022/02/Hauptsatzung-Gemeinde-Gehrde.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://sgbsb.de/wp-content/uploads/2022/02/Hundesteuersatzung_Gehrde.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://sgbsb.de/wp-content/uploads/2022/02/03-111.222025-0011-Richtlinie-Kriterienkatalog-FF-PV-Anlagen-Stadt-Bersenbrueck-unterschr.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://sgbsb.de/wp-content/uploads/2022/02/4._Satzung_zur_Aend.der_Satzung_ueber_die_Str._Reinigung_Str._Rieste_f._Amtsblatt.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sgbsb.de/wp-content/uploads/2022/12/Hauptsatzung-der-Samtgemeinde-Bersenbrueck-ab-01.01.2023-Original.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://sgbsb.de/wp-content/uploads/2022/02/Aufwandsentschaedigungssatzung_Ratsmitglieder_Samtgemeinde_Bersenbrueck__LP_2021-2026_.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T13:17:09.366Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 250
+    }
+  ]
+}

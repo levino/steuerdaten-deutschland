@@ -1,0 +1,261 @@
+{
+  "gemeinde": {
+    "ags": "03454005",
+    "name": "Börger",
+    "landkreis": "Emsland"
+  },
+  "websites": [
+    "http://www.soegel.de/",
+    "https://www.gemeinde-boerger.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03454005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2017,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.soegel.de/wirtschaft-und-bauen/bauleitplanung/bebauungsplaene/bebauungsplaene-boerger/bebauungsplan-nr.-23-grosser-sand-ii-der-gemeinde-boerger.pdf?cid=ez7",
+          "abgerufen": "2026-12-17T13:12:14.628Z",
+          "sha256": "2aeffdec49f2cf73d144da8a5c846a34d921a18004e814f7e274d17c910207fb",
+          "mime": "application/pdf",
+          "bytes": 14175532,
+          "archivpfad": "archiv/7c/7ce67571cbcd65b67ab2463c073ce10d43724b86b23691fe1b1e0b4093652512.pdf",
+          "auszug": {
+            "seiten": [
+              115
+            ],
+            "sha256": "7ce67571cbcd65b67ab2463c073ce10d43724b86b23691fe1b1e0b4093652512"
+          }
+        },
+        "seite": 115,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2017"
+      }
+    },
+    {
+      "ags": "03454005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2017,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.soegel.de/wirtschaft-und-bauen/bauleitplanung/bebauungsplaene/bebauungsplaene-boerger/bebauungsplan-nr.-23-grosser-sand-ii-der-gemeinde-boerger.pdf?cid=ez7",
+          "abgerufen": "2026-12-17T13:12:14.628Z",
+          "sha256": "2aeffdec49f2cf73d144da8a5c846a34d921a18004e814f7e274d17c910207fb",
+          "mime": "application/pdf",
+          "bytes": 14175532,
+          "archivpfad": "archiv/7c/7ce67571cbcd65b67ab2463c073ce10d43724b86b23691fe1b1e0b4093652512.pdf",
+          "auszug": {
+            "seiten": [
+              115
+            ],
+            "sha256": "7ce67571cbcd65b67ab2463c073ce10d43724b86b23691fe1b1e0b4093652512"
+          }
+        },
+        "seite": 115,
+        "zitat": "Grundsteuer A) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2017"
+      }
+    },
+    {
+      "ags": "03454005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2017,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.soegel.de/wirtschaft-und-bauen/bauleitplanung/bebauungsplaene/bebauungsplaene-boerger/bebauungsplan-nr.-23-grosser-sand-ii-der-gemeinde-boerger.pdf?cid=ez7",
+          "abgerufen": "2026-12-17T13:12:14.628Z",
+          "sha256": "2aeffdec49f2cf73d144da8a5c846a34d921a18004e814f7e274d17c910207fb",
+          "mime": "application/pdf",
+          "bytes": 14175532,
+          "archivpfad": "archiv/7c/7ce67571cbcd65b67ab2463c073ce10d43724b86b23691fe1b1e0b4093652512.pdf",
+          "auszug": {
+            "seiten": [
+              115
+            ],
+            "sha256": "7ce67571cbcd65b67ab2463c073ce10d43724b86b23691fe1b1e0b4093652512"
+          }
+        },
+        "seite": 115,
+        "zitat": "(Grundsteuer B) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2017"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.soegel.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.gemeinde-boerger.de/",
+      "ergebnis": "10 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.gemeinde-boerger.de/Ortsrecht/Hundesteuersatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-boerger.de/Ortsrecht/Entschaedigung%20fuer%20ehrenamtl.%20Taetige%202017.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-boerger.de/Ortsrecht/Hauptsatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-boerger.de/Ortsrecht/Geschaeftsordnung%20der%20Gemeinde%20Boerger%202019.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-boerger.de/Ortsrecht/Willkommensgeld%20-%2004%20Richtlinie%20end.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-boerger.de/pdf/Bekanntmachung%20Ergebnis%20-%20Gemeinderatswahl%20Boerger%20-%20Samtgemeinde%20Soegel.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.soegel.de/wirtschaft-und-bauen/bauleitplanung/bebauungsplaene/bebauungsplaene-boerger/bebauungsplan-nr.-30-am-toeppen-der-gemeinde-boerger.pdf?cid=ezp",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.soegel.de/wirtschaft-und-bauen/bauleitplanung/bebauungsplaene/bebauungsplaene-boerger/bebauungsplan-nr.-29-untere-waldstrasse-der-gemeinde-boerger.pdf?cid=ezm",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.soegel.de/wirtschaft-und-bauen/bauleitplanung/bebauungsplaene/bebauungsplaene-boerger/bebauungsplan-nr.-27-erweiterung-heideweg-der-gemeinde-boerger.pdf?cid=ezd",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.soegel.de/wirtschaft-und-bauen/bauleitplanung/bebauungsplaene/bebauungsplaene-boerger/bebauungsplan-nr.-26-grosser-sand-iii-der-gemeinde-boerger.pdf?cid=ezj",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.soegel.de/wirtschaft-und-bauen/bauleitplanung/bebauungsplaene/bebauungsplaene-boerger/bebauungsplan-nr.-25-erikastrasseheideweg-der-gemeinde-boerger.pdf?cid=ezg",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.soegel.de/wirtschaft-und-bauen/bauleitplanung/bebauungsplaene/bebauungsplaene-boerger/bebauungsplan-nr.-24-muehlenberg-2.-erweiterung-der-gemeinde-boerger.pdf?cid=ewv",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.soegel.de/wirtschaft-und-bauen/bauleitplanung/bebauungsplaene/bebauungsplaene-boerger/bebauungsplan-nr.-23-grosser-sand-ii-der-gemeinde-boerger.pdf?cid=ez7",
+      "ergebnis": "Regel: GrSt B 2017: 340"
+    },
+    {
+      "url": "https://www.soegel.de/wirtschaft-und-bauen/bauleitplanung/bebauungsplaene/bebauungsplaene-boerger/bebauungsplan-nr.-22-ostermoor-der-gemeinde-boerger.pdf?cid=ez4",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.soegel.de/wirtschaft-und-bauen/bauleitplanung/bebauungsplaene/bebauungsplaene-boerger/bebauungsplan-nr.-21-sunderberg-der-gemeinde-boerger.pdf?cid=ez1",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T13:12:27.724Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 270
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 270
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 270
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 270
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 270
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 270
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 270
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 270
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 270
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 270
+    },
+    {
+      "jahr": 2017,
+      "status": "abweichend",
+      "erwartet": 270,
+      "gefunden": 340
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 270
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 270
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 141
+    }
+  ]
+}

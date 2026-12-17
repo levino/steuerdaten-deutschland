@@ -1,0 +1,237 @@
+{
+  "gemeinde": {
+    "ags": "03403000",
+    "name": "Oldenburg (Oldb)",
+    "landkreis": "kreisfrei"
+  },
+  "websites": [
+    "https://www.oldenburg.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03403000",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 439,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/22_Rechtsamt/2.00-Haushaltssatzung_2023.pdf",
+          "abgerufen": "2026-12-17T13:07:08.532Z",
+          "sha256": "d0262126c9469c009c159b0483de5dbb85b91fe28a98a73066ae2c9f687f4592",
+          "mime": "application/pdf",
+          "bytes": 298385,
+          "archivpfad": "archiv/d0/d0262126c9469c009c159b0483de5dbb85b91fe28a98a73066ae2c9f687f4592.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 439 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03403000",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/22_Rechtsamt/2.00-Haushaltssatzung_2023.pdf",
+          "abgerufen": "2026-12-17T13:07:08.532Z",
+          "sha256": "d0262126c9469c009c159b0483de5dbb85b91fe28a98a73066ae2c9f687f4592",
+          "mime": "application/pdf",
+          "bytes": 298385,
+          "archivpfad": "archiv/d0/d0262126c9469c009c159b0483de5dbb85b91fe28a98a73066ae2c9f687f4592.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03403000",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 445,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/22_Rechtsamt/2.00-Haushaltssatzung_2023.pdf",
+          "abgerufen": "2026-12-17T13:07:08.532Z",
+          "sha256": "d0262126c9469c009c159b0483de5dbb85b91fe28a98a73066ae2c9f687f4592",
+          "mime": "application/pdf",
+          "bytes": 298385,
+          "archivpfad": "archiv/d0/d0262126c9469c009c159b0483de5dbb85b91fe28a98a73066ae2c9f687f4592.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 445 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.oldenburg.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/22_Rechtsamt/2.00-Haushaltssatzung_2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 445"
+    },
+    {
+      "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/20_Controlling_und_Finanzen/200_Finanzen/Haushalt_2026/Genehmigung_Haushalt_2026/08_Haushaltsplan_2026_-_THH01.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/22_Rechtsamt/Amtsblatt_2011_bis_2022/Amtsblatt_2023_bis_2033/2023-4.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/20_Controlling_und_Finanzen/200_Finanzen/Haushalt_2026/Genehmigung_Haushalt_2026/01_Haushaltsplan_2026_-_Satzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/20_Controlling_und_Finanzen/200_Finanzen/Haushalt_2026/Genehmigung_Haushalt_2026/02_Haushaltsplan_2026_-_Vorbericht.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/20_Controlling_und_Finanzen/200_Finanzen/Haushalt_2026/Genehmigung_Haushalt_2026/03_Haushaltsplan_2026_-_Allgemeine_Haushaltsvermerke.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/20_Controlling_und_Finanzen/200_Finanzen/Haushalt_2026/Genehmigung_Haushalt_2026/04_Haushaltsplan_2026_-_UEbersichten.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/20_Controlling_und_Finanzen/200_Finanzen/Haushalt_2026/Genehmigung_Haushalt_2026/05_Haushaltsplan_2026_-_Investitionsprogramm.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/20_Controlling_und_Finanzen/200_Finanzen/Haushalt_2026/Genehmigung_Haushalt_2026/06_Haushaltsplan_2026_-_Gesamtergebnishaushalt.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/20_Controlling_und_Finanzen/200_Finanzen/Haushalt_2026/Genehmigung_Haushalt_2026/07_Haushaltsplan_2026_-_Gesamtfinanzhaushalt.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/20_Controlling_und_Finanzen/200_Finanzen/Haushalt_2026/Genehmigung_Haushalt_2026/09_Haushaltsplan_2026_-_THH02.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/20_Controlling_und_Finanzen/200_Finanzen/Haushalt_2026/Genehmigung_Haushalt_2026/10_Haushaltsplan_2026_-_THH03.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/20_Controlling_und_Finanzen/200_Finanzen/Haushalt_2026/Genehmigung_Haushalt_2026/11_Haushaltsplan_2026_-_THH04.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/20_Controlling_und_Finanzen/200_Finanzen/Haushalt_2026/Genehmigung_Haushalt_2026/12_Haushaltsplan_2026_-_THH05.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.oldenburg.de/fileadmin/oldenburg/Benutzer/Dateien/20_Controlling_und_Finanzen/200_Finanzen/Haushalt_2026/Genehmigung_Haushalt_2026/13_Haushaltsplan_2026_-_THH06.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:07:15.320Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 445
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 445
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 445
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 445
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 445
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 445
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 445
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 445
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 445
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 445
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 539
+    }
+  ]
+}

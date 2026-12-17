@@ -1,0 +1,323 @@
+{
+  "gemeinde": {
+    "ags": "03357057",
+    "name": "Zeven",
+    "landkreis": "Rotenburg (Wümme)"
+  },
+  "websites": [
+    "http://www.zeven.de",
+    "https://www.zeven.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03357057",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.zeven.de/city_info/display/dokument/show.cfm?region_id=5&id=2681",
+          "abgerufen": "2026-12-17T13:02:25.120Z",
+          "sha256": "a6a33fbb6d05e45cb22b1503ef2da16f93c9af5286f5d0c2dda32a3becdc966f",
+          "mime": "application/pdf",
+          "bytes": 10944,
+          "archivpfad": "archiv/a6/a6a33fbb6d05e45cb22b1503ef2da16f93c9af5286f5d0c2dda32a3becdc966f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 410 v.H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03357057",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 420,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.zeven.de/city_info/display/dokument/show.cfm?region_id=5&id=2681",
+            "abgerufen": "2026-12-17T13:02:25.120Z",
+            "sha256": "a6a33fbb6d05e45cb22b1503ef2da16f93c9af5286f5d0c2dda32a3becdc966f",
+            "mime": "application/pdf",
+            "bytes": 10944,
+            "archivpfad": "archiv/a6/a6a33fbb6d05e45cb22b1503ef2da16f93c9af5286f5d0c2dda32a3becdc966f.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) 420 v.H.",
+          "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03357057",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 300,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.zeven.de/city_info/display/dokument/show.cfm?region_id=5&id=2682",
+            "abgerufen": "2026-12-17T13:02:25.325Z",
+            "sha256": "5edca8653d550138e7e8f34add9347aeeb524158f71bea290e5f341bfcf688b8",
+            "mime": "application/pdf",
+            "bytes": 10956,
+            "archivpfad": "archiv/5e/5edca8653d550138e7e8f34add9347aeeb524158f71bea290e5f341bfcf688b8.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) 300 v.H.",
+          "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03357057",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 270,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.zeven.de/city_info/display/dokument/show.cfm?region_id=5&id=2683",
+            "abgerufen": "2026-12-17T13:02:25.504Z",
+            "sha256": "b719157bb84120f358d1f6c78d2e9ce52c3642403eee53aec6fd7d763df3c0b8",
+            "mime": "application/pdf",
+            "bytes": 10834,
+            "archivpfad": "archiv/b7/b719157bb84120f358d1f6c78d2e9ce52c3642403eee53aec6fd7d763df3c0b8.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) 270 v.H.",
+          "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03357057",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 310,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.zeven.de/city_info/display/dokument/show.cfm?region_id=5&id=2684",
+            "abgerufen": "2026-12-17T13:02:25.691Z",
+            "sha256": "b3ecfdb2deda110c8ebce8dad273bd7aafbeee98574321e41eade72174b4229a",
+            "mime": "application/pdf",
+            "bytes": 10930,
+            "archivpfad": "archiv/b3/b3ecfdb2deda110c8ebce8dad273bd7aafbeee98574321e41eade72174b4229a.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) 310 v.H.",
+          "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03357057",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 540,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.zeven.de/city_info/display/dokument/show.cfm?region_id=5&id=2681",
+            "abgerufen": "2026-12-17T13:02:25.120Z",
+            "sha256": "a6a33fbb6d05e45cb22b1503ef2da16f93c9af5286f5d0c2dda32a3becdc966f",
+            "mime": "application/pdf",
+            "bytes": 10944,
+            "archivpfad": "archiv/a6/a6a33fbb6d05e45cb22b1503ef2da16f93c9af5286f5d0c2dda32a3becdc966f.pdf"
+          },
+          "seite": 1,
+          "zitat": "Grundsteuer A) 540 v.H.",
+          "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03357057",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 440,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.zeven.de/city_info/display/dokument/show.cfm?region_id=5&id=2682",
+            "abgerufen": "2026-12-17T13:02:25.325Z",
+            "sha256": "5edca8653d550138e7e8f34add9347aeeb524158f71bea290e5f341bfcf688b8",
+            "mime": "application/pdf",
+            "bytes": 10956,
+            "archivpfad": "archiv/5e/5edca8653d550138e7e8f34add9347aeeb524158f71bea290e5f341bfcf688b8.pdf"
+          },
+          "seite": 1,
+          "zitat": "Grundsteuer A) 440 v.H.",
+          "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03357057",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 480,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.zeven.de/city_info/display/dokument/show.cfm?region_id=5&id=2683",
+            "abgerufen": "2026-12-17T13:02:25.504Z",
+            "sha256": "b719157bb84120f358d1f6c78d2e9ce52c3642403eee53aec6fd7d763df3c0b8",
+            "mime": "application/pdf",
+            "bytes": 10834,
+            "archivpfad": "archiv/b7/b719157bb84120f358d1f6c78d2e9ce52c3642403eee53aec6fd7d763df3c0b8.pdf"
+          },
+          "seite": 1,
+          "zitat": "Grundsteuer A) 480 v.H.",
+          "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03357057",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 430,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.zeven.de/city_info/display/dokument/show.cfm?region_id=5&id=2684",
+            "abgerufen": "2026-12-17T13:02:25.691Z",
+            "sha256": "b3ecfdb2deda110c8ebce8dad273bd7aafbeee98574321e41eade72174b4229a",
+            "mime": "application/pdf",
+            "bytes": 10930,
+            "archivpfad": "archiv/b3/b3ecfdb2deda110c8ebce8dad273bd7aafbeee98574321e41eade72174b4229a.pdf"
+          },
+          "seite": 1,
+          "zitat": "Grundsteuer A) 430 v.H.",
+          "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "http://www.zeven.de",
+      "ergebnis": "4 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.zeven.de/",
+      "ergebnis": "4 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.zeven.de/city_info/display/dokument/show.cfm?region_id=5&id=2681",
+      "ergebnis": "Regel: GrSt B 2025: 420"
+    },
+    {
+      "url": "https://www.zeven.de/city_info/display/dokument/show.cfm?region_id=5&id=2682",
+      "ergebnis": "Regel: GrSt B 2025: 300"
+    },
+    {
+      "url": "https://www.zeven.de/city_info/display/dokument/show.cfm?region_id=5&id=2683",
+      "ergebnis": "Regel: GrSt B 2025: 270"
+    },
+    {
+      "url": "https://www.zeven.de/city_info/display/dokument/show.cfm?region_id=5&id=2684",
+      "ergebnis": "Regel: GrSt B 2025: 310"
+    }
+  ],
+  "lauf": "2026-12-17T13:02:25.877Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 420
+    }
+  ]
+}

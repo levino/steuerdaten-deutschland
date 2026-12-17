@@ -1,0 +1,422 @@
+{
+  "gemeinde": {
+    "ags": "03360017",
+    "name": "Römstedt",
+    "landkreis": "Uelzen"
+  },
+  "websites": [
+    "http://www.bad-bevensen.de/",
+    "http://www.bevensen-ebstorf.de/desktopdefault.aspx",
+    "https://www.bevensen-ebstorf.de/home/verwaltung-und-politik/politik/mitgliedsgemeinden/roemstedt.aspx"
+  ],
+  "belege": [
+    {
+      "ags": "03360017",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Roemstedt_2023.pdf",
+          "abgerufen": "2026-12-17T13:06:21.164Z",
+          "sha256": "2048e99bb6b510be4335e9bb2bb11e55177f155982e18b584a9158a928da3e08",
+          "mime": "application/pdf",
+          "bytes": 1576479,
+          "archivpfad": "archiv/20/2048e99bb6b510be4335e9bb2bb11e55177f155982e18b584a9158a928da3e08.pdf"
+        },
+        "seite": 22,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360017",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Roemstedt_2024.pdf",
+          "abgerufen": "2026-12-17T13:06:19.826Z",
+          "sha256": "703480fb903c91dec309177bbc37d3527526ba9d20cb6fb7fe8eef5917459e47",
+          "mime": "application/pdf",
+          "bytes": 2627307,
+          "archivpfad": "archiv/70/703480fb903c91dec309177bbc37d3527526ba9d20cb6fb7fe8eef5917459e47.pdf"
+        },
+        "seite": 22,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360017",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Roemstedt_2025.pdf",
+          "abgerufen": "2026-12-17T13:06:15.343Z",
+          "sha256": "6f19f5353beb1085c7d723f930ffce1968f7364ffc127960658317285c2e115e",
+          "mime": "application/pdf",
+          "bytes": 4124920,
+          "archivpfad": "archiv/4b/4b6f238cdbf8a7395e63d6f07d8904ccabefafa021273d695afa59353a362660.pdf",
+          "auszug": {
+            "seiten": [
+              23
+            ],
+            "sha256": "4b6f238cdbf8a7395e63d6f07d8904ccabefafa021273d695afa59353a362660"
+          }
+        },
+        "seite": 23,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360017",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Roemstedt_2026.pdf",
+          "abgerufen": "2026-12-17T13:06:12.015Z",
+          "sha256": "48d569b1a14edc84fa194d63548c2d488ca2ae96034e0b3bd5ac917c500a1ee7",
+          "mime": "application/pdf",
+          "bytes": 2106275,
+          "archivpfad": "archiv/48/48d569b1a14edc84fa194d63548c2d488ca2ae96034e0b3bd5ac917c500a1ee7.pdf"
+        },
+        "seite": 20,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03360017",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Roemstedt_2023.pdf",
+          "abgerufen": "2026-12-17T13:06:21.164Z",
+          "sha256": "2048e99bb6b510be4335e9bb2bb11e55177f155982e18b584a9158a928da3e08",
+          "mime": "application/pdf",
+          "bytes": 1576479,
+          "archivpfad": "archiv/20/2048e99bb6b510be4335e9bb2bb11e55177f155982e18b584a9158a928da3e08.pdf"
+        },
+        "seite": 22,
+        "zitat": "Grundsteuer A) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360017",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Roemstedt_2024.pdf",
+          "abgerufen": "2026-12-17T13:06:19.826Z",
+          "sha256": "703480fb903c91dec309177bbc37d3527526ba9d20cb6fb7fe8eef5917459e47",
+          "mime": "application/pdf",
+          "bytes": 2627307,
+          "archivpfad": "archiv/70/703480fb903c91dec309177bbc37d3527526ba9d20cb6fb7fe8eef5917459e47.pdf"
+        },
+        "seite": 22,
+        "zitat": "Grundsteuer A) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360017",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Roemstedt_2025.pdf",
+          "abgerufen": "2026-12-17T13:06:15.343Z",
+          "sha256": "6f19f5353beb1085c7d723f930ffce1968f7364ffc127960658317285c2e115e",
+          "mime": "application/pdf",
+          "bytes": 4124920,
+          "archivpfad": "archiv/4b/4b6f238cdbf8a7395e63d6f07d8904ccabefafa021273d695afa59353a362660.pdf",
+          "auszug": {
+            "seiten": [
+              23
+            ],
+            "sha256": "4b6f238cdbf8a7395e63d6f07d8904ccabefafa021273d695afa59353a362660"
+          }
+        },
+        "seite": 23,
+        "zitat": "Grundsteuer A) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360017",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Roemstedt_2026.pdf",
+          "abgerufen": "2026-12-17T13:06:12.015Z",
+          "sha256": "48d569b1a14edc84fa194d63548c2d488ca2ae96034e0b3bd5ac917c500a1ee7",
+          "mime": "application/pdf",
+          "bytes": 2106275,
+          "archivpfad": "archiv/48/48d569b1a14edc84fa194d63548c2d488ca2ae96034e0b3bd5ac917c500a1ee7.pdf"
+        },
+        "seite": 20,
+        "zitat": "Grundsteuer A) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03360017",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Roemstedt_2023.pdf",
+          "abgerufen": "2026-12-17T13:06:21.164Z",
+          "sha256": "2048e99bb6b510be4335e9bb2bb11e55177f155982e18b584a9158a928da3e08",
+          "mime": "application/pdf",
+          "bytes": 1576479,
+          "archivpfad": "archiv/20/2048e99bb6b510be4335e9bb2bb11e55177f155982e18b584a9158a928da3e08.pdf"
+        },
+        "seite": 22,
+        "zitat": "(Grundsteuer B) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360017",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Roemstedt_2024.pdf",
+          "abgerufen": "2026-12-17T13:06:19.826Z",
+          "sha256": "703480fb903c91dec309177bbc37d3527526ba9d20cb6fb7fe8eef5917459e47",
+          "mime": "application/pdf",
+          "bytes": 2627307,
+          "archivpfad": "archiv/70/703480fb903c91dec309177bbc37d3527526ba9d20cb6fb7fe8eef5917459e47.pdf"
+        },
+        "seite": 22,
+        "zitat": "(Grundsteuer B) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360017",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 185,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Roemstedt_2025.pdf",
+          "abgerufen": "2026-12-17T13:06:15.343Z",
+          "sha256": "6f19f5353beb1085c7d723f930ffce1968f7364ffc127960658317285c2e115e",
+          "mime": "application/pdf",
+          "bytes": 4124920,
+          "archivpfad": "archiv/4b/4b6f238cdbf8a7395e63d6f07d8904ccabefafa021273d695afa59353a362660.pdf",
+          "auszug": {
+            "seiten": [
+              23
+            ],
+            "sha256": "4b6f238cdbf8a7395e63d6f07d8904ccabefafa021273d695afa59353a362660"
+          }
+        },
+        "seite": 23,
+        "zitat": "(Grundsteuer B) 185 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360017",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 185,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Roemstedt_2026.pdf",
+          "abgerufen": "2026-12-17T13:06:12.015Z",
+          "sha256": "48d569b1a14edc84fa194d63548c2d488ca2ae96034e0b3bd5ac917c500a1ee7",
+          "mime": "application/pdf",
+          "bytes": 2106275,
+          "archivpfad": "archiv/48/48d569b1a14edc84fa194d63548c2d488ca2ae96034e0b3bd5ac917c500a1ee7.pdf"
+        },
+        "seite": 20,
+        "zitat": "(Grundsteuer B) 185 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.bad-bevensen.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.bevensen-ebstorf.de/desktopdefault.aspx",
+      "ergebnis": "4 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/home/verwaltung-und-politik/politik/mitgliedsgemeinden/roemstedt.aspx",
+      "ergebnis": "4 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Homepage_Sitzungsuebersicht_beschlossene_Hebesaetze.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Roemstedt_2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 185"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Roemstedt_2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 185"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Roemstedt_2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 380"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Roemstedt_2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 380"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/2024.12.20_Beiblatt_Grundsteuerreform.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Kommunen_Fragen_Antwort_Katalog_Landesamt_fuer_Steuern_Nds_Stand_Juni_2024.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://lstn.niedersachsen.de/download/207909/Fragen-_Antwort-Katalog.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:06:25.230Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 185
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 185
+    }
+  ]
+}

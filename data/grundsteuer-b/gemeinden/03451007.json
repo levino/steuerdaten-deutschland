@@ -1,0 +1,302 @@
+{
+  "gemeinde": {
+    "ags": "03451007",
+    "name": "Westerstede",
+    "landkreis": "Ammerland"
+  },
+  "websites": [
+    "https://www.westerstede.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03451007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.westerstede.de/medien/dokumente/haushaltssatzung_2024_mit_auslegung.pdf?20240129151252",
+          "abgerufen": "2026-12-17T13:07:37.404Z",
+          "sha256": "de56679af5bbcd4e5689d2f16955a6248433d57d5f5788a7f06da0e809eeb12f",
+          "mime": "application/pdf",
+          "bytes": 85103,
+          "archivpfad": "archiv/de/de56679af5bbcd4e5689d2f16955a6248433d57d5f5788a7f06da0e809eeb12f.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03451007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.westerstede.de/medien/dokumente/haushaltssatzung_2026_mit_bekanntmachung.pdf?20260122160835",
+          "abgerufen": "2026-12-17T13:07:37.013Z",
+          "sha256": "2979aaa403dc703ca8c89e5abfc232bddaabe39f16c18daf3fef0bf57074bed1",
+          "mime": "application/pdf",
+          "bytes": 22047,
+          "archivpfad": "archiv/29/2979aaa403dc703ca8c89e5abfc232bddaabe39f16c18daf3fef0bf57074bed1.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03451007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 315,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.westerstede.de/medien/dokumente/haushaltssatzung_2024_mit_auslegung.pdf?20240129151252",
+          "abgerufen": "2026-12-17T13:07:37.404Z",
+          "sha256": "de56679af5bbcd4e5689d2f16955a6248433d57d5f5788a7f06da0e809eeb12f",
+          "mime": "application/pdf",
+          "bytes": 85103,
+          "archivpfad": "archiv/de/de56679af5bbcd4e5689d2f16955a6248433d57d5f5788a7f06da0e809eeb12f.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 315 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03451007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 280,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.westerstede.de/medien/dokumente/haushaltssatzung_2026_mit_bekanntmachung.pdf?20260122160835",
+          "abgerufen": "2026-12-17T13:07:37.013Z",
+          "sha256": "2979aaa403dc703ca8c89e5abfc232bddaabe39f16c18daf3fef0bf57074bed1",
+          "mime": "application/pdf",
+          "bytes": 22047,
+          "archivpfad": "archiv/29/2979aaa403dc703ca8c89e5abfc232bddaabe39f16c18daf3fef0bf57074bed1.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 280 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03451007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 325,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.westerstede.de/medien/dokumente/haushaltssatzung_2024_mit_auslegung.pdf?20240129151252",
+          "abgerufen": "2026-12-17T13:07:37.404Z",
+          "sha256": "de56679af5bbcd4e5689d2f16955a6248433d57d5f5788a7f06da0e809eeb12f",
+          "mime": "application/pdf",
+          "bytes": 85103,
+          "archivpfad": "archiv/de/de56679af5bbcd4e5689d2f16955a6248433d57d5f5788a7f06da0e809eeb12f.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 325 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03451007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 280,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.westerstede.de/medien/dokumente/haushaltssatzung_2026_mit_bekanntmachung.pdf?20260122160835",
+          "abgerufen": "2026-12-17T13:07:37.013Z",
+          "sha256": "2979aaa403dc703ca8c89e5abfc232bddaabe39f16c18daf3fef0bf57074bed1",
+          "mime": "application/pdf",
+          "bytes": 22047,
+          "archivpfad": "archiv/29/2979aaa403dc703ca8c89e5abfc232bddaabe39f16c18daf3fef0bf57074bed1.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 280 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.westerstede.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.westerstede.de/medien/dokumente/haushaltssatzung_2026_mit_bekanntmachung.pdf?20260122160835",
+      "ergebnis": "Regel: GrSt B 2026: 280"
+    },
+    {
+      "url": "https://www.westerstede.de/medien/dokumente/1._nachtragshaushaltssatzung_2025.pdf?20250731152529",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.westerstede.de/medien/dokumente/haushaltssatzung_2024_mit_auslegung.pdf?20240129151252",
+      "ergebnis": "Regel: GrSt B 2024: 325"
+    },
+    {
+      "url": "https://www.westerstede.de/medien/dokumente/nachtragshaushaltssatzung_2023.pdf?20231117115146",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.westerstede.de/medien/dokumente/bekanntmachung_ergebnis_wahl_des_stadtrates_stadt_westerstede.pdf?20260918103710",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.westerstede.de/medien/dokumente/wahlbekanntmachung_stichwahl_41_nkwo.pdf?20260918081901",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.westerstede.de/medien/dokumente/bekanntmachung_wahlergebnis_hvb_wahl_2026.pdf?20260915165941",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.westerstede.de/medien/dokumente/bekanntmachung_dritte_sitzung_wahlausschuss.pdf?20260909162657",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.westerstede.de/medien/dokumente/bekanntmachung_zweite_sitzung_wahlausschuss.pdf?20260909162526",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.westerstede.de/medien/dokumente/wahlbekanntmachung_nach_41_nkwo.pdf?20260904094158",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.westerstede.de/medien/dokumente/bekanntmachung_der_gemeinde_gem._30_nkwo_einsichtnahme_waehlerverzeichnis.pdf?20260813105410",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.westerstede.de/medien/dokumente/bekanntmachung_der_wahlvorschlaege_fuer_kommunalwahl.pdf?20260731082752",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.westerstede.de/medien/dokumente/bekanntmachung_wahlvorschlaege_direktwahl.pdf?20260730102512",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.westerstede.de/medien/dokumente/2026_wahlausschuss_mitglieder.pdf?20260623130325",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.westerstede.de/medien/dokumente/3._aenderungssatzung_zur_hauptsatzung_der_stadt_westerstede.pdf?20260107145221",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T13:07:41.511Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 325
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 280
+    }
+  ]
+}

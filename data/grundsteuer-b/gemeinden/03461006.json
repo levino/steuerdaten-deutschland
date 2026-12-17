@@ -1,0 +1,242 @@
+{
+  "gemeinde": {
+    "ags": "03461006",
+    "name": "Lemwerder",
+    "landkreis": "Wesermarsch"
+  },
+  "websites": [
+    "https://www.lemwerder.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03461006",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 385,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lemwerder.de/medien/dokumente/45_2026_bekanntmachung_haushaltssatzung_2026.pdf?20261014133816",
+          "abgerufen": "2026-12-17T13:18:27.512Z",
+          "sha256": "49821b2be9f82b2439d4c38e7a8cf3f74b4bdceeb7549fe332d5d749836e88ef",
+          "mime": "application/pdf",
+          "bytes": 60073,
+          "archivpfad": "archiv/49/49821b2be9f82b2439d4c38e7a8cf3f74b4bdceeb7549fe332d5d749836e88ef.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 385 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03461006",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lemwerder.de/medien/dokumente/45_2026_bekanntmachung_haushaltssatzung_2026.pdf?20261014133816",
+          "abgerufen": "2026-12-17T13:18:27.512Z",
+          "sha256": "49821b2be9f82b2439d4c38e7a8cf3f74b4bdceeb7549fe332d5d749836e88ef",
+          "mime": "application/pdf",
+          "bytes": 60073,
+          "archivpfad": "archiv/49/49821b2be9f82b2439d4c38e7a8cf3f74b4bdceeb7549fe332d5d749836e88ef.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03461006",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lemwerder.de/medien/dokumente/45_2026_bekanntmachung_haushaltssatzung_2026.pdf?20261014133816",
+          "abgerufen": "2026-12-17T13:18:27.512Z",
+          "sha256": "49821b2be9f82b2439d4c38e7a8cf3f74b4bdceeb7549fe332d5d749836e88ef",
+          "mime": "application/pdf",
+          "bytes": 60073,
+          "archivpfad": "archiv/49/49821b2be9f82b2439d4c38e7a8cf3f74b4bdceeb7549fe332d5d749836e88ef.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.lemwerder.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.lemwerder.de/medien/dokumente/45_2026_bekanntmachung_haushaltssatzung_2026.pdf?20261014133816",
+      "ergebnis": "Regel: GrSt B 2026: 370"
+    },
+    {
+      "url": "https://www.lemwerder.de/medien/dokumente/62_2026_bekanntmachung_ergaenzung_finanzen_und_rat_17.12.2026.pdf?20261211110621",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lemwerder.de/downloads/datei/MmRlNjJkZGY0NTBlZWRmNklnOVpJTy92bUhNWlg2TkFPVGh6ZUhFSTl3a2E3ZTFlQm16bnNiSCtHK2hBRmFodGlUQlRrR0NEWXY2czVYMGcyN0s4WkRGVU9hOTJQaHJDVHkyaUI5bzVyZUZLQlY5bVNxZUFPUDcwMDRyWWVERzdySXBOU0JQdDdJMEphKytUbVFtWE1YMXpUTkM4QVJZbGpoL2NuUGc1Qk1wRzNPV1hSWm9GdlF6VEcybEo1Y3l4b0Fxd0MwaDRBenUrRHVidw",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lemwerder.de/medien/dokumente/41_2026_bekanntmachung_fug_02.09.2026.pdf?20260903170151",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lemwerder.de/medien/dokumente/63_2026_bekanntmachung_energiebericht_2025.pdf?20261217083533",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.lemwerder.de/medien/dokumente/61_2026_bekanntmachung_enerpark_bpi42_und_aenderung_fplan.pdf?20261211084715",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lemwerder.de/medien/dokumente/59_2026_bekanntmachung_tennet_tso_conneforde_sottrum_baugrunduntersuchungen_vom_11.01._02.04.2027.pdf?20261217042626",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.lemwerder.de/medien/dokumente/57_2026_bekanntmachung_tennet_tso_gmbh_waldkartierungen_vom_14.12.2026_14.12.2027.pdf?20261126073426",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.lemwerder.de/medien/dokumente/56_2026_bekanntmachung_konstiuierende_sitzung_gemeinderat_19.11.2026.pdf?20261116171740",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lemwerder.de/medien/dokumente/54_2026_bekanntmachung_rattenbekaempfung.pdf?20261015191207",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lemwerder.de/medien/dokumente/53_2026_bekanntmachung_uebermittlungssperre.pdf?20261014134021",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lemwerder.de/medien/dokumente/52_2026_bekanntmachung_gewaesserschau_2026.pdf?20261014133907",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lemwerder.de/medien/dokumente/51_2026_bekanntmachung_satzung_ueber_die_ferienbetreuung_fuer_grundschulkinder_der_gemeinde_lemwerder.pdf?20261014133840",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lemwerder.de/medien/dokumente/50_2026_bekanntmachung_schule_rat_klima_08.10.2026.pdf?20261001073452",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lemwerder.de/downloads/datei/YTQ2OGU5NTAyOWVmNTNjZHNPdTRpcVVUVnM5aWo1SXFialpXSWZhWmlKRHJqRGdEellYa2JyMlZLRUdBZlJGQ01DVEllUjhOY0RXRjN5bDNuM1drTldNM2s5dExJUmxyWUpVdlgybmlBSS80Vm5wZ0x6L1R6ZFhyNkJyM1Z4cWxKR3hkcy96VHhVTjVXZTBvdlZ2LzdvQW1BblY1a3ZOQ0NleDVkTzF2dUVvS0ZJdzlwZHNXeHBYd1NQdz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:18:33.635Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 370
+    }
+  ]
+}

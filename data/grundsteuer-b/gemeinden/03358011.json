@@ -1,0 +1,242 @@
+{
+  "gemeinde": {
+    "ags": "03358011",
+    "name": "Grethem",
+    "landkreis": "Heidekreis"
+  },
+  "websites": [
+    "http://www.ahlden.info/",
+    "http://www.grethem.de"
+  ],
+  "belege": [
+    {
+      "ags": "03358011",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ahlden.info/de/gemeinde-grethem/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-grethem-2025.pdf?cid=6x1",
+          "abgerufen": "2026-12-17T13:03:14.470Z",
+          "sha256": "e69b447feec1e4dcd7802ca552c9961637830b9969d6c506ab52137634b68aac",
+          "mime": "application/pdf",
+          "bytes": 104648,
+          "archivpfad": "archiv/e6/e69b447feec1e4dcd7802ca552c9961637830b9969d6c506ab52137634b68aac.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer auf 340 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03358011",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 268,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ahlden.info/de/gemeinde-grethem/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-grethem-2025.pdf?cid=6x1",
+          "abgerufen": "2026-12-17T13:03:14.470Z",
+          "sha256": "e69b447feec1e4dcd7802ca552c9961637830b9969d6c506ab52137634b68aac",
+          "mime": "application/pdf",
+          "bytes": 104648,
+          "archivpfad": "archiv/e6/e69b447feec1e4dcd7802ca552c9961637830b9969d6c506ab52137634b68aac.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) auf 268 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03358011",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 242,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ahlden.info/de/gemeinde-grethem/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-grethem-2025.pdf?cid=6x1",
+          "abgerufen": "2026-12-17T13:03:14.470Z",
+          "sha256": "e69b447feec1e4dcd7802ca552c9961637830b9969d6c506ab52137634b68aac",
+          "mime": "application/pdf",
+          "bytes": 104648,
+          "archivpfad": "archiv/e6/e69b447feec1e4dcd7802ca552c9961637830b9969d6c506ab52137634b68aac.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) auf 242 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.ahlden.info/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.grethem.de",
+      "ergebnis": "8 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-grethem/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-grethem-2025.pdf?cid=6x1",
+      "ergebnis": "Regel: GrSt B 2025: 242"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-grethem/politik-verwaltung/ortsrecht-und-satzungen/haushalt-03-2025.pdf?cid=6x7",
+      "ergebnis": "Regel: GrSt B 2025: 242"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-grethem/politik-verwaltung/ortsrecht-und-satzungen/hundesteuersatzung-grethem.pdf?cid=139",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-grethem/politik-verwaltung/ortsrecht-und-satzungen/aufwandsentschaedigung-arbeitsfassung-2018.pdf?cid=13d",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-grethem/politik-verwaltung/ortsrecht-und-satzungen/geschaeftsordnung-2021-grethem.pdf?cid=13g",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-grethem/politik-verwaltung/ortsrecht-und-satzungen/gretheminanspruchnahme.pdf?cid=138",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-grethem/politik-verwaltung/ortsrecht-und-satzungen/kindergarten-satzung-gebuehren.pdf?cid=13b",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-grethem/politik-verwaltung/ortsrecht-und-satzungen/aufwandsentschaedigung-3.-aenderung.pdf?cid=13e",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-grethem/amtsblatt-und-bekanntgaben/bekanntmachungen/ratssitzungen/bekanntmachung-rat-grethem-2026-2.pdf?cid=9fp",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-grethem/amtsblatt-und-bekanntgaben/bekanntmachungen/bekanntmachung-archiv/ratssitzung-15-11-2021/bekanntmachung-rat-grethem.pdf?cid=1t9",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-grethem/amtsblatt-und-bekanntgaben/bekanntmachungen/bekanntmachung-archiv/suedlink/suedlink-grethem-07-2021.pdf?cid=1lv",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-grethem/amtsblatt-und-bekanntgaben/bekanntmachungen/bekanntmachung-archiv/projekt-suedlink/sued-link-aenderungsanzeige.pdf?cid=1th",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-grethem/amtsblatt-und-bekanntgaben/bekanntmachungen/bekanntmachung-archiv/suedlink-kartierung/suedlink-informiert.pdf?cid=1tl",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-grethem/buergerbus/buergerbusfahrplan-ab-15.06.2025.pdf?cid=6hy",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-grethem/oeffentliche-einrichtungen/kindertagesstaette-grethem/anmeldevordruck-kiga-grethem.pdf?cid=28g",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:03:22.512Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 242
+    }
+  ]
+}

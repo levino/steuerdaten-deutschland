@@ -17,7 +17,7 @@
       "fundstelle": {
         "dokument": {
           "url": "https://49b0545f-d41f-49ff-8c61-848cb3345a26.filesusr.com/ugd/8d18ca_6b86f91d10f84e94a9b70fccbb7ff6ca.pdf",
-          "abgerufen": "2026-12-17T12:54:22.429Z",
+          "abgerufen": "2026-12-17T13:18:10.177Z",
           "sha256": "0120fe9b94dff9b9e38e75ec464596e21ba71c978f9a0cd8c1586e8c5b027f89",
           "mime": "application/pdf",
           "bytes": 133329,
@@ -37,7 +37,7 @@
       "fundstelle": {
         "dokument": {
           "url": "https://49b0545f-d41f-49ff-8c61-848cb3345a26.filesusr.com/ugd/8d18ca_6b86f91d10f84e94a9b70fccbb7ff6ca.pdf",
-          "abgerufen": "2026-12-17T12:54:22.429Z",
+          "abgerufen": "2026-12-17T13:18:10.177Z",
           "sha256": "0120fe9b94dff9b9e38e75ec464596e21ba71c978f9a0cd8c1586e8c5b027f89",
           "mime": "application/pdf",
           "bytes": 133329,
@@ -57,7 +57,7 @@
       "fundstelle": {
         "dokument": {
           "url": "https://49b0545f-d41f-49ff-8c61-848cb3345a26.filesusr.com/ugd/8d18ca_6b86f91d10f84e94a9b70fccbb7ff6ca.pdf",
-          "abgerufen": "2026-12-17T12:54:22.429Z",
+          "abgerufen": "2026-12-17T13:18:10.177Z",
           "sha256": "0120fe9b94dff9b9e38e75ec464596e21ba71c978f9a0cd8c1586e8c5b027f89",
           "mime": "application/pdf",
           "bytes": 133329,
@@ -101,7 +101,7 @@
     },
     {
       "url": "https://www.visbek.de/_files/ugd/8d18ca_5f363461191f4282abd51182c221a9ac.pdf",
-      "ergebnis": "Fehler: fetch failed"
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
     },
     {
       "url": "https://www.visbek.de/_files/ugd/8d18ca_b09bc7620e1c4c1db016f0c9afaef1b2.pdf",
@@ -136,8 +136,63 @@
       "ergebnis": "keine Festsetzung mit Jahr gefunden"
     }
   ],
-  "lauf": "2026-12-17T12:54:31.286Z",
+  "lauf": "2026-12-17T13:18:15.617Z",
   "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 260
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 260
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 260
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 260
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 260
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 260
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 260
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 285
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 285
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 285
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 285
+    },
     {
       "jahr": 2018,
       "status": "unbelegt",

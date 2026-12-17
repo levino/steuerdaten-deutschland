@@ -1,0 +1,242 @@
+{
+  "gemeinde": {
+    "ags": "03359017",
+    "name": "Fredenbeck",
+    "landkreis": "Stade"
+  },
+  "websites": [
+    "http://www.fredenbeck.de",
+    "http://www.fredenbeck.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03359017",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2016,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.fredenbeck.de/medien/dokumente/vorbericht_haushaltsplan_2016_gemeinde_fredenbeck.pdf?20161116113453",
+          "abgerufen": "2026-12-17T13:04:50.648Z",
+          "sha256": "d501afdd2a79db99e4f28e596b8bf31e806558f7b8304e877d292bfdf5a5cd00",
+          "mime": "application/pdf",
+          "bytes": 1496493,
+          "archivpfad": "archiv/d5/d501afdd2a79db99e4f28e596b8bf31e806558f7b8304e877d292bfdf5a5cd00.pdf"
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2016"
+      }
+    },
+    {
+      "ags": "03359017",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2016,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.fredenbeck.de/medien/dokumente/vorbericht_haushaltsplan_2016_gemeinde_fredenbeck.pdf?20161116113453",
+          "abgerufen": "2026-12-17T13:04:50.648Z",
+          "sha256": "d501afdd2a79db99e4f28e596b8bf31e806558f7b8304e877d292bfdf5a5cd00",
+          "mime": "application/pdf",
+          "bytes": 1496493,
+          "archivpfad": "archiv/d5/d501afdd2a79db99e4f28e596b8bf31e806558f7b8304e877d292bfdf5a5cd00.pdf"
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2016"
+      }
+    },
+    {
+      "ags": "03359017",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2016,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.fredenbeck.de/medien/dokumente/vorbericht_haushaltsplan_2016_gemeinde_fredenbeck.pdf?20161116113453",
+          "abgerufen": "2026-12-17T13:04:50.648Z",
+          "sha256": "d501afdd2a79db99e4f28e596b8bf31e806558f7b8304e877d292bfdf5a5cd00",
+          "mime": "application/pdf",
+          "bytes": 1496493,
+          "archivpfad": "archiv/d5/d501afdd2a79db99e4f28e596b8bf31e806558f7b8304e877d292bfdf5a5cd00.pdf"
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2016"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.fredenbeck.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.fredenbeck.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.fredenbeck.de/downloads/datei/YTgyYTYwOWU5NzExM2IxNWUwMkhWKzBBZCtUYUZGTmhvTzNzcUZhek5ISmZiTTRlYmJHYUZ4VUhOOWVnVGFMSzBiak95OVdLSlBDMzY2a3BHRGdxTS9IOTVVVXQzR1ZsNmVGdjAzakJHSGdYUDE4YmZoWmxYVXM2SjdrMmlJZ3hJalNWaVZkRkx5WjJmNnhiTTVDL1ovUzNOanJzTDJkOSt1eGttRlZCRTV4WWRmbXQrOHpmSXMxT3hkZz0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.fredenbeck.de/downloads/datei/MjBiZmVjM2M3M2UxZTJkMVg2Vk90VC9tYktvYUJqN2piUVFqU0lrOTFLNXlISzdwcmNyRUNhTnRna1pqaC9zVnhadnJPbmRhRDRzZ2hvbmRydkJCaFdGZXMzVFpQVThmdGJiOUVUWStOOEpiNXJWbXd0SUVMWFVtb3RiWDB2eFFJMUhGL0FxbmJkR2trZlFvSVRMUUgzVVJPc0dPRkV1M0txRVZpbG5hcFlnTzh1VUlhOEl3dDl2YW00ND0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.fredenbeck.de/downloads/datei/NTliOGM1NWJkNTNiYmIxN1RtcFlGZXBGQzZvVmxEYjZLTHNDb1YrZnkxUFdNbjhNaG1PYm5GNkpNT3J0anVlS29Kd1RXQ2grMGh3QTJLTHZmc1VibVRUZFRYRE1Nd1dad1p2ZkNUSkdvL0EreCtaV2kxaFhEUE13NHFudnZzUm05VTB4YXhhbjg2czN3UXhkcC9tOFF4TTRxWHpuNS80OHE0aDlvRHFZcDg3WnpQU0EzeVFnakVnQ1R1ZjVLZDByZ011eWx1OEFJMjdSTU9qSg",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.fredenbeck.de/medien/dokumente/2020_11_18_sepa_lastschriftmandat__1__.pdf?20230731075344",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.fredenbeck.de/downloads/datei/OThlMzNiNjUzNTA0MWVkNDlUMHFycjZoWjZaMlJLMUNPOUlqc2xkRCtiZVhTbjB1dld6NFZZTmZONzRvWnp2UjQwaHhoYXZPNHZxaWl6aERJa2M4S0trekVhYnMzNlltT2tSdXk4ZlMxYW9OZ01ObXJrOEZPVTZVbmZFcER3YUNMbVdjc3N1ZGU1Nk4wTWlnMmpwaDMzaHJhUHZCNHJzeEV6VVQzOCtPcTdEdzdpaVBGTmFRMXZwU1pjRT0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.fredenbeck.de/downloads/datei/YWU5M2M3YjVlOTFjZGE2MWwzY0R3SEFPTTBjbTlmTTBUVXVrY1JiQ0Qwb2NKOXBFbUVyTzRDbTdqV1ZwVzdwalhjQjNxeEZ6b1IyNWZwYzVNcjlJRmIvc0kwaUVId0VCdEVSOTRHaFZ2cXR2ZDJSdWdIL05MTzArWDYxUElJSUhMRHRENDNqRm1YOG5YeWtWdVlObGs1RnB0L2hYQWhVRnpXV0Z5SjFjZm12TjRVQlFNR2lVQ1R5TTZIYz0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.fredenbeck.de/medien/dokumente/haushaltsplan_2017_samtgemeinde_fredenbeck.pdf?20170522093944",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.fredenbeck.de/medien/dokumente/vorbericht_haushaltsplan_2016_samtgemeinde_fredenbeck.pdf?20161116105328",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.fredenbeck.de/medien/dokumente/vorbericht_haushaltsplan_2016_gemeinde_deinste.pdf?20161116113332",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.fredenbeck.de/medien/dokumente/vorbericht_haushaltsplan_2016_gemeinde_fredenbeck.pdf?20161116113453",
+      "ergebnis": "Regel: GrSt B 2016: 400"
+    },
+    {
+      "url": "https://www.fredenbeck.de/medien/dokumente/vorbericht_haushaltsplan_2016_gemeinde_kutenholz.pdf?20161116113538",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.fredenbeck.de/medien/dokumente/struktur_fluechtlinge_12_2015.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.fredenbeck.de/downloads/datei/NmUzZmQ0NzQ0MzliNDgwYlpWNnNUN1luRitjL25EdDRQaHNxNVBUVFNEWkJGYm4vQXhQZVlCM0VjY2w2Y21XaGRSMXdxcWU2NmQ2aVhDY3VFbjhLYy9ZRXh5WVNpMFpzNTN1S0dtU3ZnNGhFcURVZis4cVNxbDE1VnNkc0xHZG8yR21iQ0F0UHhaaXBpdTc2UGFQQUplTFl0U3hFWUFQdXNqaDkvSU4wVkZNV3ZaRm9wTXBsS0NwUDUxdz0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.fredenbeck.de/downloads/datei/YTgyNWE5MWU4MDNlYTE1MmxRVUNaOHdLQUhXZGJXSGU4OWgxcDlQZWc1am1XV2RGTENQd2YyTEh4TmxjVVZMdE82MVE1OEZmTzB2UXdxaE9lcUtwS0tJV1BZSzJkMG9YSGtvczNjb1dteXlIR1YwYmtZQnNQK3czaTE0WXFrZTAyQUR0Q2F0MDBqQ25aR0MvZEdERDhBbXVXVU8rMEtVQjErL1MzdDQ1N2lxMk1rWE1zR1ZKV1Y1UEVKUT0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.fredenbeck.de/downloads/datei/NWE4NmIyNTc5MDU3NTNjMmx2dThKdDhLU0NILzBQOU1lSkZ2bm1Xc1NzMG9rQ1BQUTU2cnNVZC9adit3Q3JHRmwxTWk5NXhmNExWRDNZSEZlMGE3SEhtMVdPZnlONDVCVnlVc3RremNXa1JFUmVJeDEzTUtpY3NlQVBUVDRKWUhKTmVIRy9hbzNUd3crUHdLUFBNL2ZnUklHZjNWZUNTSjA4YTUwZDA1UDJtOTdkN3FzUi9qUkRFU0xHaz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:05:03.307Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2016,
+      "status": "bestaetigt",
+      "gefunden": 400
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 545
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 435
+    }
+  ]
+}

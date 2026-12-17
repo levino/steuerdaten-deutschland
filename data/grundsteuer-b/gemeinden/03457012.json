@@ -1,0 +1,237 @@
+{
+  "gemeinde": {
+    "ags": "03457012",
+    "name": "Jemgum",
+    "landkreis": "Leer"
+  },
+  "websites": [
+    "https://www.jemgum.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03457012",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/2/8/0/Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_die_Grund-_und_Gewerbesteuer_in_der_Gemeinde_Jemgum_Hebesatzsatzung_2025.pdf",
+          "abgerufen": "2026-12-17T13:14:51.463Z",
+          "sha256": "f2ebfa1adfc9c4ec555e8f8b6e051a29d5321c31f3dea524094b76712ec6b284",
+          "mime": "application/pdf",
+          "bytes": 324792,
+          "archivpfad": "archiv/f2/f2ebfa1adfc9c4ec555e8f8b6e051a29d5321c31f3dea524094b76712ec6b284.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 390 V. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03457012",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/2/8/0/Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_die_Grund-_und_Gewerbesteuer_in_der_Gemeinde_Jemgum_Hebesatzsatzung_2025.pdf",
+          "abgerufen": "2026-12-17T13:14:51.463Z",
+          "sha256": "f2ebfa1adfc9c4ec555e8f8b6e051a29d5321c31f3dea524094b76712ec6b284",
+          "mime": "application/pdf",
+          "bytes": 324792,
+          "archivpfad": "archiv/f2/f2ebfa1adfc9c4ec555e8f8b6e051a29d5321c31f3dea524094b76712ec6b284.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 390 V. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03457012",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 234,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/2/8/0/Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_die_Grund-_und_Gewerbesteuer_in_der_Gemeinde_Jemgum_Hebesatzsatzung_2025.pdf",
+          "abgerufen": "2026-12-17T13:14:51.463Z",
+          "sha256": "f2ebfa1adfc9c4ec555e8f8b6e051a29d5321c31f3dea524094b76712ec6b284",
+          "mime": "application/pdf",
+          "bytes": 324792,
+          "archivpfad": "archiv/f2/f2ebfa1adfc9c4ec555e8f8b6e051a29d5321c31f3dea524094b76712ec6b284.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 234 V. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.jemgum.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/2/8/0/Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_die_Grund-_und_Gewerbesteuer_in_der_Gemeinde_Jemgum_Hebesatzsatzung_2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 234"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/4/8/2/5/3/Bekanntmachtung_Haushaltssatzung_2022_neu.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/5/8/3/6/4/Bekanntmachung-Haushaltssatzung_2022_neu.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/8/6/5/1/8/2025_10_2025_Bekanntmachung_FWTDP_029_2025_am_27.1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/5/8/3/6/4/Bekanntmachtung_Haushaltssatzung_2022_neu.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/6/2/3/0/7/Bekanntmachung_Amtsblatt-_Bebauungsplanes_Nr._0615_Jemgum_Toter_Weg_.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/5/8/3/9/4/Bekanntmachung_Zeitung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/5/5/5/5/9/Bekanntmachung_Aufstellung_des_Bebauungsplanes_Nr._0615_Jemgum_Toter_Weg_.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/2/7/9/Satzung_der_Gemeinde_Jemgum_ueber_die_Erhebung_einer_Zweitwohnungssteuer.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/4/2/4/3/0/9._Satzung_zur_nderung_der_Abwasserbeseitigungsabgabensatzung_mit_Unterschrift.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/4/2/4/3/0/8._AEnderung_Abwasserbeseitigung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/9/8/0/1/6/Scan_2026-09-17_09-23-09.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/9/7/9/6/8/Scan_2026-09-16_10-28-20.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/9/7/3/2/5/Scan_2026-08-26_11-23-43.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/9/5/0/7/8/Bekanntmachung_Zusammensetzung_Wahlausschuss.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:14:58.285Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 234
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "gemeinde": {
+    "ags": "03459013",
+    "name": "Bohmte",
+    "landkreis": "Osnabrück"
+  },
+  "websites": [
+    "https://www.bohmte.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03459013",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 395,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bohmte.de/city_info/display/dokument/show.cfm?region_id=5&id=1005",
+          "abgerufen": "2026-12-17T13:16:53.877Z",
+          "sha256": "7ffb27bff331bfbc8a2c5d9fe575de8f0b468f5c9a675da4bc016efcd0f847fe",
+          "mime": "application/pdf",
+          "bytes": 264773,
+          "archivpfad": "archiv/7f/7ffb27bff331bfbc8a2c5d9fe575de8f0b468f5c9a675da4bc016efcd0f847fe.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 395 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03459013",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bohmte.de/city_info/display/dokument/show.cfm?region_id=5&id=1005",
+          "abgerufen": "2026-12-17T13:16:53.877Z",
+          "sha256": "7ffb27bff331bfbc8a2c5d9fe575de8f0b468f5c9a675da4bc016efcd0f847fe",
+          "mime": "application/pdf",
+          "bytes": 264773,
+          "archivpfad": "archiv/7f/7ffb27bff331bfbc8a2c5d9fe575de8f0b468f5c9a675da4bc016efcd0f847fe.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03459013",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bohmte.de/city_info/display/dokument/show.cfm?region_id=5&id=1005",
+          "abgerufen": "2026-12-17T13:16:53.877Z",
+          "sha256": "7ffb27bff331bfbc8a2c5d9fe575de8f0b468f5c9a675da4bc016efcd0f847fe",
+          "mime": "application/pdf",
+          "bytes": 264773,
+          "archivpfad": "archiv/7f/7ffb27bff331bfbc8a2c5d9fe575de8f0b468f5c9a675da4bc016efcd0f847fe.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 360 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.bohmte.de/",
+      "ergebnis": "6 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bohmte.de/city_info/display/dokument/show.cfm?region_id=5&id=1005",
+      "ergebnis": "Regel: GrSt B 2026: 360"
+    },
+    {
+      "url": "https://www.bohmte.de/city_info/display/dokument/show.cfm?region_id=5&id=1009",
+      "ergebnis": "Regel: GrSt B 2026: 360"
+    },
+    {
+      "url": "https://www.bohmte.de/city_info/display/dokument/show.cfm?region_id=5&id=1006",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bohmte.de/city_info/display/dokument/show.cfm?region_id=5&id=984",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bohmte.de/city_info/display/dokument/show.cfm?region_id=5&id=938",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bohmte.de/city_info/display/dokument/show.cfm?region_id=5&id=1073",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:17:03.409Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 360
+    }
+  ]
+}

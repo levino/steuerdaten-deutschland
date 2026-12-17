@@ -1,0 +1,297 @@
+{
+  "gemeinde": {
+    "ags": "03453013",
+    "name": "Saterland",
+    "landkreis": "Cloppenburg"
+  },
+  "websites": [
+    "https://www.saterland.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03453013",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.saterland.de/PDF/Hebesatzsatzung_f%C3%BCr_die_Realsteuern_der_Gemeinde_Saterland_vom_12_12_2022.PDF?ObjSvrID=3959&ObjID=83&ObjLa=1&Ext=PDF&WTR=1&_ts=1701017661",
+          "abgerufen": "2026-12-17T13:09:41.029Z",
+          "sha256": "299991af9d55d84fa88ed44fbb7c22913f1d6639a397eda4804123094823c1cb",
+          "mime": "application/pdf",
+          "bytes": 103163,
+          "archivpfad": "archiv/29/299991af9d55d84fa88ed44fbb7c22913f1d6639a397eda4804123094823c1cb.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "tritt zum 01.01.2023 in Kraft"
+      }
+    },
+    {
+      "ags": "03453013",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.saterland.de/PDF/Hebesatzsatzung_f%C3%BCr_die_Realsteuern_der_Gemeinde_Saterland_vom_12_12_2022_in_der_Fassung_der_1_%C3%84nderung_vom_16_12_2024.PDF?ObjSvrID=3959&ObjID=879&ObjLa=1&Ext=PDF&WTR=1&_ts=1734597735",
+          "abgerufen": "2026-12-17T13:09:40.622Z",
+          "sha256": "7aba6b4ac644c3559bd489cdb8692c4ec23b8c86c7b11a07afef9defee49fc0b",
+          "mime": "application/pdf",
+          "bytes": 55937,
+          "archivpfad": "archiv/7a/7aba6b4ac644c3559bd489cdb8692c4ec23b8c86c7b11a07afef9defee49fc0b.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03453013",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.saterland.de/PDF/Hebesatzsatzung_f%C3%BCr_die_Realsteuern_der_Gemeinde_Saterland_vom_12_12_2022.PDF?ObjSvrID=3959&ObjID=83&ObjLa=1&Ext=PDF&WTR=1&_ts=1701017661",
+          "abgerufen": "2026-12-17T13:09:41.029Z",
+          "sha256": "299991af9d55d84fa88ed44fbb7c22913f1d6639a397eda4804123094823c1cb",
+          "mime": "application/pdf",
+          "bytes": 103163,
+          "archivpfad": "archiv/29/299991af9d55d84fa88ed44fbb7c22913f1d6639a397eda4804123094823c1cb.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A 360 v. H.",
+        "jahresangabe": "tritt zum 01.01.2023 in Kraft"
+      }
+    },
+    {
+      "ags": "03453013",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.saterland.de/PDF/Hebesatzsatzung_f%C3%BCr_die_Realsteuern_der_Gemeinde_Saterland_vom_12_12_2022_in_der_Fassung_der_1_%C3%84nderung_vom_16_12_2024.PDF?ObjSvrID=3959&ObjID=879&ObjLa=1&Ext=PDF&WTR=1&_ts=1734597735",
+          "abgerufen": "2026-12-17T13:09:40.622Z",
+          "sha256": "7aba6b4ac644c3559bd489cdb8692c4ec23b8c86c7b11a07afef9defee49fc0b",
+          "mime": "application/pdf",
+          "bytes": 55937,
+          "archivpfad": "archiv/7a/7aba6b4ac644c3559bd489cdb8692c4ec23b8c86c7b11a07afef9defee49fc0b.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A 360 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03453013",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.saterland.de/PDF/Hebesatzsatzung_f%C3%BCr_die_Realsteuern_der_Gemeinde_Saterland_vom_12_12_2022.PDF?ObjSvrID=3959&ObjID=83&ObjLa=1&Ext=PDF&WTR=1&_ts=1701017661",
+          "abgerufen": "2026-12-17T13:09:41.029Z",
+          "sha256": "299991af9d55d84fa88ed44fbb7c22913f1d6639a397eda4804123094823c1cb",
+          "mime": "application/pdf",
+          "bytes": 103163,
+          "archivpfad": "archiv/29/299991af9d55d84fa88ed44fbb7c22913f1d6639a397eda4804123094823c1cb.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer B 380 v. H.",
+        "jahresangabe": "tritt zum 01.01.2023 in Kraft"
+      }
+    },
+    {
+      "ags": "03453013",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.saterland.de/PDF/Hebesatzsatzung_f%C3%BCr_die_Realsteuern_der_Gemeinde_Saterland_vom_12_12_2022_in_der_Fassung_der_1_%C3%84nderung_vom_16_12_2024.PDF?ObjSvrID=3959&ObjID=879&ObjLa=1&Ext=PDF&WTR=1&_ts=1734597735",
+          "abgerufen": "2026-12-17T13:09:40.622Z",
+          "sha256": "7aba6b4ac644c3559bd489cdb8692c4ec23b8c86c7b11a07afef9defee49fc0b",
+          "mime": "application/pdf",
+          "bytes": 55937,
+          "archivpfad": "archiv/7a/7aba6b4ac644c3559bd489cdb8692c4ec23b8c86c7b11a07afef9defee49fc0b.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer B 300 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.saterland.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.saterland.de/PDF/Hebesatzsatzung_f%C3%BCr_die_Realsteuern_der_Gemeinde_Saterland_vom_12_12_2022_in_der_Fassung_der_1_%C3%84nderung_vom_16_12_2024.PDF?ObjSvrID=3959&ObjID=879&ObjLa=1&Ext=PDF&WTR=1&_ts=1734597735",
+      "ergebnis": "Regel: GrSt B 2025: 300"
+    },
+    {
+      "url": "https://www.saterland.de/PDF/Hebesatzsatzung_f%C3%BCr_die_Realsteuern_der_Gemeinde_Saterland_vom_12_12_2022.PDF?ObjSvrID=3959&ObjID=83&ObjLa=1&Ext=PDF&WTR=1&_ts=1701017661",
+      "ergebnis": "Regel: GrSt B 2023: 380"
+    },
+    {
+      "url": "https://www.saterland.de/PDF/elektronisches_Amtsblatt_30_2026.PDF?ObjSvrID=3959&ObjID=1183&ObjLa=1&Ext=PDF&WTR=1&_ts=1797231916",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.saterland.de/PDF/elektronisches_Amtsblatt_29_2026.PDF?ObjSvrID=3959&ObjID=1182&ObjLa=1&Ext=PDF&WTR=1&_ts=1796641585",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.saterland.de/PDF/elektronisches_Amtsblatt_28_2026.PDF?ObjSvrID=3959&ObjID=1168&ObjLa=1&Ext=PDF&WTR=1&_ts=1794479428",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.saterland.de/PDF/elektronisches_Amtsblatt_27_2026.PDF?ObjSvrID=3959&ObjID=1165&ObjLa=1&Ext=PDF&WTR=1&_ts=1793281529",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.saterland.de/PDF/elektronisches_Amtsblatt_26_2026.PDF?ObjSvrID=3959&ObjID=1163&ObjLa=1&Ext=PDF&WTR=1&_ts=1792657058",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.saterland.de/PDF/elektronisches_Amtsblatt_25_2026.PDF?ObjSvrID=3959&ObjID=1155&ObjLa=1&Ext=PDF&WTR=1&_ts=1792058152",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.saterland.de/PDF/elektronisches_Amtsblatt_24_2026.PDF?ObjSvrID=3959&ObjID=1151&ObjLa=1&Ext=PDF&WTR=1&_ts=1791756609",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.saterland.de/PDF/elektronisches_Amtsblatt_23_2026.PDF?ObjSvrID=3959&ObjID=1148&ObjLa=1&Ext=PDF&WTR=1&_ts=1793002043",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.saterland.de/PDF/elektronisches_Amtsblatt_22_2026.PDF?ObjSvrID=3959&ObjID=1143&ObjLa=1&Ext=PDF&WTR=1&_ts=1790934148",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.saterland.de/PDF/elektronisches_Amtsblatt_21_2026.PDF?ObjSvrID=3959&ObjID=1141&ObjLa=1&Ext=PDF&WTR=1&_ts=1790932125",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.saterland.de/PDF/elektronisches_Amtsblatt_20_2026.PDF?ObjSvrID=3959&ObjID=1140&ObjLa=1&Ext=PDF&WTR=1&_ts=1790676539",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.saterland.de/PDF/elektronisches_Amtsblatt_19_2026.PDF?ObjSvrID=3959&ObjID=1137&ObjLa=1&Ext=PDF&WTR=1&_ts=1790064039",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.saterland.de/PDF/elektronisches_Amtsblatt_18_2026.PDF?ObjSvrID=3959&ObjID=1136&ObjLa=1&Ext=PDF&WTR=1&_ts=1789645219",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:09:45.486Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 300
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "gemeinde": {
+    "ags": "03454021",
+    "name": "Herzlake",
+    "landkreis": "Emsland"
+  },
+  "websites": [
+    "http://www.herzlake.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03454021",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/07-2026.pdf?cid=2vg",
+          "abgerufen": "2026-12-17T13:10:42.527Z",
+          "sha256": "9cbcc5d192deffd67dc2e12da4cf630f28bb3db39f866a6d06f2cb294235dfdd",
+          "mime": "application/pdf",
+          "bytes": 266243,
+          "archivpfad": "archiv/9c/9cbcc5d192deffd67dc2e12da4cf630f28bb3db39f866a6d06f2cb294235dfdd.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03454021",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2026,
+        "wert": 258,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/07-2026.pdf?cid=2vg",
+            "abgerufen": "2026-12-17T13:10:42.527Z",
+            "sha256": "9cbcc5d192deffd67dc2e12da4cf630f28bb3db39f866a6d06f2cb294235dfdd",
+            "mime": "application/pdf",
+            "bytes": 266243,
+            "archivpfad": "archiv/9c/9cbcc5d192deffd67dc2e12da4cf630f28bb3db39f866a6d06f2cb294235dfdd.pdf"
+          },
+          "seite": 3,
+          "zitat": "(Grundsteuer B) 258 v. H.",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      },
+      {
+        "ags": "03454021",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2026,
+        "wert": 300,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/10-2026.pdf?cid=31m",
+            "abgerufen": "2026-12-17T13:10:43.490Z",
+            "sha256": "df97f7546a1aef98b3494117a9eebe8575bc36aa06c9033ca3d16f453e114da5",
+            "mime": "application/pdf",
+            "bytes": 358434,
+            "archivpfad": "archiv/df/df97f7546a1aef98b3494117a9eebe8575bc36aa06c9033ca3d16f453e114da5.pdf"
+          },
+          "seite": 3,
+          "zitat": "(Grundsteuer B) 300 v. H",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      },
+      {
+        "ags": "03454021",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2026,
+        "wert": 280,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/12-2026.pdf?cid=32a",
+            "abgerufen": "2026-12-17T13:10:44.024Z",
+            "sha256": "37d94be5eababc830d3b3afb160e31e86e61a6b44d75378e0f15c3659519f146",
+            "mime": "application/pdf",
+            "bytes": 252967,
+            "archivpfad": "archiv/37/37d94be5eababc830d3b3afb160e31e86e61a6b44d75378e0f15c3659519f146.pdf"
+          },
+          "seite": 3,
+          "zitat": "(Grundsteuer B) 280 v. H.",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03454021",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2026,
+        "wert": 258,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/07-2026.pdf?cid=2vg",
+            "abgerufen": "2026-12-17T13:10:42.527Z",
+            "sha256": "9cbcc5d192deffd67dc2e12da4cf630f28bb3db39f866a6d06f2cb294235dfdd",
+            "mime": "application/pdf",
+            "bytes": 266243,
+            "archivpfad": "archiv/9c/9cbcc5d192deffd67dc2e12da4cf630f28bb3db39f866a6d06f2cb294235dfdd.pdf"
+          },
+          "seite": 3,
+          "zitat": "Grundsteuer A) 258 v. H.",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      },
+      {
+        "ags": "03454021",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2026,
+        "wert": 300,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/10-2026.pdf?cid=31m",
+            "abgerufen": "2026-12-17T13:10:43.490Z",
+            "sha256": "df97f7546a1aef98b3494117a9eebe8575bc36aa06c9033ca3d16f453e114da5",
+            "mime": "application/pdf",
+            "bytes": 358434,
+            "archivpfad": "archiv/df/df97f7546a1aef98b3494117a9eebe8575bc36aa06c9033ca3d16f453e114da5.pdf"
+          },
+          "seite": 3,
+          "zitat": "Grundsteuer A) 300 v. H",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      },
+      {
+        "ags": "03454021",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2026,
+        "wert": 280,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/12-2026.pdf?cid=32a",
+            "abgerufen": "2026-12-17T13:10:44.024Z",
+            "sha256": "37d94be5eababc830d3b3afb160e31e86e61a6b44d75378e0f15c3659519f146",
+            "mime": "application/pdf",
+            "bytes": 252967,
+            "archivpfad": "archiv/37/37d94be5eababc830d3b3afb160e31e86e61a6b44d75378e0f15c3659519f146.pdf"
+          },
+          "seite": 3,
+          "zitat": "Grundsteuer A) 280 v. H.",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "http://www.herzlake.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/01-2026.pdf?cid=2p1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/02-2026.pdf?cid=2n4",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/03-2026.pdf?cid=2ov",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/04-2026.pdf?cid=2pp",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/05-2026.pdf?cid=2yv",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/06-2026.pdf?cid=2va",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/07-2026.pdf?cid=2vg",
+      "ergebnis": "Regel: GrSt B 2026: 258"
+    },
+    {
+      "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/08-2026.pdf?cid=2ys",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/09-2026.pdf?cid=31a",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/10-2026.pdf?cid=31m",
+      "ergebnis": "Regel: GrSt B 2026: 300"
+    },
+    {
+      "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/11-2026.pdf?cid=31y",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/12-2026.pdf?cid=32a",
+      "ergebnis": "Regel: GrSt B 2026: 280"
+    },
+    {
+      "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/13-2026.pdf?cid=32m",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/14-2026.pdf?cid=32y",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.herzlake.de/dokumente/amtsblaetter/2026/15-2026.pdf?cid=34m",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:10:44.990Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 305
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 305
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 305
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 305
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 305
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 305
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 305
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 300
+    }
+  ]
+}

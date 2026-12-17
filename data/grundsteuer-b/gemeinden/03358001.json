@@ -1,0 +1,788 @@
+{
+  "gemeinde": {
+    "ags": "03358001",
+    "name": "Ahlden (Aller)",
+    "landkreis": "Heidekreis"
+  },
+  "websites": [
+    "http://www.ahlden.de/",
+    "http://www.ahlden.info/"
+  ],
+  "belege": [],
+  "widersprueche": [
+    [
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 357,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-1-2025.pdf?cid=2m4",
+            "abgerufen": "2026-12-17T13:03:11.648Z",
+            "sha256": "7cfd63618df2579f8f6060e592d4510504912066fd355522be202e87d9b8b353",
+            "mime": "application/pdf",
+            "bytes": 169418,
+            "archivpfad": "archiv/7c/7cfd63618df2579f8f6060e592d4510504912066fd355522be202e87d9b8b353.pdf"
+          },
+          "seite": 2,
+          "zitat": "(Grundsteuer B) auf 357 v.H.",
+          "jahresangabe": "tritt am 01.01.2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 258,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl-m-genehmigung-01-2025.pdf?cid=7dp",
+            "abgerufen": "2026-12-17T13:03:12.413Z",
+            "sha256": "12425a9f401052d1e4011ad1c75bb9291291c9c6de46b9ab5155e498af61fc3f",
+            "mime": "application/pdf",
+            "bytes": 104478,
+            "archivpfad": "archiv/12/12425a9f401052d1e4011ad1c75bb9291291c9c6de46b9ab5155e498af61fc3f.pdf"
+          },
+          "seite": 2,
+          "zitat": "(Grundsteuer B) auf 258 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 258,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/flecken-ahlden-aller/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl-m-genehmigung-01-2025.pdf?cid=7dp",
+            "abgerufen": "2026-12-17T13:03:12.891Z",
+            "sha256": "12425a9f401052d1e4011ad1c75bb9291291c9c6de46b9ab5155e498af61fc3f",
+            "mime": "application/pdf",
+            "bytes": 104478,
+            "archivpfad": "archiv/12/12425a9f401052d1e4011ad1c75bb9291291c9c6de46b9ab5155e498af61fc3f.pdf"
+          },
+          "seite": 2,
+          "zitat": "(Grundsteuer B) auf 258 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 263,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-2025.pdf?cid=6y7",
+            "abgerufen": "2026-12-17T13:03:13.115Z",
+            "sha256": "83c6e8f3de3f67fa930b9395637eb864ef6764874c3f2745beeb699c63be5b76",
+            "mime": "application/pdf",
+            "bytes": 127147,
+            "archivpfad": "archiv/83/83c6e8f3de3f67fa930b9395637eb864ef6764874c3f2745beeb699c63be5b76.pdf"
+          },
+          "seite": 2,
+          "zitat": "(Grundsteuer B) auf 263 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 242,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/gemeinde-grethem/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-grethem-2025.pdf?cid=6x1",
+            "abgerufen": "2026-12-17T13:03:13.375Z",
+            "sha256": "e69b447feec1e4dcd7802ca552c9961637830b9969d6c506ab52137634b68aac",
+            "mime": "application/pdf",
+            "bytes": 104648,
+            "archivpfad": "archiv/e6/e69b447feec1e4dcd7802ca552c9961637830b9969d6c506ab52137634b68aac.pdf"
+          },
+          "seite": 2,
+          "zitat": "(Grundsteuer B) auf 242 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 200,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-04-2025.pdf?cid=6yd",
+            "abgerufen": "2026-12-17T13:03:13.605Z",
+            "sha256": "3d665792d6d83b19800b7d7e6dc10f66ff231ccf280a3f5935f48978dfb17972",
+            "mime": "application/pdf",
+            "bytes": 105181,
+            "archivpfad": "archiv/3d/3d665792d6d83b19800b7d7e6dc10f66ff231ccf280a3f5935f48978dfb17972.pdf"
+          },
+          "seite": 2,
+          "zitat": "(Grundsteuer B) auf 200 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 357,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-mit-genehmigung-2025.pdf?cid=7ba",
+            "abgerufen": "2026-12-17T13:03:13.807Z",
+            "sha256": "83b4fea6750a020971cba0cbac76f2af9da166199503dbfd18f97c011b9d47db",
+            "mime": "application/pdf",
+            "bytes": 125379,
+            "archivpfad": "archiv/83/83b4fea6750a020971cba0cbac76f2af9da166199503dbfd18f97c011b9d47db.pdf"
+          },
+          "seite": 2,
+          "zitat": "(Grundsteuer B) auf 357 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 242,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-5-2025.pdf?cid=6vj",
+            "abgerufen": "2026-12-17T13:03:16.801Z",
+            "sha256": "6ce06309d73ce7650da8793aef869fbe06ca190784a2443ccf6cf04284a031d3",
+            "mime": "application/pdf",
+            "bytes": 211975,
+            "archivpfad": "archiv/6c/6ce06309d73ce7650da8793aef869fbe06ca190784a2443ccf6cf04284a031d3.pdf"
+          },
+          "seite": 4,
+          "zitat": "(Grundsteuer B) auf 242 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 357,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-8-2025.pdf?cid=7b4",
+            "abgerufen": "2026-12-17T13:03:17.864Z",
+            "sha256": "f10c042a995d7d014498ae14ad205da7a592dba569a0789da287219cdf59f50a",
+            "mime": "application/pdf",
+            "bytes": 200338,
+            "archivpfad": "archiv/f1/f10c042a995d7d014498ae14ad205da7a592dba569a0789da287219cdf59f50a.pdf"
+          },
+          "seite": 2,
+          "zitat": "(Grundsteuer B) auf 357 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 258,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-9-2025.pdf?cid=7dd",
+            "abgerufen": "2026-12-17T13:03:18.446Z",
+            "sha256": "c8acf7ebaca8b25972458074e3c67d5ca9b697842cbeec05e4c6150f5a9ea78f",
+            "mime": "application/pdf",
+            "bytes": 302943,
+            "archivpfad": "archiv/c8/c8acf7ebaca8b25972458074e3c67d5ca9b697842cbeec05e4c6150f5a9ea78f.pdf"
+          },
+          "seite": 3,
+          "zitat": "(Grundsteuer B) auf 258 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 357,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-1-2025.pdf?cid=2m4",
+            "abgerufen": "2026-12-17T13:03:11.648Z",
+            "sha256": "7cfd63618df2579f8f6060e592d4510504912066fd355522be202e87d9b8b353",
+            "mime": "application/pdf",
+            "bytes": 169418,
+            "archivpfad": "archiv/7c/7cfd63618df2579f8f6060e592d4510504912066fd355522be202e87d9b8b353.pdf"
+          },
+          "seite": 2,
+          "zitat": "Grundsteuer A) auf 357 v.H.",
+          "jahresangabe": "tritt am 01.01.2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 258,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl-m-genehmigung-01-2025.pdf?cid=7dp",
+            "abgerufen": "2026-12-17T13:03:12.413Z",
+            "sha256": "12425a9f401052d1e4011ad1c75bb9291291c9c6de46b9ab5155e498af61fc3f",
+            "mime": "application/pdf",
+            "bytes": 104478,
+            "archivpfad": "archiv/12/12425a9f401052d1e4011ad1c75bb9291291c9c6de46b9ab5155e498af61fc3f.pdf"
+          },
+          "seite": 2,
+          "zitat": "Grundsteuer A) auf 258 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 258,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/flecken-ahlden-aller/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl-m-genehmigung-01-2025.pdf?cid=7dp",
+            "abgerufen": "2026-12-17T13:03:12.891Z",
+            "sha256": "12425a9f401052d1e4011ad1c75bb9291291c9c6de46b9ab5155e498af61fc3f",
+            "mime": "application/pdf",
+            "bytes": 104478,
+            "archivpfad": "archiv/12/12425a9f401052d1e4011ad1c75bb9291291c9c6de46b9ab5155e498af61fc3f.pdf"
+          },
+          "seite": 2,
+          "zitat": "Grundsteuer A) auf 258 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 263,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-2025.pdf?cid=6y7",
+            "abgerufen": "2026-12-17T13:03:13.115Z",
+            "sha256": "83c6e8f3de3f67fa930b9395637eb864ef6764874c3f2745beeb699c63be5b76",
+            "mime": "application/pdf",
+            "bytes": 127147,
+            "archivpfad": "archiv/83/83c6e8f3de3f67fa930b9395637eb864ef6764874c3f2745beeb699c63be5b76.pdf"
+          },
+          "seite": 2,
+          "zitat": "Grundsteuer A) auf 263 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 268,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/gemeinde-grethem/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-grethem-2025.pdf?cid=6x1",
+            "abgerufen": "2026-12-17T13:03:13.375Z",
+            "sha256": "e69b447feec1e4dcd7802ca552c9961637830b9969d6c506ab52137634b68aac",
+            "mime": "application/pdf",
+            "bytes": 104648,
+            "archivpfad": "archiv/e6/e69b447feec1e4dcd7802ca552c9961637830b9969d6c506ab52137634b68aac.pdf"
+          },
+          "seite": 2,
+          "zitat": "Grundsteuer A) auf 268 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 205,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-04-2025.pdf?cid=6yd",
+            "abgerufen": "2026-12-17T13:03:13.605Z",
+            "sha256": "3d665792d6d83b19800b7d7e6dc10f66ff231ccf280a3f5935f48978dfb17972",
+            "mime": "application/pdf",
+            "bytes": 105181,
+            "archivpfad": "archiv/3d/3d665792d6d83b19800b7d7e6dc10f66ff231ccf280a3f5935f48978dfb17972.pdf"
+          },
+          "seite": 2,
+          "zitat": "Grundsteuer A) auf 205 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 357,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-mit-genehmigung-2025.pdf?cid=7ba",
+            "abgerufen": "2026-12-17T13:03:13.807Z",
+            "sha256": "83b4fea6750a020971cba0cbac76f2af9da166199503dbfd18f97c011b9d47db",
+            "mime": "application/pdf",
+            "bytes": 125379,
+            "archivpfad": "archiv/83/83b4fea6750a020971cba0cbac76f2af9da166199503dbfd18f97c011b9d47db.pdf"
+          },
+          "seite": 2,
+          "zitat": "Grundsteuer A) auf 357 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 268,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-5-2025.pdf?cid=6vj",
+            "abgerufen": "2026-12-17T13:03:16.801Z",
+            "sha256": "6ce06309d73ce7650da8793aef869fbe06ca190784a2443ccf6cf04284a031d3",
+            "mime": "application/pdf",
+            "bytes": 211975,
+            "archivpfad": "archiv/6c/6ce06309d73ce7650da8793aef869fbe06ca190784a2443ccf6cf04284a031d3.pdf"
+          },
+          "seite": 4,
+          "zitat": "Grundsteuer A) auf 268 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 357,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-8-2025.pdf?cid=7b4",
+            "abgerufen": "2026-12-17T13:03:17.864Z",
+            "sha256": "f10c042a995d7d014498ae14ad205da7a592dba569a0789da287219cdf59f50a",
+            "mime": "application/pdf",
+            "bytes": 200338,
+            "archivpfad": "archiv/f1/f10c042a995d7d014498ae14ad205da7a592dba569a0789da287219cdf59f50a.pdf"
+          },
+          "seite": 2,
+          "zitat": "Grundsteuer A) auf 357 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 258,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-9-2025.pdf?cid=7dd",
+            "abgerufen": "2026-12-17T13:03:18.446Z",
+            "sha256": "c8acf7ebaca8b25972458074e3c67d5ca9b697842cbeec05e4c6150f5a9ea78f",
+            "mime": "application/pdf",
+            "bytes": 302943,
+            "archivpfad": "archiv/c8/c8acf7ebaca8b25972458074e3c67d5ca9b697842cbeec05e4c6150f5a9ea78f.pdf"
+          },
+          "seite": 2,
+          "zitat": "Grundsteuer A) auf 258 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03358001",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2025,
+        "wert": 410,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-1-2025.pdf?cid=2m4",
+            "abgerufen": "2026-12-17T13:03:11.648Z",
+            "sha256": "7cfd63618df2579f8f6060e592d4510504912066fd355522be202e87d9b8b353",
+            "mime": "application/pdf",
+            "bytes": 169418,
+            "archivpfad": "archiv/7c/7cfd63618df2579f8f6060e592d4510504912066fd355522be202e87d9b8b353.pdf"
+          },
+          "seite": 2,
+          "zitat": "Gewerbesteuer auf 410 v.H.",
+          "jahresangabe": "tritt am 01.01.2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2025,
+        "wert": 390,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl-m-genehmigung-01-2025.pdf?cid=7dp",
+            "abgerufen": "2026-12-17T13:03:12.413Z",
+            "sha256": "12425a9f401052d1e4011ad1c75bb9291291c9c6de46b9ab5155e498af61fc3f",
+            "mime": "application/pdf",
+            "bytes": 104478,
+            "archivpfad": "archiv/12/12425a9f401052d1e4011ad1c75bb9291291c9c6de46b9ab5155e498af61fc3f.pdf"
+          },
+          "seite": 2,
+          "zitat": "Gewerbesteuer auf 390 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2025,
+        "wert": 390,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/flecken-ahlden-aller/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl-m-genehmigung-01-2025.pdf?cid=7dp",
+            "abgerufen": "2026-12-17T13:03:12.891Z",
+            "sha256": "12425a9f401052d1e4011ad1c75bb9291291c9c6de46b9ab5155e498af61fc3f",
+            "mime": "application/pdf",
+            "bytes": 104478,
+            "archivpfad": "archiv/12/12425a9f401052d1e4011ad1c75bb9291291c9c6de46b9ab5155e498af61fc3f.pdf"
+          },
+          "seite": 2,
+          "zitat": "Gewerbesteuer auf 390 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2025,
+        "wert": 360,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-2025.pdf?cid=6y7",
+            "abgerufen": "2026-12-17T13:03:13.115Z",
+            "sha256": "83c6e8f3de3f67fa930b9395637eb864ef6764874c3f2745beeb699c63be5b76",
+            "mime": "application/pdf",
+            "bytes": 127147,
+            "archivpfad": "archiv/83/83c6e8f3de3f67fa930b9395637eb864ef6764874c3f2745beeb699c63be5b76.pdf"
+          },
+          "seite": 2,
+          "zitat": "Gewerbesteuer auf 360 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2025,
+        "wert": 340,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/gemeinde-grethem/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-grethem-2025.pdf?cid=6x1",
+            "abgerufen": "2026-12-17T13:03:13.375Z",
+            "sha256": "e69b447feec1e4dcd7802ca552c9961637830b9969d6c506ab52137634b68aac",
+            "mime": "application/pdf",
+            "bytes": 104648,
+            "archivpfad": "archiv/e6/e69b447feec1e4dcd7802ca552c9961637830b9969d6c506ab52137634b68aac.pdf"
+          },
+          "seite": 2,
+          "zitat": "Gewerbesteuer auf 340 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2025,
+        "wert": 340,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-04-2025.pdf?cid=6yd",
+            "abgerufen": "2026-12-17T13:03:13.605Z",
+            "sha256": "3d665792d6d83b19800b7d7e6dc10f66ff231ccf280a3f5935f48978dfb17972",
+            "mime": "application/pdf",
+            "bytes": 105181,
+            "archivpfad": "archiv/3d/3d665792d6d83b19800b7d7e6dc10f66ff231ccf280a3f5935f48978dfb17972.pdf"
+          },
+          "seite": 2,
+          "zitat": "Gewerbesteuer auf 340 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2025,
+        "wert": 410,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-mit-genehmigung-2025.pdf?cid=7ba",
+            "abgerufen": "2026-12-17T13:03:13.807Z",
+            "sha256": "83b4fea6750a020971cba0cbac76f2af9da166199503dbfd18f97c011b9d47db",
+            "mime": "application/pdf",
+            "bytes": 125379,
+            "archivpfad": "archiv/83/83b4fea6750a020971cba0cbac76f2af9da166199503dbfd18f97c011b9d47db.pdf"
+          },
+          "seite": 2,
+          "zitat": "Gewerbesteuer auf 410 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2025,
+        "wert": 340,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-5-2025.pdf?cid=6vj",
+            "abgerufen": "2026-12-17T13:03:16.801Z",
+            "sha256": "6ce06309d73ce7650da8793aef869fbe06ca190784a2443ccf6cf04284a031d3",
+            "mime": "application/pdf",
+            "bytes": 211975,
+            "archivpfad": "archiv/6c/6ce06309d73ce7650da8793aef869fbe06ca190784a2443ccf6cf04284a031d3.pdf"
+          },
+          "seite": 4,
+          "zitat": "Gewerbesteuer auf 340 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2025,
+        "wert": 410,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-8-2025.pdf?cid=7b4",
+            "abgerufen": "2026-12-17T13:03:17.864Z",
+            "sha256": "f10c042a995d7d014498ae14ad205da7a592dba569a0789da287219cdf59f50a",
+            "mime": "application/pdf",
+            "bytes": 200338,
+            "archivpfad": "archiv/f1/f10c042a995d7d014498ae14ad205da7a592dba569a0789da287219cdf59f50a.pdf"
+          },
+          "seite": 2,
+          "zitat": "Gewerbesteuer auf 410 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03358001",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2025,
+        "wert": 390,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-9-2025.pdf?cid=7dd",
+            "abgerufen": "2026-12-17T13:03:18.446Z",
+            "sha256": "c8acf7ebaca8b25972458074e3c67d5ca9b697842cbeec05e4c6150f5a9ea78f",
+            "mime": "application/pdf",
+            "bytes": 302943,
+            "archivpfad": "archiv/c8/c8acf7ebaca8b25972458074e3c67d5ca9b697842cbeec05e4c6150f5a9ea78f.pdf"
+          },
+          "seite": 3,
+          "zitat": "Gewerbesteuer auf 390 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "http://www.ahlden.de/",
+      "ergebnis": "6 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.ahlden.info/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-1-2025.pdf?cid=2m4",
+      "ergebnis": "Regel: GrSt B 2025: 357"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl-m-genehmigung-01-2025.pdf?cid=7dp",
+      "ergebnis": "Regel: GrSt B 2025: 258"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl-mitgenehmigung-2025.pdf?cid=6vv",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/flecken-ahlden-aller/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl-m-genehmigung-01-2025.pdf?cid=7dp",
+      "ergebnis": "Regel: GrSt B 2025: 258"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-2025.pdf?cid=6y7",
+      "ergebnis": "Regel: GrSt B 2025: 263"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-grethem/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-grethem-2025.pdf?cid=6x1",
+      "ergebnis": "Regel: GrSt B 2025: 242"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-04-2025.pdf?cid=6yd",
+      "ergebnis": "Regel: GrSt B 2025: 200"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-mit-genehmigung-2025.pdf?cid=7ba",
+      "ergebnis": "Regel: GrSt B 2025: 357"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2026/amtsblatt-23-2026.pdf?cid=b7p",
+      "ergebnis": "Regel: GrSt B 2026: mehrdeutig"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-2-2025.pdf?cid=2m7",
+      "ergebnis": "Regel: GrSt B 2025: mehrdeutig"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2024/amtsblatt-1-2024.pdf?cid=2e4",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-5-2025.pdf?cid=6vj",
+      "ergebnis": "Regel: GrSt B 2025: 242"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-6-2025.pdf?cid=6yj",
+      "ergebnis": "Regel: GrSt B 2025: mehrdeutig"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-8-2025.pdf?cid=7b4",
+      "ergebnis": "Regel: GrSt B 2025: 357"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-9-2025.pdf?cid=7dd",
+      "ergebnis": "Regel: GrSt B 2025: 258"
+    }
+  ],
+  "lauf": "2026-12-17T13:03:18.937Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 258
+    }
+  ]
+}

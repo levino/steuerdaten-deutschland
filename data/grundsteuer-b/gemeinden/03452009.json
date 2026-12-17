@@ -1,0 +1,242 @@
+{
+  "gemeinde": {
+    "ags": "03452009",
+    "name": "Hagermarsch",
+    "landkreis": "Aurich"
+  },
+  "websites": [
+    "http://www.hagermarsch.de/",
+    "http://www.sg-hage.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03452009",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-hagermarsch/06-realsteuerhebesatzung-2025-hagermarsch-003.pdf?cid=cbv",
+          "abgerufen": "2026-12-17T13:08:49.760Z",
+          "sha256": "e6b7b5bd40b63e441a24bdb37c77424eee5c260d2e16083da1e8b05109b9952c",
+          "mime": "application/pdf",
+          "bytes": 61914,
+          "archivpfad": "archiv/e6/e6b7b5bd40b63e441a24bdb37c77424eee5c260d2e16083da1e8b05109b9952c.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03452009",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-hagermarsch/06-realsteuerhebesatzung-2025-hagermarsch-003.pdf?cid=cbv",
+          "abgerufen": "2026-12-17T13:08:49.760Z",
+          "sha256": "e6b7b5bd40b63e441a24bdb37c77424eee5c260d2e16083da1e8b05109b9952c",
+          "mime": "application/pdf",
+          "bytes": 61914,
+          "archivpfad": "archiv/e6/e6b7b5bd40b63e441a24bdb37c77424eee5c260d2e16083da1e8b05109b9952c.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03452009",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 280,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-hagermarsch/06-realsteuerhebesatzung-2025-hagermarsch-003.pdf?cid=cbv",
+          "abgerufen": "2026-12-17T13:08:49.760Z",
+          "sha256": "e6b7b5bd40b63e441a24bdb37c77424eee5c260d2e16083da1e8b05109b9952c",
+          "mime": "application/pdf",
+          "bytes": 61914,
+          "archivpfad": "archiv/e6/e6b7b5bd40b63e441a24bdb37c77424eee5c260d2e16083da1e8b05109b9952c.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 280 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.hagermarsch.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.sg-hage.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-hagermarsch/06-realsteuerhebesatzung-2025-hagermarsch-003.pdf?cid=cbv",
+      "ergebnis": "Regel: GrSt B 2025: 280"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/bekanntmachungen/gemeinde-hagermarsch/oeffentliche-bekanntmachung-hagermarsch.pdf?cid=c7s",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-hage/11-realsteuerhebesatzung-2025-hage.pdf?cid=cbm",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-berumbur/09-realsteuerhebesatzung-2025-ber.pdf?cid=cbs",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-halbemond/07-realsteuerhebesatzung-2025-hal.pdf?cid=cc1",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-luetetsburg/11-realsteuerhebesatzung-2025-lue.pdf?cid=cc7",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/bekanntmachungen/gemeinde-berumbur/oeffentliche-bekanntmachung-berumbur.pdf?cid=c7y",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/bekanntmachungen/gemeinde-halbemond/oeffentliche-bekanntmachung-halbemond.pdf?cid=c7p",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/bekanntmachungen/gemeinde-luetetsburg/oeffentliche-bekanntmachung-luetetsburg.pdf?cid=c7j",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-hagermarsch/03-hundesteuersatzung-hagermarsch-lesefassung.pdf?cid=2vg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-hagermarsch/04-vergnuegungssteuersatzung-hagermarsch-ab-2019.pdf?cid=2vj",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-hagermarsch/05-zweitwohnungssteuersatzung-hagermarsch.2aend.v.26.05.2020.pdf?cid=esp",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-halbemond/06-vergnuegungssteuersatzung-hagermarsch-ab-2019.pdf?cid=2vj",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-hagermarsch/05-zweitwohnungssteuersatzung-hagermarsch.2aend.v.26.05.2020.pdf?cid=2vm",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-hage.de/dokumente/ortsrecht-satzungen/gemeinde-hagermarsch/02-strassenausbaubeitragssatzung-hagermarsch.pdf?cid=2vd",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:08:54.987Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 280
+    }
+  ]
+}

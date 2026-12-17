@@ -1,0 +1,242 @@
+{
+  "gemeinde": {
+    "ags": "03361001",
+    "name": "Achim",
+    "landkreis": "Verden"
+  },
+  "websites": [
+    "https://www.achim.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03361001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2027,
+      "wert": 445,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.achim.de/downloads/datei/NjNiOTI1MGExOWU0OGEzYmFsMlVSUms3SFNVZkI5bnlmTldoRkQ4b0tReUtza0xIUC9lL0tPdHlmTzlHOVZoOXhsVklOcWxJSHcyaVhCTTVPOG5aQ1FNS1BOcnZtUlozb3hUVTVUR3dIUUF1cEN2NytpUlZsTGQyeFNzTG04K1hFREJuVzVIZU9aMnV6eEd0",
+          "abgerufen": "2026-12-17T13:06:48.935Z",
+          "sha256": "33022a6140f083778c3731e7a8ca2bcfa51b19add7a7f8155725ef3b0d9c45af",
+          "mime": "application/pdf",
+          "bytes": 53390,
+          "archivpfad": "archiv/33/33022a6140f083778c3731e7a8ca2bcfa51b19add7a7f8155725ef3b0d9c45af.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 445 v. H.",
+        "jahresangabe": "tritt zum 01.01.2027 in Kraft"
+      }
+    },
+    {
+      "ags": "03361001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2027,
+      "wert": 474,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.achim.de/downloads/datei/NjNiOTI1MGExOWU0OGEzYmFsMlVSUms3SFNVZkI5bnlmTldoRkQ4b0tReUtza0xIUC9lL0tPdHlmTzlHOVZoOXhsVklOcWxJSHcyaVhCTTVPOG5aQ1FNS1BOcnZtUlozb3hUVTVUR3dIUUF1cEN2NytpUlZsTGQyeFNzTG04K1hFREJuVzVIZU9aMnV6eEd0",
+          "abgerufen": "2026-12-17T13:06:48.935Z",
+          "sha256": "33022a6140f083778c3731e7a8ca2bcfa51b19add7a7f8155725ef3b0d9c45af",
+          "mime": "application/pdf",
+          "bytes": 53390,
+          "archivpfad": "archiv/33/33022a6140f083778c3731e7a8ca2bcfa51b19add7a7f8155725ef3b0d9c45af.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 474 v. H.",
+        "jahresangabe": "tritt zum 01.01.2027 in Kraft"
+      }
+    },
+    {
+      "ags": "03361001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2027,
+      "wert": 446,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.achim.de/downloads/datei/NjNiOTI1MGExOWU0OGEzYmFsMlVSUms3SFNVZkI5bnlmTldoRkQ4b0tReUtza0xIUC9lL0tPdHlmTzlHOVZoOXhsVklOcWxJSHcyaVhCTTVPOG5aQ1FNS1BOcnZtUlozb3hUVTVUR3dIUUF1cEN2NytpUlZsTGQyeFNzTG04K1hFREJuVzVIZU9aMnV6eEd0",
+          "abgerufen": "2026-12-17T13:06:48.935Z",
+          "sha256": "33022a6140f083778c3731e7a8ca2bcfa51b19add7a7f8155725ef3b0d9c45af",
+          "mime": "application/pdf",
+          "bytes": 53390,
+          "archivpfad": "archiv/33/33022a6140f083778c3731e7a8ca2bcfa51b19add7a7f8155725ef3b0d9c45af.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 446 v. H.",
+        "jahresangabe": "tritt zum 01.01.2027 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.achim.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.achim.de/downloads/datei/NjNiOTI1MGExOWU0OGEzYmFsMlVSUms3SFNVZkI5bnlmTldoRkQ4b0tReUtza0xIUC9lL0tPdHlmTzlHOVZoOXhsVklOcWxJSHcyaVhCTTVPOG5aQ1FNS1BOcnZtUlozb3hUVTVUR3dIUUF1cEN2NytpUlZsTGQyeFNzTG04K1hFREJuVzVIZU9aMnV6eEd0",
+      "ergebnis": "Regel: GrSt B 2027: 446"
+    },
+    {
+      "url": "https://www.achim.de/downloads/datei/ZTgwZjYxODFlMTU4YWRiNjlyb3dEeldLQkFIWjBibUZpWHRyUTI1UzJMYkQ3Ym9pb3RIcTA1L2NKeDlyYVdXMEt6K3dhV2xpc0Z3Q1ZWTUtnS1R1VHBVWVgweUo4WUVCMkFTcnF6OHBuL0xUUDM3RUxkeVZJcHprelVabTl6K1Z3WWtUQzM4SHp1dXBNaUlO",
+      "ergebnis": "Regel: GrSt B 2027: 446"
+    },
+    {
+      "url": "https://www.achim.de/downloads/datei/MWIxOWI4MjA2NDkyOTZhZFFXN0NEYjVFS0R1elh6SnBWUHdJakNFSDlQa2VxY0pmZElnako4N1dRSjRJV0Y3eFVlTkdiZnJpUTBEd0pOdHNNNFd4bW1wSDIrMit3OEVJMzBvRlpiR25MNnM4S3B3Zk9JQlN5YU53cTFmeEJhUXNtdFV4d3NMVkFjVHNFamth",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.achim.de/downloads/datei/OTRlNTAxYTE1NjljOTcxYjEwOUVGQWRtM21Wdi9CY2NqTldmKzJDRDErcnY4dk9KSmFrd1Y3elUzVFFxaG4zZmFpaS9VbHVuSFNLY1lGTklKeDJpY1NiS2FKaFBtVWtlLyt4Q0VDWHZIcVRkZ2dUTXNVd0lpYjRWYnE2cnVrbkxidzl1U2hHUFVtRnpST3NmYzNmTmJoY0lRUGtVaGZ4bElnRTkxMkZ6YUowcTBHcjFjSWVvenJBSzFBaz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.achim.de/downloads/datei/MWUxZWNiZDA0MDU0NWNmN2U2c1RhZ2dDT0draEx5K2lFWXpDRHk1YlNUMFhzUmZTN2JGT29vcXlFOHFvbXVFdmdPSlEwYkI5dG5pei9TTjlvcW9uYUd0OVhHNklwOXFMV1pYNWpXVjJHZzJyK3V3VzkwMHRIN0hwKzltNXVVZzF1bjBza0REUm1XcUVLTTc3",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.achim.de/downloads/datei/ODA1ZWU2YzE3MDdhNTYxYWR6U3hxOGs3ak16SEF1S1hoOS9RRVdYUDZEbDJUbk9sQkxSYUdNb0JFTlJYTTJaUlRxek5mUUFKVXVINHJ2dWFKUVgzTENGdVJUUmw0bi9LQmd3akFwc2phZERyN1NaZ0VqRXhUbnY2Rjkzd0tsbXYySjVWVWJwM2dKMk5DdWJuWjJZOGo0bzdQWUhHUTlEZlJnOU56UT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.achim.de/downloads/datei/Y2I2OTk3NjUxMDcwMDExMEFYK3NmRS9ibUovVlU4WHdKQkM3eFNxOU80djZLaHZyQkpiRkJXQ0d2NTJlYklnNDBUUTB0cjhvYUhYaGhZblVKckV3enVuQzBpWnJ3SjdNMDlHTXlTOThlMGkzVTVZQStBWTNXWDJ0bEpJPQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.achim.de/downloads/datei/MGRkOTU2NGE4NTAzODlhMHR1MU9oVmJsMUhYVEFPL2dGZFJFTTlXbDd0Q1NpcUk5V2hTTTlUVnF5bzhiek03bHJDVGVYWW9FRGJvVi9NWHV1bmJFTWdKZi9WeGpHSlp2ZjlzMXJUT29YMGZOSjFUaldwUTJYaDFTTFVGbC96TXhSYU83Vm5DcTVoWlFKOVJhVnRhaDR4Ly8rKzgrVjhMcU12RnZjUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.achim.de/downloads/datei/NGZjYmU4MmYwODBjZjVhZUtJMmtFZnA1QXdLR0oyNWg1WVk1REx0a2hZS3JSOURhUUN4bWp5SC9yYVF4NEV1T3ZQRDlKcDNuTnR2MXY5OTliSkJLR1pHTTFLc3FtQWF1dmNNdHBleDg4MDNVbWNMWXZWc3dFbFVOc0pmYllQOTBscUNhalU1ODlIMXhyUHU0SWxMUjM3a0VWV1NYbmd4QWFKSnBjVUU4L09XUVl6a1FaN0xTR3RFbk1rRT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.achim.de/downloads/datei/NDcxM2IwODRlODdlZDVjNEYrL1lXdUJIdHJrcW04QmUrTHArN1pKRGQvRGM0WWF6OEhzelpKMG43SnVMTXVBbitpVytyRXFBejZybGxzQVhYR05NVXRPdGJTSWNQSmFwSGpCVzBJZndOVHlNWjNkb1RKTzZuS3VUTTRXcmJlTjlnenQrdWU0ZW9zNnlkbTVLR242OVF6SHl5K2xaV3RWODFPdW44dz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.achim.de/downloads/datei/NjgxNzIxZDUxMjMwZjQ2M3JjUmNCWVZBamZDWmM5ZEhBSTZIalBOZ3FTdDBKZXMrRm84dFBMRDBJMk9kZFdRWFFSRFhOOUtPemYzdTYreitJWkVTTXdzZmxGQVdrVjZ3b0dwWmhFTlVYVFVYSDVYeFRPczJIV1E1YlFyTTJSS2Q0ZjVKQ0UweWpLWG9kRnBtTXJtZUVPb2ZpYkNmUlJQRk1LTi9TeWx2RXNRVFhvOVM0Q3dIdTVxNVRKVT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.achim.de/downloads/datei/MmY3YjU1NzkzZDQ4MjMzNWs5WllnaUdTeERkVUo3S1hFalc4QWxLS1U4a0NrWU1RbElkN1owbWwrdGUxbDBEMXhRQmNVQUZ4YjI2ZjhTb3lEay9sWUp1UFViU3NzUnN1dmtuTzBBZ2VUVW5PdlVVUXRWcnJCeUFXY0RYVkQ3aklYMko4UHpFTE1RMDhRQWRXYlZ5SkNJSTNQUnhjeDBEZm9TOEFKb1B1Y2NTQ1FwMFBodTdNUEhqNWlZcz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.achim.de/downloads/datei/MTNiOWEwNzRkMzI0MWViMzBGU2xFZytOMllYL1F0T3plS2FxR1J4cTZhM2djRDRJVnJIdUZWYUkwRG5vaUU0M2V6WmV1SURwbGNwcWgyby9DcGZwRTFrbjlYYS9CamU5eVN0Rk9wZVJUNzVtRzl5cmFQbmZYaTRmVm5ucXZQclUzbzlWWFlBbFhzTFBrTUxjTWZPekV3Sk1Qank1YTRCRDV6WWlZUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.achim.de/downloads/datei/OTJlOGE4MjMzZGQ2YmQxZGNxSnBrallTa2JTRTRjVy85S01qWXpmOTE2cDJ3bHVMYktNMFV3eEZzbXhNQk1sMWIrbkJoZEtINzhVcXp5NTY4dmg2N1EyV1lqOCttUktCdG1xSnBhT0ZKSWpNUDVxeUJGQ1Z6V1FLamQ3bHpmMWg3VjVwVEhsaHJ1Vm9mOWVlUDBTQVBtWUdkVTBPSE9jQmI5aEd4anU2SytmSjNHUWE5a2hMQzJvcmpDVXJQbXNYSksrNEVJSi9jNHFxRHdnLw",
+      "ergebnis": "übersprungen (200 application/msword)"
+    },
+    {
+      "url": "https://www.achim.de/downloads/datei/ZjhhYzY4ZTI0Y2ZkNjI3N1J0UlhhckhER3VnbFpqTTJNbWRsYVpBOCtLVTRzTjJaUkRvckg1Sko3OXd5c2dOTXk3LzkzbHBPdnU1Ky9yVjRMbzFNSzRDVGtubHpiK3JvdUdkTjJmTzVCVXo5RDJwOWQ5SVpSK1V5S3Bna0ViNGVVS05RRlVaMG9MUWk2YTVwbWZ2TEszZTZWck44ZDNreWRkalpMOUlqNVd2alRLWk0yc1d4WXMvQUpDYz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:07:19.561Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 433
+    },
+    {
+      "jahr": 2027,
+      "status": "neu",
+      "gefunden": 446
+    }
+  ]
+}

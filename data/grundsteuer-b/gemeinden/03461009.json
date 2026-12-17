@@ -1,0 +1,237 @@
+{
+  "gemeinde": {
+    "ags": "03461009",
+    "name": "Stadland",
+    "landkreis": "Wesermarsch"
+  },
+  "websites": [
+    "https://www.stadland.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03461009",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadland.de/gemeinde-rathaus/politik/satzungen-ortsrecht/satzung-hebesaetze-grund-und-gewerbesteuer-2025.pdf?cid=9im",
+          "abgerufen": "2026-12-17T13:19:21.774Z",
+          "sha256": "290100ee6c8bc90d3a8936ff58fde28e576c92f04cd064aa3031a482abfc27a1",
+          "mime": "application/pdf",
+          "bytes": 67747,
+          "archivpfad": "archiv/29/290100ee6c8bc90d3a8936ff58fde28e576c92f04cd064aa3031a482abfc27a1.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 430 v. H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03461009",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadland.de/gemeinde-rathaus/politik/satzungen-ortsrecht/satzung-hebesaetze-grund-und-gewerbesteuer-2025.pdf?cid=9im",
+          "abgerufen": "2026-12-17T13:19:21.774Z",
+          "sha256": "290100ee6c8bc90d3a8936ff58fde28e576c92f04cd064aa3031a482abfc27a1",
+          "mime": "application/pdf",
+          "bytes": 67747,
+          "archivpfad": "archiv/29/290100ee6c8bc90d3a8936ff58fde28e576c92f04cd064aa3031a482abfc27a1.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 480 v. H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03461009",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 290,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadland.de/gemeinde-rathaus/politik/satzungen-ortsrecht/satzung-hebesaetze-grund-und-gewerbesteuer-2025.pdf?cid=9im",
+          "abgerufen": "2026-12-17T13:19:21.774Z",
+          "sha256": "290100ee6c8bc90d3a8936ff58fde28e576c92f04cd064aa3031a482abfc27a1",
+          "mime": "application/pdf",
+          "bytes": 67747,
+          "archivpfad": "archiv/29/290100ee6c8bc90d3a8936ff58fde28e576c92f04cd064aa3031a482abfc27a1.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 290 v. H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.stadland.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.stadland.de/gemeinde-rathaus/politik/satzungen-ortsrecht/satzung-hebesaetze-grund-und-gewerbesteuer-2025.pdf?cid=9im",
+      "ergebnis": "Regel: GrSt B 2025: 290"
+    },
+    {
+      "url": "https://www.stadland.de/gemeinde-rathaus/politik/satzungen-ortsrecht/satzung-ueber-die-erhebung-einer-zweitwohnungsteuer-1.-aenderungssatzung-25.04.2024.pdf?cid=8ds",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadland.de/gemeinde-rathaus/politik/satzungen-ortsrecht/2.-aenderungssatzung-vergnuegungssteuersatzung-27.09.2023.pdf?cid=7mj",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadland.de/gemeinde-rathaus/politik/satzungen-ortsrecht/ehrungsordnung-der-gemeinde-stadland-29.09.2023.pdf?cid=7mg",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadland.de/gemeinde-rathaus/politik/satzungen-ortsrecht/hundesteuersatzung-der-gemeinde-stadland.pdf?cid=7i4",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadland.de/gemeinde-rathaus/politik/satzungen-ortsrecht/marktgebuehren-satzung-2023.pdf?cid=6vy",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadland.de/gemeinde-rathaus/politik/satzungen-ortsrecht/maerkte-richtlinien-2023.pdf?cid=6yw",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadland.de/gemeinde-rathaus/politik/satzungen-ortsrecht/satzung-ueber-die-bildung-und-taetigkeit-des-senioren-und-behindertenbeirates-vom-01.08.2026.pdf?cid=d21",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadland.de/gemeinde-rathaus/politik/satzungen-ortsrecht/230725-gebuehrensatzung-kindertagesstaetten-2023-neu.pdf?cid=7e4",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.stadland.de/gemeinde-rathaus/politik/satzungen-ortsrecht/satzung-ueber-die-erhebung-einer-zweitwohnungssteuer-vom-15.12.2022.pdf?cid=6am",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadland.de/gemeinde-rathaus/politik/satzungen-ortsrecht/satzung-gleichstellungsbeauftragte-stadland-01.01.2025.pdf?cid=9ij",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadland.de/gemeinde-rathaus/politik/satzungen-ortsrecht/satzung-marktordnung-14.12.2023.pdf?cid=82p",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadland.de/gemeinde-rathaus/politik/satzungen-ortsrecht/schulbezirkssatzung-18.10.2023.pdf?cid=88a",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadland.de/gemeinde-rathaus/politik/satzungen-ortsrecht/vergnuegungssteuersatzung-der-gemeinde-stadland.pdf?cid=7im",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadland.de/gemeinde-rathaus/politik/satzungen-ortsrecht/2024-08-01-aussenbereichssatzung-achterstadt-1.pdf?cid=8pm",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:19:27.385Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 408
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 408
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 408
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 290
+    }
+  ]
+}

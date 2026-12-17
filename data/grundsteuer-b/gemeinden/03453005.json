@@ -1,0 +1,238 @@
+{
+  "gemeinde": {
+    "ags": "03453005",
+    "name": "Emstek",
+    "landkreis": "Cloppenburg"
+  },
+  "websites": [
+    "https://www.emstek.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03453005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.emstek.de/files/docs/Satzung_ber_die_Festsetzung_der_Hebestze_fr_die_Realsteuern.pdf",
+          "abgerufen": "2026-12-17T13:09:24.644Z",
+          "sha256": "c4d12c284f0b061d89ac1c1fb68c8538a49ec7628f0bdacf195f79ea73abfc52",
+          "mime": "application/pdf",
+          "bytes": 155636,
+          "archivpfad": "archiv/c4/c4d12c284f0b061d89ac1c1fb68c8538a49ec7628f0bdacf195f79ea73abfc52.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 380 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03453005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 285,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.emstek.de/files/docs/Satzung_ber_die_Festsetzung_der_Hebestze_fr_die_Realsteuern.pdf",
+          "abgerufen": "2026-12-17T13:09:24.644Z",
+          "sha256": "c4d12c284f0b061d89ac1c1fb68c8538a49ec7628f0bdacf195f79ea73abfc52",
+          "mime": "application/pdf",
+          "bytes": 155636,
+          "archivpfad": "archiv/c4/c4d12c284f0b061d89ac1c1fb68c8538a49ec7628f0bdacf195f79ea73abfc52.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 285 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03453005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 285,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.emstek.de/files/docs/Satzung_ber_die_Festsetzung_der_Hebestze_fr_die_Realsteuern.pdf",
+          "abgerufen": "2026-12-17T13:09:24.644Z",
+          "sha256": "c4d12c284f0b061d89ac1c1fb68c8538a49ec7628f0bdacf195f79ea73abfc52",
+          "mime": "application/pdf",
+          "bytes": 155636,
+          "archivpfad": "archiv/c4/c4d12c284f0b061d89ac1c1fb68c8538a49ec7628f0bdacf195f79ea73abfc52.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 285 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.emstek.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.emstek.de/files/docs/Satzung_ber_die_Festsetzung_der_Hebestze_fr_die_Realsteuern.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 285"
+    },
+    {
+      "url": "https://www.emstek.de/files/docs/Satzungen/Emstek-Satzung_Anzahl-Ratsmitglieder-2021-2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emstek.de/files/docs/Satzungen/Dienst-undSachleistungenderFreiwilligenFeuerwehrEmstek2024-2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emstek.de/files/docs/Satzungen/Emstek-Satzung_Hauptsatzung-2024(PDF).pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emstek.de/files/docs/Satzungen/Emstek-Satzung_Vergnuegunssteuer-1.Aenderung-2018.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emstek.de/files/docs/Satzungen/Wahlordnung_JuPa.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emstek.de/files/docs/Satzungen/Emstek-Richtlinie_zur_Abgrenzung_der_Geschaefte_der_lfd_Verwaltung-2021.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emstek.de/files/docs/Satzungen/Emstek-Satzung_Verwaltungskosten-2019.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emstek.de/files/docs/Amtsblatt_fr_die_Gemeinde_Emstek_vom_16122023_-_Nr_038-2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emstek.de/files/docs/Amtsblatt_fr_die_Gemeinde_Emstek_vom_14122023_-_Nr_037-2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emstek.de/files/docs/Amtsblatt_fr_die_Gemeinde_Emstek_vom_13122023_-_Nr_036-2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emstek.de/files/docs/Amtsblatt_fr_die_Gemeinde_Emstek_vom_05122023_-_Nr_035-2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emstek.de/files/docs/Amtsblatt_fr_die_Gemeinde_Emstek_vom_16112023_-_Nr_033-2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emstek.de/files/docs/Amtsblatt_fr_die_Gemeinde_Emstek_vom_18102023_-_Nr_029-2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emstek.de/files/docs/Amtsblatt_fr_die_Gemeinde_Emstek_vom_06102023_-_Nr_028-2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:09:29.846Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2025,
+      "status": "abweichend",
+      "erwartet": 340,
+      "gefunden": 285
+    }
+  ]
+}

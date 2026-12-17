@@ -1,0 +1,242 @@
+{
+  "gemeinde": {
+    "ags": "03457006",
+    "name": "Detern",
+    "landkreis": "Leer"
+  },
+  "websites": [
+    "http://www.detern.de/",
+    "http://www.juemme.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03457006",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.juemme.de/fileadmin/co_system/juemme/media/Editorial/PDF-Dokumente/Ortsrecht_Detern/2025_Satzung_Festsetzung_der_Hebesaetze_fuer_Grund-_und_Gewerbesteuer_Detern.pdf",
+          "abgerufen": "2026-12-17T13:14:42.333Z",
+          "sha256": "c9114672bb84393d25a887775cacbb23e7ebe7c952d561f7407064d9f9f31404",
+          "mime": "application/pdf",
+          "bytes": 246539,
+          "archivpfad": "archiv/c9/c9114672bb84393d25a887775cacbb23e7ebe7c952d561f7407064d9f9f31404.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 390 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03457006",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.juemme.de/fileadmin/co_system/juemme/media/Editorial/PDF-Dokumente/Ortsrecht_Detern/2025_Satzung_Festsetzung_der_Hebesaetze_fuer_Grund-_und_Gewerbesteuer_Detern.pdf",
+          "abgerufen": "2026-12-17T13:14:42.333Z",
+          "sha256": "c9114672bb84393d25a887775cacbb23e7ebe7c952d561f7407064d9f9f31404",
+          "mime": "application/pdf",
+          "bytes": 246539,
+          "archivpfad": "archiv/c9/c9114672bb84393d25a887775cacbb23e7ebe7c952d561f7407064d9f9f31404.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 460 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03457006",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 235,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.juemme.de/fileadmin/co_system/juemme/media/Editorial/PDF-Dokumente/Ortsrecht_Detern/2025_Satzung_Festsetzung_der_Hebesaetze_fuer_Grund-_und_Gewerbesteuer_Detern.pdf",
+          "abgerufen": "2026-12-17T13:14:42.333Z",
+          "sha256": "c9114672bb84393d25a887775cacbb23e7ebe7c952d561f7407064d9f9f31404",
+          "mime": "application/pdf",
+          "bytes": 246539,
+          "archivpfad": "archiv/c9/c9114672bb84393d25a887775cacbb23e7ebe7c952d561f7407064d9f9f31404.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 235 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.detern.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.juemme.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.juemme.de/fileadmin/co_system/juemme/media/Editorial/PDF-Dokumente/Ortsrecht_Detern/2025_Satzung_Festsetzung_der_Hebesaetze_fuer_Grund-_und_Gewerbesteuer_Detern.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 235"
+    },
+    {
+      "url": "https://www.juemme.de/fileadmin/co_system/juemme/media/Editorial/PDF-Dokumente/Ortsrecht_Filsum/2025_Satzung_Grund-_und_Gewerbesteuer_Filsum.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.juemme.de/fileadmin/co_system/juemme/media/Editorial/PDF-Dokumente/Ortsrecht_Nortmoor/2025_Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_Grund-_und_Gewerbesteuer_Nortmoor.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.juemme.de/fileadmin/co_system/juemme/media/Editorial/PDF-Dokumente/Ortsrecht_Detern/Satzung_Gebuehren_Kindertagesstaette_Detern_01.08.2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.juemme.de/fileadmin/co_system/juemme/media/Editorial/PDF-Dokumente/Satzung_zur_5._AEnderung_der_Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_Grund-_und_Gewerbesteuer__Hebesatzung_.pdf",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://www.juemme.de/fileadmin/co_system/juemme/media/Editorial/PDF-Dokumente/Ortsrecht_Juemme/20250306-100657_Umweltkarten_FilsumDetern.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.juemme.de/fileadmin/co_system/juemme/media/Editorial/PDF-Dokumente/Ortsrecht_Detern/2014-detern-benutzungssatzung-gaestehaus.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.juemme.de/fileadmin/co_system/juemme/media/Editorial/PDF-Dokumente/Satzung_zur_3._AEnderung_der_Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_Grund-_und_Gewerbesteuer__Hebesatzung_.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.juemme.de/fileadmin/co_system/juemme/media/Editorial/Aktuelles/PDF_Dateien_Aktuelles/18092026_Gemeinde_Detern.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.juemme.de/fileadmin/co_system/juemme/media/Editorial/Aktuelles/Hinweisschreiben_Grundsteuer_ab_2025_PDF.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.juemme.de/fileadmin/co_system/juemme/media/Editorial/PDF-Dokumente/2017_Hebesatzsatzung_Nortmoor_2.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.juemme.de/fileadmin/co_system/juemme/media/Editorial/PDF-Dokumente/Ortsrecht_Detern/2024HundesteuersatzungDeternab_01.01.24.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.juemme.de/fileadmin/co_system/juemme/media/Editorial/PDF-Dokumente/Ortsrecht_Detern/2025_Satzung_zur_1._AEnderung_der_Hundesteuersatzung_Detern.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.juemme.de/fileadmin/co_system/juemme/media/Editorial/PDF-Dokumente/Ortsrecht_Detern/2024_Vergnuegungssteuersatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.juemme.de/fileadmin/co_system/juemme/media/Editorial/PDF-Dokumente/Ortsrecht_Filsum/2024HundesteuersatzungFilsum.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:14:50.143Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 235
+    }
+  ]
+}

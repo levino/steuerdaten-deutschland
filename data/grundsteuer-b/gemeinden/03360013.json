@@ -1,0 +1,227 @@
+{
+  "gemeinde": {
+    "ags": "03360013",
+    "name": "Lüder",
+    "landkreis": "Uelzen"
+  },
+  "websites": [
+    "http://www.bad-bodenteich.de/",
+    "http://www.bodenteich.de/",
+    "http://www.samtgemeinde-aue.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03360013",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources/buergerservice/ortsrecht/lueder/Satzung_ueber_die_Festsetzung_der_Realsteuerhebesaetze.pdf",
+          "abgerufen": "2026-12-17T13:06:10.936Z",
+          "sha256": "a9902e443b150a5dd3d784d0bb9519e878fc63489ca1129760e8dd4ad7fe0a31",
+          "mime": "application/pdf",
+          "bytes": 106287,
+          "archivpfad": "archiv/a9/a9902e443b150a5dd3d784d0bb9519e878fc63489ca1129760e8dd4ad7fe0a31.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "tritt am 01.Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03360013",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources/buergerservice/ortsrecht/lueder/Satzung_ueber_die_Festsetzung_der_Realsteuerhebesaetze.pdf",
+          "abgerufen": "2026-12-17T13:06:10.936Z",
+          "sha256": "a9902e443b150a5dd3d784d0bb9519e878fc63489ca1129760e8dd4ad7fe0a31",
+          "mime": "application/pdf",
+          "bytes": 106287,
+          "archivpfad": "archiv/a9/a9902e443b150a5dd3d784d0bb9519e878fc63489ca1129760e8dd4ad7fe0a31.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 480 v. H.",
+        "jahresangabe": "tritt am 01.Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03360013",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 216,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources/buergerservice/ortsrecht/lueder/Satzung_ueber_die_Festsetzung_der_Realsteuerhebesaetze.pdf",
+          "abgerufen": "2026-12-17T13:06:10.936Z",
+          "sha256": "a9902e443b150a5dd3d784d0bb9519e878fc63489ca1129760e8dd4ad7fe0a31",
+          "mime": "application/pdf",
+          "bytes": 106287,
+          "archivpfad": "archiv/a9/a9902e443b150a5dd3d784d0bb9519e878fc63489ca1129760e8dd4ad7fe0a31.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 216 v. H.",
+        "jahresangabe": "tritt am 01.Januar 2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.bad-bodenteich.de/",
+      "ergebnis": "1 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.bodenteich.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.samtgemeinde-aue.de/",
+      "ergebnis": "10 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources/buergerservice/ortsrecht/lueder/Satzung_ueber_die_Festsetzung_der_Realsteuerhebesaetze.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 216"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources//Amtsblatt_Nr._04-2025_DRUCK_LUeDER.pdf",
+      "ergebnis": "Regel: GrSt B 2025: mehrdeutig"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources//Zweitwohnungssteuefrsatzung_Lueder.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources//Hundesteuersatzung_Gemeinde_Lueder_2003.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources//4_Lueder_____EBS____1977.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources//5_Lueder_____SBS____NKAG____1983.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources//6_Lueder_____SBS____NKAG___1._Aenderung____2003.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources//Geschaeftsordnung_Lueder_2021_-_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources/buergerservice/ortsrecht/lueder/1._Aenderung_der_Hauptsatzung_der_Gemeinde_Lueder.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/home/buergerservice/ortsrecht/PortalData/4/Resources//sga-dateien/dokumente/Einzugserm_chtigung.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    }
+  ],
+  "lauf": "2026-12-17T13:06:21.514Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 216
+    }
+  ]
+}

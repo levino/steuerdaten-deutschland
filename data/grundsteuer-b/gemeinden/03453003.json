@@ -1,0 +1,297 @@
+{
+  "gemeinde": {
+    "ags": "03453003",
+    "name": "Cappeln (Oldenburg)",
+    "landkreis": "Cloppenburg"
+  },
+  "websites": [
+    "https://www.cappeln.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03453003",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.cappeln.de/Amtsblatt_Nr._006_Haushaltssatzung_2024.pdf?m=1712574527&",
+          "abgerufen": "2026-12-17T13:09:15.056Z",
+          "sha256": "c18cf0353242bddc094c787f44a98df13d91ea6c7d34ad108637dc421b752eaf",
+          "mime": "application/pdf",
+          "bytes": 41424,
+          "archivpfad": "archiv/c1/c18cf0353242bddc094c787f44a98df13d91ea6c7d34ad108637dc421b752eaf.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03453003",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.cappeln.de/rathaus/aktuelles/Amtsblatt_Nr._015_2025_-_Haushaltssatzung_fuer_das_Haushaltsjahr_2025_(PDF)_1.pdf?m=1759385465&",
+          "abgerufen": "2026-12-17T13:09:14.871Z",
+          "sha256": "8e5d4cefc5fe90eb8621c5503ea922219c8e88de35d6eb0dc1abb319f3a784e6",
+          "mime": "application/pdf",
+          "bytes": 96460,
+          "archivpfad": "archiv/8e/8e5d4cefc5fe90eb8621c5503ea922219c8e88de35d6eb0dc1abb319f3a784e6.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03453003",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.cappeln.de/Amtsblatt_Nr._006_Haushaltssatzung_2024.pdf?m=1712574527&",
+          "abgerufen": "2026-12-17T13:09:15.056Z",
+          "sha256": "c18cf0353242bddc094c787f44a98df13d91ea6c7d34ad108637dc421b752eaf",
+          "mime": "application/pdf",
+          "bytes": 41424,
+          "archivpfad": "archiv/c1/c18cf0353242bddc094c787f44a98df13d91ea6c7d34ad108637dc421b752eaf.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03453003",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.cappeln.de/rathaus/aktuelles/Amtsblatt_Nr._015_2025_-_Haushaltssatzung_fuer_das_Haushaltsjahr_2025_(PDF)_1.pdf?m=1759385465&",
+          "abgerufen": "2026-12-17T13:09:14.871Z",
+          "sha256": "8e5d4cefc5fe90eb8621c5503ea922219c8e88de35d6eb0dc1abb319f3a784e6",
+          "mime": "application/pdf",
+          "bytes": 96460,
+          "archivpfad": "archiv/8e/8e5d4cefc5fe90eb8621c5503ea922219c8e88de35d6eb0dc1abb319f3a784e6.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 310 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03453003",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.cappeln.de/Amtsblatt_Nr._006_Haushaltssatzung_2024.pdf?m=1712574527&",
+          "abgerufen": "2026-12-17T13:09:15.056Z",
+          "sha256": "c18cf0353242bddc094c787f44a98df13d91ea6c7d34ad108637dc421b752eaf",
+          "mime": "application/pdf",
+          "bytes": 41424,
+          "archivpfad": "archiv/c1/c18cf0353242bddc094c787f44a98df13d91ea6c7d34ad108637dc421b752eaf.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03453003",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.cappeln.de/rathaus/aktuelles/Amtsblatt_Nr._015_2025_-_Haushaltssatzung_fuer_das_Haushaltsjahr_2025_(PDF)_1.pdf?m=1759385465&",
+          "abgerufen": "2026-12-17T13:09:14.871Z",
+          "sha256": "8e5d4cefc5fe90eb8621c5503ea922219c8e88de35d6eb0dc1abb319f3a784e6",
+          "mime": "application/pdf",
+          "bytes": 96460,
+          "archivpfad": "archiv/8e/8e5d4cefc5fe90eb8621c5503ea922219c8e88de35d6eb0dc1abb319f3a784e6.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 310 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.cappeln.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.cappeln.de/rathaus/buergerservice/Satzung_ueber_die_Festsetzung_der_Realsteuerhebesaetze_der_Gemeinde_Cappeln_(Oldenburg)_-_Hebesteuersatzung_ORIGINAL_0.pdf?m=1734354403&",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.cappeln.de/rathaus/aktuelles/Amtsblatt_Nr._015_2025_-_Haushaltssatzung_fuer_das_Haushaltsjahr_2025_(PDF)_1.pdf?m=1759385465&",
+      "ergebnis": "Regel: GrSt B 2025: 310"
+    },
+    {
+      "url": "https://www.cappeln.de/Amtsblatt_Nr._006_Haushaltssatzung_2024.pdf?m=1712574527&",
+      "ergebnis": "Regel: GrSt B 2024: 380"
+    },
+    {
+      "url": "https://www.cappeln.de/rathaus/aktuelles/2024-12-16_Amtsblatt_Nr._029_-_Bekanntmachung_Satzung_ueber_die_Festsetzung_der_Realsteuerhebesaetze_der_Gemeinde_Cappeln_(PDF).pdf?m=1734354643&",
+      "ergebnis": "Regel: GrSt B 2025: 310"
+    },
+    {
+      "url": "https://www.cappeln.de/rathaus/aktuelles/Amtsblatt_Nr._022_-2025_-_OOWV_-_Bekanntmachung_3._AEnderung_Abgabensatzung_zentrale_Schmutzwasserbeseitigung_Gemeinde_Cappeln_(PDF).pdf?m=1768383166&",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cappeln.de/rathaus/aktuelles/Amtsblatt_Nr._021-2025_OOWV_-_Bekanntmachung_-_3._AEnderung_Abgabensatzung_dezentrale_Schmutzwasserbeseitigung_(PDF).pdf?m=1768383135&",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cappeln.de/rathaus/aktuelles/2024-12-13_Amtsblatt_Nr._027_-_Bekanntmachung_2._Satzung_zur_AEnderung_der_Abgabensatzung_dezentrale_Schmutzwasserbeseitigung_vom_01.11.2022_(PDF).pdf?m=1734085452&",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cappeln.de/rathaus/aktuelles/2024-12-13_Amtsblatt_Nr._025_-_Bekanntmachung__2._Satzung_zur_AEnderung_der_Abgabensatzung_zentraler_Schmutzwasserbeseitigung_fuer_das_Gemeindegebiet_Cappeln_vom_01.11.2022_(PDF).pdf?m=1734085173&",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cappeln.de/rathaus/aktuelles/Amtsblatt_Nr._031-2023_-_Satzung_zur_AEnderung_der_Abgabensatzung_dezentrale_Schmutzwasserbeseitigung_(PDF).pdf?m=1703678708&",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cappeln.de/Amtsblatt_Nr._2_-_Jahrgang_1_-_28.12.2022_-_Satzung_zur_Aufhebung_von_Satzungen_der_Abwasserbeseitigung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cappeln.de/downloads/Ortsrecht/2024-06-20_Gemeinde_Cappeln_-_Laermaktionsplan.pdf?m=1718862416&",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.cappeln.de/downloads/Ortsrecht/8-HundesteuersatzungderGemeindeCappelnOldenburg.pdf?m=1491200835&",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.cappeln.de/downloads/Ortsrecht/33-GebhrensatzungfrdieStraenreinigungderGemeindeCappelnOldenburg.pdf?m=1491202318&",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.cappeln.de/downloads/Ortsrecht/Vergnuegungssteuer.pdf?m=1635163775&",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.cappeln.de/Amtsblatt_Nr._030-2023_-_1._Satzung_zur_AEnderung_der_Abgabensatzung_zentrale_Schmutzwasserbeseitigung_(PDF).pdf?m=1703678520&",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:09:20.394Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 310
+    }
+  ]
+}

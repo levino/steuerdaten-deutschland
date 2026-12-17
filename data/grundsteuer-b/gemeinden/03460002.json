@@ -1,0 +1,238 @@
+{
+  "gemeinde": {
+    "ags": "03460002",
+    "name": "Damme",
+    "landkreis": "Vechta"
+  },
+  "websites": [
+    "https://www.damme.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03460002",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.damme.de/media/custom/2432_5746_1.PDF?1735546771",
+          "abgerufen": "2026-12-17T13:17:57.676Z",
+          "sha256": "9520d49687ea5502032b4cb439dd61411e958699aa6e937ccdb4479f5fb14936",
+          "mime": "application/pdf",
+          "bytes": 106678,
+          "archivpfad": "archiv/95/9520d49687ea5502032b4cb439dd61411e958699aa6e937ccdb4479f5fb14936.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 350 v. H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03460002",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 325,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.damme.de/media/custom/2432_5746_1.PDF?1735546771",
+          "abgerufen": "2026-12-17T13:17:57.676Z",
+          "sha256": "9520d49687ea5502032b4cb439dd61411e958699aa6e937ccdb4479f5fb14936",
+          "mime": "application/pdf",
+          "bytes": 106678,
+          "archivpfad": "archiv/95/9520d49687ea5502032b4cb439dd61411e958699aa6e937ccdb4479f5fb14936.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 325 v. H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03460002",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 325,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.damme.de/media/custom/2432_5746_1.PDF?1735546771",
+          "abgerufen": "2026-12-17T13:17:57.676Z",
+          "sha256": "9520d49687ea5502032b4cb439dd61411e958699aa6e937ccdb4479f5fb14936",
+          "mime": "application/pdf",
+          "bytes": 106678,
+          "archivpfad": "archiv/95/9520d49687ea5502032b4cb439dd61411e958699aa6e937ccdb4479f5fb14936.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 325 v. H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.damme.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.damme.de/media/custom/2432_5746_1.PDF?1735546771",
+      "ergebnis": "Regel: GrSt B 2025: 325"
+    },
+    {
+      "url": "https://www.damme.de/media/custom/2432_6671_1.PDF?1795776261",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.damme.de/media/custom/2432_6567_1.PDF?1790328299",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.damme.de/media/custom/2432_6546_1.PDF?1789116950",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.damme.de/media/custom/2432_6537_1.PDF?1788424526",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.damme.de/media/custom/2432_6416_1.PDF?1778236209",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.damme.de/media/custom/2432_6411_1.PDF?1778233870",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.damme.de/media/custom/2432_6227_1.PDF?1767945824",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.damme.de/media/custom/2432_6171_1.PDF?1764657821",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.damme.de/media/custom/2432_6088_1.PDF?1758810988",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.damme.de/media/custom/2432_6018_1.PDF?1752763531",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.damme.de/media/custom/2432_5972_1.PDF?1750832441",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.damme.de/media/custom/2432_5934_1.PDF?1747385086",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.damme.de/media/custom/2432_5924_1.PDF?1746686833",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.damme.de/media/custom/2432_5855_1.PDF?1740647429",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:18:01.487Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 293
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 293
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 317
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 317
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 317
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 317
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 317
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 317
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2025,
+      "status": "abweichend",
+      "erwartet": 360,
+      "gefunden": 325
+    }
+  ]
+}

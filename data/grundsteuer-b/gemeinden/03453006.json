@@ -1,0 +1,242 @@
+{
+  "gemeinde": {
+    "ags": "03453006",
+    "name": "Essen (Oldenburg)",
+    "landkreis": "Cloppenburg"
+  },
+  "websites": [
+    "https://www.essen-oldb.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03453006",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.essen-oldb.de/wp-content/uploads/2026/01/Amtsblatt-Haushaltssatzung-2026.pdf",
+          "abgerufen": "2026-12-17T13:09:32.815Z",
+          "sha256": "4d3f5e95c3d8b4541428f18d94cd29bab20c3d774a58ff4b90e7ff728a2184c1",
+          "mime": "application/pdf",
+          "bytes": 96314,
+          "archivpfad": "archiv/4d/4d3f5e95c3d8b4541428f18d94cd29bab20c3d774a58ff4b90e7ff728a2184c1.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03453006",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 280,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.essen-oldb.de/wp-content/uploads/2026/01/Amtsblatt-Haushaltssatzung-2026.pdf",
+          "abgerufen": "2026-12-17T13:09:32.815Z",
+          "sha256": "4d3f5e95c3d8b4541428f18d94cd29bab20c3d774a58ff4b90e7ff728a2184c1",
+          "mime": "application/pdf",
+          "bytes": 96314,
+          "archivpfad": "archiv/4d/4d3f5e95c3d8b4541428f18d94cd29bab20c3d774a58ff4b90e7ff728a2184c1.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 280 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03453006",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 280,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.essen-oldb.de/wp-content/uploads/2026/01/Amtsblatt-Haushaltssatzung-2026.pdf",
+          "abgerufen": "2026-12-17T13:09:32.815Z",
+          "sha256": "4d3f5e95c3d8b4541428f18d94cd29bab20c3d774a58ff4b90e7ff728a2184c1",
+          "mime": "application/pdf",
+          "bytes": 96314,
+          "archivpfad": "archiv/4d/4d3f5e95c3d8b4541428f18d94cd29bab20c3d774a58ff4b90e7ff728a2184c1.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 280 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.essen-oldb.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.essen-oldb.de/wp-content/uploads/2026/01/Amtsblatt-Haushaltssatzung-2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 280"
+    },
+    {
+      "url": "https://www.essen-oldb.de/wp-content/uploads/2025/12/Amtsblatt-Aenderung-Satzungen-OOWV-geschuetzt-1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.essen-oldb.de/wp-content/uploads/2026/11/261111-Amtsblatt-Bekanntmachung-JA-2025-u.-Entlastung-des-Buergermeisters.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.essen-oldb.de/wp-content/uploads/2026/10/Amtsblatt-Suedtangente-Cloppenburg.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.essen-oldb.de/wp-content/uploads/2026/09/260915-Amtsblatt-Ergebnis-Buergemeisterwahl.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.essen-oldb.de/wp-content/uploads/2026/09/260914-Amtsblatt-Bekanntmachung-Ergebnis-Gemeinderatswahl.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.essen-oldb.de/wp-content/uploads/2026/09/260914-Amtsblatt-Sitzung-Wahlausschuss-14.09.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.essen-oldb.de/wp-content/uploads/2026/09/260902-Amtsblatt-Wahlbekanntmachung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.essen-oldb.de/wp-content/uploads/2026/08/260817Amtsblatt-Bekanntmachung-Einsicht-ins-Waehlerverzeichnis.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.essen-oldb.de/wp-content/uploads/2026/07/260727-Amtsblatt-Bekanntmachung-ueber-zugelassene-Wahlvorschlaege.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.essen-oldb.de/wp-content/uploads/2026/07/260716-Amtsblatt-Jahresabschluesse-2023-2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.essen-oldb.de/wp-content/uploads/2026/07/260713-Amtsblatt-Bekanntmachung-zur-Kommunalwahl-am-13.09.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.essen-oldb.de/wp-content/uploads/2023/03/Geschuetzt-Amtsblatt-2-2023-Schoeffen-2024-bis-2028.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.essen-oldb.de/wp-content/uploads/2023/05/33Amtsblatt-Unterbringung-Personen-2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.essen-oldb.de/wp-content/uploads/2026/05/260512-Amtsblatt-Aenderung-der-Wahlbekanntmachung-12.05.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:09:41.466Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 280
+    }
+  ]
+}

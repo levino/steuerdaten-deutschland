@@ -1,0 +1,236 @@
+{
+  "gemeinde": {
+    "ags": "03454054",
+    "name": "Twist",
+    "landkreis": "Emsland"
+  },
+  "websites": [
+    "https://www.twist-emsland.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03454054",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.twist-emsland.de/rathaus-buergerservice/ortsrecht/satzungen-verordnungen/haushaltsplan-2026-gemeinde-twist.pdf?cid=1dp",
+          "abgerufen": "2026-12-17T13:12:24.656Z",
+          "sha256": "47bc9de1bc6e3441e54e1f6af1720cf030d67ceaa44d52b5f063161d8ef85e7b",
+          "mime": "application/pdf",
+          "bytes": 14414825,
+          "archivpfad": "archiv/8c/8c851325605ec1a39fad426300ce24f54b180f437ae32cf9b5571bfce63921cd.pdf",
+          "auszug": {
+            "seiten": [
+              4,
+              87
+            ],
+            "sha256": "8c851325605ec1a39fad426300ce24f54b180f437ae32cf9b5571bfce63921cd"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03454054",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 260,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.twist-emsland.de/rathaus-buergerservice/ortsrecht/satzungen-verordnungen/haushaltsplan-2026-gemeinde-twist.pdf?cid=1dp",
+          "abgerufen": "2026-12-17T13:12:24.656Z",
+          "sha256": "47bc9de1bc6e3441e54e1f6af1720cf030d67ceaa44d52b5f063161d8ef85e7b",
+          "mime": "application/pdf",
+          "bytes": 14414825,
+          "archivpfad": "archiv/8c/8c851325605ec1a39fad426300ce24f54b180f437ae32cf9b5571bfce63921cd.pdf",
+          "auszug": {
+            "seiten": [
+              4,
+              87
+            ],
+            "sha256": "8c851325605ec1a39fad426300ce24f54b180f437ae32cf9b5571bfce63921cd"
+          }
+        },
+        "seite": 87,
+        "zitat": "Grundsteuer B 260 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.twist-emsland.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.twist-emsland.de/rathaus-buergerservice/ortsrecht/satzungen-verordnungen/haushaltsplan-2026-gemeinde-twist.pdf?cid=1dp",
+      "ergebnis": "Regel: GrSt B 2026: 260"
+    },
+    {
+      "url": "https://www.twist-emsland.de/rathaus-buergerservice/ortsrecht/satzungen-verordnungen/hundesteuer.pdf?cid=tv",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.twist-emsland.de/rathaus-buergerservice/ortsrecht/satzungen-verordnungen/spielgeraetesteuer.pdf?cid=uy",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.twist-emsland.de/rathaus-buergerservice/ortsrecht/satzungen-verordnungen/richtlinie-zur-foerderung-von-jugendgruppen-ab-dem-01.01.2026.pdf?cid=ua",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.twist-emsland.de/rathaus-buergerservice/ortsrecht/satzungen-verordnungen/aufwandsentschaedigung.pdf?cid=ss",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.twist-emsland.de/rathaus-buergerservice/ortsrecht/satzungen-verordnungen/gleichstellungsbeauftragte.pdf?cid=sp",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.twist-emsland.de/rathaus-buergerservice/ortsrecht/satzungen-verordnungen/hauptsatzung.pdf?cid=t7",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.twist-emsland.de/rathaus-buergerservice/ortsrecht/satzungen-verordnungen/verwaltungskosten.pdf?cid=t4",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.twist-emsland.de/rathaus-buergerservice/ortsrecht/satzungen-verordnungen/geschaeftsordnung-des-rates.pdf?cid=t1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.twist-emsland.de/rathaus-buergerservice/ortsrecht/satzungen-verordnungen/richtlinie-fuer-die-sportlerehrung.pdf?cid=sv",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.twist-emsland.de/rathaus-buergerservice/ortsrecht/satzungen-verordnungen/sportfoerderrichtlinie-gemeinde-twist.pdf?cid=sy",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.twist-emsland.de/rathaus-buergerservice/ortsrecht/satzungen-verordnungen/feuerwehr.pdf?cid=vd",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.twist-emsland.de/rathaus-buergerservice/ortsrecht/satzungen-verordnungen/feuerwehrgebuehren.pdf?cid=va",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.twist-emsland.de/rathaus-buergerservice/ortsrecht/satzungen-verordnungen/friedhof.pdf?cid=v7",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.twist-emsland.de/rathaus-buergerservice/ortsrecht/satzungen-verordnungen/friedhofgebuehren.pdf?cid=v4",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:12:35.249Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 260
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 260
+    }
+  ]
+}
