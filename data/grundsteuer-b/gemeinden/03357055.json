@@ -1,0 +1,247 @@
+{
+  "gemeinde": {
+    "ags": "03357055",
+    "name": "Wilstedt",
+    "landkreis": "Rotenburg (Wümme)"
+  },
+  "websites": [
+    "http://www.tarmstedt.de/",
+    "https://wilstedt.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03357055",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://wilstedt.de/wilstedt2018/images/gross/download-gemeinde-wilstedt/oeffentlich/Bekanntmachungen/Haushaltssatzung-2026.pdf",
+          "abgerufen": "2026-12-17T13:02:36.545Z",
+          "sha256": "fbefd60b4d0a7d73bbaaab9dc60c28e8e7f3b84c27ae9a33b035ec096908a40b",
+          "mime": "application/pdf",
+          "bytes": 54408,
+          "archivpfad": "archiv/fb/fbefd60b4d0a7d73bbaaab9dc60c28e8e7f3b84c27ae9a33b035ec096908a40b.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03357055",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://wilstedt.de/wilstedt2018/images/gross/download-gemeinde-wilstedt/oeffentlich/Bekanntmachungen/Haushaltssatzung-2026.pdf",
+          "abgerufen": "2026-12-17T13:02:36.545Z",
+          "sha256": "fbefd60b4d0a7d73bbaaab9dc60c28e8e7f3b84c27ae9a33b035ec096908a40b",
+          "mime": "application/pdf",
+          "bytes": 54408,
+          "archivpfad": "archiv/fb/fbefd60b4d0a7d73bbaaab9dc60c28e8e7f3b84c27ae9a33b035ec096908a40b.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03357055",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 209,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://wilstedt.de/wilstedt2018/images/gross/download-gemeinde-wilstedt/oeffentlich/Bekanntmachungen/Haushaltssatzung-2026.pdf",
+          "abgerufen": "2026-12-17T13:02:36.545Z",
+          "sha256": "fbefd60b4d0a7d73bbaaab9dc60c28e8e7f3b84c27ae9a33b035ec096908a40b",
+          "mime": "application/pdf",
+          "bytes": 54408,
+          "archivpfad": "archiv/fb/fbefd60b4d0a7d73bbaaab9dc60c28e8e7f3b84c27ae9a33b035ec096908a40b.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 209 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.tarmstedt.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://wilstedt.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://wilstedt.de/wilstedt2018/images/gross/download-gemeinde-wilstedt/oeffentlich/Bekanntmachungen/Haushaltssatzung-2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 209"
+    },
+    {
+      "url": "https://www.tarmstedt.de/index.php/files/Tarmstedt/Rathaus/Hebesaetze/Hebesatzsatzung%20Gemeinde%20Wilstedt%20i.d.F.%20vom%2010.12.2025%20g%C3%BCltig%20ab%2001.01.2026.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.tarmstedt.de/index.php/index.php/index.php/files/Tarmstedt/Rathaus/Hebesaetze/Hebesatzsatzung%20Gemeinde%20Wilstedt%20i.d.F.%20vom%2010.12.2025%20g%C3%BCltig%20ab%2001.01.2026.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.tarmstedt.de/index.php/index.php/index.php/index.php/files/Tarmstedt/Rathaus/Hebesaetze/Hebesatzsatzung%20Gemeinde%20Wilstedt%20i.d.F.%20vom%2010.12.2025%20g%C3%BCltig%20ab%2001.01.2026.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.tarmstedt.de/index.php/index.php/index.php/index.php/index.php/files/Tarmstedt/Rathaus/Hebesaetze/Hebesatzsatzung%20Gemeinde%20Wilstedt%20i.d.F.%20vom%2010.12.2025%20g%C3%BCltig%20ab%2001.01.2026.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.tarmstedt.de/index.php/index.php/index.php/index.php/index.php/index.php/files/Tarmstedt/Rathaus/Hebesaetze/Hebesatzsatzung%20Gemeinde%20Wilstedt%20i.d.F.%20vom%2010.12.2025%20g%C3%BCltig%20ab%2001.01.2026.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.tarmstedt.de/index.php/index.php/index.php/index.php/index.php/index.php/index.php/files/Tarmstedt/Rathaus/Hebesaetze/Hebesatzsatzung%20Gemeinde%20Wilstedt%20i.d.F.%20vom%2010.12.2025%20g%C3%BCltig%20ab%2001.01.2026.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.tarmstedt.de/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/files/Tarmstedt/Rathaus/Hebesaetze/Hebesatzsatzung%20Gemeinde%20Wilstedt%20i.d.F.%20vom%2010.12.2025%20g%C3%BCltig%20ab%2001.01.2026.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.tarmstedt.de/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/files/Tarmstedt/Rathaus/Hebesaetze/Hebesatzsatzung%20Gemeinde%20Wilstedt%20i.d.F.%20vom%2010.12.2025%20g%C3%BCltig%20ab%2001.01.2026.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.tarmstedt.de/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/files/Tarmstedt/Rathaus/Hebesaetze/Hebesatzsatzung%20Gemeinde%20Wilstedt%20i.d.F.%20vom%2010.12.2025%20g%C3%BCltig%20ab%2001.01.2026.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.tarmstedt.de/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/files/Tarmstedt/Rathaus/Hebesaetze/Hebesatzsatzung%20Gemeinde%20Wilstedt%20i.d.F.%20vom%2010.12.2025%20g%C3%BCltig%20ab%2001.01.2026.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.tarmstedt.de/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/files/Tarmstedt/Rathaus/Hebesaetze/Hebesatzsatzung%20Gemeinde%20Wilstedt%20i.d.F.%20vom%2010.12.2025%20g%C3%BCltig%20ab%2001.01.2026.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.tarmstedt.de/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/files/Tarmstedt/Rathaus/Hebesaetze/Hebesatzsatzung%20Gemeinde%20Wilstedt%20i.d.F.%20vom%2010.12.2025%20g%C3%BCltig%20ab%2001.01.2026.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.tarmstedt.de/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/files/Tarmstedt/Rathaus/Hebesaetze/Hebesatzsatzung%20Gemeinde%20Wilstedt%20i.d.F.%20vom%2010.12.2025%20g%C3%BCltig%20ab%2001.01.2026.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.tarmstedt.de/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/index.php/files/Tarmstedt/Rathaus/Hebesaetze/Hebesatzsatzung%20Gemeinde%20Wilstedt%20i.d.F.%20vom%2010.12.2025%20g%C3%BCltig%20ab%2001.01.2026.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    }
+  ],
+  "lauf": "2026-12-17T13:02:40.669Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 209
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 209
+    }
+  ]
+}

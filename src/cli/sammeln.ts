@@ -15,9 +15,9 @@ import { laufGemeinde } from "../lib/pipeline.ts";
 import type { Holer } from "../lib/suche.ts";
 import type { Website } from "../lib/websites.ts";
 import type { Gemeinde } from "../lib/typen.ts";
-import { DATEN, GSB, WURZEL, argument, leseJson, schalter, schreibeJson } from "./pfade.ts";
+import { DATEN, GSB, WURZEL, argument, leseJson, schalter, schreibeJson , VERGLEICHSBASIS } from "./pfade.ts";
 
-const aus = await leseJson<Vergleichsbasis>(join(GSB, "vergleichsbasis.json"));
+const aus = await leseJson<Vergleichsbasis>(VERGLEICHSBASIS);
 const { websites } = await leseJson<{ websites: Website[] }>(join(DATEN, "websites.json"));
 const webs = new Map(websites.map((w) => [w.ags, w.urls]));
 

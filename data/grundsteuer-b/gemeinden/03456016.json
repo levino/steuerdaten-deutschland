@@ -1,0 +1,325 @@
+{
+  "gemeinde": {
+    "ags": "03456016",
+    "name": "Ohne",
+    "landkreis": "Grafschaft Bentheim"
+  },
+  "websites": [
+    "http://www.ohne.de/",
+    "http://www.schuettorf.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03456016",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schuettorf.de/wp-content/uploads/2025/03/Haushaltsplan-Ohne-2025-komprimiert.pdf",
+          "abgerufen": "2026-12-17T13:14:14.141Z",
+          "sha256": "e149dd0f9ff1e44854bc3452358cc793f2a393342f4a468e7c120f5344146a16",
+          "mime": "application/pdf",
+          "bytes": 10004957,
+          "archivpfad": "archiv/bd/bd0de0df69b9a90a422deac7f8f03ffafd5b1ac062bbdd3a48259b37415f7b02.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "bd0de0df69b9a90a422deac7f8f03ffafd5b1ac062bbdd3a48259b37415f7b02"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03456016",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schuettorf.de/wp-content/uploads/2026/04/20.21.042025-0001-Gemeinde-Ohne-Haushalt-2026-18.03.2026-Haushaltsplan-Haushalt-Ohne-20261.pdf",
+          "abgerufen": "2026-12-17T13:14:12.547Z",
+          "sha256": "cb26390b613166857f16210bc56fa21f06ee623b0ae50a76e92e709517083e8e",
+          "mime": "application/pdf",
+          "bytes": 3013002,
+          "archivpfad": "archiv/cb/cb26390b613166857f16210bc56fa21f06ee623b0ae50a76e92e709517083e8e.pdf"
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03456016",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 275,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schuettorf.de/wp-content/uploads/2025/03/Haushaltsplan-Ohne-2025-komprimiert.pdf",
+          "abgerufen": "2026-12-17T13:14:14.141Z",
+          "sha256": "e149dd0f9ff1e44854bc3452358cc793f2a393342f4a468e7c120f5344146a16",
+          "mime": "application/pdf",
+          "bytes": 10004957,
+          "archivpfad": "archiv/bd/bd0de0df69b9a90a422deac7f8f03ffafd5b1ac062bbdd3a48259b37415f7b02.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "bd0de0df69b9a90a422deac7f8f03ffafd5b1ac062bbdd3a48259b37415f7b02"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 275 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03456016",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 295,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schuettorf.de/wp-content/uploads/2026/04/20.21.042025-0001-Gemeinde-Ohne-Haushalt-2026-18.03.2026-Haushaltsplan-Haushalt-Ohne-20261.pdf",
+          "abgerufen": "2026-12-17T13:14:12.547Z",
+          "sha256": "cb26390b613166857f16210bc56fa21f06ee623b0ae50a76e92e709517083e8e",
+          "mime": "application/pdf",
+          "bytes": 3013002,
+          "archivpfad": "archiv/cb/cb26390b613166857f16210bc56fa21f06ee623b0ae50a76e92e709517083e8e.pdf"
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 295 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03456016",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 275,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schuettorf.de/wp-content/uploads/2025/03/Haushaltsplan-Ohne-2025-komprimiert.pdf",
+          "abgerufen": "2026-12-17T13:14:14.141Z",
+          "sha256": "e149dd0f9ff1e44854bc3452358cc793f2a393342f4a468e7c120f5344146a16",
+          "mime": "application/pdf",
+          "bytes": 10004957,
+          "archivpfad": "archiv/bd/bd0de0df69b9a90a422deac7f8f03ffafd5b1ac062bbdd3a48259b37415f7b02.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "bd0de0df69b9a90a422deac7f8f03ffafd5b1ac062bbdd3a48259b37415f7b02"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 275 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03456016",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 295,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schuettorf.de/wp-content/uploads/2026/04/20.21.042025-0001-Gemeinde-Ohne-Haushalt-2026-18.03.2026-Haushaltsplan-Haushalt-Ohne-20261.pdf",
+          "abgerufen": "2026-12-17T13:14:12.547Z",
+          "sha256": "cb26390b613166857f16210bc56fa21f06ee623b0ae50a76e92e709517083e8e",
+          "mime": "application/pdf",
+          "bytes": 3013002,
+          "archivpfad": "archiv/cb/cb26390b613166857f16210bc56fa21f06ee623b0ae50a76e92e709517083e8e.pdf"
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 295 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.ohne.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.schuettorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2026/04/20.21.042025-0001-Gemeinde-Ohne-Haushalt-2026-18.03.2026-Haushaltsplan-Haushalt-Ohne-20261.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 295"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2025/03/Haushaltsplan-Ohne-2025-komprimiert.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 275"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2024/03/Haushalt-Ohne-2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2023/04/Haushaltsplan-Ohne-2023.pdf",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2026/11/Windader-West_OueB_Ohne_Januar2027.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "http://www.ohne.de/media/GR_17122026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "http://www.ohne.de/media/WahlergebnisGR2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "http://www.ohne.de/media/OHNE_AKTUELL_KIRMES_2026.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "http://www.ohne.de/media/Ohne_Aktuell_Ostern2026.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.ohne.de/media/%C3%96T_10_03_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "http://www.ohne.de/media/OeT_18022025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "http://www.ohne.de/media/Protokolle_2025/OeT_16072025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "http://www.ohne.de/media/Protokolle_2025/OeT__22.10.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "http://www.ohne.de/media/Protokolle_2025/OeT_10.12.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "http://www.ohne.de/media/Protokolle_2024/OeT_21032024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:14:47.407Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 275
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 295
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "gemeinde": {
+    "ags": "03457002",
+    "name": "Borkum",
+    "landkreis": "Leer"
+  },
+  "websites": [
+    "https://www.stadt-borkum.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03457002",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-borkum.de/PDF/Hebesatzsatzung.PDF?ObjSvrID=3480&ObjID=779&ObjLa=1&Ext=PDF&WTR=1&_ts=1795594710",
+          "abgerufen": "2026-12-17T13:14:29.569Z",
+          "sha256": "b2d5b6cfc89e4ec8410c25e7a5912080813735afc4df1019099bf5d21289420f",
+          "mime": "application/pdf",
+          "bytes": 89534,
+          "archivpfad": "archiv/b2/b2d5b6cfc89e4ec8410c25e7a5912080813735afc4df1019099bf5d21289420f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03457002",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 469,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-borkum.de/PDF/Hebesatzsatzung.PDF?ObjSvrID=3480&ObjID=779&ObjLa=1&Ext=PDF&WTR=1&_ts=1795594710",
+          "abgerufen": "2026-12-17T13:14:29.569Z",
+          "sha256": "b2d5b6cfc89e4ec8410c25e7a5912080813735afc4df1019099bf5d21289420f",
+          "mime": "application/pdf",
+          "bytes": 89534,
+          "archivpfad": "archiv/b2/b2d5b6cfc89e4ec8410c25e7a5912080813735afc4df1019099bf5d21289420f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 469 v. H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03457002",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 469,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-borkum.de/PDF/Hebesatzsatzung.PDF?ObjSvrID=3480&ObjID=779&ObjLa=1&Ext=PDF&WTR=1&_ts=1795594710",
+          "abgerufen": "2026-12-17T13:14:29.569Z",
+          "sha256": "b2d5b6cfc89e4ec8410c25e7a5912080813735afc4df1019099bf5d21289420f",
+          "mime": "application/pdf",
+          "bytes": 89534,
+          "archivpfad": "archiv/b2/b2d5b6cfc89e4ec8410c25e7a5912080813735afc4df1019099bf5d21289420f.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 469 v. H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.stadt-borkum.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.stadt-borkum.de/PDF/Hebesatzsatzung.PDF?ObjSvrID=3480&ObjID=779&ObjLa=1&Ext=PDF&WTR=1&_ts=1795594710",
+      "ergebnis": "Regel: GrSt B 2026: 469"
+    },
+    {
+      "url": "https://www.stadt-borkum.de/PDF/Bekanntmachung_Sitzung_des_Rates_der_Stadt_Borkum_17_12_2026.PDF?ObjSvrID=3480&ObjID=898&ObjLa=1&Ext=PDF&WTR=1&_ts=1796728661",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-borkum.de/PDF/Bekanntmachung_%C3%BCber_die_Einsichtnahme_in_das_W%C3%A4hlerverzeichnis_und_die_Erteilung_von_Wahlscheinen.PDF?ObjSvrID=3480&ObjID=859&ObjLa=1&Ext=PDF&WTR=1&_ts=1786603391",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-borkum.de/PDF/Bekanntmachung_Einschr%C3%A4nkungen_l%C3%A4rmintensive_Arbeiten_2026.PDF?ObjSvrID=3480&ObjID=789&ObjLa=1&Ext=PDF&WTR=1&_ts=1769413844",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-borkum.de/PDF/Bekanntmachung_Stra%C3%9Fenbenennung_Am_Kesselhaus.PDF?ObjSvrID=3480&ObjID=781&ObjLa=1&Ext=PDF&WTR=1&_ts=1767873284",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-borkum.de/PDF/Bekanntmachung_%C3%BCber_die_Planauslegung_f%C3%BCr_den_Ausbau_der_Au%C3%9Fenems.PDF?ObjSvrID=3480&ObjID=536&ObjLa=1&Ext=PDF&WTR=1&_ts=1714725321",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.stadt-borkum.de/PDF/Bekanntmachung_Einrichtung_einer_Fahrradstra%C3%9Fe.PDF?ObjSvrID=3480&ObjID=467&ObjLa=1&Ext=PDF&WTR=1&_ts=1710150438",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-borkum.de/PDF/Bebauungsplan_Nr_18_S%C3%BCderreihe_3_%C3%84nderung_Bekanntmachung.PDF?ObjSvrID=3480&ObjID=880&ObjLa=1&Ext=PDF&WTR=1&_ts=1793347140",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-borkum.de/PDF/Bebauungsplan_Nr_29A_HohenzolIern_1_%C3%84nderung_Bekanntmachung.PDF?ObjSvrID=3480&ObjID=879&ObjLa=1&Ext=PDF&WTR=1&_ts=1793347154",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-borkum.de/PDF/Bebauungsplan_Nr_57_Am_Alten_Deich_Hoppgraben_Bekanntmachung.PDF?ObjSvrID=3480&ObjID=881&ObjLa=1&Ext=PDF&WTR=1&_ts=1793347170",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-borkum.de/PDF/2026_10_22_Bekanntmachung_Rat.PDF?ObjSvrID=3480&ObjID=878&ObjLa=1&Ext=PDF&WTR=1&_ts=1791980493",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-borkum.de/PDF/Erhaltungssatzungen_%C3%9Cbersichtsplan.PDF?ObjSvrID=3480&ObjID=496&ObjLa=1&Ext=PDF&WTR=1&_ts=1711363998",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadt-borkum.de/PDF/Entw%C3%A4sserungsabgabensatzung.PDF?ObjSvrID=3480&ObjID=777&ObjLa=1&Ext=PDF&WTR=1&_ts=1795594764",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-borkum.de/PDF/Hundesteuersatzung.PDF?ObjSvrID=3480&ObjID=780&ObjLa=1&Ext=PDF&WTR=1&_ts=1795594682",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-borkum.de/PDF/Bebauungsplan_Nr_55_1_Deichstra%C3%9Fe_Feuerwehr_1_%C3%84nderung_mit_%C3%B6rtlicher_Bauvorschrift_Bekanntmachung.PDF?ObjSvrID=3480&ObjID=773&ObjLa=1&Ext=PDF&WTR=1&_ts=1768215018",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:14:37.731Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 456
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 469
+    }
+  ]
+}

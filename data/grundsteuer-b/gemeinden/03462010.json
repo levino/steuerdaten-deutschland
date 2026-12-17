@@ -1,0 +1,247 @@
+{
+  "gemeinde": {
+    "ags": "03462010",
+    "name": "Neuharlingersiel",
+    "landkreis": "Wittmund"
+  },
+  "websites": [
+    "https://gemeinde.neuharlingersiel.de/",
+    "https://www.samtgemeinde-esens.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03462010",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/7/5/2/6/Hebesatzsatzung_2026.pdf",
+          "abgerufen": "2026-12-17T13:18:53.035Z",
+          "sha256": "729bd8294fbc8051910a90b121850c9a2fd2e5d1281d13deb3147e363dad0c3d",
+          "mime": "application/pdf",
+          "bytes": 147222,
+          "archivpfad": "archiv/72/729bd8294fbc8051910a90b121850c9a2fd2e5d1281d13deb3147e363dad0c3d.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer: 440 v.H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03462010",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 470,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/7/5/2/6/Hebesatzsatzung_2026.pdf",
+          "abgerufen": "2026-12-17T13:18:53.035Z",
+          "sha256": "729bd8294fbc8051910a90b121850c9a2fd2e5d1281d13deb3147e363dad0c3d",
+          "mime": "application/pdf",
+          "bytes": 147222,
+          "archivpfad": "archiv/72/729bd8294fbc8051910a90b121850c9a2fd2e5d1281d13deb3147e363dad0c3d.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A: 470 v.H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03462010",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 275,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/7/5/2/6/Hebesatzsatzung_2026.pdf",
+          "abgerufen": "2026-12-17T13:18:53.035Z",
+          "sha256": "729bd8294fbc8051910a90b121850c9a2fd2e5d1281d13deb3147e363dad0c3d",
+          "mime": "application/pdf",
+          "bytes": 147222,
+          "archivpfad": "archiv/72/729bd8294fbc8051910a90b121850c9a2fd2e5d1281d13deb3147e363dad0c3d.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer B: 275 v.H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://gemeinde.neuharlingersiel.de/",
+      "ergebnis": "11 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-esens.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/7/5/2/6/Hebesatzsatzung_2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 275"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/0/3/6/Satzungsaenderung_Grund_und_Gewerbesteuer_ab_01.01.2025.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/4/8/5/9/0/Erschlie_ungsbeitragssatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/013d4df857543ae6110453e91cd661c5103782/Bekanntmachung_des_endgueltigen_Wahlergebnisses_de_3.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/4/4/5/0/5/Satzungs_nderung_Grund-_und_Gewerbsteuer_01.01.2023-Internt.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/6/5/2/Zweitwohnungssteuersatzung_2025.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/4/4/6/9/0/8_-_HH-Plan_2025_NEU.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/4/4/6/9/0/8_-_HH-Plan_2024.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/4/4/6/9/0/Haushalt_SG_2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/4/4/6/9/2/2_-_HH-Plan_2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/4/4/6/9/2/2_-_HH-Plan_2024.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/4/4/6/9/2/Haushalt_Stadt_2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/4/3/9/0/9/Beschluss_zu_6_Abs._4_NKAG_ber_die_Unterbreitung_einer_Rentenzahlung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/3/7/6/8/6/Geschaeftsordnung_2026-2031_1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/3/7/6/9/0/Hundesteuersatzung_2018.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:18:59.475Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 275
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 275
+    }
+  ]
+}

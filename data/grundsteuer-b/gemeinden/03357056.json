@@ -1,0 +1,416 @@
+{
+  "gemeinde": {
+    "ags": "03357056",
+    "name": "Wohnste",
+    "landkreis": "Rotenburg (Wümme)"
+  },
+  "websites": [
+    "http://www.sittensen.de",
+    "http://www.sittensen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03357056",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2020,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Wohnste-2020.pdf",
+          "abgerufen": "2026-12-17T13:02:31.694Z",
+          "sha256": "5d1a2ad45792cbec1b98439aec73b1df1cd19dd31efd3c49b638c445910800ca",
+          "mime": "application/pdf",
+          "bytes": 13166365,
+          "archivpfad": "archiv/d8/d8d147a8e4c3981d3edcda988fc7762d25c15bdc2296d423c960e2e6763474be.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "d8d147a8e4c3981d3edcda988fc7762d25c15bdc2296d423c960e2e6763474be"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03357056",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Wohnste-2021.pdf",
+          "abgerufen": "2026-12-17T13:02:26.220Z",
+          "sha256": "8658059870876ec34eb7d2ee2ba289a1a6e2b7400d0fb765ef7f5d325d80febd",
+          "mime": "application/pdf",
+          "bytes": 28717452,
+          "archivpfad": "archiv/35/35efa01adeadcb133f63320b5f22a1581c03a31b256037e87b00b109b77f1851.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "35efa01adeadcb133f63320b5f22a1581c03a31b256037e87b00b109b77f1851"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03357056",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2025/09/Haushaltsplan-2025-Gemeinde-Wohnste.pdf",
+          "abgerufen": "2026-12-17T13:02:11.631Z",
+          "sha256": "3e485b8e390a76ff922f3dfcbbb764fe3de2548e10d3fc25b50999bed51daa11",
+          "mime": "application/pdf",
+          "bytes": 11123877,
+          "archivpfad": "archiv/79/79c4b0f35f512afad773af8909ef34a14dea5962524a60c4257e8b256d236581.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "79c4b0f35f512afad773af8909ef34a14dea5962524a60c4257e8b256d236581"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03357056",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2020,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Wohnste-2020.pdf",
+          "abgerufen": "2026-12-17T13:02:31.694Z",
+          "sha256": "5d1a2ad45792cbec1b98439aec73b1df1cd19dd31efd3c49b638c445910800ca",
+          "mime": "application/pdf",
+          "bytes": 13166365,
+          "archivpfad": "archiv/d8/d8d147a8e4c3981d3edcda988fc7762d25c15bdc2296d423c960e2e6763474be.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "d8d147a8e4c3981d3edcda988fc7762d25c15bdc2296d423c960e2e6763474be"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03357056",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Wohnste-2021.pdf",
+          "abgerufen": "2026-12-17T13:02:26.220Z",
+          "sha256": "8658059870876ec34eb7d2ee2ba289a1a6e2b7400d0fb765ef7f5d325d80febd",
+          "mime": "application/pdf",
+          "bytes": 28717452,
+          "archivpfad": "archiv/35/35efa01adeadcb133f63320b5f22a1581c03a31b256037e87b00b109b77f1851.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "35efa01adeadcb133f63320b5f22a1581c03a31b256037e87b00b109b77f1851"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03357056",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2025/09/Haushaltsplan-2025-Gemeinde-Wohnste.pdf",
+          "abgerufen": "2026-12-17T13:02:11.631Z",
+          "sha256": "3e485b8e390a76ff922f3dfcbbb764fe3de2548e10d3fc25b50999bed51daa11",
+          "mime": "application/pdf",
+          "bytes": 11123877,
+          "archivpfad": "archiv/79/79c4b0f35f512afad773af8909ef34a14dea5962524a60c4257e8b256d236581.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "79c4b0f35f512afad773af8909ef34a14dea5962524a60c4257e8b256d236581"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 450 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03357056",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2020,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Wohnste-2020.pdf",
+          "abgerufen": "2026-12-17T13:02:31.694Z",
+          "sha256": "5d1a2ad45792cbec1b98439aec73b1df1cd19dd31efd3c49b638c445910800ca",
+          "mime": "application/pdf",
+          "bytes": 13166365,
+          "archivpfad": "archiv/d8/d8d147a8e4c3981d3edcda988fc7762d25c15bdc2296d423c960e2e6763474be.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "d8d147a8e4c3981d3edcda988fc7762d25c15bdc2296d423c960e2e6763474be"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03357056",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Wohnste-2021.pdf",
+          "abgerufen": "2026-12-17T13:02:26.220Z",
+          "sha256": "8658059870876ec34eb7d2ee2ba289a1a6e2b7400d0fb765ef7f5d325d80febd",
+          "mime": "application/pdf",
+          "bytes": 28717452,
+          "archivpfad": "archiv/35/35efa01adeadcb133f63320b5f22a1581c03a31b256037e87b00b109b77f1851.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "35efa01adeadcb133f63320b5f22a1581c03a31b256037e87b00b109b77f1851"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03357056",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 232,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2025/09/Haushaltsplan-2025-Gemeinde-Wohnste.pdf",
+          "abgerufen": "2026-12-17T13:02:11.631Z",
+          "sha256": "3e485b8e390a76ff922f3dfcbbb764fe3de2548e10d3fc25b50999bed51daa11",
+          "mime": "application/pdf",
+          "bytes": 11123877,
+          "archivpfad": "archiv/79/79c4b0f35f512afad773af8909ef34a14dea5962524a60c4257e8b256d236581.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "79c4b0f35f512afad773af8909ef34a14dea5962524a60c4257e8b256d236581"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 232 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.sittensen.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.sittensen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Wohnste.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2026/07/Gross-Meckelsen_Hebesatzsatzung_2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2026/07/Kalbe_Hebesatzsatzung_2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2026/06/Haushaltsplan-2026-Gemeinde-Wohnste.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2025/09/Haushaltsplan-2025-Gemeinde-Wohnste.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 232"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-2024-Gemeinde-Wohnste.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Wohnste-2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Wohnste-2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Wohnste-2021.pdf",
+      "ergebnis": "Regel: GrSt B 2021: 400"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Wohnste-2020.pdf",
+      "ergebnis": "Regel: GrSt B 2020: 400"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Hamersen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Klein-Meckelsen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Lengenbostel.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Sittensen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzatzung-Tiste.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:02:36.978Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "bestaetigt",
+      "gefunden": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 232
+    }
+  ]
+}

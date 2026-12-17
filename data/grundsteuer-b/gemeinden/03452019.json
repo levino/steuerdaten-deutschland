@@ -1,0 +1,242 @@
+{
+  "gemeinde": {
+    "ags": "03452019",
+    "name": "Norden",
+    "landkreis": "Aurich"
+  },
+  "websites": [
+    "https://www.norden.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03452019",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2027,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.norden.de/PDF/20_0_Satzung_%C3%BCber_die_Festsetzung_der_Hebes%C3%A4tze_f%C3%BCr_die_Grund_und_Gewerbesteuer.PDF?ObjSvrID=3170&ObjID=5832&ObjLa=1&Ext=PDF&WTR=1&_ts=1797432567",
+          "abgerufen": "2026-12-17T13:08:57.238Z",
+          "sha256": "a7668a934b497e1facf3e05c54d0ea4685a1956c6b64f230d234cac37af6ee27",
+          "mime": "application/pdf",
+          "bytes": 94942,
+          "archivpfad": "archiv/a7/a7668a934b497e1facf3e05c54d0ea4685a1956c6b64f230d234cac37af6ee27.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 380 v. H",
+        "jahresangabe": "tritt am 01.01.2027 in Kraft"
+      }
+    },
+    {
+      "ags": "03452019",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2027,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.norden.de/PDF/20_0_Satzung_%C3%BCber_die_Festsetzung_der_Hebes%C3%A4tze_f%C3%BCr_die_Grund_und_Gewerbesteuer.PDF?ObjSvrID=3170&ObjID=5832&ObjLa=1&Ext=PDF&WTR=1&_ts=1797432567",
+          "abgerufen": "2026-12-17T13:08:57.238Z",
+          "sha256": "a7668a934b497e1facf3e05c54d0ea4685a1956c6b64f230d234cac37af6ee27",
+          "mime": "application/pdf",
+          "bytes": 94942,
+          "archivpfad": "archiv/a7/a7668a934b497e1facf3e05c54d0ea4685a1956c6b64f230d234cac37af6ee27.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 420 v. H.",
+        "jahresangabe": "tritt am 01.01.2027 in Kraft"
+      }
+    },
+    {
+      "ags": "03452019",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2027,
+      "wert": 376,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.norden.de/PDF/20_0_Satzung_%C3%BCber_die_Festsetzung_der_Hebes%C3%A4tze_f%C3%BCr_die_Grund_und_Gewerbesteuer.PDF?ObjSvrID=3170&ObjID=5832&ObjLa=1&Ext=PDF&WTR=1&_ts=1797432567",
+          "abgerufen": "2026-12-17T13:08:57.238Z",
+          "sha256": "a7668a934b497e1facf3e05c54d0ea4685a1956c6b64f230d234cac37af6ee27",
+          "mime": "application/pdf",
+          "bytes": 94942,
+          "archivpfad": "archiv/a7/a7668a934b497e1facf3e05c54d0ea4685a1956c6b64f230d234cac37af6ee27.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 376 v. H.",
+        "jahresangabe": "tritt am 01.01.2027 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.norden.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.norden.de/PDF/%C3%84nderungsantrag_Grundsteuer_Finanzamt_Emden_Norden.PDF?ObjSvrID=3170&ObjID=3787&ObjLa=1&Ext=PDF&WTR=1&_ts=1737613388",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.norden.de/PDF/%C3%96ffentliche_Bekanntmachung_Ank%C3%BCndigung_der_Gew%C3%A4sserr%C3%A4umung_2026.PDF?ObjSvrID=3170&ObjID=5249&ObjLa=1&Ext=PDF&WTR=1&_ts=1782122594",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.norden.de/PDF/Bekanntmachung_Kartierarbeiten_LK_Aurich_Ausf%C3%BChrung_erfolgt_von_August_2025_bis_Dezember_2026.PDF?ObjSvrID=3170&ObjID=4341&ObjLa=1&Ext=PDF&WTR=1&_ts=1753999249",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.norden.de/PDF/20_0_Satzung_%C3%BCber_die_Festsetzung_der_Hebes%C3%A4tze_f%C3%BCr_die_Grund_und_Gewerbesteuer.PDF?ObjSvrID=3170&ObjID=5832&ObjLa=1&Ext=PDF&WTR=1&_ts=1797432567",
+      "ergebnis": "Regel: GrSt B 2027: 376"
+    },
+    {
+      "url": "https://www.norden.de/PDF/22_1_Hundesteuersatzung_der_Stadt_Norden.PDF?ObjSvrID=3170&ObjID=73&ObjLa=1&Ext=PDF&WTR=1&_ts=1766056053",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.norden.de/PDF/22_10_Zweitwohnungssteuersatzung_der_Stadt_Norden.PDF?ObjSvrID=3170&ObjID=3624&ObjLa=1&Ext=PDF&WTR=1&_ts=1731666599",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.norden.de/PDF/66_4_Entw%C3%A4sserungsabgabensatzung_der_Stadt_Norden.PDF?ObjSvrID=3170&ObjID=115&ObjLa=1&Ext=PDF&WTR=1&_ts=1675769579",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.norden.de/PDF/66_4_1_Satzung_zur_25_%C3%84nderung_der_Entw%C3%A4sserungsabgabensatzung.PDF?ObjSvrID=3170&ObjID=4660&ObjLa=1&Ext=PDF&WTR=1&_ts=1771923633",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.norden.de/PDF/%C3%96ffentliche_Bekanntmachung_Aushang_der_Jagdgenossenschaft_Norden_Westermarsch_I.PDF?ObjSvrID=3170&ObjID=5828&ObjLa=1&Ext=PDF&WTR=1&_ts=1797427447",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.norden.de/PDF/Amtliche_Bekanntmachung_Entsch%C3%A4digungssatzung_der_Stadt_Norden.PDF?ObjSvrID=3170&ObjID=5795&ObjLa=1&Ext=PDF&WTR=1&_ts=1796132779",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.norden.de/PDF/Amtliche_Bekanntmachung_Widerspruchsrecht_gegen_Daten%C3%BCbermittlung.PDF?ObjSvrID=3170&ObjID=4939&ObjLa=1&Ext=PDF&WTR=1&_ts=1794483729",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.norden.de/PDF/Bekanntmachung_6_Satzung_zur_%C3%84nderung_der_Hauptsatzung_der_Stadt_Norden_Ostfriesland_vom_07_12_2021.PDF?ObjSvrID=3170&ObjID=4456&ObjLa=1&Ext=PDF&WTR=1&_ts=1759411032",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.norden.de/PDF/Grundbesitzabgaben_Hinweise_zum_Eigentumswechsel.PDF?ObjSvrID=3170&ObjID=5209&ObjLa=1&Ext=PDF&WTR=1&_ts=1781191011",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.norden.de/PDF/Grundbesitzabgaben_Mitteilung_eines_Eigentumswechsel.PDF?ObjSvrID=3170&ObjID=5221&ObjLa=1&Ext=PDF&WTR=1&_ts=1781192017",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.norden.de/PDF/Reduzierung_der_Zweitwohnungssteuer_f%C3%BCr_das_Vorjahr_g%C3%BCltig_ab_Veranlagungsjahr_2025.PDF?ObjSvrID=3170&ObjID=3633&ObjLa=1&Ext=PDF&WTR=1&_ts=1732088644",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:09:00.910Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 376
+    },
+    {
+      "jahr": 2027,
+      "status": "neu",
+      "gefunden": 376
+    }
+  ]
+}

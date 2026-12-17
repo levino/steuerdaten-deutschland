@@ -1,0 +1,362 @@
+{
+  "gemeinde": {
+    "ags": "03358012",
+    "name": "Hademstorf",
+    "landkreis": "Heidekreis"
+  },
+  "websites": [
+    "http://www.ahlden.de/",
+    "http://www.ahlden.info/"
+  ],
+  "belege": [
+    {
+      "ags": "03358012",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ahlden.info/de/gemeinde-hademstorf/politik-verwaltung/ortsrecht-und-satzungen/haushaltssatzung-hademstorf-2021.pdf?cid=157",
+          "abgerufen": "2026-12-17T13:03:14.597Z",
+          "sha256": "9f5a071d0c94534d115715f800bea8d403c85fedc980de8cbfae7bd711b3517a",
+          "mime": "application/pdf",
+          "bytes": 67663,
+          "archivpfad": "archiv/9f/9f5a071d0c94534d115715f800bea8d403c85fedc980de8cbfae7bd711b3517a.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer auf 300 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03358012",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ahlden.info/de/gemeinde-hademstorf/amtsblatt-und-bekanntgaben/bekanntmachungen/bekanntmachung-hhpl.-o.-genehmigung.pdf?cid=151",
+          "abgerufen": "2026-12-17T13:03:16.056Z",
+          "sha256": "ed59912dd65e814403e70b930940df7a750af8313c498dd7625ca92a56e25f4d",
+          "mime": "application/pdf",
+          "bytes": 67631,
+          "archivpfad": "archiv/ed/ed59912dd65e814403e70b930940df7a750af8313c498dd7625ca92a56e25f4d.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer auf 340 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03358012",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-04-2025.pdf?cid=6yd",
+          "abgerufen": "2026-12-17T13:03:14.101Z",
+          "sha256": "3d665792d6d83b19800b7d7e6dc10f66ff231ccf280a3f5935f48978dfb17972",
+          "mime": "application/pdf",
+          "bytes": 105181,
+          "archivpfad": "archiv/3d/3d665792d6d83b19800b7d7e6dc10f66ff231ccf280a3f5935f48978dfb17972.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer auf 340 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03358012",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ahlden.info/de/gemeinde-hademstorf/politik-verwaltung/ortsrecht-und-satzungen/haushaltssatzung-hademstorf-2021.pdf?cid=157",
+          "abgerufen": "2026-12-17T13:03:14.597Z",
+          "sha256": "9f5a071d0c94534d115715f800bea8d403c85fedc980de8cbfae7bd711b3517a",
+          "mime": "application/pdf",
+          "bytes": 67663,
+          "archivpfad": "archiv/9f/9f5a071d0c94534d115715f800bea8d403c85fedc980de8cbfae7bd711b3517a.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) auf 310 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03358012",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ahlden.info/de/gemeinde-hademstorf/amtsblatt-und-bekanntgaben/bekanntmachungen/bekanntmachung-hhpl.-o.-genehmigung.pdf?cid=151",
+          "abgerufen": "2026-12-17T13:03:16.056Z",
+          "sha256": "ed59912dd65e814403e70b930940df7a750af8313c498dd7625ca92a56e25f4d",
+          "mime": "application/pdf",
+          "bytes": 67631,
+          "archivpfad": "archiv/ed/ed59912dd65e814403e70b930940df7a750af8313c498dd7625ca92a56e25f4d.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) auf 410 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03358012",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 205,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-04-2025.pdf?cid=6yd",
+          "abgerufen": "2026-12-17T13:03:14.101Z",
+          "sha256": "3d665792d6d83b19800b7d7e6dc10f66ff231ccf280a3f5935f48978dfb17972",
+          "mime": "application/pdf",
+          "bytes": 105181,
+          "archivpfad": "archiv/3d/3d665792d6d83b19800b7d7e6dc10f66ff231ccf280a3f5935f48978dfb17972.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) auf 205 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03358012",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ahlden.info/de/gemeinde-hademstorf/politik-verwaltung/ortsrecht-und-satzungen/haushaltssatzung-hademstorf-2021.pdf?cid=157",
+          "abgerufen": "2026-12-17T13:03:14.597Z",
+          "sha256": "9f5a071d0c94534d115715f800bea8d403c85fedc980de8cbfae7bd711b3517a",
+          "mime": "application/pdf",
+          "bytes": 67663,
+          "archivpfad": "archiv/9f/9f5a071d0c94534d115715f800bea8d403c85fedc980de8cbfae7bd711b3517a.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) auf 300 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03358012",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ahlden.info/de/gemeinde-hademstorf/amtsblatt-und-bekanntgaben/bekanntmachungen/bekanntmachung-hhpl.-o.-genehmigung.pdf?cid=151",
+          "abgerufen": "2026-12-17T13:03:16.056Z",
+          "sha256": "ed59912dd65e814403e70b930940df7a750af8313c498dd7625ca92a56e25f4d",
+          "mime": "application/pdf",
+          "bytes": 67631,
+          "archivpfad": "archiv/ed/ed59912dd65e814403e70b930940df7a750af8313c498dd7625ca92a56e25f4d.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) auf 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03358012",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 200,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-04-2025.pdf?cid=6yd",
+          "abgerufen": "2026-12-17T13:03:14.101Z",
+          "sha256": "3d665792d6d83b19800b7d7e6dc10f66ff231ccf280a3f5935f48978dfb17972",
+          "mime": "application/pdf",
+          "bytes": 105181,
+          "archivpfad": "archiv/3d/3d665792d6d83b19800b7d7e6dc10f66ff231ccf280a3f5935f48978dfb17972.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) auf 200 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.ahlden.de/",
+      "ergebnis": "6 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.ahlden.info/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-04-2025.pdf?cid=6yd",
+      "ergebnis": "Regel: GrSt B 2025: 200"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hademstorf/politik-verwaltung/ortsrecht-und-satzungen/haushaltssatzung-hademstorf-2021.pdf?cid=157",
+      "ergebnis": "Regel: GrSt B 2021: 300"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2026/amtsblatt-23-2026.pdf?cid=b7p",
+      "ergebnis": "Regel: GrSt B 2026: mehrdeutig"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hademstorf/amtsblatt-und-bekanntgaben/bekanntmachungen/bekanntmachung-hhpl.-o.-genehmigung.pdf?cid=151",
+      "ergebnis": "Regel: GrSt B 2023: 400"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-6-2025.pdf?cid=6yj",
+      "ergebnis": "Regel: GrSt B 2025: mehrdeutig"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2024/amtsblatt-2-2024.pdf?cid=2hm",
+      "ergebnis": "Regel: GrSt B 2025: 200"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-1-2025.pdf?cid=2m4",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl-m-genehmigung-01-2025.pdf?cid=7dp",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl-mitgenehmigung-2025.pdf?cid=6vv",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ahlden.info/de/flecken-ahlden-aller/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl-m-genehmigung-01-2025.pdf?cid=7dp",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-2025.pdf?cid=6y7",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-grethem/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-grethem-2025.pdf?cid=6x1",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-mit-genehmigung-2025.pdf?cid=7ba",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hademstorf/politik-verwaltung/ortsrecht-und-satzungen/haushalt-04-2025.pdf?cid=6ys",
+      "ergebnis": "Regel: GrSt B 2025: 200"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hademstorf/politik-verwaltung/ortsrecht-und-satzungen/hundesteuersatzung-hademstorf.pdf?cid=152",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:03:23.505Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 300
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 200
+    }
+  ]
+}

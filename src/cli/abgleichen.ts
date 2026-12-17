@@ -4,9 +4,9 @@ import { join } from "node:path";
 import { abgleichen, kompakt } from "../lib/abgleich.ts";
 import type { Vergleichsbasis } from "../lib/vergleichsbasis.ts";
 import type { Lauf } from "../lib/pipeline.ts";
-import { GSB, leseJson, schreibeJson } from "./pfade.ts";
+import { GSB, leseJson, schreibeJson , VERGLEICHSBASIS } from "./pfade.ts";
 
-const basis = await leseJson<Vergleichsbasis>(join(GSB, "vergleichsbasis.json"));
+const basis = await leseJson<Vergleichsbasis>(VERGLEICHSBASIS);
 const ordner = join(GSB, "gemeinden");
 const dateien = (await readdir(ordner)).filter((f) => f.endsWith(".json"));
 for (const f of dateien) {

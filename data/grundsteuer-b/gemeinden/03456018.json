@@ -1,0 +1,254 @@
+{
+  "gemeinde": {
+    "ags": "03456018",
+    "name": "Quendorf",
+    "landkreis": "Grafschaft Bentheim"
+  },
+  "websites": [
+    "http://www.schuettorf.de/",
+    "https://www.schuettorf.de/samtgemeinde/quendorf/"
+  ],
+  "belege": [
+    {
+      "ags": "03456018",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schuettorf.de/wp-content/uploads/2025/03/Haushaltsplan-Quendorf-2025-komprimiert.pdf",
+          "abgerufen": "2026-12-17T13:13:43.114Z",
+          "sha256": "da09c5bc81cb947ac07f9719ef0d353757efd196f95967ac4bdc6999338e24e5",
+          "mime": "application/pdf",
+          "bytes": 8610254,
+          "archivpfad": "archiv/bb/bbd4452ce7683f388c04b4972eb3e964fe909845be93bf6ff9368bdc5015f11b.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "bbd4452ce7683f388c04b4972eb3e964fe909845be93bf6ff9368bdc5015f11b"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03456018",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schuettorf.de/wp-content/uploads/2026/04/20.21.052025-0001-Gemeinde-Quendorf-Haushalt-2026-20.03.2026-Haushaltsplan-Haushalt-Quendo.pdf",
+          "abgerufen": "2026-12-17T13:13:41.536Z",
+          "sha256": "63aab10fd066679e01f02cc5e004f25493846500f7bbaa42c7b6726bc593bb63",
+          "mime": "application/pdf",
+          "bytes": 2856567,
+          "archivpfad": "archiv/63/63aab10fd066679e01f02cc5e004f25493846500f7bbaa42c7b6726bc593bb63.pdf"
+        },
+        "seite": 8,
+        "zitat": "Grundsteuer A (340 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03456018",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 280,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schuettorf.de/wp-content/uploads/2025/03/Haushaltsplan-Quendorf-2025-komprimiert.pdf",
+          "abgerufen": "2026-12-17T13:13:43.114Z",
+          "sha256": "da09c5bc81cb947ac07f9719ef0d353757efd196f95967ac4bdc6999338e24e5",
+          "mime": "application/pdf",
+          "bytes": 8610254,
+          "archivpfad": "archiv/bb/bbd4452ce7683f388c04b4972eb3e964fe909845be93bf6ff9368bdc5015f11b.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "bbd4452ce7683f388c04b4972eb3e964fe909845be93bf6ff9368bdc5015f11b"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 280 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.schuettorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.schuettorf.de/samtgemeinde/quendorf/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2026/04/20.21.052025-0001-Gemeinde-Quendorf-Haushalt-2026-20.03.2026-Haushaltsplan-Haushalt-Quendo.pdf",
+      "ergebnis": "Regel: GrSt B 2026: mehrdeutig"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2025/03/Haushaltsplan-Quendorf-2025-komprimiert.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 280"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2024/03/Haushalt-Quendorf-2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2023/04/Haushaltsplan-2023-Quendorf.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2022/03/Haushaltsplan-2022-komplett.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2021/04/Haushaltsplan_komplett_2021_GemeindeQuendorf.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2021/04/Haushaltsplan_komplett_2020_GemeindeQuendorf.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2026/11/Aufwandsentschaedigungssatzung-Quendorf.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2026/04/10.20.062024-0006-Ortsrecht-Stadt-Schuettorf-01.04.2026-Satzung-Satzung-Erhebung-Spielgeraetes.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2026/03/20.02.002025-0001-Verwaltungskostensatzungen-06.03.2026-Satzung-Verwaltungskostensatzung-SG-.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2026/03/20.02.002025-0001-Verwaltungskostensatzungen-18.03.2026-Satzung-Verwaltungskostensatzung-Sta.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2021/07/Wahlwerbungssatzung-Quendorf.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2026/11/Aufwandsentschaedigungssatzung-Samtgemeinde.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2025/01/Satzung-ueber-Aufwandsentsch.-und-Auslagenersatz-fuer-Mitglieder-der-.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2024/02/Amtsblatt-08_2022.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:14:12.606Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 270
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 270
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 270
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 280
+    }
+  ]
+}

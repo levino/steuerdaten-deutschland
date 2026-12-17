@@ -1,0 +1,325 @@
+{
+  "gemeinde": {
+    "ags": "03458008",
+    "name": "Harpstedt",
+    "landkreis": "Oldenburg"
+  },
+  "websites": [
+    "http://www.harpstedt.de/",
+    "https://www.harpstedt.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03458008",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Flecken_2024.pdf",
+          "abgerufen": "2026-12-17T13:17:43.109Z",
+          "sha256": "3cda5a7491f5854e997a5565a7d47d05c10f7e3bc66852e73e5ffb2e1e3be034",
+          "mime": "application/pdf",
+          "bytes": 1899095,
+          "archivpfad": "archiv/3c/3cda5a7491f5854e997a5565a7d47d05c10f7e3bc66852e73e5ffb2e1e3be034.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 400 %",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03458008",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Flecken_2026.pdf",
+          "abgerufen": "2026-12-17T13:17:45.798Z",
+          "sha256": "aa9da63e8319d28436289d63a211e93e88b949ddf68d588d5105d4721b68464d",
+          "mime": "application/pdf",
+          "bytes": 4675066,
+          "archivpfad": "archiv/b4/b4a65e7a1f0f1d3589462fe3ea7718a54e6c5c918016a11f60b91588ad34e8bf.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "b4a65e7a1f0f1d3589462fe3ea7718a54e6c5c918016a11f60b91588ad34e8bf"
+          }
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 400 %",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03458008",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Flecken_2024.pdf",
+          "abgerufen": "2026-12-17T13:17:43.109Z",
+          "sha256": "3cda5a7491f5854e997a5565a7d47d05c10f7e3bc66852e73e5ffb2e1e3be034",
+          "mime": "application/pdf",
+          "bytes": 1899095,
+          "archivpfad": "archiv/3c/3cda5a7491f5854e997a5565a7d47d05c10f7e3bc66852e73e5ffb2e1e3be034.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 400 %",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03458008",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Flecken_2026.pdf",
+          "abgerufen": "2026-12-17T13:17:45.798Z",
+          "sha256": "aa9da63e8319d28436289d63a211e93e88b949ddf68d588d5105d4721b68464d",
+          "mime": "application/pdf",
+          "bytes": 4675066,
+          "archivpfad": "archiv/b4/b4a65e7a1f0f1d3589462fe3ea7718a54e6c5c918016a11f60b91588ad34e8bf.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "b4a65e7a1f0f1d3589462fe3ea7718a54e6c5c918016a11f60b91588ad34e8bf"
+          }
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 400 %",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03458008",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Flecken_2024.pdf",
+          "abgerufen": "2026-12-17T13:17:43.109Z",
+          "sha256": "3cda5a7491f5854e997a5565a7d47d05c10f7e3bc66852e73e5ffb2e1e3be034",
+          "mime": "application/pdf",
+          "bytes": 1899095,
+          "archivpfad": "archiv/3c/3cda5a7491f5854e997a5565a7d47d05c10f7e3bc66852e73e5ffb2e1e3be034.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 400 %",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03458008",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Flecken_2026.pdf",
+          "abgerufen": "2026-12-17T13:17:45.798Z",
+          "sha256": "aa9da63e8319d28436289d63a211e93e88b949ddf68d588d5105d4721b68464d",
+          "mime": "application/pdf",
+          "bytes": 4675066,
+          "archivpfad": "archiv/b4/b4a65e7a1f0f1d3589462fe3ea7718a54e6c5c918016a11f60b91588ad34e8bf.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "b4a65e7a1f0f1d3589462fe3ea7718a54e6c5c918016a11f60b91588ad34e8bf"
+          }
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 400 %",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.harpstedt.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.harpstedt.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Samtgemeinde_2023.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Samtgemeinde_2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Samtgemeinde_2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Samtgemeinde_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Flecken_2023.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Flecken_2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 400"
+    },
+    {
+      "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Flecken_2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Flecken_2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 400"
+    },
+    {
+      "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Samtgemeinde_2016.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Samtgemeinde_2017_beschlossen.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Samtgemeinde_2018_beschlossen.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Samtgemeinde_2019.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Samtgemeinde_2020.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Samtgemeinde_2020_Nachtrag_01.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.harpstedt.de/images/Formulare/Haushalt_Samtgemeinde_2021.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T13:17:52.180Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 250
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 250
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 250
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 250
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 250
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 250
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 400
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "gemeinde": {
+    "ags": "03360005",
+    "name": "Bad Bodenteich",
+    "landkreis": "Uelzen"
+  },
+  "websites": [
+    "http://www.bodenteich.de/",
+    "http://www.samtgemeinde-aue.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03360005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources/buergerservice/ortsrecht/bodenteich/Satzung_ueber_die_Festsetzung_der_Realsteuerhebesaetze.pdf",
+          "abgerufen": "2026-12-17T13:05:49.467Z",
+          "sha256": "85bc8b92d2c544ed24b6bfe4cc4e0c9733eec58a7fed16c2ce2eeb7f5e6dbbb0",
+          "mime": "application/pdf",
+          "bytes": 106289,
+          "archivpfad": "archiv/85/85bc8b92d2c544ed24b6bfe4cc4e0c9733eec58a7fed16c2ce2eeb7f5e6dbbb0.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 520,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources/buergerservice/ortsrecht/bodenteich/Satzung_ueber_die_Festsetzung_der_Realsteuerhebesaetze.pdf",
+          "abgerufen": "2026-12-17T13:05:49.467Z",
+          "sha256": "85bc8b92d2c544ed24b6bfe4cc4e0c9733eec58a7fed16c2ce2eeb7f5e6dbbb0",
+          "mime": "application/pdf",
+          "bytes": 106289,
+          "archivpfad": "archiv/85/85bc8b92d2c544ed24b6bfe4cc4e0c9733eec58a7fed16c2ce2eeb7f5e6dbbb0.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 520 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 349,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources/buergerservice/ortsrecht/bodenteich/Satzung_ueber_die_Festsetzung_der_Realsteuerhebesaetze.pdf",
+          "abgerufen": "2026-12-17T13:05:49.467Z",
+          "sha256": "85bc8b92d2c544ed24b6bfe4cc4e0c9733eec58a7fed16c2ce2eeb7f5e6dbbb0",
+          "mime": "application/pdf",
+          "bytes": 106289,
+          "archivpfad": "archiv/85/85bc8b92d2c544ed24b6bfe4cc4e0c9733eec58a7fed16c2ce2eeb7f5e6dbbb0.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 349 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.bodenteich.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.samtgemeinde-aue.de/",
+      "ergebnis": "12 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources/buergerservice/ortsrecht/bodenteich/Satzung_ueber_die_Festsetzung_der_Realsteuerhebesaetze.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 349"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources//Zweitwohnungssteuesatzung_Bodenteich.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources//Hundesteuersatzung_Flecken_Bad_Bodenteich_2003.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources//1_Flecken__EBS_____1988.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources//2_Flecken__SBS___NKAG___1990.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources//2_Flecken__SBS___NKAG___1._Aenderung____2003.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources//2_Flecken__SBS___NKAG___2._Aenderung____2009.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources//Geschaeftsordnung_Flecken_Bad_Bodenteich_2021_-_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources/buergerservice/ortsrecht/bodenteich/Oertliche_Bauvorschrift_fuer_den_Ortskern_des_Fleckens_Bad_Bodenteich,_1._Aenderung___2007.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/PortalData/4/Resources/buergerservice/ortsrecht/bodenteich/Geltungsbereich_Oertliche_Bauvorschrift_Ortskern_Flecken_Bad_Bodenteich_-1._Aenderung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/home/buergerservice/ortsrecht/PortalData/4/Resources//sga-dateien/dokumente/Einzugserm_chtigung.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.samtgemeinde-aue.de/home/ihre-samtgemeinde/aktuelles/pressemitteilungen/PortalData/4/Resources//sga-dateien/dokumente/Einzugserm_chtigung.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    }
+  ],
+  "lauf": "2026-12-17T13:05:58.253Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 520
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 520
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 520
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 520
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 520
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 520
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 520
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 520
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 349
+    }
+  ]
+}

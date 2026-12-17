@@ -1,0 +1,450 @@
+{
+  "gemeinde": {
+    "ags": "03461005",
+    "name": "Jade",
+    "landkreis": "Wesermarsch"
+  },
+  "websites": [
+    "https://gemeinde-jade.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03461005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-jade.de/medien/satzungen/900000063_hh_2024_gesamt.pdf",
+          "abgerufen": "2026-12-17T13:18:34.030Z",
+          "sha256": "445e8e2e56df7723072658d6297085aa0d9e02173857db21a666f224f0fc11bd",
+          "mime": "application/pdf",
+          "bytes": 7360529,
+          "archivpfad": "archiv/82/828c087a4ccb40dee59f47fa35cc2b036003a3504440b3556a9c7112fe79d04f.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "828c087a4ccb40dee59f47fa35cc2b036003a3504440b3556a9c7112fe79d04f"
+          }
+        },
+        "seite": 7,
+        "zitat": "Gewerbesteuer 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03461005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-jade.de/medien/satzungen/900000032_hebesatzsatzung_2025.pdf",
+          "abgerufen": "2026-12-17T13:18:25.744Z",
+          "sha256": "9f663f39a4e914a699cf9378b48bca68188f97106384bbf03bd2c95e40cadb27",
+          "mime": "application/pdf",
+          "bytes": 48238,
+          "archivpfad": "archiv/9f/9f663f39a4e914a699cf9378b48bca68188f97106384bbf03bd2c95e40cadb27.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 450 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03461005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-jade.de/medien/satzungen/900000093_hebesatzsatzung_2026.pdf",
+          "abgerufen": "2026-12-17T13:18:25.466Z",
+          "sha256": "45c6bf0d402a4755b9b1d53c1cf2d2c075b0205246aa2e89a4fc53d09bcb36d8",
+          "mime": "application/pdf",
+          "bytes": 47528,
+          "archivpfad": "archiv/45/45c6bf0d402a4755b9b1d53c1cf2d2c075b0205246aa2e89a4fc53d09bcb36d8.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 450 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03461005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 495,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-jade.de/medien/satzungen/900000063_hh_2024_gesamt.pdf",
+          "abgerufen": "2026-12-17T13:18:34.030Z",
+          "sha256": "445e8e2e56df7723072658d6297085aa0d9e02173857db21a666f224f0fc11bd",
+          "mime": "application/pdf",
+          "bytes": 7360529,
+          "archivpfad": "archiv/82/828c087a4ccb40dee59f47fa35cc2b036003a3504440b3556a9c7112fe79d04f.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "828c087a4ccb40dee59f47fa35cc2b036003a3504440b3556a9c7112fe79d04f"
+          }
+        },
+        "seite": 7,
+        "zitat": "Grundsteuer A) 495 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03461005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 422,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-jade.de/medien/satzungen/900000032_hebesatzsatzung_2025.pdf",
+          "abgerufen": "2026-12-17T13:18:25.744Z",
+          "sha256": "9f663f39a4e914a699cf9378b48bca68188f97106384bbf03bd2c95e40cadb27",
+          "mime": "application/pdf",
+          "bytes": 48238,
+          "archivpfad": "archiv/9f/9f663f39a4e914a699cf9378b48bca68188f97106384bbf03bd2c95e40cadb27.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 422 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03461005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 422,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-jade.de/medien/satzungen/900000093_hebesatzsatzung_2026.pdf",
+          "abgerufen": "2026-12-17T13:18:25.466Z",
+          "sha256": "45c6bf0d402a4755b9b1d53c1cf2d2c075b0205246aa2e89a4fc53d09bcb36d8",
+          "mime": "application/pdf",
+          "bytes": 47528,
+          "archivpfad": "archiv/45/45c6bf0d402a4755b9b1d53c1cf2d2c075b0205246aa2e89a4fc53d09bcb36d8.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 422 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03461005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2027,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-jade.de/medien/satzungen/900000093_hebesatzsatzung_2026.pdf",
+          "abgerufen": "2026-12-17T13:18:25.466Z",
+          "sha256": "45c6bf0d402a4755b9b1d53c1cf2d2c075b0205246aa2e89a4fc53d09bcb36d8",
+          "mime": "application/pdf",
+          "bytes": 47528,
+          "archivpfad": "archiv/45/45c6bf0d402a4755b9b1d53c1cf2d2c075b0205246aa2e89a4fc53d09bcb36d8.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 440 v.H.",
+        "jahresangabe": "Haushaltsjahr 2027"
+      }
+    },
+    {
+      "ags": "03461005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 495,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-jade.de/medien/satzungen/900000063_hh_2024_gesamt.pdf",
+          "abgerufen": "2026-12-17T13:18:34.030Z",
+          "sha256": "445e8e2e56df7723072658d6297085aa0d9e02173857db21a666f224f0fc11bd",
+          "mime": "application/pdf",
+          "bytes": 7360529,
+          "archivpfad": "archiv/82/828c087a4ccb40dee59f47fa35cc2b036003a3504440b3556a9c7112fe79d04f.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "828c087a4ccb40dee59f47fa35cc2b036003a3504440b3556a9c7112fe79d04f"
+          }
+        },
+        "seite": 7,
+        "zitat": "(Grundsteuer B) 495 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03461005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 422,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-jade.de/medien/satzungen/900000093_hebesatzsatzung_2026.pdf",
+          "abgerufen": "2026-12-17T13:18:25.466Z",
+          "sha256": "45c6bf0d402a4755b9b1d53c1cf2d2c075b0205246aa2e89a4fc53d09bcb36d8",
+          "mime": "application/pdf",
+          "bytes": 47528,
+          "archivpfad": "archiv/45/45c6bf0d402a4755b9b1d53c1cf2d2c075b0205246aa2e89a4fc53d09bcb36d8.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 422 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03461005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2027,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-jade.de/medien/satzungen/900000093_hebesatzsatzung_2026.pdf",
+          "abgerufen": "2026-12-17T13:18:25.466Z",
+          "sha256": "45c6bf0d402a4755b9b1d53c1cf2d2c075b0205246aa2e89a4fc53d09bcb36d8",
+          "mime": "application/pdf",
+          "bytes": 47528,
+          "archivpfad": "archiv/45/45c6bf0d402a4755b9b1d53c1cf2d2c075b0205246aa2e89a4fc53d09bcb36d8.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 440 v.H.",
+        "jahresangabe": "Haushaltsjahr 2027"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03461005",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 422,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.gemeinde-jade.de/medien/satzungen/900000032_hebesatzsatzung_2025.pdf",
+            "abgerufen": "2026-12-17T13:18:25.744Z",
+            "sha256": "9f663f39a4e914a699cf9378b48bca68188f97106384bbf03bd2c95e40cadb27",
+            "mime": "application/pdf",
+            "bytes": 48238,
+            "archivpfad": "archiv/9f/9f663f39a4e914a699cf9378b48bca68188f97106384bbf03bd2c95e40cadb27.pdf"
+          },
+          "seite": 2,
+          "zitat": "(Grundsteuer B) 422 v.H.",
+          "jahresangabe": "tritt am 01.01.2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03461005",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 495,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.gemeinde-jade.de/medien/satzungen/900000062_hh_2025_gesamt.pdf",
+            "abgerufen": "2026-12-17T13:18:30.312Z",
+            "sha256": "6ce08e526294e5629e44b1ff0eb4bc59351d17d26e661fbaad12778947e9a85c",
+            "mime": "application/pdf",
+            "bytes": 6826324,
+            "archivpfad": "archiv/65/6529d2062ca06502a6a2931068fc4dedc19f431246102fe971cbde30d7f277b9.pdf",
+            "auszug": {
+              "seiten": [
+                24
+              ],
+              "sha256": "6529d2062ca06502a6a2931068fc4dedc19f431246102fe971cbde30d7f277b9"
+            }
+          },
+          "seite": 24,
+          "zitat": "Grundsteuer B insbesondere im landwirtschaftlichen Bereich geben. Nach intensiver Diskussion werden die Hebesätze für die Grundsteuern A und B von bisher jeweils 495 %",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "https://gemeinde-jade.de/",
+      "ergebnis": "14 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.gemeinde-jade.de/medien/satzungen/900000093_hebesatzsatzung_2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 422, 2027: 440"
+    },
+    {
+      "url": "https://www.gemeinde-jade.de/medien/satzungen/900000032_hebesatzsatzung_2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 422"
+    },
+    {
+      "url": "https://www.gemeinde-jade.de/medien/satzungen/900000094_jade_doppelhaushalt_26_27_beschlossen_hp.pdf",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://www.gemeinde-jade.de/medien/satzungen/900000062_hh_2025_gesamt.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 495"
+    },
+    {
+      "url": "https://www.gemeinde-jade.de/medien/satzungen/900000063_hh_2024_gesamt.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 495"
+    },
+    {
+      "url": "https://www.gemeinde-jade.de/medien/satzungen/900000052_verwaltungskostensatzung_2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-jade.de/medien/satzungen/900000002_hundesteuersatzung_2016.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-jade.de/medien/satzungen/900000060_zweitwohnungssteuersatzung_2019.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-jade.de/medien/satzungen/900000050_vergnuegungssteuersatzung_2016.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-jade.de/medien/satzungen/900000065_rl_schulte_stiftung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-jade.de/downloads/datei/Y2QxZWViMWFlZmZkZjRkMWNVSGN6aHczdjNYdElpbVFURG9pTWgrRGswUkVrRjRWeTYvaEZzSnBwemZSemVyT3JQZ09pZkZReWdaTWpuK0FEK25ORk0rYUpucklwbHhJSno5Q3Q2bVBFT2FNSkRjaFFjaldpNFdXTHdGQkhzY01MbkJzemRiSkVWTm80Q1hZTS8rM0hXTmhUQVR1cUxvY0J0ZFFsZz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-jade.de/downloads/datei/OGFkMGI1YWUzNjg3OTI4ZkN1K3JMUmlVa00rTE0xOGlzL1VyTW53YUxVKzBFRUhxRlNuT1lLRVJEZWxwcGo2SUxDczgxNnpRNVRUYVQ2aXF4RmVTZG5qTEJOdTh0djVuREpaUkhJa0ZXc0V0UkowaFdCQmhaZlZhNTM5bEJQaTZQQ3l3Q1ludExvUGNLUXllS2hsd0RoS2s1bUxFNmY5NlpseldjQT09",
+      "ergebnis": "übersprungen (200 image/jpeg)"
+    },
+    {
+      "url": "https://www.gemeinde-jade.de/downloads/datei/Y2Q1NWVkNzhjMGViZThiN3RZRnJ0RGZZWGdEQVZxYVVkZFZtMVlJZnlvUUcxYi8zVHkvdDhrd2V1UU82Zysyamd4MjZ6QWpKUWZqKzIvZW1SVGx3ZkZ2QzlIQ0FPY0dmRmZ4WWN4UnEycjFoRHZjajdhYkFQYlFsaGFlMHhEVktmaTZlZkd6THJqZVRjR2Vp",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.gemeinde-jade.de/downloads/datei/Nzc5MDJmOGI2ZDkwZGY2Zkpydm80ckFMTXJnV1F4ZE9WRVJIU0VpVDBrd0lQdXJDdStRU2lvczVyRlRtOGxRZ3J6bTlOMUxPMUw3SUV2Q1BObEtaa21OMjJwQ3dqNUp2TzlJclYrcFpraGJqMFdteTBBT3FxeEFPRk9XYlFCU05KQXpDWTN6aTRhY2hXa0RPVWF1bTFVZnBvM2ZwWVNlaXZObTczdz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:18:48.941Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 495
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 495
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 495
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 495
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 495
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 495
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 422
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 422
+    },
+    {
+      "jahr": 2027,
+      "status": "neu",
+      "gefunden": 440
+    }
+  ]
+}

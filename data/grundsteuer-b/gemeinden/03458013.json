@@ -1,0 +1,238 @@
+{
+  "gemeinde": {
+    "ags": "03458013",
+    "name": "Wardenburg",
+    "landkreis": "Oldenburg"
+  },
+  "websites": [
+    "https://www.wardenburg.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03458013",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wardenburg.de/dokumente/rechtliches/satzungen-und-verordnungen/amt-10/10-1-9-grundsteuer/hebesatzsatzung.pdf?cid=2d4",
+          "abgerufen": "2026-12-17T13:16:57.915Z",
+          "sha256": "a082be3c88b8a68e018e32eb74573408be6be868042d884bf535fa968a5b2646",
+          "mime": "application/pdf",
+          "bytes": 112860,
+          "archivpfad": "archiv/a0/a082be3c88b8a68e018e32eb74573408be6be868042d884bf535fa968a5b2646.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 380 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03458013",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 248,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wardenburg.de/dokumente/rechtliches/satzungen-und-verordnungen/amt-10/10-1-9-grundsteuer/hebesatzsatzung.pdf?cid=2d4",
+          "abgerufen": "2026-12-17T13:16:57.915Z",
+          "sha256": "a082be3c88b8a68e018e32eb74573408be6be868042d884bf535fa968a5b2646",
+          "mime": "application/pdf",
+          "bytes": 112860,
+          "archivpfad": "archiv/a0/a082be3c88b8a68e018e32eb74573408be6be868042d884bf535fa968a5b2646.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 248 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03458013",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 248,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wardenburg.de/dokumente/rechtliches/satzungen-und-verordnungen/amt-10/10-1-9-grundsteuer/hebesatzsatzung.pdf?cid=2d4",
+          "abgerufen": "2026-12-17T13:16:57.915Z",
+          "sha256": "a082be3c88b8a68e018e32eb74573408be6be868042d884bf535fa968a5b2646",
+          "mime": "application/pdf",
+          "bytes": 112860,
+          "archivpfad": "archiv/a0/a082be3c88b8a68e018e32eb74573408be6be868042d884bf535fa968a5b2646.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 248 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.wardenburg.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.wardenburg.de/dokumente/rechtliches/satzungen-und-verordnungen/amt-10/10-1-9-grundsteuer/hebesatzsatzung.pdf?cid=2d4",
+      "ergebnis": "Regel: GrSt B 2025: 248"
+    },
+    {
+      "url": "https://www.wardenburg.de/dokumente/rechtliches/satzungen-und-verordnungen/amt-10/10-1-8-hundesteuer/hundesteuersatzung2000.pdf?cid=o1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wardenburg.de/dokumente/rechtliches/satzungen-und-verordnungen/amt-20/20-1-3-vergnuegungssteuer/vergnuegungssteuer-2019.pdf?cid=om",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wardenburg.de/rathaus/informationen/ortsrecht/spenden-und-geschenke/spendenliste-2026.06.pdf?cid=76g",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wardenburg.de/rathaus/finanzen/haushaltsplan/haushalt-2026.pdf?cid=5rp",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.wardenburg.de/rathaus/finanzen/haushaltsplan/1.-nt-2026.pdf?cid=72s",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.wardenburg.de/rathaus/finanzen/haushaltsplan/hh-2027-entwurf-stand-16.09.2026.pdf?cid=7ds",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.wardenburg.de/rathaus/informationen/ortsrecht/satzungen-und-verordnungen/leinenzwang-vo.pdf?cid=p7",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wardenburg.de/dokumente/rechtliches/richtlinien/amt-20/20-3-3-finanzen/richtlinie-fuer-die-aufnahme-von-krediten.pdf?cid=66y",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.wardenburg.de/dokumente/rechtliches/richtlinien/amt-20/20-3-3-finanzen/richtlinie-wirtschaftlichkeitsuntersuchungen.pdf?cid=13y",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wardenburg.de/dokumente/rechtliches/richtlinien/amt-20/20-3-3-finanzen/richtlinie-wirtschaftlichkeitsuntersuchungen-rd.erl.personalkosten.pdf?cid=13v",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.wardenburg.de/dokumente/rechtliches/grundsatzbeschluesse/amt-10/2-schulen/vereinbarung-schulbudget-2014.pdf?cid=uy",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wardenburg.de/dokumente/rechtliches/grundsatzbeschluesse/amt-20/5-jugendarbeit/jugendzentrum-hausordnung-2010.pdf?cid=y7",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wardenburg.de/dokumente/rechtliches/grundsatzbeschluesse/amt-20/5-jugendarbeit/deckungsschutz-fuer-jugendgruppen.pdf?cid=ya",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wardenburg.de/dokumente/rechtliches/grundsatzbeschluesse/amt-10/1-allgemeine-verwaltung/beschaeftigung-aushilfskraefte.pdf?cid=uj",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:17:32.244Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2025,
+      "status": "abweichend",
+      "erwartet": 320,
+      "gefunden": 248
+    }
+  ]
+}

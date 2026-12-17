@@ -1,0 +1,234 @@
+{
+  "gemeinde": {
+    "ags": "03457018",
+    "name": "Rhauderfehn",
+    "landkreis": "Leer"
+  },
+  "websites": [
+    "https://www.rhauderfehn.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03457018",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 365,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.rhauderfehn.de/fileadmin/co_system/rhauderfehn/media/Editorial/PDF_und_Word_Dateien/Ortsrecht/Ortsrecht_Finanzen/11103-012025-000255_-_28.01.2026_-_Bericht_-_Original_Haushaltsplan_2026_Gemeinde_mit_Unterschriften.pdf",
+          "abgerufen": "2026-12-17T13:15:13.718Z",
+          "sha256": "462f0e835d4df80bf904f4fe513299f103bae4a7aec520d32c37668075a7404f",
+          "mime": "application/pdf",
+          "bytes": 4487200,
+          "archivpfad": "archiv/81/8118659c5d03169efa6ac6097fb215c1ac16e2fb6bac02d460273d3972ac9fe5.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "8118659c5d03169efa6ac6097fb215c1ac16e2fb6bac02d460273d3972ac9fe5"
+          }
+        },
+        "seite": 7,
+        "zitat": "Gewerbesteuer 365 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03457018",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 215,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.rhauderfehn.de/fileadmin/co_system/rhauderfehn/media/Editorial/PDF_und_Word_Dateien/Ortsrecht/Ortsrecht_Finanzen/11103-012025-000255_-_28.01.2026_-_Bericht_-_Original_Haushaltsplan_2026_Gemeinde_mit_Unterschriften.pdf",
+          "abgerufen": "2026-12-17T13:15:13.718Z",
+          "sha256": "462f0e835d4df80bf904f4fe513299f103bae4a7aec520d32c37668075a7404f",
+          "mime": "application/pdf",
+          "bytes": 4487200,
+          "archivpfad": "archiv/81/8118659c5d03169efa6ac6097fb215c1ac16e2fb6bac02d460273d3972ac9fe5.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "8118659c5d03169efa6ac6097fb215c1ac16e2fb6bac02d460273d3972ac9fe5"
+          }
+        },
+        "seite": 7,
+        "zitat": "(Grundsteuer B) 215 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.rhauderfehn.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.rhauderfehn.de/fileadmin/co_system/rhauderfehn/media/Editorial/PDF_und_Word_Dateien/Ortsrecht/Ortsrecht_Finanzen/11103-012025-000255_-_28.01.2026_-_Bericht_-_Original_Haushaltsplan_2026_Gemeinde_mit_Unterschriften.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 215"
+    },
+    {
+      "url": "https://www.rhauderfehn.de/fileadmin/co_system/rhauderfehn/media/Editorial/PDF_und_Word_Dateien/Ortsrecht/Ortsrecht_Finanzen/Bekanntmachung_1._AEnderung_der_Vergnuegungssteuersatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.rhauderfehn.de/fileadmin/co_system/rhauderfehn/media/Editorial/PDF_und_Word_Dateien/Ortsrecht/Ortsrecht_Bauwesen__Friedhoefe/SABS2015_Aufhebung_Ausfertigung_2025-11-13.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.rhauderfehn.de/fileadmin/co_system/rhauderfehn/media/Editorial/PDF_und_Word_Dateien/Ortsrecht/Ortsrecht_Allgemeine_Verwaltung/Geschaeftsordnung_-_Wahlperiode_2026_-_2031_-_Beschluss_d._Rates_v._12.11.2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.rhauderfehn.de/fileadmin/co_system/rhauderfehn/media/Editorial/PDF_und_Word_Dateien/Ortsrecht/Ortsrecht_Allgemeine_Verwaltung/Hauptsatzung_-_Stand_Beschluss_Rat_v._09.04.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.rhauderfehn.de/fileadmin/co_system/rhauderfehn/media/Editorial/PDF_und_Word_Dateien/Ortsrecht/Ortsrecht_Allgemeine_Verwaltung/Satzung_ueber_d._Erhebung_d.Verwaltungskostengebuehren_-_Neuermittlung_03.07.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.rhauderfehn.de/fileadmin/co_system/rhauderfehn/media/Editorial/PDF_und_Word_Dateien/Ortsrecht/Ortsrecht_Allgemeine_Verwaltung/Richtlinien_ueber_Ehrungen_und_Ehrengaben_in_der_Gemeinde_Rhauderfehn_4._AEnderung__23.03.2023_.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.rhauderfehn.de/fileadmin/co_system/rhauderfehn/media/Editorial/PDF_und_Word_Dateien/Ortsrecht/Ortsrecht_Abwasserverband_Overledingen/ABAS_18Aend_einschl_18_Aenderung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.rhauderfehn.de/fileadmin/co_system/rhauderfehn/media/Editorial/PDF_und_Word_Dateien/Ortsrecht/Ortsrecht_Abwasserverband_Overledingen/Satzung_ueber_die_Erhebung_von_Gebuehren_fuer_die_dezentrale_Abwasserbeseitigung_des_AVO__11._AEnderungssatzung__01.01.2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.rhauderfehn.de/fileadmin/co_system/rhauderfehn/media/Editorial/PDF_und_Word_Dateien/Ortsrecht/Ortsrecht_Bauwesen__Friedhoefe/Satzung_ueber_den_Abloesungsbetrag_fuer_nicht_herzustellende_Einstellplaetze__Abloesungssatzung__19.12.2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.rhauderfehn.de/fileadmin/co_system/rhauderfehn/media/Editorial/PDF_und_Word_Dateien/Ortsrecht/Ortsrecht_Bauwesen__Friedhoefe/11103-012024-000300_-_1._AEnderung_Friedhofsgebuehrensatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.rhauderfehn.de/fileadmin/co_system/rhauderfehn/media/Editorial/PDF_und_Word_Dateien/Ortsrecht/Ortsrecht_Schule__Sport__Kultur/Benutzungsordnung_Buecherei_ab_01.01.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.rhauderfehn.de/fileadmin/co_system/rhauderfehn/media/Editorial/PDF_und_Word_Dateien/Ortsrecht/Ortsrecht_Schule__Sport__Kultur/Buechereigebuehrenordnung_ab_01.01.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.rhauderfehn.de/fileadmin/co_system/rhauderfehn/media/Editorial/PDF_und_Word_Dateien/Ortsrecht/Ortsrecht_Schule__Sport__Kultur/28101-022023-000559_-_Benutzungsordnung_Begegnungstaette_Rhaudermoor_01.01.2026_-_.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.rhauderfehn.de/fileadmin/co_system/rhauderfehn/media/Editorial/PDF_und_Word_Dateien/Ortsrecht/Ortsrecht_Sicherheit__Ordnung/Benutzungsordnung_MZG_17.10.2023.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T13:15:20.610Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 215
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 215
+    }
+  ]
+}

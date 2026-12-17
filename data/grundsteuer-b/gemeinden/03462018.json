@@ -1,0 +1,167 @@
+{
+  "gemeinde": {
+    "ags": "03462018",
+    "name": "Westerholt",
+    "landkreis": "Wittmund"
+  },
+  "websites": [
+    "http://www.holtriem.de/",
+    "https://gemeinde-westerholt.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03462018",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 425,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://holtriem.de/wp-content/uploads/2026/02/G-01-8-2026.pdf",
+          "abgerufen": "2026-12-17T13:20:39.125Z",
+          "sha256": "a02f8bebcad4cd41341f93cb7e7f6075cd162661a877cf8c3c234a347002a8c6",
+          "mime": "application/pdf",
+          "bytes": 79845,
+          "archivpfad": "archiv/a0/a02f8bebcad4cd41341f93cb7e7f6075cd162661a877cf8c3c234a347002a8c6.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer : 425 v. H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03462018",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 245,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://holtriem.de/wp-content/uploads/2026/02/G-01-8-2026.pdf",
+          "abgerufen": "2026-12-17T13:20:39.125Z",
+          "sha256": "a02f8bebcad4cd41341f93cb7e7f6075cd162661a877cf8c3c234a347002a8c6",
+          "mime": "application/pdf",
+          "bytes": 79845,
+          "archivpfad": "archiv/a0/a02f8bebcad4cd41341f93cb7e7f6075cd162661a877cf8c3c234a347002a8c6.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A : 245 v. H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03462018",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 260,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://holtriem.de/wp-content/uploads/2026/02/G-01-8-2026.pdf",
+          "abgerufen": "2026-12-17T13:20:39.125Z",
+          "sha256": "a02f8bebcad4cd41341f93cb7e7f6075cd162661a877cf8c3c234a347002a8c6",
+          "mime": "application/pdf",
+          "bytes": 79845,
+          "archivpfad": "archiv/a0/a02f8bebcad4cd41341f93cb7e7f6075cd162661a877cf8c3c234a347002a8c6.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer B : 260 v. H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.holtriem.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://gemeinde-westerholt.de/",
+      "ergebnis": "7 PDF-Kandidaten"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/03/Gemeinde-Westerholt-Haushaltsplan-2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/09/Bekanntmachung-Ergebnis-Gemeinderatswahl-Westerholt.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2025/01/Beispiel_eines_GrSt_Aequi_Bescheides_01012022.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2024/09/Dreifachhalle-Westerholt.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2024/06/Scan_2024-06-07-10-18-33.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/02/G-01-8-2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 260"
+    },
+    {
+      "url": "https://gemeinde-westerholt.de/wp-content/uploads/2026/04/Benutzungsordnung_DGH_NEU.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://gemeinde-westerholt.de/wp-content/uploads/2026/04/Wohnungsbaufoerderung-Gemeinde-Westerholt_BPlan26.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2019/07/Gemeinde-Westerholt-B-06-9.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2020/07/Gemeinde-Westerholt-B-02-9.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2017/05/G-02-8.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2017/05/G-03-8.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2017/05/G-05-8.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2017/05/H-01-1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://gemeinde-westerholt.de/wp-content/uploads/2022/02/Mietvertrag-DGH-BLANCO.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:20:42.263Z",
+  "abgleich": [
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 260
+    },
+    {
+      "jahr": 2026,
+      "status": "bestaetigt",
+      "gefunden": 260
+    }
+  ]
+}

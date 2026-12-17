@@ -1,0 +1,242 @@
+{
+  "gemeinde": {
+    "ags": "03405000",
+    "name": "Wilhelmshaven",
+    "landkreis": "kreisfrei"
+  },
+  "websites": [
+    "https://www.wilhelmshaven.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03405000",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wilhelmshaven.de/medien/satzungen/900000049_sr20_4_lesefassung_hebesatzsatzung_2026_.pdf",
+          "abgerufen": "2026-12-17T13:07:20.200Z",
+          "sha256": "802503589ec617dc007e803e7e851d2afcc45f0bb54fb7100fb0a9bec24c4d2a",
+          "mime": "application/pdf",
+          "bytes": 24201,
+          "archivpfad": "archiv/80/802503589ec617dc007e803e7e851d2afcc45f0bb54fb7100fb0a9bec24c4d2a.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "tritt am 1. Januar 2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03405000",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 388,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wilhelmshaven.de/medien/satzungen/900000049_sr20_4_lesefassung_hebesatzsatzung_2026_.pdf",
+          "abgerufen": "2026-12-17T13:07:20.200Z",
+          "sha256": "802503589ec617dc007e803e7e851d2afcc45f0bb54fb7100fb0a9bec24c4d2a",
+          "mime": "application/pdf",
+          "bytes": 24201,
+          "archivpfad": "archiv/80/802503589ec617dc007e803e7e851d2afcc45f0bb54fb7100fb0a9bec24c4d2a.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 388 v. H.",
+        "jahresangabe": "tritt am 1. Januar 2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03405000",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 637,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wilhelmshaven.de/medien/satzungen/900000049_sr20_4_lesefassung_hebesatzsatzung_2026_.pdf",
+          "abgerufen": "2026-12-17T13:07:20.200Z",
+          "sha256": "802503589ec617dc007e803e7e851d2afcc45f0bb54fb7100fb0a9bec24c4d2a",
+          "mime": "application/pdf",
+          "bytes": 24201,
+          "archivpfad": "archiv/80/802503589ec617dc007e803e7e851d2afcc45f0bb54fb7100fb0a9bec24c4d2a.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 637 v. H.",
+        "jahresangabe": "tritt am 1. Januar 2026 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.wilhelmshaven.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.wilhelmshaven.de/medien/satzungen/900000049_sr20_4_lesefassung_hebesatzsatzung_2026_.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 637"
+    },
+    {
+      "url": "https://www.wilhelmshaven.de/downloads/datei/NzFlMTI4ZjcxNTk4ZmQ5ZUl2akVJeklmNmFrYk5nOThMZ3dEZlVQYnVBaktlK0FzZUg3NjI4V3N4dndGSi9Tek1rU0RJYUQrczgrMW4rYmxsM3h3TGFkbjJnOU1MNVZWZjlhZDVJYlRENGdRR1ZNRDVwUWRNaDg1ZlZTL2lvUGNwTndIWU13TFBVMXZzR2M0NVVIUW1Ra2tjY2Q4SzY5UWlyYklyTGVDcEtyVlhsZlhyZGFrcVVsWFFYaU5YMklzd2VUanRaK2krc0MzNUpyKw",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.wilhelmshaven.de/downloads/datei/NTc4MmIzZWZlOWU1ODM3ZnhmZHgyK3NEdE1LOThBaXJ4MDFJUTZJVEUvRWpDa0R0ZjE5THRuZW5uUm0wUXlLWjFHYmk0OEczaE42YlF1NWtlZUllVUN5eng4bFZuaDJyWkJzZWxhb25VdEJrS3FrNGNKNThqNXY3eUxlQlZhTXRydC9jeExWY1hxanp2bi9QZThhQ1hFUERaY25wOUliV0V1Nk1OZHhncFB0YWJPU0YxZ0VQa2R4M2Ftaz0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.wilhelmshaven.de/medien/satzungen/900000149_sr20_06_lesefassung_zweitwohnungssteuersatzung_2024_.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wilhelmshaven.de/medien/satzungen/900000053_sr20_01_lesefassung_hundesteuersatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wilhelmshaven.de/medien/satzungen/900000137_vergnuegungssteuersatzung_lesefassung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wilhelmshaven.de/medien/satzungen/900000047_sr10_02_lesefassung_hauptsatzung_16_09_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wilhelmshaven.de/medien/satzungen/900000195_sr10_05_lesefassung_entschaedigungssatzung_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wilhelmshaven.de/medien/satzungen/900000069_sr10_05_lesefassung_entschaedigungssatzung_21_02_2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wilhelmshaven.de/medien/satzungen/900000071_sr10_11_lesefassung_satzung_fraktionszuwendungen_2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wilhelmshaven.de/medien/satzungen/900000029_sr10_12_lesefassung_satzung_ehrenbuergerrecht_20_06_2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wilhelmshaven.de/medien/satzungen/900000045_sr17_01_lesefassung_betriebssatzung_grundstuecke_und_gebaeude_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wilhelmshaven.de/medien/satzungen/900000139_sr10_06_verwaltungskostensatzung_2013_lesefassung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wilhelmshaven.de/medien/satzungen/900000139_gebuehrentarif_verwkosa_2013.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.wilhelmshaven.de/medien/satzungen/900000073_sr10_10_lesefassung_satzung_verkleinerung_des_rates.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:07:30.312Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 630
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 637
+    }
+  ]
+}

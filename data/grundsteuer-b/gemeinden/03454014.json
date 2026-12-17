@@ -1,0 +1,255 @@
+{
+  "gemeinde": {
+    "ags": "03454014",
+    "name": "Geeste",
+    "landkreis": "Emsland"
+  },
+  "websites": [
+    "https://www.geeste.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03454014",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.geeste.de/media/2739/download/Haushaltsplan%202025%20Gemeinde%20Geeste%20im%20Emsland.pdf?v=1",
+          "abgerufen": "2026-12-17T13:10:15.568Z",
+          "sha256": "63819cd8cf4baf9e7f45a6a45f9a1291cc083fa5cfa730fe8ae1b04945f1148d",
+          "mime": "application/pdf",
+          "bytes": 5570905,
+          "archivpfad": "archiv/fd/fdf4cce4d877d4b4f0f07a8c65146306cb26b7b78e81a6b6007fd195818f7842.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "fdf4cce4d877d4b4f0f07a8c65146306cb26b7b78e81a6b6007fd195818f7842"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 350 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03454014",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.geeste.de/media/2739/download/Haushaltsplan%202025%20Gemeinde%20Geeste%20im%20Emsland.pdf?v=1",
+          "abgerufen": "2026-12-17T13:10:15.568Z",
+          "sha256": "63819cd8cf4baf9e7f45a6a45f9a1291cc083fa5cfa730fe8ae1b04945f1148d",
+          "mime": "application/pdf",
+          "bytes": 5570905,
+          "archivpfad": "archiv/fd/fdf4cce4d877d4b4f0f07a8c65146306cb26b7b78e81a6b6007fd195818f7842.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "fdf4cce4d877d4b4f0f07a8c65146306cb26b7b78e81a6b6007fd195818f7842"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03454014",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.geeste.de/media/2739/download/Haushaltsplan%202025%20Gemeinde%20Geeste%20im%20Emsland.pdf?v=1",
+          "abgerufen": "2026-12-17T13:10:15.568Z",
+          "sha256": "63819cd8cf4baf9e7f45a6a45f9a1291cc083fa5cfa730fe8ae1b04945f1148d",
+          "mime": "application/pdf",
+          "bytes": 5570905,
+          "archivpfad": "archiv/fd/fdf4cce4d877d4b4f0f07a8c65146306cb26b7b78e81a6b6007fd195818f7842.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "fdf4cce4d877d4b4f0f07a8c65146306cb26b7b78e81a6b6007fd195818f7842"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 320 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.geeste.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.geeste.de/media/3462/download/Bekanntmachung%20Grundsteuer%20Gemeinde%20Geeste%202026.pdf?v=1",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.geeste.de/media/2347/download/Satzung%20%C3%BCber%20die%20Hebes%C3%A4tze%20f%C3%BCr%20die%20Realsteuern%20der%20Gemeinde%20Geeste%2001_2025.pdf?v=1",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.geeste.de/media/2739/download/Haushaltsplan%202025%20Gemeinde%20Geeste%20im%20Emsland.pdf?v=1",
+      "ergebnis": "Regel: GrSt B 2025: 320"
+    },
+    {
+      "url": "https://www.geeste.de/media/3905/download/Bebauungsplan%20Nr.%2028%20%E2%80%9EIndustriegebiet%20%C3%96lwerkstra%C3%9Fe%20Teil%20I%E2%80%9C%2C%20Ortsteil%20Dalum%20Ortsrecht.pdf?v=1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.geeste.de/media/718/download/ortsrecht-b-plan-nr97-ausfertigung.pdf?v=1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.geeste.de/media/4098/download/Bekanntmachung_Rat%20am%2010.12.2026.pdf?v=1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.geeste.de/media/4097/download/Bekanntmachung_Ausschuss%20f%C3%BCr%20Planen%20Bauen%20und%20Klimaschutz%20am%2030.11.2026.pdf?v=1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.geeste.de/media/3881/download/Bekanntmachung%20Ergebnis%20B%C3%BCrgermeisterwahl%20und%20Gemeinderatswahl%202026.pdf?v=1",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.geeste.de/media/3623/download/SJSS%20am%2002.06.2026.pdf?v=1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.geeste.de/media/2346/download/%C3%96ffentliche%20Bekanntmachung%20PBK%20vom%2003.02.2025%20%28002%29.pdf?v=1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.geeste.de/media/4126/download/Bebauungungsplan%20200%20%2017%20%C3%84nderung%20Dez%202026%20Bekanntmachung.pdf?v=1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.geeste.de/media/4063/download/2026-11-09%20%C3%96B%20Ladung%20zur%20Einsichtnahme%20in%20die%20Ergebnisse%20der%20Wertermittlung_m%20Siegel.pdf?v=1",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.geeste.de/media/1457/download/Ver%C3%B6ffentlichungsversion%20Hundesteuersatzung%20ab%2001.01.2024.pdf?v=1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.geeste.de/media/1513/download/DOC300124-30012024084005.pdf?v=1",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.geeste.de/media/2752/download/Verwaltungskostensatzung%20Geeste%2018062025.pdf?v=1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:10:31.142Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 320
+    }
+  ]
+}

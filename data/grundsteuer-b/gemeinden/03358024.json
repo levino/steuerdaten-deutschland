@@ -1,0 +1,518 @@
+{
+  "gemeinde": {
+    "ags": "03358024",
+    "name": "Walsrode",
+    "landkreis": "Heidekreis"
+  },
+  "websites": [
+    "https://www.stadt-walsrode.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03358024",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2015,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-walsrode.de/media/custom/2286_470_1.PDF?1424847044",
+          "abgerufen": "2026-12-17T13:03:39.359Z",
+          "sha256": "0df1b277f2299faf004b55804e739301d74a8484ec53b8e3ef5a44d939e5fe55",
+          "mime": "application/pdf",
+          "bytes": 76729,
+          "archivpfad": "archiv/0d/0df1b277f2299faf004b55804e739301d74a8484ec53b8e3ef5a44d939e5fe55.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 410 %",
+        "jahresangabe": "Haushaltsjahr 2015"
+      }
+    },
+    {
+      "ags": "03358024",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2016,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-walsrode.de/media/custom/2286_1035_1.PDF?1458119532",
+          "abgerufen": "2026-12-17T13:03:41.672Z",
+          "sha256": "571da8a4def20891a1dc470f11c7a1ad2592bcb2bce25ebd32ace28e6e9dd92c",
+          "mime": "application/pdf",
+          "bytes": 76435,
+          "archivpfad": "archiv/57/571da8a4def20891a1dc470f11c7a1ad2592bcb2bce25ebd32ace28e6e9dd92c.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 410 %",
+        "jahresangabe": "Haushaltsjahr 2016"
+      }
+    },
+    {
+      "ags": "03358024",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2018,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-walsrode.de/media/custom/2868_795_1.PDF?1550826089",
+          "abgerufen": "2026-12-17T13:03:41.302Z",
+          "sha256": "ba3ce7e627b51027389846a54b9c37580181740a0eb9eb3a41b2bf43df298c86",
+          "mime": "application/pdf",
+          "bytes": 77091,
+          "archivpfad": "archiv/ba/ba3ce7e627b51027389846a54b9c37580181740a0eb9eb3a41b2bf43df298c86.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 410 %",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03358024",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2020,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-walsrode.de/media/custom/2868_1628_1.PDF?1585810017",
+          "abgerufen": "2026-12-17T13:03:40.888Z",
+          "sha256": "831c32f0a9718eccf789aebe3424c020c4f08630623bf9f3eb70ad79c56bd9ca",
+          "mime": "application/pdf",
+          "bytes": 121530,
+          "archivpfad": "archiv/83/831c32f0a9718eccf789aebe3424c020c4f08630623bf9f3eb70ad79c56bd9ca.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 410 %",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03358024",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-walsrode.de/media/custom/2868_2229_1.PDF?1620637585",
+          "abgerufen": "2026-12-17T13:03:40.480Z",
+          "sha256": "a6da1f388942396c4e985cd014eedb9c628ae82bca164fd03bdbb06c3b8d329e",
+          "mime": "application/pdf",
+          "bytes": 121413,
+          "archivpfad": "archiv/a6/a6da1f388942396c4e985cd014eedb9c628ae82bca164fd03bdbb06c3b8d329e.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 410 %",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03358024",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2015,
+      "wert": 375,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-walsrode.de/media/custom/2286_470_1.PDF?1424847044",
+          "abgerufen": "2026-12-17T13:03:39.359Z",
+          "sha256": "0df1b277f2299faf004b55804e739301d74a8484ec53b8e3ef5a44d939e5fe55",
+          "mime": "application/pdf",
+          "bytes": 76729,
+          "archivpfad": "archiv/0d/0df1b277f2299faf004b55804e739301d74a8484ec53b8e3ef5a44d939e5fe55.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 375 %",
+        "jahresangabe": "Haushaltsjahr 2015"
+      }
+    },
+    {
+      "ags": "03358024",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2016,
+      "wert": 375,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-walsrode.de/media/custom/2286_1035_1.PDF?1458119532",
+          "abgerufen": "2026-12-17T13:03:41.672Z",
+          "sha256": "571da8a4def20891a1dc470f11c7a1ad2592bcb2bce25ebd32ace28e6e9dd92c",
+          "mime": "application/pdf",
+          "bytes": 76435,
+          "archivpfad": "archiv/57/571da8a4def20891a1dc470f11c7a1ad2592bcb2bce25ebd32ace28e6e9dd92c.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 375 %",
+        "jahresangabe": "Haushaltsjahr 2016"
+      }
+    },
+    {
+      "ags": "03358024",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2018,
+      "wert": 375,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-walsrode.de/media/custom/2868_795_1.PDF?1550826089",
+          "abgerufen": "2026-12-17T13:03:41.302Z",
+          "sha256": "ba3ce7e627b51027389846a54b9c37580181740a0eb9eb3a41b2bf43df298c86",
+          "mime": "application/pdf",
+          "bytes": 77091,
+          "archivpfad": "archiv/ba/ba3ce7e627b51027389846a54b9c37580181740a0eb9eb3a41b2bf43df298c86.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 375 %",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03358024",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2020,
+      "wert": 375,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-walsrode.de/media/custom/2868_1628_1.PDF?1585810017",
+          "abgerufen": "2026-12-17T13:03:40.888Z",
+          "sha256": "831c32f0a9718eccf789aebe3424c020c4f08630623bf9f3eb70ad79c56bd9ca",
+          "mime": "application/pdf",
+          "bytes": 121530,
+          "archivpfad": "archiv/83/831c32f0a9718eccf789aebe3424c020c4f08630623bf9f3eb70ad79c56bd9ca.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 375 %",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03358024",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 375,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-walsrode.de/media/custom/2868_2229_1.PDF?1620637585",
+          "abgerufen": "2026-12-17T13:03:40.480Z",
+          "sha256": "a6da1f388942396c4e985cd014eedb9c628ae82bca164fd03bdbb06c3b8d329e",
+          "mime": "application/pdf",
+          "bytes": 121413,
+          "archivpfad": "archiv/a6/a6da1f388942396c4e985cd014eedb9c628ae82bca164fd03bdbb06c3b8d329e.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 375 %",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03358024",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-walsrode.de/media/custom/2726_972_1.PDF?1748846840",
+          "abgerufen": "2026-12-17T13:03:39.069Z",
+          "sha256": "45f1b1129f235a3109be45192aa3b431b1182203e4c6bd61d3cc2693b4977987",
+          "mime": "application/pdf",
+          "bytes": 112625,
+          "archivpfad": "archiv/45/45f1b1129f235a3109be45192aa3b431b1182203e4c6bd61d3cc2693b4977987.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 300 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03358024",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2015,
+      "wert": 375,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-walsrode.de/media/custom/2286_470_1.PDF?1424847044",
+          "abgerufen": "2026-12-17T13:03:39.359Z",
+          "sha256": "0df1b277f2299faf004b55804e739301d74a8484ec53b8e3ef5a44d939e5fe55",
+          "mime": "application/pdf",
+          "bytes": 76729,
+          "archivpfad": "archiv/0d/0df1b277f2299faf004b55804e739301d74a8484ec53b8e3ef5a44d939e5fe55.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 375 %",
+        "jahresangabe": "Haushaltsjahr 2015"
+      }
+    },
+    {
+      "ags": "03358024",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2016,
+      "wert": 375,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-walsrode.de/media/custom/2286_1035_1.PDF?1458119532",
+          "abgerufen": "2026-12-17T13:03:41.672Z",
+          "sha256": "571da8a4def20891a1dc470f11c7a1ad2592bcb2bce25ebd32ace28e6e9dd92c",
+          "mime": "application/pdf",
+          "bytes": 76435,
+          "archivpfad": "archiv/57/571da8a4def20891a1dc470f11c7a1ad2592bcb2bce25ebd32ace28e6e9dd92c.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 375 %",
+        "jahresangabe": "Haushaltsjahr 2016"
+      }
+    },
+    {
+      "ags": "03358024",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2018,
+      "wert": 375,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-walsrode.de/media/custom/2868_795_1.PDF?1550826089",
+          "abgerufen": "2026-12-17T13:03:41.302Z",
+          "sha256": "ba3ce7e627b51027389846a54b9c37580181740a0eb9eb3a41b2bf43df298c86",
+          "mime": "application/pdf",
+          "bytes": 77091,
+          "archivpfad": "archiv/ba/ba3ce7e627b51027389846a54b9c37580181740a0eb9eb3a41b2bf43df298c86.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 375 %",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03358024",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2020,
+      "wert": 375,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-walsrode.de/media/custom/2868_1628_1.PDF?1585810017",
+          "abgerufen": "2026-12-17T13:03:40.888Z",
+          "sha256": "831c32f0a9718eccf789aebe3424c020c4f08630623bf9f3eb70ad79c56bd9ca",
+          "mime": "application/pdf",
+          "bytes": 121530,
+          "archivpfad": "archiv/83/831c32f0a9718eccf789aebe3424c020c4f08630623bf9f3eb70ad79c56bd9ca.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 375 %",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03358024",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 375,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-walsrode.de/media/custom/2868_2229_1.PDF?1620637585",
+          "abgerufen": "2026-12-17T13:03:40.480Z",
+          "sha256": "a6da1f388942396c4e985cd014eedb9c628ae82bca164fd03bdbb06c3b8d329e",
+          "mime": "application/pdf",
+          "bytes": 121413,
+          "archivpfad": "archiv/a6/a6da1f388942396c4e985cd014eedb9c628ae82bca164fd03bdbb06c3b8d329e.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 375 %",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03358024",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-walsrode.de/media/custom/2726_972_1.PDF?1748846840",
+          "abgerufen": "2026-12-17T13:03:39.069Z",
+          "sha256": "45f1b1129f235a3109be45192aa3b431b1182203e4c6bd61d3cc2693b4977987",
+          "mime": "application/pdf",
+          "bytes": 112625,
+          "archivpfad": "archiv/45/45f1b1129f235a3109be45192aa3b431b1182203e4c6bd61d3cc2693b4977987.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 300 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.stadt-walsrode.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.stadt-walsrode.de/media/custom/2726_972_1.PDF?1748846840",
+      "ergebnis": "Regel: GrSt B 2025: 300"
+    },
+    {
+      "url": "https://www.stadt-walsrode.de/media/custom/2286_470_1.PDF?1424847044",
+      "ergebnis": "Regel: GrSt B 2015: 375"
+    },
+    {
+      "url": "https://www.stadt-walsrode.de/media/custom/2726_1160_1.PDF?1784095793",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-walsrode.de/media/custom/2726_982_1.PDF?1753340642",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-walsrode.de/media/custom/2726_905_1.PDF?1736850815",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-walsrode.de/media/custom/2726_726_1.PDF?1701856418",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-walsrode.de/media/custom/2868_2229_1.PDF?1620637585",
+      "ergebnis": "Regel: GrSt B 2021: 375"
+    },
+    {
+      "url": "https://www.stadt-walsrode.de/media/custom/2868_1628_1.PDF?1585810017",
+      "ergebnis": "Regel: GrSt B 2020: 375"
+    },
+    {
+      "url": "https://www.stadt-walsrode.de/media/custom/2868_1393_1.PDF?1571988923",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-walsrode.de/media/custom/2868_795_1.PDF?1550826089",
+      "ergebnis": "Regel: GrSt B 2018: 375"
+    },
+    {
+      "url": "https://www.stadt-walsrode.de/media/custom/2868_393_1.PDF?1524815589",
+      "ergebnis": "Regel: GrSt B 2018: 375"
+    },
+    {
+      "url": "https://www.stadt-walsrode.de/media/custom/2286_1035_1.PDF?1458119532",
+      "ergebnis": "Regel: GrSt B 2016: 375"
+    },
+    {
+      "url": "https://www.stadt-walsrode.de/media/custom/2868_2715_1.PDF?1660814959",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-walsrode.de/media/custom/2726_394_1.PDF?1627451081",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-walsrode.de/media/custom/2868_1661_1.PDF?1588755614",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:03:42.881Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 322
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 335
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 336
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 357
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2015,
+      "status": "bestaetigt",
+      "gefunden": 375
+    },
+    {
+      "jahr": 2016,
+      "status": "bestaetigt",
+      "gefunden": 375
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2018,
+      "status": "abweichend",
+      "erwartet": 382,
+      "gefunden": 375
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 382
+    },
+    {
+      "jahr": 2020,
+      "status": "bestaetigt",
+      "gefunden": 375
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 375
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 300
+    }
+  ]
+}

@@ -1,0 +1,637 @@
+{
+  "gemeinde": {
+    "ags": "03459007",
+    "name": "Badbergen",
+    "landkreis": "Osnabrück"
+  },
+  "websites": [
+    "http://www.badbergen.de/",
+    "https://www.artland.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03459007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.artland.de/downloads/datei/MjhkNjI0YzNkMjBlOGQ5NGJnaEZCTFcrVUQ1cStCRkxSaGFKcjQwVnN1akdrMGVWNEljdzJQdFJKYWpUL2drUTZSZkNPdXo4dHlCRk9HSW8wUFJMNTNtcEQ5MmkrWGowRENKTEpxMjVlVW9Sbk1OajM0U3FpcjZYeUlhVE1mc3FDY21pRERMbnZMMmcrdUgzSGV0SFA3V0pkeUw5ell1cUl0VGtxdz09",
+          "abgerufen": "2026-12-17T13:17:05.351Z",
+          "sha256": "49a778a598959f2c6bd35e86303919f9cb60e1006e0c2b7858336f8a3d8571cf",
+          "mime": "application/pdf",
+          "bytes": 3574675,
+          "archivpfad": "archiv/27/27752838e65bbb1481b7378a6cd7d373376a44dadf79e20511297f19233d1132.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "27752838e65bbb1481b7378a6cd7d373376a44dadf79e20511297f19233d1132"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03459007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2022,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.artland.de/downloads/datei/NTQyOGVmYmMxMDdiZDJiMzdjMWtrYmZCN2todVhackxsd3B1RGQzQWRrOElZYUhCekJDYU55Nys1L0w1RWQvcE4xUHBBMGFrNUc0aHVwUGdqNTUvS1lYUlhUemVvZUxsU2xpU3ZDUmtPRUZzdVozT1VqUWZ0VldYU3B6TkEwWUo5WHdCWndBWGl6ejBndWRYek9TendweTFRaU10ajdYSTMrTXJ1QT09",
+          "abgerufen": "2026-12-17T13:17:03.516Z",
+          "sha256": "23572e830337bcb5dc94fb9e37d055143bccaf44af7166d33d3db30304f7e076",
+          "mime": "application/pdf",
+          "bytes": 2359733,
+          "archivpfad": "archiv/23/23572e830337bcb5dc94fb9e37d055143bccaf44af7166d33d3db30304f7e076.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03459007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.artland.de/downloads/datei/OWZkM2RhZDQxYmZmMzRjM2U4UEJMR3J6RUFYS2dmVlN4cEZwbGRLS3NrYWdlRWV4MHc0V05OYlBCWGdRV0NwNnpldytBRkwyUEpxMFhiMnVLendDaUFSc0ExaWx1R2YrV01tTjZtVmtnZXhvUXQ0UFRVME5RcEpuenlMY0hWNUl3QTdZY2ZkMGJwYzBaMStlaXc2MzdlTm54UXNGeHZ2UjFJNWpWUT09",
+          "abgerufen": "2026-12-17T13:16:47.636Z",
+          "sha256": "8337c5339f0ff9aa5144ed641e63a76d86d0e1487f460549c198bc3041181e2d",
+          "mime": "application/pdf",
+          "bytes": 5373553,
+          "archivpfad": "archiv/da/da3eaf1ad6dd3ce70b5f6cbd293571a4b8ae205b2a7e620e2ab5e0033b910690.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "da3eaf1ad6dd3ce70b5f6cbd293571a4b8ae205b2a7e620e2ab5e0033b910690"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03459007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.artland.de/downloads/datei/ZTRlNjcyOGE2NmU1MDViMUtrQklzcDRtVWlOZmUva1NuZENtcVVvOHdVRzBUUWoxa1NLUE05amR3SzJyOWk2QmttOHl2ajhLZGtBZzU3RjY5K01hUlM5S1VLL1FoZ3AySjhXb3hYaDM3WXBpNnhrcmt3YnNKN2tYVXVLWHQ0MG12YTdUWENkRWh0ZE1zd0Yz",
+          "abgerufen": "2026-12-17T13:16:35.117Z",
+          "sha256": "9e1ed0d5ce34714984a6136d41e9b3319bfbb60027c29f6b7ddf1e24e31ade6f",
+          "mime": "application/pdf",
+          "bytes": 5404131,
+          "archivpfad": "archiv/72/72f80a60ef2824ead464418c34ec7241f38be0f028078e154997a49190b1cf9a.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "72f80a60ef2824ead464418c34ec7241f38be0f028078e154997a49190b1cf9a"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03459007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.artland.de/downloads/datei/ZWM5ZmFmZTY0ZTY0YjE3ZlJ6bWVURUlQbEdCbVRxd0ZWTERKa2dMNEVXeVEvWTJqMXBzelprWmpYV2xVdkF5eTgrTERMTlF4K2swRjMvMk5IeHdUZTdEWldVb1Nhck9pZ253eDFGV0dJTnVSTDJBWUFIcC9Pd1pIWk80RksrNnJ4R2hGR1Z0NENLZENEOXMw",
+          "abgerufen": "2026-12-17T13:16:27.569Z",
+          "sha256": "144332d46f17f78b17e2d9e19ffa419a50a4eddbd3503bf1cf512276ff91b9a6",
+          "mime": "application/pdf",
+          "bytes": 6207128,
+          "archivpfad": "archiv/ed/ed3732c1c173b860999a6b08d1bea5225dca11004fa854aa1476136a7d08f011.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "ed3732c1c173b860999a6b08d1bea5225dca11004fa854aa1476136a7d08f011"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03459007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.artland.de/downloads/datei/MDk5YzdjYzdmZjQ0MTgxMTRrVE04b25BVUVuQTUydktYVGpYLzRRU04wNElhRzc4MHFaVVFkZ09FUHM5VjNsNFdEUS9mTGJZUTlDZStmZlNiNit2R212ZkYybFN0S3haeU8rRlZacjhxdkxCQUJiNURlWG9Wb2dwL1J6MVdNd0RxMGpKMGkwRlArUGhrWjky",
+          "abgerufen": "2026-12-17T13:16:18.222Z",
+          "sha256": "9ed9cba9a2323f7f9415bf6575363ee88d13b2b6df16ae74cbeb662595a1a2f4",
+          "mime": "application/pdf",
+          "bytes": 13138143,
+          "archivpfad": "archiv/0c/0c7cebb17a0568302e64fe1a52a7b96214f010bfd31cc4ce925ae0569e6f7534.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "0c7cebb17a0568302e64fe1a52a7b96214f010bfd31cc4ce925ae0569e6f7534"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03459007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.artland.de/downloads/datei/MjhkNjI0YzNkMjBlOGQ5NGJnaEZCTFcrVUQ1cStCRkxSaGFKcjQwVnN1akdrMGVWNEljdzJQdFJKYWpUL2drUTZSZkNPdXo4dHlCRk9HSW8wUFJMNTNtcEQ5MmkrWGowRENKTEpxMjVlVW9Sbk1OajM0U3FpcjZYeUlhVE1mc3FDY21pRERMbnZMMmcrdUgzSGV0SFA3V0pkeUw5ell1cUl0VGtxdz09",
+          "abgerufen": "2026-12-17T13:17:05.351Z",
+          "sha256": "49a778a598959f2c6bd35e86303919f9cb60e1006e0c2b7858336f8a3d8571cf",
+          "mime": "application/pdf",
+          "bytes": 3574675,
+          "archivpfad": "archiv/27/27752838e65bbb1481b7378a6cd7d373376a44dadf79e20511297f19233d1132.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "27752838e65bbb1481b7378a6cd7d373376a44dadf79e20511297f19233d1132"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A für land- und forstwirtschaftlich genutzte Betriebe 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03459007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2022,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.artland.de/downloads/datei/NTQyOGVmYmMxMDdiZDJiMzdjMWtrYmZCN2todVhackxsd3B1RGQzQWRrOElZYUhCekJDYU55Nys1L0w1RWQvcE4xUHBBMGFrNUc0aHVwUGdqNTUvS1lYUlhUemVvZUxsU2xpU3ZDUmtPRUZzdVozT1VqUWZ0VldYU3B6TkEwWUo5WHdCWndBWGl6ejBndWRYek9TendweTFRaU10ajdYSTMrTXJ1QT09",
+          "abgerufen": "2026-12-17T13:17:03.516Z",
+          "sha256": "23572e830337bcb5dc94fb9e37d055143bccaf44af7166d33d3db30304f7e076",
+          "mime": "application/pdf",
+          "bytes": 2359733,
+          "archivpfad": "archiv/23/23572e830337bcb5dc94fb9e37d055143bccaf44af7166d33d3db30304f7e076.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A für land- und forstwirtschaftlich genutzte Betriebe 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03459007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.artland.de/downloads/datei/OWZkM2RhZDQxYmZmMzRjM2U4UEJMR3J6RUFYS2dmVlN4cEZwbGRLS3NrYWdlRWV4MHc0V05OYlBCWGdRV0NwNnpldytBRkwyUEpxMFhiMnVLendDaUFSc0ExaWx1R2YrV01tTjZtVmtnZXhvUXQ0UFRVME5RcEpuenlMY0hWNUl3QTdZY2ZkMGJwYzBaMStlaXc2MzdlTm54UXNGeHZ2UjFJNWpWUT09",
+          "abgerufen": "2026-12-17T13:16:47.636Z",
+          "sha256": "8337c5339f0ff9aa5144ed641e63a76d86d0e1487f460549c198bc3041181e2d",
+          "mime": "application/pdf",
+          "bytes": 5373553,
+          "archivpfad": "archiv/da/da3eaf1ad6dd3ce70b5f6cbd293571a4b8ae205b2a7e620e2ab5e0033b910690.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "da3eaf1ad6dd3ce70b5f6cbd293571a4b8ae205b2a7e620e2ab5e0033b910690"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A für land- und forstwirtschaftlich genutzte Betriebe 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03459007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.artland.de/downloads/datei/ZTRlNjcyOGE2NmU1MDViMUtrQklzcDRtVWlOZmUva1NuZENtcVVvOHdVRzBUUWoxa1NLUE05amR3SzJyOWk2QmttOHl2ajhLZGtBZzU3RjY5K01hUlM5S1VLL1FoZ3AySjhXb3hYaDM3WXBpNnhrcmt3YnNKN2tYVXVLWHQ0MG12YTdUWENkRWh0ZE1zd0Yz",
+          "abgerufen": "2026-12-17T13:16:35.117Z",
+          "sha256": "9e1ed0d5ce34714984a6136d41e9b3319bfbb60027c29f6b7ddf1e24e31ade6f",
+          "mime": "application/pdf",
+          "bytes": 5404131,
+          "archivpfad": "archiv/72/72f80a60ef2824ead464418c34ec7241f38be0f028078e154997a49190b1cf9a.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "72f80a60ef2824ead464418c34ec7241f38be0f028078e154997a49190b1cf9a"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A für land- und forstwirtschaftlich genutzte Betriebe 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03459007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.artland.de/downloads/datei/ZWM5ZmFmZTY0ZTY0YjE3ZlJ6bWVURUlQbEdCbVRxd0ZWTERKa2dMNEVXeVEvWTJqMXBzelprWmpYV2xVdkF5eTgrTERMTlF4K2swRjMvMk5IeHdUZTdEWldVb1Nhck9pZ253eDFGV0dJTnVSTDJBWUFIcC9Pd1pIWk80RksrNnJ4R2hGR1Z0NENLZENEOXMw",
+          "abgerufen": "2026-12-17T13:16:27.569Z",
+          "sha256": "144332d46f17f78b17e2d9e19ffa419a50a4eddbd3503bf1cf512276ff91b9a6",
+          "mime": "application/pdf",
+          "bytes": 6207128,
+          "archivpfad": "archiv/ed/ed3732c1c173b860999a6b08d1bea5225dca11004fa854aa1476136a7d08f011.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "ed3732c1c173b860999a6b08d1bea5225dca11004fa854aa1476136a7d08f011"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A für land- und forstwirtschaftlich genutzte Betriebe 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03459007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.artland.de/downloads/datei/MDk5YzdjYzdmZjQ0MTgxMTRrVE04b25BVUVuQTUydktYVGpYLzRRU04wNElhRzc4MHFaVVFkZ09FUHM5VjNsNFdEUS9mTGJZUTlDZStmZlNiNit2R212ZkYybFN0S3haeU8rRlZacjhxdkxCQUJiNURlWG9Wb2dwL1J6MVdNd0RxMGpKMGkwRlArUGhrWjky",
+          "abgerufen": "2026-12-17T13:16:18.222Z",
+          "sha256": "9ed9cba9a2323f7f9415bf6575363ee88d13b2b6df16ae74cbeb662595a1a2f4",
+          "mime": "application/pdf",
+          "bytes": 13138143,
+          "archivpfad": "archiv/0c/0c7cebb17a0568302e64fe1a52a7b96214f010bfd31cc4ce925ae0569e6f7534.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "0c7cebb17a0568302e64fe1a52a7b96214f010bfd31cc4ce925ae0569e6f7534"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A für land- und forstwirtschaftlich genutzte Betriebe 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03459007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.artland.de/downloads/datei/MjhkNjI0YzNkMjBlOGQ5NGJnaEZCTFcrVUQ1cStCRkxSaGFKcjQwVnN1akdrMGVWNEljdzJQdFJKYWpUL2drUTZSZkNPdXo4dHlCRk9HSW8wUFJMNTNtcEQ5MmkrWGowRENKTEpxMjVlVW9Sbk1OajM0U3FpcjZYeUlhVE1mc3FDY21pRERMbnZMMmcrdUgzSGV0SFA3V0pkeUw5ell1cUl0VGtxdz09",
+          "abgerufen": "2026-12-17T13:17:05.351Z",
+          "sha256": "49a778a598959f2c6bd35e86303919f9cb60e1006e0c2b7858336f8a3d8571cf",
+          "mime": "application/pdf",
+          "bytes": 3574675,
+          "archivpfad": "archiv/27/27752838e65bbb1481b7378a6cd7d373376a44dadf79e20511297f19233d1132.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "27752838e65bbb1481b7378a6cd7d373376a44dadf79e20511297f19233d1132"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer B für bebaute und unbebaute Grundstücke 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03459007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2022,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.artland.de/downloads/datei/NTQyOGVmYmMxMDdiZDJiMzdjMWtrYmZCN2todVhackxsd3B1RGQzQWRrOElZYUhCekJDYU55Nys1L0w1RWQvcE4xUHBBMGFrNUc0aHVwUGdqNTUvS1lYUlhUemVvZUxsU2xpU3ZDUmtPRUZzdVozT1VqUWZ0VldYU3B6TkEwWUo5WHdCWndBWGl6ejBndWRYek9TendweTFRaU10ajdYSTMrTXJ1QT09",
+          "abgerufen": "2026-12-17T13:17:03.516Z",
+          "sha256": "23572e830337bcb5dc94fb9e37d055143bccaf44af7166d33d3db30304f7e076",
+          "mime": "application/pdf",
+          "bytes": 2359733,
+          "archivpfad": "archiv/23/23572e830337bcb5dc94fb9e37d055143bccaf44af7166d33d3db30304f7e076.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer B für bebaute und unbebaute Grundstücke 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03459007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.artland.de/downloads/datei/OWZkM2RhZDQxYmZmMzRjM2U4UEJMR3J6RUFYS2dmVlN4cEZwbGRLS3NrYWdlRWV4MHc0V05OYlBCWGdRV0NwNnpldytBRkwyUEpxMFhiMnVLendDaUFSc0ExaWx1R2YrV01tTjZtVmtnZXhvUXQ0UFRVME5RcEpuenlMY0hWNUl3QTdZY2ZkMGJwYzBaMStlaXc2MzdlTm54UXNGeHZ2UjFJNWpWUT09",
+          "abgerufen": "2026-12-17T13:16:47.636Z",
+          "sha256": "8337c5339f0ff9aa5144ed641e63a76d86d0e1487f460549c198bc3041181e2d",
+          "mime": "application/pdf",
+          "bytes": 5373553,
+          "archivpfad": "archiv/da/da3eaf1ad6dd3ce70b5f6cbd293571a4b8ae205b2a7e620e2ab5e0033b910690.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "da3eaf1ad6dd3ce70b5f6cbd293571a4b8ae205b2a7e620e2ab5e0033b910690"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer B für bebaute und unbebaute Grundstücke 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03459007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.artland.de/downloads/datei/ZTRlNjcyOGE2NmU1MDViMUtrQklzcDRtVWlOZmUva1NuZENtcVVvOHdVRzBUUWoxa1NLUE05amR3SzJyOWk2QmttOHl2ajhLZGtBZzU3RjY5K01hUlM5S1VLL1FoZ3AySjhXb3hYaDM3WXBpNnhrcmt3YnNKN2tYVXVLWHQ0MG12YTdUWENkRWh0ZE1zd0Yz",
+          "abgerufen": "2026-12-17T13:16:35.117Z",
+          "sha256": "9e1ed0d5ce34714984a6136d41e9b3319bfbb60027c29f6b7ddf1e24e31ade6f",
+          "mime": "application/pdf",
+          "bytes": 5404131,
+          "archivpfad": "archiv/72/72f80a60ef2824ead464418c34ec7241f38be0f028078e154997a49190b1cf9a.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "72f80a60ef2824ead464418c34ec7241f38be0f028078e154997a49190b1cf9a"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer B für bebaute und unbebaute Grundstücke 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03459007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 250,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.artland.de/downloads/datei/ZWM5ZmFmZTY0ZTY0YjE3ZlJ6bWVURUlQbEdCbVRxd0ZWTERKa2dMNEVXeVEvWTJqMXBzelprWmpYV2xVdkF5eTgrTERMTlF4K2swRjMvMk5IeHdUZTdEWldVb1Nhck9pZ253eDFGV0dJTnVSTDJBWUFIcC9Pd1pIWk80RksrNnJ4R2hGR1Z0NENLZENEOXMw",
+          "abgerufen": "2026-12-17T13:16:27.569Z",
+          "sha256": "144332d46f17f78b17e2d9e19ffa419a50a4eddbd3503bf1cf512276ff91b9a6",
+          "mime": "application/pdf",
+          "bytes": 6207128,
+          "archivpfad": "archiv/ed/ed3732c1c173b860999a6b08d1bea5225dca11004fa854aa1476136a7d08f011.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "ed3732c1c173b860999a6b08d1bea5225dca11004fa854aa1476136a7d08f011"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer B für bebaute und unbebaute Grundstücke 250 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03459007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 250,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.artland.de/downloads/datei/MDk5YzdjYzdmZjQ0MTgxMTRrVE04b25BVUVuQTUydktYVGpYLzRRU04wNElhRzc4MHFaVVFkZ09FUHM5VjNsNFdEUS9mTGJZUTlDZStmZlNiNit2R212ZkYybFN0S3haeU8rRlZacjhxdkxCQUJiNURlWG9Wb2dwL1J6MVdNd0RxMGpKMGkwRlArUGhrWjky",
+          "abgerufen": "2026-12-17T13:16:18.222Z",
+          "sha256": "9ed9cba9a2323f7f9415bf6575363ee88d13b2b6df16ae74cbeb662595a1a2f4",
+          "mime": "application/pdf",
+          "bytes": 13138143,
+          "archivpfad": "archiv/0c/0c7cebb17a0568302e64fe1a52a7b96214f010bfd31cc4ce925ae0569e6f7534.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "0c7cebb17a0568302e64fe1a52a7b96214f010bfd31cc4ce925ae0569e6f7534"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer B für bebaute und unbebaute Grundstücke 250 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.badbergen.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.artland.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.artland.de/downloads/datei/MjA3MWIyZWUxZDQ2MjQwN2wwNFlpTE44K2NvNUFsZUc4T2cwUFo2SGFjQ2hUbTdiZHU0LzI4U25LQk5ZeHI5RFJUWlJRd3IyYURuMWJoUVVpV1FZaGhpcVFkMUlqQytzYVhxb2x0MEU2djY1cU9YSTkrK2U1OTVUcEkycWg0T3hjNTAzYlQyMktsTVFqSEx0eGhEVUI0WnBlbFd3L29PVlBGSnAvUT09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.artland.de/downloads/datei/OTQxMjE1ZmU1ZDczZGIyM09sZ3pZSWlSZTUxalFRSlFrTnIxV251QTZNa29jNk1LRDdGSFhSMVNjVzNnaUgwWjFMSHVJcUtrU0N4RDFvRDJzYmpKeTdiaThjem8rbU1rVE1IZUgzMnN6aE9QOE51UlVESjRxU2VwZjBYYnExSkJsbjl5L2xkaW5vTmpiOVl4SkNxRDJ1bGdrbGpUdjZySUNxNkpxdz09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.artland.de/downloads/datei/YTk1MWZlN2YwNzFhNmI2Mk5jRFl4V21FbDloK2g1aVI1eVd0SzVBYTdVdWFoQUhNeS9DU1NHR0k2VWdZM2RqVXlsVGROamNzVlJwNlg3WkkvOUZ3dTRsdnpBMmZZLzFGTElMVzVKZk82MGEvRE15YkltMGF5MkVZNU40MnVrQXh6UlhwMkRDZ0d5dWNTaGs0dzNacnk1L3pmNExwdnNOdFhSSDRzQT09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.artland.de/downloads/datei/MmY5NzhkNWZhZTA1ZjA3ZHROV1FFV2crbjgvY25rYUJQYitiUyszQ3RnWWVQRU9OVHVzbk9saE9Qd21VdTBWQytHVFJXWjZ0b1IrNGh2VE9yQ2F6MDczdHZJVSsvS21oZFZsSisyYzlJbThXcVVwVzEzY2Q0b3p5TWRsL0lzaHZDUXE3MWk0MGJ5QjhHblUzUEZyRmNONllmNDkvczhIQUVSU2F1Zz09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.artland.de/downloads/datei/MDk5YzdjYzdmZjQ0MTgxMTRrVE04b25BVUVuQTUydktYVGpYLzRRU04wNElhRzc4MHFaVVFkZ09FUHM5VjNsNFdEUS9mTGJZUTlDZStmZlNiNit2R212ZkYybFN0S3haeU8rRlZacjhxdkxCQUJiNURlWG9Wb2dwL1J6MVdNd0RxMGpKMGkwRlArUGhrWjky",
+      "ergebnis": "Regel: GrSt B 2026: 250"
+    },
+    {
+      "url": "https://www.artland.de/downloads/datei/ZWM5ZmFmZTY0ZTY0YjE3ZlJ6bWVURUlQbEdCbVRxd0ZWTERKa2dMNEVXeVEvWTJqMXBzelprWmpYV2xVdkF5eTgrTERMTlF4K2swRjMvMk5IeHdUZTdEWldVb1Nhck9pZ253eDFGV0dJTnVSTDJBWUFIcC9Pd1pIWk80RksrNnJ4R2hGR1Z0NENLZENEOXMw",
+      "ergebnis": "Regel: GrSt B 2025: 250"
+    },
+    {
+      "url": "https://www.artland.de/downloads/datei/ZTRlNjcyOGE2NmU1MDViMUtrQklzcDRtVWlOZmUva1NuZENtcVVvOHdVRzBUUWoxa1NLUE05amR3SzJyOWk2QmttOHl2ajhLZGtBZzU3RjY5K01hUlM5S1VLL1FoZ3AySjhXb3hYaDM3WXBpNnhrcmt3YnNKN2tYVXVLWHQ0MG12YTdUWENkRWh0ZE1zd0Yz",
+      "ergebnis": "Regel: GrSt B 2024: 380"
+    },
+    {
+      "url": "https://www.artland.de/downloads/datei/OWZkM2RhZDQxYmZmMzRjM2U4UEJMR3J6RUFYS2dmVlN4cEZwbGRLS3NrYWdlRWV4MHc0V05OYlBCWGdRV0NwNnpldytBRkwyUEpxMFhiMnVLendDaUFSc0ExaWx1R2YrV01tTjZtVmtnZXhvUXQ0UFRVME5RcEpuenlMY0hWNUl3QTdZY2ZkMGJwYzBaMStlaXc2MzdlTm54UXNGeHZ2UjFJNWpWUT09",
+      "ergebnis": "Regel: GrSt B 2023: 380"
+    },
+    {
+      "url": "https://www.artland.de/downloads/datei/N2MzMzQyNGIxYjQwMTNhM2tMKzNuVW9VYjZpY2kza1p2VVRPdVFtYkJaRVhvRUx4LzdHeklzbUZ6RitWWGM2QXZyTTlVY0x1bCtnaEl2NWRQRnFUaFdJdHhZek56Z2RsdUN1d1hrN3A5LzRwNVRVRmYvdERkYlVJdTZ0OHlscVJEZnRJbVNFNWpMOU12ZjUybXd4QStUOSs5cWFJMzVnVWpvdlZvbkIxbmRITEU3UStVYVpVa2NSTGRSaz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.artland.de/downloads/datei/ZDFlYmQ5OGMzNGNlZjg3NUdNTGp6Lzh6TlFwQXZYSTJKV0JwdlNlTXpTT0p3ZWNHQkZhanR3K2dHam1zb0tNWW1EN2xrUzdubDBYMFdodUN1NTdiajFUTURMRnFJS2h3ek1RWUNNTUNKWktNZk15TmNBa1Ztc25LdERDdWUvQS84M09wVmo1dndHTVlZSGFaQVoxYmtLQnRuK1lwMjdLNW9RVWUrQT09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.artland.de/downloads/datei/ZDdjMzVjNjljYzE3OTZjOUhXc2M0OW9zYXErbW1McWxKbkxFSjhZWHdSUnF0dlZjc1NlcUsxa1BUaUJIdmN4OUY0M1JiN1JpaE9zK3cxSFBpWmJGNEVFR3Fkb0ZGZXdyQ3ZaZUpYemdBVWRZQ0tpNzFnZXFSTjI5TWFQai9pWEdQREk0TjZyMjF6bU0vKzR0UGMvWFBXcU1tWlVhYmg3aXRSQWZvTlhFTE92NEMxb3JUZzQxQmlNQXlkMD0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.artland.de/downloads/datei/ZmFiNjFkMmRkYjFkZjNlMFBRT1hMbU1JM00rQmJVWERBY0VEWnNZdnIwNGpqOURTc1FPRjRzd09pNVRnZVphRGdsd3hkRFlwdUJmemUvMFhFcURrTjNIdmV6ZmFRYkw2b25iSk1wM1JEQVhjSzFPZzZQeGVFWDViOU95MUN1WllydlB3ZVJua0dPSVdEU2hXYUxzK2MvazA5OUdMVHo0NmtzNm0zbE9lNnF0Zkg1N3ZNSENYVlNoNEFWND0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.artland.de/downloads/datei/ODcyZGExZGZiNDg4YjljNnE0cE1IS1lHZzJlZUM4M2xHK0xnVmlGaTNrUXBsa3pCWmxGMlhta2hiWlZBZDdZajYvN3VNSDZHTytLR0VFWEc0cnpiNnBDalRmWWFRZXZCUjhqNlJGdTQxeGlGbzNyaFZsWE45dFBGeHphNkdSTS9PSEpyVjhGZjBKZFNpd1VtMjVVOEdqdzJCQ09WaFBYZUdYT1dUQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.artland.de/downloads/datei/NTQyOGVmYmMxMDdiZDJiMzdjMWtrYmZCN2todVhackxsd3B1RGQzQWRrOElZYUhCekJDYU55Nys1L0w1RWQvcE4xUHBBMGFrNUc0aHVwUGdqNTUvS1lYUlhUemVvZUxsU2xpU3ZDUmtPRUZzdVozT1VqUWZ0VldYU3B6TkEwWUo5WHdCWndBWGl6ejBndWRYek9TendweTFRaU10ajdYSTMrTXJ1QT09",
+      "ergebnis": "Regel: GrSt B 2022: 380"
+    },
+    {
+      "url": "https://www.artland.de/downloads/datei/MjhkNjI0YzNkMjBlOGQ5NGJnaEZCTFcrVUQ1cStCRkxSaGFKcjQwVnN1akdrMGVWNEljdzJQdFJKYWpUL2drUTZSZkNPdXo4dHlCRk9HSW8wUFJMNTNtcEQ5MmkrWGowRENKTEpxMjVlVW9Sbk1OajM0U3FpcjZYeUlhVE1mc3FDY21pRERMbnZMMmcrdUgzSGV0SFA3V0pkeUw5ell1cUl0VGtxdz09",
+      "ergebnis": "Regel: GrSt B 2021: 380"
+    }
+  ],
+  "lauf": "2026-12-17T13:17:08.051Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2022,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 250
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 250
+    }
+  ]
+}

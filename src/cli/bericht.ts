@@ -3,14 +3,14 @@ import { readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import type { Lauf } from "../lib/pipeline.ts";
 import type { Vergleichsbasis } from "../lib/vergleichsbasis.ts";
-import { GSB, leseJson } from "./pfade.ts";
+import { GSB, leseJson , VERGLEICHSBASIS } from "./pfade.ts";
 
 interface Datei extends Lauf {
   readonly lauf: string;
   readonly abgleich: ReadonlyArray<{ jahr: number; status: string; erwartet?: number; gefunden?: number }>;
 }
 
-const aus = await leseJson<Vergleichsbasis>(join(GSB, "vergleichsbasis.json"));
+const aus = await leseJson<Vergleichsbasis>(VERGLEICHSBASIS);
 const dateien = (await readdir(join(GSB, "gemeinden"))).filter((f) => f.endsWith(".json")).sort();
 const laeufe = await Promise.all(dateien.map((f) => leseJson<Datei>(join(GSB, "gemeinden", f))));
 

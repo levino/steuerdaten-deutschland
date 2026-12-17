@@ -1,0 +1,237 @@
+{
+  "gemeinde": {
+    "ags": "03451002",
+    "name": "Bad Zwischenahn",
+    "landkreis": "Ammerland"
+  },
+  "websites": [
+    "https://www.bad-zwischenahn.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03451002",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bad-zwischenahn.de/de-wAssets/docs/rathaus/gemeinderecht/202_Hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T13:07:30.166Z",
+          "sha256": "6614cdae435c077fa576f1e4e2ae8d56a2e503d577fff6a4295deb85e874bd7f",
+          "mime": "application/pdf",
+          "bytes": 17146,
+          "archivpfad": "archiv/66/6614cdae435c077fa576f1e4e2ae8d56a2e503d577fff6a4295deb85e874bd7f.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 360 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03451002",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 331,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bad-zwischenahn.de/de-wAssets/docs/rathaus/gemeinderecht/202_Hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T13:07:30.166Z",
+          "sha256": "6614cdae435c077fa576f1e4e2ae8d56a2e503d577fff6a4295deb85e874bd7f",
+          "mime": "application/pdf",
+          "bytes": 17146,
+          "archivpfad": "archiv/66/6614cdae435c077fa576f1e4e2ae8d56a2e503d577fff6a4295deb85e874bd7f.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 331 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03451002",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 331,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bad-zwischenahn.de/de-wAssets/docs/rathaus/gemeinderecht/202_Hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T13:07:30.166Z",
+          "sha256": "6614cdae435c077fa576f1e4e2ae8d56a2e503d577fff6a4295deb85e874bd7f",
+          "mime": "application/pdf",
+          "bytes": 17146,
+          "archivpfad": "archiv/66/6614cdae435c077fa576f1e4e2ae8d56a2e503d577fff6a4295deb85e874bd7f.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 331 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.bad-zwischenahn.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bad-zwischenahn.de/de-wAssets/docs/rathaus/gemeinderecht/202_Hebesatzsatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 331"
+    },
+    {
+      "url": "https://www.bad-zwischenahn.de/de-wAssets/docs/rathaus/aktuelles/amtliche-bekanntmachungen/2025/Haushaltssatzung-2025.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-zwischenahn.de/de-wAssets/docs/rathaus/aktuelles/amtliche-bekanntmachungen/2025/Amtsblatt_27-2025_Nachtrag25.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bad-zwischenahn.de/de-wAssets/docs/rathaus/aktuelles/amtliche-bekanntmachungen/2024/Amtsblatt_41-2024-Hebesatzsatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 331"
+    },
+    {
+      "url": "https://www.bad-zwischenahn.de/de-wAssets/docs/rathaus/gemeinderecht/101_Hauptsatzung2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bad-zwischenahn.de/de-wAssets/docs/rathaus/aktuelles/amtliche-bekanntmachungen/2022/Satzungen-Stiftungen.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-zwischenahn.de/de-wAssets/docs/rathaus/aktuelles/Dateien-fuer-Bekanntmachungen/s-h_bad-zwischenahn_ehk_fort_beschlossene-endbericht_2023-05-02.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bad-zwischenahn.de/de-wAssets/docs/rathaus/gemeinderecht/308_SatzungBZ-Stiftung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bad-zwischenahn.de/de-wAssets/docs/rathaus/gemeinderecht/Gebuehrensatzung-Ruhewald-Bad-Zwischenahn.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bad-zwischenahn.de/de-wAssets/docs/rathaus/gemeinderecht/Ruhewald.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bad-zwischenahn.de/de-wAssets/docs/rathaus/gemeinderecht/417_Seniorenbeirat.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bad-zwischenahn.de/de-wAssets/docs/rathaus/aktuelles/amtliche-bekanntmachungen/Amtsblatt-Nr.-39-2026-Satzung-fuer-den-Ruhewald-Bad-Zwischenahn.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-zwischenahn.de/de-wAssets/docs/rathaus/aktuelles/amtliche-bekanntmachungen/Amtsblatt-Nr.28-2026-6.-Satzung-zur-Aenderung-der-Satzung-ueber-die-Festlegung-von-Schulbezirken-in-der-Gemeinde-Bad-Zwischenahn.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-zwischenahn.de/de-wAssets/docs/rathaus/aktuelles/amtliche-bekanntmachungen/Amtsblatt-Nr.-27-2026-Erste-Satzung-zur-Aenderung-der-Satzung-der-Gemeinde-Bad-Zwischenahn-ueber-die-Inanspruchnahme-der-Kindertagesstaetten-in-der-Gemeinde-Bad-Zwischenahn.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-zwischenahn.de/de-wAssets/docs/rathaus/aktuelles/amtliche-bekanntmachungen/2025/Wahlbekanntmachung-der-Gemeinde-Bad-Zwischenahn.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T13:07:35.850Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 331
+    }
+  ]
+}

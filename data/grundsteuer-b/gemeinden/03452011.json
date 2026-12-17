@@ -1,0 +1,326 @@
+{
+  "gemeinde": {
+    "ags": "03452011",
+    "name": "Hinte",
+    "landkreis": "Aurich"
+  },
+  "websites": [
+    "https://www.hinte.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03452011",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://hinte.de/download/654/haushalt-2023/23000/haushaltsplan-2023-mit-anlagen.pdf",
+          "abgerufen": "2026-12-17T13:09:41.112Z",
+          "sha256": "74ba86c7c6d1e493726b66780b3997facc8c0a66f35a8fa0fea06cef0b97846c",
+          "mime": "application/pdf",
+          "bytes": 2213763,
+          "archivpfad": "archiv/74/74ba86c7c6d1e493726b66780b3997facc8c0a66f35a8fa0fea06cef0b97846c.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 420 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03452011",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://hinte.de/download/671/haushalt-2024/23307/haushaltsplan-2024-mit-anlagen-nach-rat.pdf",
+          "abgerufen": "2026-12-17T13:09:37.518Z",
+          "sha256": "f4c49337788659b6ef5ec73dd405571534edea9ed26f6f617aaf70a430e51a7f",
+          "mime": "application/pdf",
+          "bytes": 4174183,
+          "archivpfad": "archiv/5d/5df50a419abdf11ce1bcab6145f505c2d283e7c8a4d00fa5f1771134cf6b8fcb.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "5df50a419abdf11ce1bcab6145f505c2d283e7c8a4d00fa5f1771134cf6b8fcb"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 420 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03452011",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://hinte.de/download/710/haushalt-2026/24618/haushaltsplan-2026-docx.pdf",
+          "abgerufen": "2026-12-17T13:09:34.865Z",
+          "sha256": "40cc669ac9f4459be13bc25002aa8e320f4b24a5d82e964d1fec12a3138573a1",
+          "mime": "application/pdf",
+          "bytes": 4017517,
+          "archivpfad": "archiv/e9/e9dd1c9eeb9577cef3f3303b5e13803149d70c02621e644fde93d678bc929442.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "e9dd1c9eeb9577cef3f3303b5e13803149d70c02621e644fde93d678bc929442"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 420 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03452011",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://hinte.de/download/654/haushalt-2023/23000/haushaltsplan-2023-mit-anlagen.pdf",
+          "abgerufen": "2026-12-17T13:09:41.112Z",
+          "sha256": "74ba86c7c6d1e493726b66780b3997facc8c0a66f35a8fa0fea06cef0b97846c",
+          "mime": "application/pdf",
+          "bytes": 2213763,
+          "archivpfad": "archiv/74/74ba86c7c6d1e493726b66780b3997facc8c0a66f35a8fa0fea06cef0b97846c.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 480 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03452011",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://hinte.de/download/671/haushalt-2024/23307/haushaltsplan-2024-mit-anlagen-nach-rat.pdf",
+          "abgerufen": "2026-12-17T13:09:37.518Z",
+          "sha256": "f4c49337788659b6ef5ec73dd405571534edea9ed26f6f617aaf70a430e51a7f",
+          "mime": "application/pdf",
+          "bytes": 4174183,
+          "archivpfad": "archiv/5d/5df50a419abdf11ce1bcab6145f505c2d283e7c8a4d00fa5f1771134cf6b8fcb.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "5df50a419abdf11ce1bcab6145f505c2d283e7c8a4d00fa5f1771134cf6b8fcb"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 480 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03452011",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://hinte.de/download/710/haushalt-2026/24618/haushaltsplan-2026-docx.pdf",
+          "abgerufen": "2026-12-17T13:09:34.865Z",
+          "sha256": "40cc669ac9f4459be13bc25002aa8e320f4b24a5d82e964d1fec12a3138573a1",
+          "mime": "application/pdf",
+          "bytes": 4017517,
+          "archivpfad": "archiv/e9/e9dd1c9eeb9577cef3f3303b5e13803149d70c02621e644fde93d678bc929442.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "e9dd1c9eeb9577cef3f3303b5e13803149d70c02621e644fde93d678bc929442"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 480 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.hinte.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://hinte.de/download/654/haushalt-2023/22719/haushaltssatzung-2023.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://hinte.de/download/621/ortsrecht/22673/verwaltungskostensatzung-ab-01-01-2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://hinte.de/download/621/ortsrecht/20566/allgemeine-geschaeftsordnung-stand-01-07-2019.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://hinte.de/download/621/ortsrecht/20601/richtlinie-ueber-die-ehrung-von-sportlern-und-ehrenamtlich-taetigen-person.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://hinte.de/download/621/ortsrecht/20614/satzung-der-gemeinde-hinte-zur-uebertragung-der-abwasserbeseitigungspflicht-vom-29-06-1998.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://hinte.de/download/621/ortsrecht/20622/satzung-ueber-die-erhebung-von-erschliessungsbeitraegen-vom-06-11-1975.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://hinte.de/download/621/ortsrecht/20623/satzung-ueber-die-vorteilsbemesserung-fuer-die-erneuerung-der-strassen-vom-29-04-04.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://hinte.de/download/621/ortsrecht/20624/satzung-zur-erhebung-von-kostenersttatungsbetraegen-vom-10-09-98.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://hinte.de/download/621/ortsrecht/22181/hauptsatzung-der-gemeinde-hinte-stand-29-06-2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://hinte.de/download/621/ortsrecht/22516/satzung-ueber-die-erhebung-von-friedhofsgebuehren-2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://hinte.de/download/621/ortsrecht/23195/geschaeftsordnung-rat-stand-21-04-2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://hinte.de/download/710/haushalt-2026/24618/haushaltsplan-2026-docx.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 480"
+    },
+    {
+      "url": "https://hinte.de/download/671/haushalt-2024/23307/haushaltsplan-2024-mit-anlagen-nach-rat.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 480"
+    },
+    {
+      "url": "https://hinte.de/download/671/haushalt-2024/23306/haushaltsgenehmigung-hinte-2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://hinte.de/download/654/haushalt-2023/23000/haushaltsplan-2023-mit-anlagen.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 480"
+    }
+  ],
+  "lauf": "2026-12-17T13:09:43.259Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 480
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 480
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 480
+    }
+  ]
+}

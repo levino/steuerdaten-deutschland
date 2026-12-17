@@ -1,0 +1,476 @@
+{
+  "gemeinde": {
+    "ags": "03361005",
+    "name": "Kirchlinteln",
+    "landkreis": "Verden"
+  },
+  "websites": [
+    "https://www.kirchlinteln.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03361005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2019,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.kirchlinteln.de/downloads/datei/MGNiYzE4Y2RiNTIyNWMwZUJvZTVsZ2cvT2dxUmhBbjBVZW43NVhVUU5GRkVZUjVJZzBycVRyRk1QNVAxT3hLUVhsN1lObitkeG1nUC9ySmZqZ3ZhUzNBTThkUVd0QUV0ZUVUTjJZbjVpM0h3SXpqRE1FdElES29Ldy8xaWdPYXhaMHYyNmRqVlFtRGRndm5YdXFlK1krR0JNTEVBZU9rVnk4UGh4Zz09",
+          "abgerufen": "2026-12-17T13:06:57.687Z",
+          "sha256": "5c5c5f182b96989fe6162dcf69328b56700a310ed794414bf59278554c1a30bb",
+          "mime": "application/pdf",
+          "bytes": 10948,
+          "archivpfad": "archiv/5c/5c5c5f182b96989fe6162dcf69328b56700a310ed794414bf59278554c1a30bb.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03361005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.kirchlinteln.de/downloads/datei/ZmU2NjQ3NWQzMjkzY2JkYWxoaysxdGxYMms2MmlGSnpwaVhRMkNUaE9TVXR2ell3L2NvOVRJZnRVeWZOMXYxbTJZRXZXcGcxcGE1ZzhJQ1BNUHduWlpVektrS2c3YlhpdkRxa2kyNXZ2ajdjZVlwL0p4dExlRU1wWklnKzIxSGJBUWNZaFR5U0gwa2ZCQktr",
+          "abgerufen": "2026-12-17T13:07:10.771Z",
+          "sha256": "b814822842b3023d83b2a2f17be3e645c8ca471ae0063b6c79c1fd3692dfec33",
+          "mime": "application/pdf",
+          "bytes": 14822553,
+          "archivpfad": "archiv/53/532d6114f3c3ba1709bcfbb0718e7f6b06c38dfdaef490b503ce6fb190039a10.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "532d6114f3c3ba1709bcfbb0718e7f6b06c38dfdaef490b503ce6fb190039a10"
+          }
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03361005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.kirchlinteln.de/downloads/datei/NjE3MDU1YzIwMjFjYWVjMHptN0F2M2NhODIvbWRnQms3MTduR1Y5c2FCUlI3U0VXQVBuaEhzM1VMZ1dBQUQ3Z1dtcWlEbUhCemtXanZxUFNUZFpNL09ocEpmTjdoZ2NKY3l5ZE4wK0hYc0duNm1zakVtTmcwSGUzWDBEV0g3TlRnSDAzRklrM1dRaFcwUUEveTg2SElqcG0rM0FGV1dWMG1xZ0dpUVFVUEJmbmZhUzA2cUlBR0tjRWRzMD0",
+          "abgerufen": "2026-12-17T13:07:05.487Z",
+          "sha256": "3c3dc5bd0a9293c075bd02cc2047279f5c2bd215380c44962820c6688455592b",
+          "mime": "application/pdf",
+          "bytes": 15673025,
+          "archivpfad": "archiv/e6/e6b087bb90681001a475e10cd98d90628c62665b55a2d5db9a0309ba1db5cceb.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "e6b087bb90681001a475e10cd98d90628c62665b55a2d5db9a0309ba1db5cceb"
+          }
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03361005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.kirchlinteln.de/downloads/datei/YTQ4ODdiOGFiNTZmMjhhN3YyRDFCalRIaXdNNHRIcUNROG5CZmdZc3ZCSkRlb1duTW9aR3BOOFJ2STgzRDNpOThzNzhMYndmM0YwM1pMTjF2VWlPbXh6Ykx2QVRyWEVDbGcxTGxwMFFGWGxLd0NueWpKeGo0U1Q1R1hOSmFFNU9LODVhZ20zM2tuTVNOS0lM",
+          "abgerufen": "2026-12-17T13:06:58.035Z",
+          "sha256": "319b94bc2dd9e2d1b22217583637fec171b30a12debb619b110901ee95d1f1d3",
+          "mime": "application/pdf",
+          "bytes": 16837481,
+          "archivpfad": "archiv/d9/d909998f1578514e2e952f20625bb6ec4f814ef45d9784df694d74c3700b2f3c.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "d909998f1578514e2e952f20625bb6ec4f814ef45d9784df694d74c3700b2f3c"
+          }
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03361005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2019,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.kirchlinteln.de/downloads/datei/MGNiYzE4Y2RiNTIyNWMwZUJvZTVsZ2cvT2dxUmhBbjBVZW43NVhVUU5GRkVZUjVJZzBycVRyRk1QNVAxT3hLUVhsN1lObitkeG1nUC9ySmZqZ3ZhUzNBTThkUVd0QUV0ZUVUTjJZbjVpM0h3SXpqRE1FdElES29Ldy8xaWdPYXhaMHYyNmRqVlFtRGRndm5YdXFlK1krR0JNTEVBZU9rVnk4UGh4Zz09",
+          "abgerufen": "2026-12-17T13:06:57.687Z",
+          "sha256": "5c5c5f182b96989fe6162dcf69328b56700a310ed794414bf59278554c1a30bb",
+          "mime": "application/pdf",
+          "bytes": 10948,
+          "archivpfad": "archiv/5c/5c5c5f182b96989fe6162dcf69328b56700a310ed794414bf59278554c1a30bb.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03361005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.kirchlinteln.de/downloads/datei/ZmU2NjQ3NWQzMjkzY2JkYWxoaysxdGxYMms2MmlGSnpwaVhRMkNUaE9TVXR2ell3L2NvOVRJZnRVeWZOMXYxbTJZRXZXcGcxcGE1ZzhJQ1BNUHduWlpVektrS2c3YlhpdkRxa2kyNXZ2ajdjZVlwL0p4dExlRU1wWklnKzIxSGJBUWNZaFR5U0gwa2ZCQktr",
+          "abgerufen": "2026-12-17T13:07:10.771Z",
+          "sha256": "b814822842b3023d83b2a2f17be3e645c8ca471ae0063b6c79c1fd3692dfec33",
+          "mime": "application/pdf",
+          "bytes": 14822553,
+          "archivpfad": "archiv/53/532d6114f3c3ba1709bcfbb0718e7f6b06c38dfdaef490b503ce6fb190039a10.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "532d6114f3c3ba1709bcfbb0718e7f6b06c38dfdaef490b503ce6fb190039a10"
+          }
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03361005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 377,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.kirchlinteln.de/downloads/datei/NjE3MDU1YzIwMjFjYWVjMHptN0F2M2NhODIvbWRnQms3MTduR1Y5c2FCUlI3U0VXQVBuaEhzM1VMZ1dBQUQ3Z1dtcWlEbUhCemtXanZxUFNUZFpNL09ocEpmTjdoZ2NKY3l5ZE4wK0hYc0duNm1zakVtTmcwSGUzWDBEV0g3TlRnSDAzRklrM1dRaFcwUUEveTg2SElqcG0rM0FGV1dWMG1xZ0dpUVFVUEJmbmZhUzA2cUlBR0tjRWRzMD0",
+          "abgerufen": "2026-12-17T13:07:05.487Z",
+          "sha256": "3c3dc5bd0a9293c075bd02cc2047279f5c2bd215380c44962820c6688455592b",
+          "mime": "application/pdf",
+          "bytes": 15673025,
+          "archivpfad": "archiv/e6/e6b087bb90681001a475e10cd98d90628c62665b55a2d5db9a0309ba1db5cceb.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "e6b087bb90681001a475e10cd98d90628c62665b55a2d5db9a0309ba1db5cceb"
+          }
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 377 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03361005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 405,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.kirchlinteln.de/downloads/datei/YTQ4ODdiOGFiNTZmMjhhN3YyRDFCalRIaXdNNHRIcUNROG5CZmdZc3ZCSkRlb1duTW9aR3BOOFJ2STgzRDNpOThzNzhMYndmM0YwM1pMTjF2VWlPbXh6Ykx2QVRyWEVDbGcxTGxwMFFGWGxLd0NueWpKeGo0U1Q1R1hOSmFFNU9LODVhZ20zM2tuTVNOS0lM",
+          "abgerufen": "2026-12-17T13:06:58.035Z",
+          "sha256": "319b94bc2dd9e2d1b22217583637fec171b30a12debb619b110901ee95d1f1d3",
+          "mime": "application/pdf",
+          "bytes": 16837481,
+          "archivpfad": "archiv/d9/d909998f1578514e2e952f20625bb6ec4f814ef45d9784df694d74c3700b2f3c.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "d909998f1578514e2e952f20625bb6ec4f814ef45d9784df694d74c3700b2f3c"
+          }
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 405 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03361005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2019,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.kirchlinteln.de/downloads/datei/MGNiYzE4Y2RiNTIyNWMwZUJvZTVsZ2cvT2dxUmhBbjBVZW43NVhVUU5GRkVZUjVJZzBycVRyRk1QNVAxT3hLUVhsN1lObitkeG1nUC9ySmZqZ3ZhUzNBTThkUVd0QUV0ZUVUTjJZbjVpM0h3SXpqRE1FdElES29Ldy8xaWdPYXhaMHYyNmRqVlFtRGRndm5YdXFlK1krR0JNTEVBZU9rVnk4UGh4Zz09",
+          "abgerufen": "2026-12-17T13:06:57.687Z",
+          "sha256": "5c5c5f182b96989fe6162dcf69328b56700a310ed794414bf59278554c1a30bb",
+          "mime": "application/pdf",
+          "bytes": 10948,
+          "archivpfad": "archiv/5c/5c5c5f182b96989fe6162dcf69328b56700a310ed794414bf59278554c1a30bb.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03361005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.kirchlinteln.de/downloads/datei/ZmU2NjQ3NWQzMjkzY2JkYWxoaysxdGxYMms2MmlGSnpwaVhRMkNUaE9TVXR2ell3L2NvOVRJZnRVeWZOMXYxbTJZRXZXcGcxcGE1ZzhJQ1BNUHduWlpVektrS2c3YlhpdkRxa2kyNXZ2ajdjZVlwL0p4dExlRU1wWklnKzIxSGJBUWNZaFR5U0gwa2ZCQktr",
+          "abgerufen": "2026-12-17T13:07:10.771Z",
+          "sha256": "b814822842b3023d83b2a2f17be3e645c8ca471ae0063b6c79c1fd3692dfec33",
+          "mime": "application/pdf",
+          "bytes": 14822553,
+          "archivpfad": "archiv/53/532d6114f3c3ba1709bcfbb0718e7f6b06c38dfdaef490b503ce6fb190039a10.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "532d6114f3c3ba1709bcfbb0718e7f6b06c38dfdaef490b503ce6fb190039a10"
+          }
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03361005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 308,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.kirchlinteln.de/downloads/datei/NjE3MDU1YzIwMjFjYWVjMHptN0F2M2NhODIvbWRnQms3MTduR1Y5c2FCUlI3U0VXQVBuaEhzM1VMZ1dBQUQ3Z1dtcWlEbUhCemtXanZxUFNUZFpNL09ocEpmTjdoZ2NKY3l5ZE4wK0hYc0duNm1zakVtTmcwSGUzWDBEV0g3TlRnSDAzRklrM1dRaFcwUUEveTg2SElqcG0rM0FGV1dWMG1xZ0dpUVFVUEJmbmZhUzA2cUlBR0tjRWRzMD0",
+          "abgerufen": "2026-12-17T13:07:05.487Z",
+          "sha256": "3c3dc5bd0a9293c075bd02cc2047279f5c2bd215380c44962820c6688455592b",
+          "mime": "application/pdf",
+          "bytes": 15673025,
+          "archivpfad": "archiv/e6/e6b087bb90681001a475e10cd98d90628c62665b55a2d5db9a0309ba1db5cceb.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "e6b087bb90681001a475e10cd98d90628c62665b55a2d5db9a0309ba1db5cceb"
+          }
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 308 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03361005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 315,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.kirchlinteln.de/downloads/datei/YTQ4ODdiOGFiNTZmMjhhN3YyRDFCalRIaXdNNHRIcUNROG5CZmdZc3ZCSkRlb1duTW9aR3BOOFJ2STgzRDNpOThzNzhMYndmM0YwM1pMTjF2VWlPbXh6Ykx2QVRyWEVDbGcxTGxwMFFGWGxLd0NueWpKeGo0U1Q1R1hOSmFFNU9LODVhZ20zM2tuTVNOS0lM",
+          "abgerufen": "2026-12-17T13:06:58.035Z",
+          "sha256": "319b94bc2dd9e2d1b22217583637fec171b30a12debb619b110901ee95d1f1d3",
+          "mime": "application/pdf",
+          "bytes": 16837481,
+          "archivpfad": "archiv/d9/d909998f1578514e2e952f20625bb6ec4f814ef45d9784df694d74c3700b2f3c.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "d909998f1578514e2e952f20625bb6ec4f814ef45d9784df694d74c3700b2f3c"
+          }
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 315 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.kirchlinteln.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.kirchlinteln.de/downloads/datei/MGNiYzE4Y2RiNTIyNWMwZUJvZTVsZ2cvT2dxUmhBbjBVZW43NVhVUU5GRkVZUjVJZzBycVRyRk1QNVAxT3hLUVhsN1lObitkeG1nUC9ySmZqZ3ZhUzNBTThkUVd0QUV0ZUVUTjJZbjVpM0h3SXpqRE1FdElES29Ldy8xaWdPYXhaMHYyNmRqVlFtRGRndm5YdXFlK1krR0JNTEVBZU9rVnk4UGh4Zz09",
+      "ergebnis": "Regel: GrSt B 2019: 380"
+    },
+    {
+      "url": "https://www.kirchlinteln.de/downloads/datei/YTQ4ODdiOGFiNTZmMjhhN3YyRDFCalRIaXdNNHRIcUNROG5CZmdZc3ZCSkRlb1duTW9aR3BOOFJ2STgzRDNpOThzNzhMYndmM0YwM1pMTjF2VWlPbXh6Ykx2QVRyWEVDbGcxTGxwMFFGWGxLd0NueWpKeGo0U1Q1R1hOSmFFNU9LODVhZ20zM2tuTVNOS0lM",
+      "ergebnis": "Regel: GrSt B 2026: 315"
+    },
+    {
+      "url": "https://www.kirchlinteln.de/downloads/datei/NjE3MDU1YzIwMjFjYWVjMHptN0F2M2NhODIvbWRnQms3MTduR1Y5c2FCUlI3U0VXQVBuaEhzM1VMZ1dBQUQ3Z1dtcWlEbUhCemtXanZxUFNUZFpNL09ocEpmTjdoZ2NKY3l5ZE4wK0hYc0duNm1zakVtTmcwSGUzWDBEV0g3TlRnSDAzRklrM1dRaFcwUUEveTg2SElqcG0rM0FGV1dWMG1xZ0dpUVFVUEJmbmZhUzA2cUlBR0tjRWRzMD0",
+      "ergebnis": "Regel: GrSt B 2025: 308"
+    },
+    {
+      "url": "https://www.kirchlinteln.de/downloads/datei/ZmU2NjQ3NWQzMjkzY2JkYWxoaysxdGxYMms2MmlGSnpwaVhRMkNUaE9TVXR2ell3L2NvOVRJZnRVeWZOMXYxbTJZRXZXcGcxcGE1ZzhJQ1BNUHduWlpVektrS2c3YlhpdkRxa2kyNXZ2ajdjZVlwL0p4dExlRU1wWklnKzIxSGJBUWNZaFR5U0gwa2ZCQktr",
+      "ergebnis": "Regel: GrSt B 2024: 460"
+    },
+    {
+      "url": "https://www.kirchlinteln.de/downloads/datei/NDgxM2Q0ZDJkNjA2NTdhNU1QMVczOC9wWUx2N2YvSlE1Mmg1bnVUM1dXd2srM05KSTJCdE5wVjFBTWtsdzRPTXN5THVkZmRsaThFd3ZURGR5WkMzRnJCd0NnTWVGWnZoQWZ3TU9LOW5hWWRqdlJ2T25nRUtWSHFZbkJ4RjZIamQ2cDFmVVNYVVlIcU5RRnFLQ0Z4R3BNUkNHNm9PR2xaL3VyZE9WYWsvYU9EMlBpRWVGMUtCOTBLTHhqNlltemdBaVprVTRleTA2V3Y1SzVLNA",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchlinteln.de/downloads/datei/YTIxZDUwMzdmZjFiZGU4Mm9YNW5UNThrVW56UE5xbHRqU3J6aWd5NzBVR0FzT0l4RnNvS3J5RG16cm04RFJpOHk0d3lIblJVMHJOa1Y1VFg3WmU1cHF3Rk84bFZrdmszU1ErdUZRMkpQMEhRd2FxV0tYTTRjNDc0YUpRZTJsb05PQ1hOSG02Rkt4Yy9XUjE1bGh4aExTQnNsZXd1Z2pjckFYc1Zpdz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchlinteln.de/downloads/datei/NjNhZTBkMzkzZWMwM2VkNEdocmthNGNnUG5JYzRuV1Y0UlVNQ2x6d0w2ZGhpY0d4TURFSkRYdXF3SU9ra3c5THpXK1k1L1ZjeGVmd0FxQ2lmcXJSTFVMSnozTHZjdTdsZHgySWkxWkh0NWlTOVBRRElkYWNqOHlqUGZGaklVdG9DQTkxYVVua2JDcVgwcWVRLzNVaTBKRHhTZE45czIrS2ErcmpDQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchlinteln.de/downloads/datei/OGE0MjliZTRmNGYzMTY1OElTM1pRMmpuRDFFY2luQkhPazMzQUI4OVA4OEQxdGpKWGVOc2FIZGRtenI3K0pQY3VyWWtVRE5LcEM3TGwrNnNBM3JPRHR0ZDFQTzE5NFhSNVFtaC94TnNOWWtBVmd6dlJ0bzF2cElYU2kzSzFPUjc4dWUvd3R1emxkY0FmQi9K",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.kirchlinteln.de/downloads/datei/ZTkzY2I1NjYyMjNmMmJhNjhRaldSOE5maXBkQ0l1bnl4U21WYjJ0N2FNT0VORUVaQ3BFL1hYVkI5UHJOWlZDY2RIb2NSSnVyUEFPOTBzcWN4WGlhS0dtM0d2VzVXTkJrUDI2TktCL3hhV0w2S1JwdVQyd0NtZlVST0hCNXdXZGZYZnpVeWp4bm15dkhrZ2VWYkJNWjRncGRJRlM2Y21hQUJMWjVMQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchlinteln.de/downloads/datei/MDQzYjlkMWJkZWEwMzZkZHV1dnM4dHdId3haWDFsckNVKzd2aHVWVjlZdFh5UlFKY0tsUUJhbFFtenh2cnpKVysxYkJKYW8xRWF1dFBJM05lUngxTWp2UjFEdGtyUGZBenJIWElNM09sOXRnN2d5YjdoazhlaEYzZmlCYzF2L2JGUXFLRUdwZjhPOTFlYVJiSUQ1VVgrWlRGZlFnYXJtUVlUWTM4Yi80YVUvSUlxbXFNb1BncjlnSWFrYz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchlinteln.de/downloads/datei/N2NmNzhkNmUxMDU1YmQxZUhsemMzelVNRWkwcGY2RkRrUWM0WjJaT0lJbHFiUmo1dTg1ejZDZFZ5WEUvWWhkM3NYRXlVcmord2NURE8zN1BWcEZId1NNVWovRGxRWFhMWk5kbnlrRzlPbjlEdC9BQ1lYZUowellwN05wdHYxYXZ4eUxmdkhySXAvemtYbzJ3UVNaSkQ0WUU5LzJiaU1ZbU9hNE9maDYrTktWN1VLeTM0Y0JJYUlvSm1jbz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchlinteln.de/downloads/datei/NjkzNDU1YWZhZDI3ZjNmYWpPUTJNT001alI3N2xFcFd6RmpRU3NSYmV0eGRsNG9vajlmaFJzbUJCd2gwMFU4UzkwUTRSK1VFZWNSbzAvZlVZMUcyeDhBb1l4cXBwS0VsTmNyWnh4RXh3Y1VITDMzNE44S1lXSHplb1g5MkR0bEpUM3dxdWNjbm51S3d0SWhEMmthbjNJc21oWlNzNm4vOTVxK3JPZ09WQmkxMnFuQXN2U0p5Mk56QllNT05ac0ZQS1I5Z0x2VzBrS0Y0SW5tU3R4WDBRak1NV1J2UU4xS2hCa1ZEbUE9PQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchlinteln.de/downloads/datei/ODA5MTM1ZjM1NGRmODlhZmtoWmFtTnovaW1GSThQUmM4OXd5cCtub1IzaUVOYmt2MEQ1UGY4cUZWUktxVzNKTGN4bTZBOFFVQUJ1QitxUXpJcGFOeFdCb0txS3pLL2I0djBWK2RFdnU3QVVoUmRyTGdxZDBGVE1yNm5CSWN1dnBZZUhtQ0J3MFJJTjJtNGltWjhXaTZaK0JxazJrclROOTlqbSsyZz09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.kirchlinteln.de/downloads/datei/NjVmNDBlYzQ2MjBhYzg2YXIrWmIyWFFaMzdSNnB2eWEwWVI2a2lyYnpham1XZ3p6TEs0RUtSalZqSUg5UTVER2taUzdscjloTUN5VVk0UGNrUk5IUitsR1dOVDI2Q0VrNmdocEJlNW5TNGZHSmhvWkxCN01PcEZXc1VOSnJMVThZNHlZMHdGcng5R1lHQjAwM3QxV0JlVDRIdU14K3ltUTFFWjFrUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchlinteln.de/downloads/datei/MDliYWM5MTAyOGNjMGJiMGFXU1h0WnhwanduSFB0cm82dUpxU2RUT3NMYWx3eCtSY0o1ckVoY2V6MmxkMk8rb1JQK0pDN1hTdzJoV0RGV1Z5YlE1NWRvbWZYazN2QTVNNVVLQktqSlJlSjZCblpCZGp2S3FHVFRBL3IyVTRNQmVZaVJkME82NnE3NldKQmtyT1k3aWJDcjJKOXNhV2RXejZKa3hvYzh4eXFpeFY4UzVPVnQxQldPR1JBM0E1eG1abDlJVkg3YlRHVStiM0dBaFRPK0FrcWJJSVFYbTRaeU0wZnk5dlE9PQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:07:24.451Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 460
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 308
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 315
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "gemeinde": {
+    "ags": "03452001",
+    "name": "Aurich",
+    "landkreis": "Aurich"
+  },
+  "websites": [
+    "https://www.aurich.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03452001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Ortsrecht/57_Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_die_Realsteuern_in_der_Stadt_Aurich_ab_1.1.2025.pdf",
+          "abgerufen": "2026-12-17T13:07:43.262Z",
+          "sha256": "1e92e0cc0ee27fc5b4b382a94b6b35fce7622285383ad2c9b237261f3c844acb",
+          "mime": "application/pdf",
+          "bytes": 9317,
+          "archivpfad": "archiv/1e/1e92e0cc0ee27fc5b4b382a94b6b35fce7622285383ad2c9b237261f3c844acb.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03452001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Ortsrecht/57_Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_die_Realsteuern_in_der_Stadt_Aurich_ab_1.1.2025.pdf",
+          "abgerufen": "2026-12-17T13:07:43.262Z",
+          "sha256": "1e92e0cc0ee27fc5b4b382a94b6b35fce7622285383ad2c9b237261f3c844acb",
+          "mime": "application/pdf",
+          "bytes": 9317,
+          "archivpfad": "archiv/1e/1e92e0cc0ee27fc5b4b382a94b6b35fce7622285383ad2c9b237261f3c844acb.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 420 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03452001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Grundsteuerreform/Allgemeine_Informationen_zur_Grundsteuerreform.pdf",
+          "abgerufen": "2026-12-17T13:07:44.685Z",
+          "sha256": "cf5826f6d9536c1eb902e8c30e1837ac815c2425d6cefb2b51ab2685888c57d0",
+          "mime": "application/pdf",
+          "bytes": 555394,
+          "archivpfad": "archiv/cf/cf5826f6d9536c1eb902e8c30e1837ac815c2425d6cefb2b51ab2685888c57d0.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A: 420 %",
+        "jahresangabe": "ab dem 1. Januar 2025"
+      }
+    },
+    {
+      "ags": "03452001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 368,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Ortsrecht/57_Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_die_Realsteuern_in_der_Stadt_Aurich_ab_1.1.2025.pdf",
+          "abgerufen": "2026-12-17T13:07:43.262Z",
+          "sha256": "1e92e0cc0ee27fc5b4b382a94b6b35fce7622285383ad2c9b237261f3c844acb",
+          "mime": "application/pdf",
+          "bytes": 9317,
+          "archivpfad": "archiv/1e/1e92e0cc0ee27fc5b4b382a94b6b35fce7622285383ad2c9b237261f3c844acb.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 368 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03452001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 368,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Grundsteuerreform/Allgemeine_Informationen_zur_Grundsteuerreform.pdf",
+          "abgerufen": "2026-12-17T13:07:44.685Z",
+          "sha256": "cf5826f6d9536c1eb902e8c30e1837ac815c2425d6cefb2b51ab2685888c57d0",
+          "mime": "application/pdf",
+          "bytes": 555394,
+          "archivpfad": "archiv/cf/cf5826f6d9536c1eb902e8c30e1837ac815c2425d6cefb2b51ab2685888c57d0.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer B: 368 %",
+        "jahresangabe": "ab dem 1. Januar 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.aurich.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Ortsrecht/57_Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_die_Realsteuern_in_der_Stadt_Aurich_ab_1.1.2025.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 368"
+    },
+    {
+      "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Ortsrecht/Richtlinie_der_Stadt_Aurich_zum_Erlass_der_Grundsteuer_B_in_Haertefaelle.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Grundsteuerreform/Pruefschema.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Grundsteuerreform/Antrag_auf_AEnderung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Grundsteuerreform/Allgemeine_Informationen_zur_Grundsteuerreform.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 368"
+    },
+    {
+      "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Grundsteuerreform/Flaechenberechnung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Ortsrecht/07_Hundesteuersatzung_ab_1.1.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Ortsrecht/Satzung_Zweitwohnungssteuer_2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Ortsrecht/11.1_Verwaltungskostensatzung_23.05.2023.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Ortsrecht/06_Vergnuegungssteuersatzung_4._AEnderung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Ortsrecht/10_Abwassergebuehrensatzung_dezentrale_Abwasserbeseitigung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Ortsrecht/11_Abwassergebuehrensatzung_zentrale_Abwasserbeseitigung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Ortsrecht/Anlage_1_Strassenverzeichnis_Stadt_Aurich_2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Ortsrecht/Schuleinzugsbereiche_Stand_15042025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.aurich.de/fileadmin/user_upload/pdf-files/Ortsrecht/01_Hauptsatzung_4._AEnderung_Stand_01.01.24.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:07:47.299Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 385
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 385
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 385
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 385
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 385
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 385
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 385
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 385
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2023,
+      "status": "abweichend",
+      "erwartet": 420,
+      "gefunden": 368
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 441
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 368
+    }
+  ]
+}

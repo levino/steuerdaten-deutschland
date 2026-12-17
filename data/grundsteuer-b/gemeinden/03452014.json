@@ -1,0 +1,237 @@
+{
+  "gemeinde": {
+    "ags": "03452014",
+    "name": "Krummhörn",
+    "landkreis": "Aurich"
+  },
+  "websites": [
+    "https://www.krummhoern.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03452014",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.krummhoern.de/wp-content/uploads/2025/09/Haushaltssatzung-2024-2025-Original.pdf",
+          "abgerufen": "2026-12-17T13:11:03.601Z",
+          "sha256": "088f1bb85aa53af3b673abdb0a8983dbb43ed46a7c40ec2f8388ea93818661a6",
+          "mime": "application/pdf",
+          "bytes": 86948,
+          "archivpfad": "archiv/08/088f1bb85aa53af3b673abdb0a8983dbb43ed46a7c40ec2f8388ea93818661a6.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahre 2024"
+      }
+    },
+    {
+      "ags": "03452014",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.krummhoern.de/wp-content/uploads/2025/09/Haushaltssatzung-2024-2025-Original.pdf",
+          "abgerufen": "2026-12-17T13:11:03.601Z",
+          "sha256": "088f1bb85aa53af3b673abdb0a8983dbb43ed46a7c40ec2f8388ea93818661a6",
+          "mime": "application/pdf",
+          "bytes": 86948,
+          "archivpfad": "archiv/08/088f1bb85aa53af3b673abdb0a8983dbb43ed46a7c40ec2f8388ea93818661a6.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 420 v. H.",
+        "jahresangabe": "Haushaltsjahre 2024"
+      }
+    },
+    {
+      "ags": "03452014",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.krummhoern.de/wp-content/uploads/2025/09/Haushaltssatzung-2024-2025-Original.pdf",
+          "abgerufen": "2026-12-17T13:11:03.601Z",
+          "sha256": "088f1bb85aa53af3b673abdb0a8983dbb43ed46a7c40ec2f8388ea93818661a6",
+          "mime": "application/pdf",
+          "bytes": 86948,
+          "archivpfad": "archiv/08/088f1bb85aa53af3b673abdb0a8983dbb43ed46a7c40ec2f8388ea93818661a6.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 400 v. H.",
+        "jahresangabe": "Haushaltsjahre 2024"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.krummhoern.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.krummhoern.de/wp-content/uploads/2025/09/Haushaltssatzung-2024-2025-Original.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 400"
+    },
+    {
+      "url": "https://www.krummhoern.de/wp-content/uploads/2025/09/Nachtragshaushaltssatzung-2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.krummhoern.de/wp-content/uploads/2025/09/Realsteuersatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.krummhoern.de/wp-content/uploads/2025/11/Bekanntmachung_Ratsbeschluss.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.krummhoern.de/wp-content/uploads/2025/09/Hundesteuersatzung-vom-12.12.2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.krummhoern.de/wp-content/uploads/2025/09/Vergnuegungssteuersatzung-vom-12.12.2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.krummhoern.de/wp-content/uploads/2025/09/Zweitwohnungssteuersatzung-vom-12.12.2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.krummhoern.de/wp-content/uploads/2025/09/Abwasserabgabensatzung-inkl-Aenderung-vom-12.12.2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.krummhoern.de/wp-content/uploads/2026/09/Bekanntmachung-ueber-die-Sitzung-des-Gemeindewahlausschusses-am-16.09.2026.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.krummhoern.de/wp-content/uploads/2026/09/Bekanntmachung-ueber-das-Zusammentreten-der-Briefwahlvorstaende.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.krummhoern.de/wp-content/uploads/2026/09/Wahlbekanntmachung-02.09.2026.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.krummhoern.de/wp-content/uploads/2026/08/Bekanntmachung-Einsichtnahme-Waehlerverzeichnis.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.krummhoern.de/wp-content/uploads/2026/07/Bekanntmachung-ueber-die-zugelassenen-Wahlvorschlaege.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.krummhoern.de/wp-content/uploads/2026/07/Bekanntmachung-ueber-die-Sitzung-des-Gemeindewahlausschusses.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.krummhoern.de/wp-content/uploads/2026/07/Bekanntmachung-ueber-die-Zusammensetzung-des-Wahlauschusses.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T13:11:07.610Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 310
+    }
+  ]
+}

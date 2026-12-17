@@ -1,0 +1,639 @@
+{
+  "gemeinde": {
+    "ags": "03360002",
+    "name": "Bad Bevensen",
+    "landkreis": "Uelzen"
+  },
+  "websites": [
+    "http://www.bad-bevensen.de/",
+    "http://www.bevensen-ebstorf.de/desktopdefault.aspx",
+    "https://www.bevensen-ebstorf.de/home/verwaltung-und-politik/politik/mitgliedsgemeinden/stadt-bad-bevensen.aspx"
+  ],
+  "belege": [
+    {
+      "ags": "03360002",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2022,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Stadt_Bad_Bevensen_2022.pdf",
+          "abgerufen": "2026-12-17T13:06:18.363Z",
+          "sha256": "f5e01f27890fe8a759936bc97adc69d5f6de2cf66fa0e13c1acfc6b36a2e00f8",
+          "mime": "application/pdf",
+          "bytes": 4836735,
+          "archivpfad": "archiv/44/44b90b9b7ced8c1b278d525c7589f16911de8a0f721f1e693105cdcf965bccfc.pdf",
+          "auszug": {
+            "seiten": [
+              27
+            ],
+            "sha256": "44b90b9b7ced8c1b278d525c7589f16911de8a0f721f1e693105cdcf965bccfc"
+          }
+        },
+        "seite": 27,
+        "zitat": "Gewerbesteuer 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03360002",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Stadt_Bad_Bevensen_2023.pdf",
+          "abgerufen": "2026-12-17T13:06:10.799Z",
+          "sha256": "0e463c99ee03678027819c8ba0d3ae33f286ca45ee56d29fe0d6c5c2a6b993c9",
+          "mime": "application/pdf",
+          "bytes": 4116394,
+          "archivpfad": "archiv/84/84f83c7086d560529880e961bd3ed2017ac4e44e2cbdea64e9377aba410f8e33.pdf",
+          "auszug": {
+            "seiten": [
+              27
+            ],
+            "sha256": "84f83c7086d560529880e961bd3ed2017ac4e44e2cbdea64e9377aba410f8e33"
+          }
+        },
+        "seite": 27,
+        "zitat": "Gewerbesteuer 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360002",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Stadt_Bad_Bevensen_2024.pdf",
+          "abgerufen": "2026-12-17T13:06:08.616Z",
+          "sha256": "fc13804326dfb8a21e4646f7a04fa595c682d10b9cda27d214e1c36c60b0da3f",
+          "mime": "application/pdf",
+          "bytes": 5148447,
+          "archivpfad": "archiv/05/059422c1f8ad0ee0c03eb65c4c5f8d31e8b0990fcdd462951900eebd6995d3ed.pdf",
+          "auszug": {
+            "seiten": [
+              16
+            ],
+            "sha256": "059422c1f8ad0ee0c03eb65c4c5f8d31e8b0990fcdd462951900eebd6995d3ed"
+          }
+        },
+        "seite": 16,
+        "zitat": "Gewerbesteuer 430 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360002",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Stadt_Bad_Bevensen_2025.pdf",
+          "abgerufen": "2026-12-17T13:06:04.892Z",
+          "sha256": "4c313653fd1cf0de554189d1a1b4a6f275b8dcc35fa5d09d511b851a8801cb20",
+          "mime": "application/pdf",
+          "bytes": 2997313,
+          "archivpfad": "archiv/4c/4c313653fd1cf0de554189d1a1b4a6f275b8dcc35fa5d09d511b851a8801cb20.pdf"
+        },
+        "seite": 24,
+        "zitat": "Gewerbesteuer wird wie folgt festgesetzt: 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360002",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Doppelhaushalt_Stadt_Bad_Bevensen_2026-27.pdf",
+          "abgerufen": "2026-12-17T13:05:57.793Z",
+          "sha256": "fd116e0b2b347f75c608a62367308bfdd24018a9a8fcb8afa8fd38cc0ba96490",
+          "mime": "application/pdf",
+          "bytes": 5025888,
+          "archivpfad": "archiv/30/3065238ae628d97e1d0f4259c79121bc338ea6547238a3a5f8df94d412d51275.pdf",
+          "auszug": {
+            "seiten": [
+              25
+            ],
+            "sha256": "3065238ae628d97e1d0f4259c79121bc338ea6547238a3a5f8df94d412d51275"
+          }
+        },
+        "seite": 25,
+        "zitat": "Gewerbesteuer 450 v. H.",
+        "jahresangabe": "Haushaltsjahre 2026 und 2027"
+      }
+    },
+    {
+      "ags": "03360002",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2027,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Doppelhaushalt_Stadt_Bad_Bevensen_2026-27.pdf",
+          "abgerufen": "2026-12-17T13:05:57.793Z",
+          "sha256": "fd116e0b2b347f75c608a62367308bfdd24018a9a8fcb8afa8fd38cc0ba96490",
+          "mime": "application/pdf",
+          "bytes": 5025888,
+          "archivpfad": "archiv/30/3065238ae628d97e1d0f4259c79121bc338ea6547238a3a5f8df94d412d51275.pdf",
+          "auszug": {
+            "seiten": [
+              25
+            ],
+            "sha256": "3065238ae628d97e1d0f4259c79121bc338ea6547238a3a5f8df94d412d51275"
+          }
+        },
+        "seite": 25,
+        "zitat": "Gewerbesteuer 450 v. H.",
+        "jahresangabe": "Haushaltsjahre 2026 und 2027"
+      }
+    },
+    {
+      "ags": "03360002",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2022,
+      "wert": 530,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Stadt_Bad_Bevensen_2022.pdf",
+          "abgerufen": "2026-12-17T13:06:18.363Z",
+          "sha256": "f5e01f27890fe8a759936bc97adc69d5f6de2cf66fa0e13c1acfc6b36a2e00f8",
+          "mime": "application/pdf",
+          "bytes": 4836735,
+          "archivpfad": "archiv/44/44b90b9b7ced8c1b278d525c7589f16911de8a0f721f1e693105cdcf965bccfc.pdf",
+          "auszug": {
+            "seiten": [
+              27
+            ],
+            "sha256": "44b90b9b7ced8c1b278d525c7589f16911de8a0f721f1e693105cdcf965bccfc"
+          }
+        },
+        "seite": 27,
+        "zitat": "Grundsteuer A) 530 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03360002",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 530,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Stadt_Bad_Bevensen_2023.pdf",
+          "abgerufen": "2026-12-17T13:06:10.799Z",
+          "sha256": "0e463c99ee03678027819c8ba0d3ae33f286ca45ee56d29fe0d6c5c2a6b993c9",
+          "mime": "application/pdf",
+          "bytes": 4116394,
+          "archivpfad": "archiv/84/84f83c7086d560529880e961bd3ed2017ac4e44e2cbdea64e9377aba410f8e33.pdf",
+          "auszug": {
+            "seiten": [
+              27
+            ],
+            "sha256": "84f83c7086d560529880e961bd3ed2017ac4e44e2cbdea64e9377aba410f8e33"
+          }
+        },
+        "seite": 27,
+        "zitat": "Grundsteuer A) 530 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360002",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 630,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Stadt_Bad_Bevensen_2024.pdf",
+          "abgerufen": "2026-12-17T13:06:08.616Z",
+          "sha256": "fc13804326dfb8a21e4646f7a04fa595c682d10b9cda27d214e1c36c60b0da3f",
+          "mime": "application/pdf",
+          "bytes": 5148447,
+          "archivpfad": "archiv/05/059422c1f8ad0ee0c03eb65c4c5f8d31e8b0990fcdd462951900eebd6995d3ed.pdf",
+          "auszug": {
+            "seiten": [
+              16
+            ],
+            "sha256": "059422c1f8ad0ee0c03eb65c4c5f8d31e8b0990fcdd462951900eebd6995d3ed"
+          }
+        },
+        "seite": 16,
+        "zitat": "Grundsteuer A) 630 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360002",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 630,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Stadt_Bad_Bevensen_2025.pdf",
+          "abgerufen": "2026-12-17T13:06:04.892Z",
+          "sha256": "4c313653fd1cf0de554189d1a1b4a6f275b8dcc35fa5d09d511b851a8801cb20",
+          "mime": "application/pdf",
+          "bytes": 2997313,
+          "archivpfad": "archiv/4c/4c313653fd1cf0de554189d1a1b4a6f275b8dcc35fa5d09d511b851a8801cb20.pdf"
+        },
+        "seite": 24,
+        "zitat": "Grundsteuer A) 630 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360002",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 630,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Doppelhaushalt_Stadt_Bad_Bevensen_2026-27.pdf",
+          "abgerufen": "2026-12-17T13:05:57.793Z",
+          "sha256": "fd116e0b2b347f75c608a62367308bfdd24018a9a8fcb8afa8fd38cc0ba96490",
+          "mime": "application/pdf",
+          "bytes": 5025888,
+          "archivpfad": "archiv/30/3065238ae628d97e1d0f4259c79121bc338ea6547238a3a5f8df94d412d51275.pdf",
+          "auszug": {
+            "seiten": [
+              25
+            ],
+            "sha256": "3065238ae628d97e1d0f4259c79121bc338ea6547238a3a5f8df94d412d51275"
+          }
+        },
+        "seite": 25,
+        "zitat": "land- und forstwirtschaftlichen Betriebe 630 v. H.",
+        "jahresangabe": "Haushaltsjahre 2026 und 2027"
+      }
+    },
+    {
+      "ags": "03360002",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2027,
+      "wert": 630,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Doppelhaushalt_Stadt_Bad_Bevensen_2026-27.pdf",
+          "abgerufen": "2026-12-17T13:05:57.793Z",
+          "sha256": "fd116e0b2b347f75c608a62367308bfdd24018a9a8fcb8afa8fd38cc0ba96490",
+          "mime": "application/pdf",
+          "bytes": 5025888,
+          "archivpfad": "archiv/30/3065238ae628d97e1d0f4259c79121bc338ea6547238a3a5f8df94d412d51275.pdf",
+          "auszug": {
+            "seiten": [
+              25
+            ],
+            "sha256": "3065238ae628d97e1d0f4259c79121bc338ea6547238a3a5f8df94d412d51275"
+          }
+        },
+        "seite": 25,
+        "zitat": "land- und forstwirtschaftlichen Betriebe 630 v. H.",
+        "jahresangabe": "Haushaltsjahre 2026 und 2027"
+      }
+    },
+    {
+      "ags": "03360002",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2022,
+      "wert": 530,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Stadt_Bad_Bevensen_2022.pdf",
+          "abgerufen": "2026-12-17T13:06:18.363Z",
+          "sha256": "f5e01f27890fe8a759936bc97adc69d5f6de2cf66fa0e13c1acfc6b36a2e00f8",
+          "mime": "application/pdf",
+          "bytes": 4836735,
+          "archivpfad": "archiv/44/44b90b9b7ced8c1b278d525c7589f16911de8a0f721f1e693105cdcf965bccfc.pdf",
+          "auszug": {
+            "seiten": [
+              27
+            ],
+            "sha256": "44b90b9b7ced8c1b278d525c7589f16911de8a0f721f1e693105cdcf965bccfc"
+          }
+        },
+        "seite": 27,
+        "zitat": "(Grundsteuer B) 530 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03360002",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 530,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Stadt_Bad_Bevensen_2023.pdf",
+          "abgerufen": "2026-12-17T13:06:10.799Z",
+          "sha256": "0e463c99ee03678027819c8ba0d3ae33f286ca45ee56d29fe0d6c5c2a6b993c9",
+          "mime": "application/pdf",
+          "bytes": 4116394,
+          "archivpfad": "archiv/84/84f83c7086d560529880e961bd3ed2017ac4e44e2cbdea64e9377aba410f8e33.pdf",
+          "auszug": {
+            "seiten": [
+              27
+            ],
+            "sha256": "84f83c7086d560529880e961bd3ed2017ac4e44e2cbdea64e9377aba410f8e33"
+          }
+        },
+        "seite": 27,
+        "zitat": "(Grundsteuer B) 530 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360002",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 630,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Stadt_Bad_Bevensen_2024.pdf",
+          "abgerufen": "2026-12-17T13:06:08.616Z",
+          "sha256": "fc13804326dfb8a21e4646f7a04fa595c682d10b9cda27d214e1c36c60b0da3f",
+          "mime": "application/pdf",
+          "bytes": 5148447,
+          "archivpfad": "archiv/05/059422c1f8ad0ee0c03eb65c4c5f8d31e8b0990fcdd462951900eebd6995d3ed.pdf",
+          "auszug": {
+            "seiten": [
+              16
+            ],
+            "sha256": "059422c1f8ad0ee0c03eb65c4c5f8d31e8b0990fcdd462951900eebd6995d3ed"
+          }
+        },
+        "seite": 16,
+        "zitat": "(Grundsteuer B) 630 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360002",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 603,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Stadt_Bad_Bevensen_2025.pdf",
+          "abgerufen": "2026-12-17T13:06:04.892Z",
+          "sha256": "4c313653fd1cf0de554189d1a1b4a6f275b8dcc35fa5d09d511b851a8801cb20",
+          "mime": "application/pdf",
+          "bytes": 2997313,
+          "archivpfad": "archiv/4c/4c313653fd1cf0de554189d1a1b4a6f275b8dcc35fa5d09d511b851a8801cb20.pdf"
+        },
+        "seite": 24,
+        "zitat": "(Grundsteuer B) 603 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360002",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 603,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Doppelhaushalt_Stadt_Bad_Bevensen_2026-27.pdf",
+          "abgerufen": "2026-12-17T13:05:57.793Z",
+          "sha256": "fd116e0b2b347f75c608a62367308bfdd24018a9a8fcb8afa8fd38cc0ba96490",
+          "mime": "application/pdf",
+          "bytes": 5025888,
+          "archivpfad": "archiv/30/3065238ae628d97e1d0f4259c79121bc338ea6547238a3a5f8df94d412d51275.pdf",
+          "auszug": {
+            "seiten": [
+              25
+            ],
+            "sha256": "3065238ae628d97e1d0f4259c79121bc338ea6547238a3a5f8df94d412d51275"
+          }
+        },
+        "seite": 25,
+        "zitat": "(Grundsteuer B) 603 v. H.",
+        "jahresangabe": "Haushaltsjahre 2026 und 2027"
+      }
+    },
+    {
+      "ags": "03360002",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2027,
+      "wert": 603,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Doppelhaushalt_Stadt_Bad_Bevensen_2026-27.pdf",
+          "abgerufen": "2026-12-17T13:05:57.793Z",
+          "sha256": "fd116e0b2b347f75c608a62367308bfdd24018a9a8fcb8afa8fd38cc0ba96490",
+          "mime": "application/pdf",
+          "bytes": 5025888,
+          "archivpfad": "archiv/30/3065238ae628d97e1d0f4259c79121bc338ea6547238a3a5f8df94d412d51275.pdf",
+          "auszug": {
+            "seiten": [
+              25
+            ],
+            "sha256": "3065238ae628d97e1d0f4259c79121bc338ea6547238a3a5f8df94d412d51275"
+          }
+        },
+        "seite": 25,
+        "zitat": "(Grundsteuer B) 603 v. H.",
+        "jahresangabe": "Haushaltsjahre 2026 und 2027"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.bad-bevensen.de/",
+      "ergebnis": "1 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.bevensen-ebstorf.de/desktopdefault.aspx",
+      "ergebnis": "4 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/home/verwaltung-und-politik/politik/mitgliedsgemeinden/stadt-bad-bevensen.aspx",
+      "ergebnis": "8 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Homepage_Sitzungsuebersicht_beschlossene_Hebesaetze.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Doppelhaushalt_Stadt_Bad_Bevensen_2026-27.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 603, 2027: 603"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/1._Nachtragshaushalt_Stadt_Bad_Bevensen_2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Stadt_Bad_Bevensen_2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 603"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Stadt_Bad_Bevensen_2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 630"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_1._Nachtrag_Stadt_Bad_Bevensen_2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Stadt_Bad_Bevensen_2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 530"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/2024.12.20_Beiblatt_Grundsteuerreform.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Kommunen_Fragen_Antwort_Katalog_Landesamt_fuer_Steuern_Nds_Stand_Juni_2024.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Stadt_Bad_Bevensen_2022.pdf",
+      "ergebnis": "Regel: GrSt B 2022: 530"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/1._Nachtragshaushalt_2020__Stadt_BB.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bad-bevensen.de/fileadmin/media/wochenmarkt/einkaufsliste_wochenmarkt.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://lstn.niedersachsen.de/download/207909/Fragen-_Antwort-Katalog.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:06:24.720Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 530
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 530
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 530
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 530
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 530
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 530
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 530
+    },
+    {
+      "jahr": 2022,
+      "status": "bestaetigt",
+      "gefunden": 530
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 530
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 630
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 603
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 603
+    },
+    {
+      "jahr": 2027,
+      "status": "neu",
+      "gefunden": 603
+    }
+  ]
+}

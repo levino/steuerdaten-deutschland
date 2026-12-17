@@ -1,0 +1,260 @@
+{
+  "gemeinde": {
+    "ags": "03456015",
+    "name": "Nordhorn",
+    "landkreis": "Grafschaft Bentheim"
+  },
+  "websites": [
+    "https://www.nordhorn.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03456015",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 375,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.nordhorn.de/downloads/datei/ZGMzMzgzOTliYzM4NDc2YjhQaFJCakRMNm9XdVZlTTVWeFFpTGFKdzZTSk9PbWdieVJXN290SndhRUx6N3pqcXRQb0YwTEwyTjdGWUpQbTFMd2JRVERVVytwM2ttdklZQUJydzZ6TG9YbTYzS3k3UlRGQzcyLzlYaHZyRnVYM2pscm1oUFE4YlJYalBQVHZUWEpXVVJTakFaRFRSL1FIWGYyQm9kZz09",
+          "abgerufen": "2026-12-17T13:13:51.851Z",
+          "sha256": "bd962f8d0d1baab7766a8681821597437856e794144fc3f77b24544a468e8a29",
+          "mime": "application/pdf",
+          "bytes": 12777911,
+          "archivpfad": "archiv/69/693a75d5ab8c3e322418f03804f3b21454ef8da6adf61e969c6ca5bec7b80a26.pdf",
+          "auszug": {
+            "seiten": [
+              10
+            ],
+            "sha256": "693a75d5ab8c3e322418f03804f3b21454ef8da6adf61e969c6ca5bec7b80a26"
+          }
+        },
+        "seite": 10,
+        "zitat": "Gewerbesteuer 375 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03456015",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 530,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.nordhorn.de/downloads/datei/ZGMzMzgzOTliYzM4NDc2YjhQaFJCakRMNm9XdVZlTTVWeFFpTGFKdzZTSk9PbWdieVJXN290SndhRUx6N3pqcXRQb0YwTEwyTjdGWUpQbTFMd2JRVERVVytwM2ttdklZQUJydzZ6TG9YbTYzS3k3UlRGQzcyLzlYaHZyRnVYM2pscm1oUFE4YlJYalBQVHZUWEpXVVJTakFaRFRSL1FIWGYyQm9kZz09",
+          "abgerufen": "2026-12-17T13:13:51.851Z",
+          "sha256": "bd962f8d0d1baab7766a8681821597437856e794144fc3f77b24544a468e8a29",
+          "mime": "application/pdf",
+          "bytes": 12777911,
+          "archivpfad": "archiv/69/693a75d5ab8c3e322418f03804f3b21454ef8da6adf61e969c6ca5bec7b80a26.pdf",
+          "auszug": {
+            "seiten": [
+              10
+            ],
+            "sha256": "693a75d5ab8c3e322418f03804f3b21454ef8da6adf61e969c6ca5bec7b80a26"
+          }
+        },
+        "seite": 10,
+        "zitat": "Grundsteuer A) 530 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03456015",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 530,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.nordhorn.de/downloads/datei/ZGMzMzgzOTliYzM4NDc2YjhQaFJCakRMNm9XdVZlTTVWeFFpTGFKdzZTSk9PbWdieVJXN290SndhRUx6N3pqcXRQb0YwTEwyTjdGWUpQbTFMd2JRVERVVytwM2ttdklZQUJydzZ6TG9YbTYzS3k3UlRGQzcyLzlYaHZyRnVYM2pscm1oUFE4YlJYalBQVHZUWEpXVVJTakFaRFRSL1FIWGYyQm9kZz09",
+          "abgerufen": "2026-12-17T13:13:51.851Z",
+          "sha256": "bd962f8d0d1baab7766a8681821597437856e794144fc3f77b24544a468e8a29",
+          "mime": "application/pdf",
+          "bytes": 12777911,
+          "archivpfad": "archiv/69/693a75d5ab8c3e322418f03804f3b21454ef8da6adf61e969c6ca5bec7b80a26.pdf",
+          "auszug": {
+            "seiten": [
+              10
+            ],
+            "sha256": "693a75d5ab8c3e322418f03804f3b21454ef8da6adf61e969c6ca5bec7b80a26"
+          }
+        },
+        "seite": 10,
+        "zitat": "(Grundsteuer B) 530 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.nordhorn.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.nordhorn.de/downloads/datei/MzA1MWU2ZTVlZTUzZmI2MHpjL2NOalRQSU1OSDk0MXN1N0ZmbFFGYjhQT2pheDB2WWM5Y1NmbjhtdWdTdmVuNUxMclRMcFJ3eXVIazlweU9IWXVQRFZQR3c5eFFpUThLUVpvbUJkNUJ5ZDdhblZwWmlZMDRmaUpZNFdzdExmQ0F6SzVvU1M2Ym1sQmRhK2EvbXIzRmdYa2pjd1VReVBLakY4azF0MkdHRW5EaUxhREtLSFY0S0VJZUhkRT0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.nordhorn.de/downloads/datei/ZGMzMzgzOTliYzM4NDc2YjhQaFJCakRMNm9XdVZlTTVWeFFpTGFKdzZTSk9PbWdieVJXN290SndhRUx6N3pqcXRQb0YwTEwyTjdGWUpQbTFMd2JRVERVVytwM2ttdklZQUJydzZ6TG9YbTYzS3k3UlRGQzcyLzlYaHZyRnVYM2pscm1oUFE4YlJYalBQVHZUWEpXVVJTakFaRFRSL1FIWGYyQm9kZz09",
+      "ergebnis": "Regel: GrSt B 2026: 530"
+    },
+    {
+      "url": "https://www.nordhorn.de/downloads/datei/YjcwZDlmMmQ5NjFkNDU3ZlROZVYwTGhlOXVHdStkM09uOE12dkZwZERQTnRZU3pvSSsxb0VvRUJNMmZIS1BiNU42ZWV5cEMvQkQwSlplOENIUVhmUEtsQTVMM2FFNFl5UnJMZWJEWVFoUStFNE1ManFtTnlDeEhWeWVUNUZFZUlUU0xvakZWK09QUVFLV21XNFU1NDhpVTVTdVVZUXBPelcvYXA5Tm11Q1pnVEh5eTBBd1p5aWViNkpqUT0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.nordhorn.de/downloads/datei/ZjQ2M2E0ZDMzNmMzNWUxNWxveGhjTnN0c2xVWXRBbG5qazVBMXBLaUNuc0x4ZHNDTU9FK2RnYmFlNlZ4QlB4UHVqNkQ3d3QyQ1VlN3FJRjBIcVZaSWRhMTdvbk9mV2E2MWNWNWNwdlYxbVNXZE9NM3hzQWdZbU1PSVhjdHFiVVBvNWR0RStEV0JBaHNKWnZ6M09GNkM0cVY2TmZmSTNOQTdJYjVPVjgwMlNVWUNCVGtKNDhhdlpjWk5QeWpMaW5Vd3AwMlN6SWUrTWlXS0x1Wg",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.nordhorn.de/downloads/datei/ZjRjNWMzNDA4NjZiNTJiM2hCTzdZWHpCUlY5QkwrNlkvUU1jL1lNeFhoWDNFUURRaXVzdnpEOHpRbERrMVFBYWNvbUxwOGFFRXc2YVFsejc1QlpJRlh3TFBEZ082azFlMlY0bFhQbEpQVDZHRkdvNFNGRzlob2Q4a1hTc1Bzb0VsY0dWNVFXYzlENEUwc2FRc0pNQmVrYW52WTY2WURFZmhFYThjeHNOTzREci9ia1pwMXFCVnFuTWVPUWdiUGtpOFV6c2FocTlEaXMrNXFIYw",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.nordhorn.de/downloads/datei/ODU4ZjYzMTc1ZWJjMTkzNHYyeHVoRVROKzU0bW5Jc3NncWM1aTdiazlqeU5md1BkRy9Rb2VKVTZpZ1pkRTJKNXJOd3AzSE1VVHNkaHlhdjJqR3NNRDJMdXY3L2VmZ0paUi92MVNMTW5BaFR5Slh5d0VBZDNsK2crc0Rhc2l0WVkwZThpSVhrekJwMmt1SmRzSG16L0xtTGo2YXpBT3I1UnloZ0xkVFpnRWMyUDJTT3F0U3dEc1l2ZGZtYz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordhorn.de/downloads/datei/OTVjMmQwMGZjOWU0YjAwZDA1TTROSitHVWhUK2VoVTFLWmhmK3Q5TU9HK3A1dFBBcUlUTXdjZ2Q3L0c1MnZxdW1zWkppY1Yvc2tuQ1EzK3Y5SnZYQTNlMGU4OXZSYkN2bGxtQ1NDOGxRUVNHUmFXR1k3cjIxK0pCaDNuUVE5em5xcHZvcUhCTGxVVmtCSEhBRkppc1RJVzFrOXVMVDFjM2NJcExaNmlJYjRialF2Rm0yRzBmaEh4Q3dHYz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordhorn.de/downloads/datei/YzYyOTFjNjQ1YWMzZDg4ZGM2TVZpMVlhZkRyMnFJQm10akZzMFI4ajB3cmF3blZ5Qzk1UjZZUjh3aEpWKzFncTcwRi94QmxLaUowVk9mUzYvbFVSTXFiQmNkNkE4ci9wZlBsWndjR3phd0kzcDIxVDdNNk5UbzAzL2gwWTk5YlNqQ29UMEF0MjMrUGxiaHFhRlVaOTAzUVZCang1cWxJVlNEM0NxL1BRODFoM2Y1dHBxcklDbmFKV3hrND0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordhorn.de/downloads/datei/NTU0NTlhMDY1NWYzMzZlYlV1dGZ2VjZxU3hXVG5PelFKaVdyK2RBd1NpZWszdTU1NVNUNWFhTFZ4dlhybmtwUUlTTDQ3M1JscllTV2R1STNzWE9PZWJ5NFdlVTUvcGxMQU5pNFZ3MHlnaGU3UGFmUGpGVFBTUWt4S0R1ZlhVcnJ2N21ENCtCcTVkWmkvd0JBbDJCODVwUU91dmxEZVZZTFB1NjZBMTA3UjZMc3NIRlVPMk55WFhEd3pyaz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordhorn.de/downloads/datei/MDRjMDdkMWFhZDYyNzM4Y0Y5MVJ3YTRocjQzVWo3elJibEsxOFA3RzJjVkk4T1d5QndWd1lMcHU5OUF3YiszbkxmN2k5NzVOenRDemdPVzFhRHdPeEQzYURlRDVxZXNEUFZtNGdFZVp6NU5nRnN3UVV5eU83TVRvcEZlNWErbFQxdld2WHRRcVJqdkNTeWNaamRjRTJneGxtR2ZVbkdxK0lielhyS0FHYUs1RlhaWmVSYlpZTWtaTEc2Yz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordhorn.de/downloads/datei/M2ZmYmUyZTQxNzBiZDhhM3BHZDdpUjRURkNGUVNWTTBQaUFzbm43TEkrb3NJcFZQVklHcDhzV2Fuc2lmQ3Mvelk2aDFXV0NwQ3FZckFkVWp3NXB3WEYxaVhURWt1T2dieEx2OGpEaFBrZkxSVmFPKythWGdNa1RtQUU5U25ZcExUVFRTd1liSGl2TnQxdHduTDRBODdzRDU4YktUdm1yMjh4OXlEWGhianpPei9HQ0RmWVdyYlBsRXh5MD0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordhorn.de/downloads/datei/NTc2MjFjOTk4NzRkNTBlMnM5Z24wMm01MHhETzFJbXcyTXFBTGpiQ1g4Y2VzQVFtRmQ4cmlVY2p3aVFXNW5IL2NkNVlwSUNOR0pLdmI4TXBxeWpGbjA4Ti8zRTJvbDZCNC9oT0cybDZWTVF0ZHFrM3pDUmo1YlduWk0zbGEzVDBmK0kvWmJqRDkxTXNDUDdSZWlLKzJhNTdubFczYUgyN3VEVzRhcVR1QWZudDBMS1FaeG5FOG12UjQzdz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordhorn.de/downloads/datei/MjliZThiYTUyMTAzNDM2MG5WR1h5a1VvclNsaDRqL3hNWnFXZzZvTlV6Yms2Vk5lNTZrQWhHdlFrcEROOXpSaGtYeW5leHFhU0RsaVVacnc5R1NWdmdJelp4NXVQSERPbjJMVVltRXRHZVVBOHl2Qmg1ZUxMVHVpeXVLLzRaa1Q0bUs2cktlcnhRbVFPeDdVa1VVZHFIYitwTXVTUmJhbGx3Y2VvRVUxcDRITU8yOWRVek1aOXVuVWRTZz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordhorn.de/downloads/datei/ZjY2ZDU1NWFiODQ3ODUxOHlkZlJqLzhsWFJacnN0djAzVmRMU1FzSW01N2dmWnptc3I2a2VMaHpOLzJrQk5QUlZKOHEyUzZFZnJHeWJEQ2lFS3VRYVQxQ0Y0MHJTc0FPemNDblI2aU5KYy8zUGJ6dDZud1dhY3VVazliR3BQbmYwMFJaSEZSeVd1Z1ZnRDNNK1dQTHlkY2N1dmNWSVNkOFlubGg4UUgzV24wSnBmamZVSWptNzFwWHNMTT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nordhorn.de/downloads/datei/YTA3YWI2NTg5NTU3ODBkMEFDdFh1MWxmZHIyNVIrQSt2Vk1WWSsybHYreHlkZjJKdmtER3ZLZFZyWk5NMW1UZTg2dENMSVk5MzJma082L052MHQ2WjZKU0QxVjRNT0I1VHd4MnlXY2UyZitoenJYTVlwaXoyazZCSmF3T0dSTDdqK0pwQklRYXc0Y1pKUGI2YzFXVGQxbnNaSURRdVlZZmtiSDUrVGFvelN6R1JoZzF0MFdYVk4reUJZdz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:14:50.723Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 348
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 348
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 348
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 348
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 348
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 348
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 530
+    }
+  ]
+}

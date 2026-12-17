@@ -1,0 +1,583 @@
+{
+  "gemeinde": {
+    "ags": "03456010",
+    "name": "Isterberg",
+    "landkreis": "Grafschaft Bentheim"
+  },
+  "websites": [
+    "http://www.isterberg.de",
+    "http://www.schuettorf.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03456010",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2016,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isterberg.de/wp-content/uploads/2014/04/20.21.03-Haushaltssatzung-2016-Bekanntmachung.pdf",
+          "abgerufen": "2026-12-17T13:13:42.694Z",
+          "sha256": "d48d9b81237d2656012a53ccb7eda530972def3b8afda8f4ba0517f2fdfab00c",
+          "mime": "application/pdf",
+          "bytes": 109773,
+          "archivpfad": "archiv/d4/d48d9b81237d2656012a53ccb7eda530972def3b8afda8f4ba0517f2fdfab00c.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2016"
+      }
+    },
+    {
+      "ags": "03456010",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2020,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isterberg.de/wp-content/uploads/2020/05/Bekanntmachung-der-Haushaltssatzung-2020-Gemeinde-Isterberg.pdf",
+          "abgerufen": "2026-12-17T13:13:42.484Z",
+          "sha256": "492ec86b54b6c213f7dffa93aa66f656bd8aaaa2509c23409343781bf92ea93a",
+          "mime": "application/pdf",
+          "bytes": 150563,
+          "archivpfad": "archiv/49/492ec86b54b6c213f7dffa93aa66f656bd8aaaa2509c23409343781bf92ea93a.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03456010",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isterberg.de/wp-content/uploads/2021/05/Bekanntmachung-Haushaltssatzung-2021-Gemeinde-Isterberg.pdf",
+          "abgerufen": "2026-12-17T13:13:42.277Z",
+          "sha256": "8fed6c5f944e9ddce6befa1527d2ada765316a5796f226cbd363c97af8a8f8fa",
+          "mime": "application/pdf",
+          "bytes": 150568,
+          "archivpfad": "archiv/8f/8fed6c5f944e9ddce6befa1527d2ada765316a5796f226cbd363c97af8a8f8fa.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03456010",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2022,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isterberg.de/wp-content/uploads/2022/05/2022_Haushaltsplan_Isterberg_Bekanntmachung.pdf",
+          "abgerufen": "2026-12-17T13:13:41.536Z",
+          "sha256": "849daf5fea73f9ce9868cdf7d4df7a347005f2deffa5500cb42f0ab7a1ed4a5f",
+          "mime": "application/pdf",
+          "bytes": 240049,
+          "archivpfad": "archiv/84/849daf5fea73f9ce9868cdf7d4df7a347005f2deffa5500cb42f0ab7a1ed4a5f.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03456010",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isterberg.de/wp-content/uploads/2025/04/2025_Haushaltsplan-Isterberg.pdf",
+          "abgerufen": "2026-12-17T13:13:43.918Z",
+          "sha256": "4cfd286d7836ec36b657b463be8346a84eff10fd2d7ee10f34c13d1b9af74c58",
+          "mime": "application/pdf",
+          "bytes": 10778645,
+          "archivpfad": "archiv/0b/0b4e22c73184c3ed3f2c16942803f2770e47988421906f8c64f3a6138ec86a86.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "0b4e22c73184c3ed3f2c16942803f2770e47988421906f8c64f3a6138ec86a86"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03456010",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isterberg.de/wp-content/uploads/2026/11/Haushalt-Isterberg-2026.pdf",
+          "abgerufen": "2026-12-17T13:13:42.946Z",
+          "sha256": "8f9e3b70f01a076a4591d732e7618516184ab68265ee107c8436a4aafe66a9c9",
+          "mime": "application/pdf",
+          "bytes": 3827382,
+          "archivpfad": "archiv/56/56520e164ed0386090160a181753dcf498b41d20f9a9b278fdec8ad27d28b443.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "56520e164ed0386090160a181753dcf498b41d20f9a9b278fdec8ad27d28b443"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03456010",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2016,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isterberg.de/wp-content/uploads/2014/04/20.21.03-Haushaltssatzung-2016-Bekanntmachung.pdf",
+          "abgerufen": "2026-12-17T13:13:42.694Z",
+          "sha256": "d48d9b81237d2656012a53ccb7eda530972def3b8afda8f4ba0517f2fdfab00c",
+          "mime": "application/pdf",
+          "bytes": 109773,
+          "archivpfad": "archiv/d4/d48d9b81237d2656012a53ccb7eda530972def3b8afda8f4ba0517f2fdfab00c.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2016"
+      }
+    },
+    {
+      "ags": "03456010",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2020,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isterberg.de/wp-content/uploads/2020/05/Bekanntmachung-der-Haushaltssatzung-2020-Gemeinde-Isterberg.pdf",
+          "abgerufen": "2026-12-17T13:13:42.484Z",
+          "sha256": "492ec86b54b6c213f7dffa93aa66f656bd8aaaa2509c23409343781bf92ea93a",
+          "mime": "application/pdf",
+          "bytes": 150563,
+          "archivpfad": "archiv/49/492ec86b54b6c213f7dffa93aa66f656bd8aaaa2509c23409343781bf92ea93a.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03456010",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isterberg.de/wp-content/uploads/2021/05/Bekanntmachung-Haushaltssatzung-2021-Gemeinde-Isterberg.pdf",
+          "abgerufen": "2026-12-17T13:13:42.277Z",
+          "sha256": "8fed6c5f944e9ddce6befa1527d2ada765316a5796f226cbd363c97af8a8f8fa",
+          "mime": "application/pdf",
+          "bytes": 150568,
+          "archivpfad": "archiv/8f/8fed6c5f944e9ddce6befa1527d2ada765316a5796f226cbd363c97af8a8f8fa.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03456010",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2022,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isterberg.de/wp-content/uploads/2022/05/2022_Haushaltsplan_Isterberg_Bekanntmachung.pdf",
+          "abgerufen": "2026-12-17T13:13:41.536Z",
+          "sha256": "849daf5fea73f9ce9868cdf7d4df7a347005f2deffa5500cb42f0ab7a1ed4a5f",
+          "mime": "application/pdf",
+          "bytes": 240049,
+          "archivpfad": "archiv/84/849daf5fea73f9ce9868cdf7d4df7a347005f2deffa5500cb42f0ab7a1ed4a5f.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03456010",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 242,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isterberg.de/wp-content/uploads/2025/04/2025_Haushaltsplan-Isterberg.pdf",
+          "abgerufen": "2026-12-17T13:13:43.918Z",
+          "sha256": "4cfd286d7836ec36b657b463be8346a84eff10fd2d7ee10f34c13d1b9af74c58",
+          "mime": "application/pdf",
+          "bytes": 10778645,
+          "archivpfad": "archiv/0b/0b4e22c73184c3ed3f2c16942803f2770e47988421906f8c64f3a6138ec86a86.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "0b4e22c73184c3ed3f2c16942803f2770e47988421906f8c64f3a6138ec86a86"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 242 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03456010",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 272,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isterberg.de/wp-content/uploads/2026/11/Haushalt-Isterberg-2026.pdf",
+          "abgerufen": "2026-12-17T13:13:42.946Z",
+          "sha256": "8f9e3b70f01a076a4591d732e7618516184ab68265ee107c8436a4aafe66a9c9",
+          "mime": "application/pdf",
+          "bytes": 3827382,
+          "archivpfad": "archiv/56/56520e164ed0386090160a181753dcf498b41d20f9a9b278fdec8ad27d28b443.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "56520e164ed0386090160a181753dcf498b41d20f9a9b278fdec8ad27d28b443"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 272 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03456010",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2016,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isterberg.de/wp-content/uploads/2014/04/20.21.03-Haushaltssatzung-2016-Bekanntmachung.pdf",
+          "abgerufen": "2026-12-17T13:13:42.694Z",
+          "sha256": "d48d9b81237d2656012a53ccb7eda530972def3b8afda8f4ba0517f2fdfab00c",
+          "mime": "application/pdf",
+          "bytes": 109773,
+          "archivpfad": "archiv/d4/d48d9b81237d2656012a53ccb7eda530972def3b8afda8f4ba0517f2fdfab00c.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2016"
+      }
+    },
+    {
+      "ags": "03456010",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2020,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isterberg.de/wp-content/uploads/2020/05/Bekanntmachung-der-Haushaltssatzung-2020-Gemeinde-Isterberg.pdf",
+          "abgerufen": "2026-12-17T13:13:42.484Z",
+          "sha256": "492ec86b54b6c213f7dffa93aa66f656bd8aaaa2509c23409343781bf92ea93a",
+          "mime": "application/pdf",
+          "bytes": 150563,
+          "archivpfad": "archiv/49/492ec86b54b6c213f7dffa93aa66f656bd8aaaa2509c23409343781bf92ea93a.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03456010",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isterberg.de/wp-content/uploads/2021/05/Bekanntmachung-Haushaltssatzung-2021-Gemeinde-Isterberg.pdf",
+          "abgerufen": "2026-12-17T13:13:42.277Z",
+          "sha256": "8fed6c5f944e9ddce6befa1527d2ada765316a5796f226cbd363c97af8a8f8fa",
+          "mime": "application/pdf",
+          "bytes": 150568,
+          "archivpfad": "archiv/8f/8fed6c5f944e9ddce6befa1527d2ada765316a5796f226cbd363c97af8a8f8fa.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03456010",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2022,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isterberg.de/wp-content/uploads/2022/05/2022_Haushaltsplan_Isterberg_Bekanntmachung.pdf",
+          "abgerufen": "2026-12-17T13:13:41.536Z",
+          "sha256": "849daf5fea73f9ce9868cdf7d4df7a347005f2deffa5500cb42f0ab7a1ed4a5f",
+          "mime": "application/pdf",
+          "bytes": 240049,
+          "archivpfad": "archiv/84/849daf5fea73f9ce9868cdf7d4df7a347005f2deffa5500cb42f0ab7a1ed4a5f.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03456010",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 242,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isterberg.de/wp-content/uploads/2025/04/2025_Haushaltsplan-Isterberg.pdf",
+          "abgerufen": "2026-12-17T13:13:43.918Z",
+          "sha256": "4cfd286d7836ec36b657b463be8346a84eff10fd2d7ee10f34c13d1b9af74c58",
+          "mime": "application/pdf",
+          "bytes": 10778645,
+          "archivpfad": "archiv/0b/0b4e22c73184c3ed3f2c16942803f2770e47988421906f8c64f3a6138ec86a86.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "0b4e22c73184c3ed3f2c16942803f2770e47988421906f8c64f3a6138ec86a86"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 242 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03456010",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 272,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isterberg.de/wp-content/uploads/2026/11/Haushalt-Isterberg-2026.pdf",
+          "abgerufen": "2026-12-17T13:13:42.946Z",
+          "sha256": "8f9e3b70f01a076a4591d732e7618516184ab68265ee107c8436a4aafe66a9c9",
+          "mime": "application/pdf",
+          "bytes": 3827382,
+          "archivpfad": "archiv/56/56520e164ed0386090160a181753dcf498b41d20f9a9b278fdec8ad27d28b443.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "56520e164ed0386090160a181753dcf498b41d20f9a9b278fdec8ad27d28b443"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 272 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.isterberg.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.schuettorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.isterberg.de/wp-content/uploads/2022/05/2022_Haushaltsplan_Isterberg_Bekanntmachung.pdf",
+      "ergebnis": "Regel: GrSt B 2022: 340"
+    },
+    {
+      "url": "https://www.isterberg.de/wp-content/uploads/2021/05/Bekanntmachung-Haushaltssatzung-2021-Gemeinde-Isterberg.pdf",
+      "ergebnis": "Regel: GrSt B 2021: 340"
+    },
+    {
+      "url": "https://www.isterberg.de/wp-content/uploads/2020/05/Bekanntmachung-der-Haushaltssatzung-2020-Gemeinde-Isterberg.pdf",
+      "ergebnis": "Regel: GrSt B 2020: 340"
+    },
+    {
+      "url": "https://www.isterberg.de/wp-content/uploads/2014/04/20.21.03-Haushaltssatzung-2016-Bekanntmachung.pdf",
+      "ergebnis": "Regel: GrSt B 2016: 340"
+    },
+    {
+      "url": "https://www.isterberg.de/wp-content/uploads/2026/11/Haushalt-Isterberg-2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 272"
+    },
+    {
+      "url": "https://www.isterberg.de/wp-content/uploads/2025/04/2025_Haushaltsplan-Isterberg.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 242"
+    },
+    {
+      "url": "https://www.isterberg.de/wp-content/uploads/2024/03/2024_Haushaltsplan-Isterberg.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isterberg.de/wp-content/uploads/2023/05/2023_Haushaltsplan-Isterberg.pdf",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2026/03/Haushalt-Isterberg-2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 272"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2025/03/Haushaltsplan-Isterberg-2025-komprimiert.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 242"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2024/03/Haushaltsplan-Isterberg-2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2023/04/Haushaltsplan-Isterberg-2023.pdf",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://www.isterberg.de/wp-content/uploads/2022/05/2022_Haushaltsplan_Isterberg.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isterberg.de/wp-content/uploads/2021/05/Haushaltsplan-Gemeinde-Isterberg-2021.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isterberg.de/wp-content/uploads/2020/05/Haushaltsplan-Gemeinde-Isterberg-2020.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:14:13.389Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 260
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 260
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 260
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2016,
+      "status": "bestaetigt",
+      "gefunden": 340
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2020,
+      "status": "bestaetigt",
+      "gefunden": 340
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 340
+    },
+    {
+      "jahr": 2022,
+      "status": "bestaetigt",
+      "gefunden": 340
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 242
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 272
+    }
+  ]
+}

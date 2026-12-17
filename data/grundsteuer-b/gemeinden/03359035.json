@@ -1,0 +1,230 @@
+{
+  "gemeinde": {
+    "ags": "03359035",
+    "name": "Oederquart",
+    "landkreis": "Stade"
+  },
+  "websites": [
+    "http://www.nordkehdingen.de/",
+    "https://www.nordkehdingen.de/index.php/gemeinde-oederquart.html"
+  ],
+  "belege": [
+    {
+      "ags": "03359035",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/7/0/3/Hebesatzsatzung_2025.pdf",
+          "abgerufen": "2026-12-17T13:04:43.471Z",
+          "sha256": "becc2963d631c0af5b6649c53472bdf3ab8f162baf7f771b892d5ec72fa37d1e",
+          "mime": "application/pdf",
+          "bytes": 78579,
+          "archivpfad": "archiv/be/becc2963d631c0af5b6649c53472bdf3ab8f162baf7f771b892d5ec72fa37d1e.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 410 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03359035",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/7/0/3/Hebesatzsatzung_2025.pdf",
+          "abgerufen": "2026-12-17T13:04:43.471Z",
+          "sha256": "becc2963d631c0af5b6649c53472bdf3ab8f162baf7f771b892d5ec72fa37d1e",
+          "mime": "application/pdf",
+          "bytes": 78579,
+          "archivpfad": "archiv/be/becc2963d631c0af5b6649c53472bdf3ab8f162baf7f771b892d5ec72fa37d1e.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 400 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03359035",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 137,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/7/0/3/Hebesatzsatzung_2025.pdf",
+          "abgerufen": "2026-12-17T13:04:43.471Z",
+          "sha256": "becc2963d631c0af5b6649c53472bdf3ab8f162baf7f771b892d5ec72fa37d1e",
+          "mime": "application/pdf",
+          "bytes": 78579,
+          "archivpfad": "archiv/be/becc2963d631c0af5b6649c53472bdf3ab8f162baf7f771b892d5ec72fa37d1e.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 137 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.nordkehdingen.de/",
+      "ergebnis": "12 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.nordkehdingen.de/index.php/gemeinde-oederquart.html",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/8/6/3/haushaltssatzung_2024_oederquart.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/8/7/9/9/Satzung_ueber_die_Festsetzung_der_Realsteuerhebe_1.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/8/6/5/haushaltssatzung_2024_samtgemeinde.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/8/6/0/haushaltssatzung_2024_balje.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/8/6/1/haushaltssatzung_2024_freiburg.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/8/6/2/haushaltssatzung_2024_krummendeich.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/8/6/4/haushaltssatzung_2024_wischhafen.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/7/3/5/Hebesatzsatzung_2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/7/2/3/Hebesatzsatzung_2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/7/1/3/Hebesatzsatzung_2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/7/0/3/Hebesatzsatzung_2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 137"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/6/9/0/Hebesatzsatzung_2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:04:43.945Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 137
+    }
+  ]
+}

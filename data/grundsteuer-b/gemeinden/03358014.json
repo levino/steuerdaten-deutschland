@@ -1,0 +1,242 @@
+{
+  "gemeinde": {
+    "ags": "03358014",
+    "name": "Hodenhagen",
+    "landkreis": "Heidekreis"
+  },
+  "websites": [
+    "http://www.ahlden.info/",
+    "http://www.hodenhagen.eu"
+  ],
+  "belege": [
+    {
+      "ags": "03358014",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-mit-genehmigung-2025.pdf?cid=7ba",
+          "abgerufen": "2026-12-17T13:03:22.666Z",
+          "sha256": "83b4fea6750a020971cba0cbac76f2af9da166199503dbfd18f97c011b9d47db",
+          "mime": "application/pdf",
+          "bytes": 125379,
+          "archivpfad": "archiv/83/83b4fea6750a020971cba0cbac76f2af9da166199503dbfd18f97c011b9d47db.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer auf 410 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03358014",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 357,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-mit-genehmigung-2025.pdf?cid=7ba",
+          "abgerufen": "2026-12-17T13:03:22.666Z",
+          "sha256": "83b4fea6750a020971cba0cbac76f2af9da166199503dbfd18f97c011b9d47db",
+          "mime": "application/pdf",
+          "bytes": 125379,
+          "archivpfad": "archiv/83/83b4fea6750a020971cba0cbac76f2af9da166199503dbfd18f97c011b9d47db.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) auf 357 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03358014",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 357,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-mit-genehmigung-2025.pdf?cid=7ba",
+          "abgerufen": "2026-12-17T13:03:22.666Z",
+          "sha256": "83b4fea6750a020971cba0cbac76f2af9da166199503dbfd18f97c011b9d47db",
+          "mime": "application/pdf",
+          "bytes": 125379,
+          "archivpfad": "archiv/83/83b4fea6750a020971cba0cbac76f2af9da166199503dbfd18f97c011b9d47db.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) auf 357 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.ahlden.info/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.hodenhagen.eu",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-mit-genehmigung-2025.pdf?cid=7ba",
+      "ergebnis": "Regel: GrSt B 2025: 357"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/haushalt-05-2025.pdf?cid=7bd",
+      "ergebnis": "Regel: GrSt B 2025: 357"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/vorkaufsrechtssatzung/20240308-hinweisbekanntmachung-gezeichnet.pdf?cid=684",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/hauptsatzung-hdhg-lesefassung-2024.pdf?cid=6e4",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/hundesteuersatzung-hodenhagen.pdf?cid=15f",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/vergnuegungssteuersatzung-hodenhagen.pdf?cid=15h",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/spielgeraetesteuersatzung-hodenhagen.pdf?cid=15g",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/2023-03-16-wohnmobilstellplatzsatzung.pdf?cid=xa",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/aes-aufwandsentschaedigungssatzung-15112018endfassung.pdf?cid=15n",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/aufwandsentschaedigungssatzung-hodenhagen.pdf?cid=15q",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/geschaeftsordnung-2021-hodenhagen.pdf?cid=15z",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/kindertagesstaettensatzung-14-06-2017.pdf?cid=15m",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/baumschutzsatzung.pdf?cid=15r",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/20220329-satzung-zur-aufhebung-der-strassenausbaubeitragssatzung-unterzeichnet.pdf?cid=9fd",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/flaechen-riethagen.pdf?cid=15x",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T13:03:29.532Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 357
+    }
+  ]
+}

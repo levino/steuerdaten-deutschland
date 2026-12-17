@@ -1,0 +1,129 @@
+{
+  "gemeinde": {
+    "ags": "03357046",
+    "name": "Stemmen",
+    "landkreis": "Rotenburg (Wümme)"
+  },
+  "websites": [
+    "http://www.fintel.de/",
+    "https://www.fintel.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.fintel.de/",
+      "ergebnis": "2 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.fintel.de/",
+      "ergebnis": "2 PDF-Kandidaten"
+    },
+    {
+      "url": "https://fintel.de/file/fcf80215-f8ed-4f1e-984c-4df8a2cbed80",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://fintel.de/pdf/news/d8f78105-99b6-4f9b-8edf-10c2980ef788",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:01:37.633Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 550
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 550
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 300
+    }
+  ]
+}

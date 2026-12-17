@@ -1,0 +1,362 @@
+{
+  "gemeinde": {
+    "ags": "03460004",
+    "name": "Goldenstedt",
+    "landkreis": "Vechta"
+  },
+  "websites": [
+    "https://www.goldenstedt.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03460004",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Amtsblatt/Amtsblatt_Nr._1-2024.pdf",
+          "abgerufen": "2026-12-17T13:18:01.488Z",
+          "sha256": "57d88cf100595d55f7161223b1ccd6139cb0f97750c50b95e4b2894a69f39076",
+          "mime": "application/pdf",
+          "bytes": 163340,
+          "archivpfad": "archiv/57/57d88cf100595d55f7161223b1ccd6139cb0f97750c50b95e4b2894a69f39076.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03460004",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Satzungen/Hebesatzsatzung_2025.pdf",
+          "abgerufen": "2026-12-17T13:17:58.422Z",
+          "sha256": "4315912b7bfb94cf5beeabc7cc713ade11dff798dda1e7d2fc5d3c679aed26d1",
+          "mime": "application/pdf",
+          "bytes": 24767,
+          "archivpfad": "archiv/43/4315912b7bfb94cf5beeabc7cc713ade11dff798dda1e7d2fc5d3c679aed26d1.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 340 %",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03460004",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Satzungen/1._Satzung_zur_%C3%84nderung_der_Hebesatzung.pdf",
+          "abgerufen": "2026-12-17T13:17:59.050Z",
+          "sha256": "a3cedc6e7d7a03dda4925811ecbcb59020909eb63252726d2151c3ee4ca66b6a",
+          "mime": "application/pdf",
+          "bytes": 377994,
+          "archivpfad": "archiv/a3/a3cedc6e7d7a03dda4925811ecbcb59020909eb63252726d2151c3ee4ca66b6a.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 350 v. H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03460004",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Amtsblatt/Amtsblatt_Nr._1-2024.pdf",
+          "abgerufen": "2026-12-17T13:18:01.488Z",
+          "sha256": "57d88cf100595d55f7161223b1ccd6139cb0f97750c50b95e4b2894a69f39076",
+          "mime": "application/pdf",
+          "bytes": 163340,
+          "archivpfad": "archiv/57/57d88cf100595d55f7161223b1ccd6139cb0f97750c50b95e4b2894a69f39076.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 310 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03460004",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 233,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Satzungen/Hebesatzsatzung_2025.pdf",
+          "abgerufen": "2026-12-17T13:17:58.422Z",
+          "sha256": "4315912b7bfb94cf5beeabc7cc713ade11dff798dda1e7d2fc5d3c679aed26d1",
+          "mime": "application/pdf",
+          "bytes": 24767,
+          "archivpfad": "archiv/43/4315912b7bfb94cf5beeabc7cc713ade11dff798dda1e7d2fc5d3c679aed26d1.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 233 %",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03460004",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 250,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Satzungen/1._Satzung_zur_%C3%84nderung_der_Hebesatzung.pdf",
+          "abgerufen": "2026-12-17T13:17:59.050Z",
+          "sha256": "a3cedc6e7d7a03dda4925811ecbcb59020909eb63252726d2151c3ee4ca66b6a",
+          "mime": "application/pdf",
+          "bytes": 377994,
+          "archivpfad": "archiv/a3/a3cedc6e7d7a03dda4925811ecbcb59020909eb63252726d2151c3ee4ca66b6a.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 250 v. H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03460004",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Amtsblatt/Amtsblatt_Nr._1-2024.pdf",
+          "abgerufen": "2026-12-17T13:18:01.488Z",
+          "sha256": "57d88cf100595d55f7161223b1ccd6139cb0f97750c50b95e4b2894a69f39076",
+          "mime": "application/pdf",
+          "bytes": 163340,
+          "archivpfad": "archiv/57/57d88cf100595d55f7161223b1ccd6139cb0f97750c50b95e4b2894a69f39076.pdf"
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 310 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03460004",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 233,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Satzungen/Hebesatzsatzung_2025.pdf",
+          "abgerufen": "2026-12-17T13:17:58.422Z",
+          "sha256": "4315912b7bfb94cf5beeabc7cc713ade11dff798dda1e7d2fc5d3c679aed26d1",
+          "mime": "application/pdf",
+          "bytes": 24767,
+          "archivpfad": "archiv/43/4315912b7bfb94cf5beeabc7cc713ade11dff798dda1e7d2fc5d3c679aed26d1.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 233%",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03460004",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 250,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Satzungen/1._Satzung_zur_%C3%84nderung_der_Hebesatzung.pdf",
+          "abgerufen": "2026-12-17T13:17:59.050Z",
+          "sha256": "a3cedc6e7d7a03dda4925811ecbcb59020909eb63252726d2151c3ee4ca66b6a",
+          "mime": "application/pdf",
+          "bytes": 377994,
+          "archivpfad": "archiv/a3/a3cedc6e7d7a03dda4925811ecbcb59020909eb63252726d2151c3ee4ca66b6a.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 250 v. H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.goldenstedt.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Satzungen/Amtsblatt_Nr._4-2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Satzungen/Hebesatzsatzung_2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 233"
+    },
+    {
+      "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Satzungen/Amtsblatt_Nr._5-2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Satzungen/1._Satzung_zur_%C3%84nderung_der_Hebesatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 250"
+    },
+    {
+      "url": "https://www.goldenstedt.de/images/Bekanntmachung_Amtsblatt_Nachtrag_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Amtsblatt/Bekanntmachung_Amtsblatt_Haushalt_2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 250"
+    },
+    {
+      "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Amtsblatt_Nr._1-2025_Bekanntmachung_Haushalt_2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 233"
+    },
+    {
+      "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Amtsblatt/Amtsblatt_Nr._1-2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 310"
+    },
+    {
+      "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Haushalt/Abschrift_Haushaltsplan_mit_Bekanntmachungsvermerk.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 250"
+    },
+    {
+      "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Amtsblatt/Bekanntmachung_Amtsblatt_08_2025_1._%C3%84nderung_Hebesatzsatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 250"
+    },
+    {
+      "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Satzungen/Amtsblatt_Nr._3-2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.goldenstedt.de/images/PDF-Dokumente/3-AGKSV_MI_MF-Grundsteuerreform.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Korrekturbogen_Grundsteuer.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Satzungen/Hundesteuersatzung_ab_2010.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.goldenstedt.de/images/PDF-Dokumente/Satzungen/Stra%C3%9Fenausbaubeitragssatzung_ab_2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:18:15.327Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 270
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 270
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 270
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 310
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 233
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 250
+    }
+  ]
+}

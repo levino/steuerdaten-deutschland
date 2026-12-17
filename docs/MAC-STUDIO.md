@@ -1,9 +1,10 @@
 # LSN-Daueranlauf auf dem Mac Studio
 
 Anleitung für einen Agenten, der auf dem Mac Studio arbeitet. Ziel: LSN-Online
-vollständig abziehen (1.301 Tabellen, alle Stichtage), rate-limitiert, über Tage
-in tmux. Die Ergebnisse kommen einmal täglich als PR ins Repo und werden direkt
-gemergt. Ohne Rückfragen ausführbar. Was der Mensch vorher tun muss, steht unter
+vollständig abziehen (rund 960 Tabellen, alle Stichtage), rate-limitiert, über Tage
+in tmux. Die Daten landen in der Dolt-Datenbank (`docs/DOLT.md`), die einmal täglich
+committet und gepusht wird; die Rohantworten kommen täglich als PR ins Git-Repo
+und werden direkt gemergt. Ohne Rückfragen ausführbar. Was der Mensch vorher tun muss, steht unter
 „Voraussetzungen“.
 
 ## Voraussetzungen
@@ -14,7 +15,8 @@ gemergt. Ohne Rückfragen ausführbar. Was der Mensch vorher tun muss, steht unt
   `levino/steuerdaten-deutschland`) oder liegt schon im Schlüsselbund. Tokens sind
   kurzlebig, also vor jedem Push und jedem Tagesabschluss ein neues holen.
 - Homebrew. Falls etwas fehlt:
-  `brew install node@22 pnpm git-lfs poppler tmux`
+  `brew install node@22 pnpm git-lfs poppler tmux dolt`
+- DoltHub: einmalig `dolt login` mit einem Konto, das auf `levino/lsn-niedersachsen` schreiben darf.
 
 ## Einrichten (einmalig)
 
@@ -26,6 +28,7 @@ git lfs install && git lfs pull
 git remote add github https://github.com/levino/steuerdaten-deutschland.git   # Spiegel, falls Zugang vorhanden
 pnpm install
 pnpm test
+dolt clone levino/lsn-niedersachsen lsn-dolt
 ```
 
 Kurzer Probelauf (wenige Sekunden):
@@ -41,7 +44,7 @@ pnpm lsn abruf --tabelle K9200002 --max-zeiten 1
 tmux new-session -d -s lsn 'cd "$PWD" && mkdir -p .cache && pnpm lsn katalog && pnpm lsn abruf --alle 2>&1 | tee -a .cache/lsn-abruf.log'
 ```
 
-- Fortsetzbar: vorhandene Dateien unter `data/lsn/tabellen/` werden übersprungen.
+- Fortsetzbar: Stichtage, die schon in der Datenbank stehen (Tabelle `abrufe`), werden übersprungen.
   Nach Neustart, Absturz oder Netzausfall denselben Befehl erneut starten.
 - Pause zwischen Anfragen: 3 s (Standard). **Nicht verkürzen**, der Server ist alt.
 - Stand ansehen: `tmux attach -t lsn` (mit Ctrl-b d wieder lösen) oder
@@ -57,9 +60,10 @@ Einmal am Tag, solange der Lauf läuft:
 FORGE_TOKEN=<frisches Token> scripts/lsn-tagesabschluss.sh
 ```
 
-Das Skript committet neue Dateien aus `data/lsn/` und `archiv/lsn/` auf den
-Zweig `lsn-abzug-YYYY-MM-DD`, öffnet einen PR auf der Forge, merged ihn direkt
-und spiegelt `main` auf GitHub. Der laufende Abruf muss dafür nicht angehalten
+Das Skript committet die Datenbank (`pnpm lsn commit`) und pusht sie nach DoltHub.
+Dann committet es die neuen Rohantworten aus `archiv/lsn/` auf den Zweig
+`lsn-abzug-YYYY-MM-DD`, öffnet einen PR auf der Forge, merged ihn direkt und
+spiegelt `main` auf GitHub. Der laufende Abruf muss dafür nicht angehalten
 werden.
 
 Den Tagesabschluss kann ein geplanter Agent übernehmen, oder ein launchd-Job,

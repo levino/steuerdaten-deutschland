@@ -1,0 +1,185 @@
+{
+  "gemeinde": {
+    "ags": "03459012",
+    "name": "Bissendorf",
+    "landkreis": "Osnabrück"
+  },
+  "websites": [
+    "https://www.bissendorf.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03459012",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bissendorf.de/city_info/display/dokument/show.cfm?region_id=5&id=1630",
+          "abgerufen": "2026-12-17T13:16:57.686Z",
+          "sha256": "e5a70bd5c5b8fdbd896fea33be878d69de7f88ab679cd6e1cb6dee3bcb210643",
+          "mime": "application/pdf",
+          "bytes": 36931,
+          "archivpfad": "archiv/e5/e5a70bd5c5b8fdbd896fea33be878d69de7f88ab679cd6e1cb6dee3bcb210643.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer auf 400 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03459012",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bissendorf.de/city_info/display/dokument/show.cfm?region_id=5&id=1630",
+          "abgerufen": "2026-12-17T13:16:57.686Z",
+          "sha256": "e5a70bd5c5b8fdbd896fea33be878d69de7f88ab679cd6e1cb6dee3bcb210643",
+          "mime": "application/pdf",
+          "bytes": 36931,
+          "archivpfad": "archiv/e5/e5a70bd5c5b8fdbd896fea33be878d69de7f88ab679cd6e1cb6dee3bcb210643.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) auf 340 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03459012",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bissendorf.de/city_info/display/dokument/show.cfm?region_id=5&id=1630",
+          "abgerufen": "2026-12-17T13:16:57.686Z",
+          "sha256": "e5a70bd5c5b8fdbd896fea33be878d69de7f88ab679cd6e1cb6dee3bcb210643",
+          "mime": "application/pdf",
+          "bytes": 36931,
+          "archivpfad": "archiv/e5/e5a70bd5c5b8fdbd896fea33be878d69de7f88ab679cd6e1cb6dee3bcb210643.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) auf 340 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.bissendorf.de/",
+      "ergebnis": "2 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bissendorf.de/city_info/display/dokument/show.cfm?region_id=5&id=1630",
+      "ergebnis": "Regel: GrSt B 2025: 340"
+    },
+    {
+      "url": "https://haseauenverein.de/wp-content/uploads/2026/09/086_BiF26_Kurzdarstellung_Preistrger.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:16:59.660Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 340
+    }
+  ]
+}

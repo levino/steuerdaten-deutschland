@@ -1,0 +1,167 @@
+{
+  "gemeinde": {
+    "ags": "03462013",
+    "name": "Schweindorf",
+    "landkreis": "Wittmund"
+  },
+  "websites": [
+    "http://www.holtriem.de/",
+    "https://www.gemeinde-schweindorf.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03462013",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://holtriem.de/wp-content/uploads/2026/02/Gemeinde-Schweindorf-G-01-6-2026.pdf",
+          "abgerufen": "2026-12-17T13:19:26.484Z",
+          "sha256": "6c649d0818acf96fa2b11054beb1ac0ce628865f8b572ce11c78082c5c379d6c",
+          "mime": "application/pdf",
+          "bytes": 21177,
+          "archivpfad": "archiv/6c/6c649d0818acf96fa2b11054beb1ac0ce628865f8b572ce11c78082c5c379d6c.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer: 440 v. H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03462013",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://holtriem.de/wp-content/uploads/2026/02/Gemeinde-Schweindorf-G-01-6-2026.pdf",
+          "abgerufen": "2026-12-17T13:19:26.484Z",
+          "sha256": "6c649d0818acf96fa2b11054beb1ac0ce628865f8b572ce11c78082c5c379d6c",
+          "mime": "application/pdf",
+          "bytes": 21177,
+          "archivpfad": "archiv/6c/6c649d0818acf96fa2b11054beb1ac0ce628865f8b572ce11c78082c5c379d6c.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A: 350 v. H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03462013",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 260,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://holtriem.de/wp-content/uploads/2026/02/Gemeinde-Schweindorf-G-01-6-2026.pdf",
+          "abgerufen": "2026-12-17T13:19:26.484Z",
+          "sha256": "6c649d0818acf96fa2b11054beb1ac0ce628865f8b572ce11c78082c5c379d6c",
+          "mime": "application/pdf",
+          "bytes": 21177,
+          "archivpfad": "archiv/6c/6c649d0818acf96fa2b11054beb1ac0ce628865f8b572ce11c78082c5c379d6c.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer B: 260 v. H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.holtriem.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.gemeinde-schweindorf.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/03/Gemeinde-Schweindorf-Haushaltsplan-2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/09/Bekanntmachung-Ergebnis-Gemeinderatswahl-Schweindorf.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2025/01/Beispiel_eines_GrSt_Aequi_Bescheides_01012022.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/02/Gemeinde-Schweindorf-G-01-6-2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 260"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2019/07/Gemeinde-Schweindorf-B-06-6.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2019/07/Gemeinde-Schweindorf-B-02-7.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2017/05/G-02-6.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2017/05/G-03-6.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2017/05/G-05-6.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/03/Samtgemeinde-Holtriem-Haushaltsplan-2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/03/Gemeinde-Blomberg-Haushaltsplan-2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/03/Gemeinde-Eversmeer-Haushaltsplan-2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/03/Gemeinde-Nenndorf-Haushaltsplan-2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/03/Gemeinde-Neuschoo-Haushaltsplan-2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/03/Gemeinde-Ochtersum-Haushaltsplan-2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:19:31.777Z",
+  "abgleich": [
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 260
+    },
+    {
+      "jahr": 2026,
+      "status": "bestaetigt",
+      "gefunden": 260
+    }
+  ]
+}

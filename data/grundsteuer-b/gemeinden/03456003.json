@@ -1,0 +1,325 @@
+{
+  "gemeinde": {
+    "ags": "03456003",
+    "name": "Engden",
+    "landkreis": "Grafschaft Bentheim"
+  },
+  "websites": [
+    "http://www.schuettorf.de/",
+    "https://www.schuettorf.de/samtgemeinde/engden/"
+  ],
+  "belege": [
+    {
+      "ags": "03456003",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 355,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schuettorf.de/wp-content/uploads/2025/03/Haushaltsplan-Engden-2025-komprimiert.pdf",
+          "abgerufen": "2026-12-17T13:13:47.100Z",
+          "sha256": "ef19ba10d8796c879abe3b2d174cf920b57059c55d2bbc540535c772453bba82",
+          "mime": "application/pdf",
+          "bytes": 9468161,
+          "archivpfad": "archiv/95/95ab87bb01c0038ce234b495b4d5f4720fec1559ab58ba81cf454d5937c64d23.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "95ab87bb01c0038ce234b495b4d5f4720fec1559ab58ba81cf454d5937c64d23"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 355 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03456003",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 355,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schuettorf.de/wp-content/uploads/2026/07/20.21.022026-0001-Gemeinde-Engden-Nachtragshaushalt-2026-10.07.2026-Haushaltsplan-1.-Nacht.pdf",
+          "abgerufen": "2026-12-17T13:13:42.944Z",
+          "sha256": "faaa263ad6e9eee6c9dc1af836c2c4dd7610dd13708a17814e0dd5a1c2edfdce",
+          "mime": "application/pdf",
+          "bytes": 2214405,
+          "archivpfad": "archiv/fa/faaa263ad6e9eee6c9dc1af836c2c4dd7610dd13708a17814e0dd5a1c2edfdce.pdf"
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 355 v.H",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03456003",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 200,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schuettorf.de/wp-content/uploads/2025/03/Haushaltsplan-Engden-2025-komprimiert.pdf",
+          "abgerufen": "2026-12-17T13:13:47.100Z",
+          "sha256": "ef19ba10d8796c879abe3b2d174cf920b57059c55d2bbc540535c772453bba82",
+          "mime": "application/pdf",
+          "bytes": 9468161,
+          "archivpfad": "archiv/95/95ab87bb01c0038ce234b495b4d5f4720fec1559ab58ba81cf454d5937c64d23.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "95ab87bb01c0038ce234b495b4d5f4720fec1559ab58ba81cf454d5937c64d23"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 200 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03456003",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 200,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schuettorf.de/wp-content/uploads/2026/07/20.21.022026-0001-Gemeinde-Engden-Nachtragshaushalt-2026-10.07.2026-Haushaltsplan-1.-Nacht.pdf",
+          "abgerufen": "2026-12-17T13:13:42.944Z",
+          "sha256": "faaa263ad6e9eee6c9dc1af836c2c4dd7610dd13708a17814e0dd5a1c2edfdce",
+          "mime": "application/pdf",
+          "bytes": 2214405,
+          "archivpfad": "archiv/fa/faaa263ad6e9eee6c9dc1af836c2c4dd7610dd13708a17814e0dd5a1c2edfdce.pdf"
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A 200 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03456003",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 200,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schuettorf.de/wp-content/uploads/2025/03/Haushaltsplan-Engden-2025-komprimiert.pdf",
+          "abgerufen": "2026-12-17T13:13:47.100Z",
+          "sha256": "ef19ba10d8796c879abe3b2d174cf920b57059c55d2bbc540535c772453bba82",
+          "mime": "application/pdf",
+          "bytes": 9468161,
+          "archivpfad": "archiv/95/95ab87bb01c0038ce234b495b4d5f4720fec1559ab58ba81cf454d5937c64d23.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "95ab87bb01c0038ce234b495b4d5f4720fec1559ab58ba81cf454d5937c64d23"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 200 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03456003",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 200,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schuettorf.de/wp-content/uploads/2026/07/20.21.022026-0001-Gemeinde-Engden-Nachtragshaushalt-2026-10.07.2026-Haushaltsplan-1.-Nacht.pdf",
+          "abgerufen": "2026-12-17T13:13:42.944Z",
+          "sha256": "faaa263ad6e9eee6c9dc1af836c2c4dd7610dd13708a17814e0dd5a1c2edfdce",
+          "mime": "application/pdf",
+          "bytes": 2214405,
+          "archivpfad": "archiv/fa/faaa263ad6e9eee6c9dc1af836c2c4dd7610dd13708a17814e0dd5a1c2edfdce.pdf"
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer B 200 v.H",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.schuettorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.schuettorf.de/samtgemeinde/engden/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2026/07/20.21.022026-0001-Gemeinde-Engden-Nachtragshaushalt-2026-10.07.2026-Haushaltsplan-1.-Nacht.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 200"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2026/02/Haushaltsplan-Engden-2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 200"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2025/03/Haushaltsplan-Engden-2025-komprimiert.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 200"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2024/03/Haushaltsplan-Engden-2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2023/03/Haushaltsplan-Engden-2023.pdf",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2022/04/Haushaltsplan-2022-komplett.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2021/04/Haushaltsplan_2021_Endfassung_GemeindeEngden.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2021/04/Haushaltsplan_2020_Endfassung_GemeindeEngden.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2026/11/Aufwandsentschaedigungssatzung-Engden.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2026/04/10.20.062024-0006-Ortsrecht-Stadt-Schuettorf-01.04.2026-Satzung-Satzung-Erhebung-Spielgeraetes.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2026/03/20.02.002025-0001-Verwaltungskostensatzungen-06.03.2026-Satzung-Verwaltungskostensatzung-SG-.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2026/03/20.02.002025-0001-Verwaltungskostensatzungen-18.03.2026-Satzung-Verwaltungskostensatzung-Sta.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2021/07/Wahlwerbungssatzung-Engden.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2026/11/Aufwandsentschaedigungssatzung-Samtgemeinde.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.schuettorf.de/wp-content/uploads/2025/01/Satzung-ueber-Aufwandsentsch.-und-Auslagenersatz-fuer-Mitglieder-der-.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:14:19.401Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 285
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 285
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 285
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 285
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 355
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 355
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 200
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 200
+    }
+  ]
+}

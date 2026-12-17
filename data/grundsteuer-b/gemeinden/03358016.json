@@ -1,0 +1,297 @@
+{
+  "gemeinde": {
+    "ags": "03358016",
+    "name": "Munster",
+    "landkreis": "Heidekreis"
+  },
+  "websites": [
+    "https://www.munster.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03358016",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.munster.de/PortalData/1/Resources/dokumente/fg11-zentrales/verkuendungsblatt/Nr._33_Bekanntmachung_Haushaltssatzung_2024.pdf",
+          "abgerufen": "2026-12-17T13:03:26.116Z",
+          "sha256": "e7d2954c9ac9db48b9a65b621352200490ab3bd600a024b9a9533f5d06d9b003",
+          "mime": "application/pdf",
+          "bytes": 494491,
+          "archivpfad": "archiv/e7/e7d2954c9ac9db48b9a65b621352200490ab3bd600a024b9a9533f5d06d9b003.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 430 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03358016",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.munster.de/PortalData/1/Resources//HebesatzsatzungNEU.pdf",
+          "abgerufen": "2026-12-17T13:03:29.495Z",
+          "sha256": "8191159d2c527fedf590129926af1f20a5d215df61f230c4a612a5fc9a2a7126",
+          "mime": "application/pdf",
+          "bytes": 423051,
+          "archivpfad": "archiv/81/8191159d2c527fedf590129926af1f20a5d215df61f230c4a612a5fc9a2a7126.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 430 v.H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03358016",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.munster.de/PortalData/1/Resources/dokumente/fg11-zentrales/verkuendungsblatt/Nr._33_Bekanntmachung_Haushaltssatzung_2024.pdf",
+          "abgerufen": "2026-12-17T13:03:26.116Z",
+          "sha256": "e7d2954c9ac9db48b9a65b621352200490ab3bd600a024b9a9533f5d06d9b003",
+          "mime": "application/pdf",
+          "bytes": 494491,
+          "archivpfad": "archiv/e7/e7d2954c9ac9db48b9a65b621352200490ab3bd600a024b9a9533f5d06d9b003.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 500 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03358016",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 610,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.munster.de/PortalData/1/Resources//HebesatzsatzungNEU.pdf",
+          "abgerufen": "2026-12-17T13:03:29.495Z",
+          "sha256": "8191159d2c527fedf590129926af1f20a5d215df61f230c4a612a5fc9a2a7126",
+          "mime": "application/pdf",
+          "bytes": 423051,
+          "archivpfad": "archiv/81/8191159d2c527fedf590129926af1f20a5d215df61f230c4a612a5fc9a2a7126.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 610 v.H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03358016",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.munster.de/PortalData/1/Resources/dokumente/fg11-zentrales/verkuendungsblatt/Nr._33_Bekanntmachung_Haushaltssatzung_2024.pdf",
+          "abgerufen": "2026-12-17T13:03:26.116Z",
+          "sha256": "e7d2954c9ac9db48b9a65b621352200490ab3bd600a024b9a9533f5d06d9b003",
+          "mime": "application/pdf",
+          "bytes": 494491,
+          "archivpfad": "archiv/e7/e7d2954c9ac9db48b9a65b621352200490ab3bd600a024b9a9533f5d06d9b003.pdf"
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 500 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03358016",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 610,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.munster.de/PortalData/1/Resources//HebesatzsatzungNEU.pdf",
+          "abgerufen": "2026-12-17T13:03:29.495Z",
+          "sha256": "8191159d2c527fedf590129926af1f20a5d215df61f230c4a612a5fc9a2a7126",
+          "mime": "application/pdf",
+          "bytes": 423051,
+          "archivpfad": "archiv/81/8191159d2c527fedf590129926af1f20a5d215df61f230c4a612a5fc9a2a7126.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 610 v.H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.munster.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.munster.de/PortalData/1/Resources//Nr._58_Bekanntmachung_ueber_die_aufkommensneutralen_Grundsteuer-Hebesaetze.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.munster.de/PortalData/1/Resources/dokumente/fg11-zentrales/verkuendungsblatt/Nr._33_Bekanntmachung_Haushaltssatzung_2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 500"
+    },
+    {
+      "url": "https://www.munster.de/PortalData/1/Resources//Nr._94_Haushaltssatzung_und_Bekanntmachung_der_Haushaltssatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.munster.de/PortalData/1/Resources//Nr._68_Haushaltssatzung_2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.munster.de/PortalData/1/Resources//HebesatzsatzungNEU.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 610"
+    },
+    {
+      "url": "https://www.munster.de/PortalData/1/Resources//Nr._57_Festsetzung_der_Hebesaetze.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 610"
+    },
+    {
+      "url": "https://www.munster.de/PortalData/1/Resources//Nr._83_HeideGeo_Verwaltungs-GmbH_-_Jahresabschluss_2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.munster.de/PortalData/1/Resources//Nr._114_Berichtigung_der_Wahlbekanntmachung_der_Stadt_Munster_vom_16.09.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.munster.de/PortalData/1/Resources//Nr._111_Wahlbekanntmachung_zur_Kommunalwahl_am_13.09.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.munster.de/PortalData/1/Resources//Nr._89_Bekanntmachung_zur_Kommunalwahl_am_13._September_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.munster.de/PortalData/1/Resources//Nr._82_HeideGeo_GmbH___Co._KG_-_Jahresabschluss_2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.munster.de/PortalData/1/Resources//Nr._81_Jahresabschluss_2020.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.munster.de/PortalData/1/Resources//Nr._62_Bekanntmachung_Waehlerverzeichnis_und_Wahlscheine.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.munster.de/PortalData/1/Resources//Nr._123._Bekanntmachung_HeideGeo_Verwaltung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.munster.de/PortalData/1/Resources/dokumente/fg11-zentrales/verkuendungsblatt/Nr._54_Bekanntmachung_-_Verwaltungsrichtlinien.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:03:37.568Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 500
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 610
+    }
+  ]
+}

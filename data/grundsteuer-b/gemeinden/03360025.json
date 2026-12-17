@@ -1,0 +1,476 @@
+{
+  "gemeinde": {
+    "ags": "03360025",
+    "name": "Uelzen",
+    "landkreis": "Uelzen"
+  },
+  "websites": [
+    "https://www.hansestadt-uelzen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03360025",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 435,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/4/2/e/4/42e4bea53c5220a8a924a575ed23c1cbb1b9b3e0/Haushaltsplan_2023.pdf",
+          "abgerufen": "2026-12-17T13:08:08.891Z",
+          "sha256": "6bdbba7bdd50040d59886757047e106f9c642b19394ed2cc9b4c790d4b08e1ab",
+          "mime": "application/pdf",
+          "bytes": 12641890,
+          "archivpfad": "archiv/2b/2b123078fd5e086f19a9cbe20388689bdf43a88ae1bf57ae8f07a96c96db72f1.pdf",
+          "auszug": {
+            "seiten": [
+              10
+            ],
+            "sha256": "2b123078fd5e086f19a9cbe20388689bdf43a88ae1bf57ae8f07a96c96db72f1"
+          }
+        },
+        "seite": 10,
+        "zitat": "Gewerbesteuer 435 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360025",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 435,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/e/3/0/a/e30acb090a2f9cf5d257ddf72e8a9d70e4f2cd4b/Haushaltsplan_2024.pdf",
+          "abgerufen": "2026-12-17T13:07:44.308Z",
+          "sha256": "0eac957c127189fa01b8460c693b6e7e3d33f56b9ec9457f9f0973ebfa55e4fb",
+          "mime": "application/pdf",
+          "bytes": 37715311,
+          "archivpfad": "archiv/81/810ca01bb2936c895452845b71610847e2b12341638da9c0b7f9a1d1deaa6e05.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "810ca01bb2936c895452845b71610847e2b12341638da9c0b7f9a1d1deaa6e05"
+          }
+        },
+        "seite": 8,
+        "zitat": "Gewerbesteuer 435 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360025",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 435,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/d/9/c/3/d9c3482d84bd77ae91c2c244f078458c78490f10/Hebesatzsatzung_2025_fuer_Veroeffentlichung_-_16.12.2024_-__-_Sonstiges.pdf",
+          "abgerufen": "2026-12-17T13:06:55.291Z",
+          "sha256": "7cae8a8d8ead229e97d61cad2effdad02ea339ecae06f3c082f5b9cc4a8fafe8",
+          "mime": "application/pdf",
+          "bytes": 48955,
+          "archivpfad": "archiv/7c/7cae8a8d8ead229e97d61cad2effdad02ea339ecae06f3c082f5b9cc4a8fafe8.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 435 v.H.",
+        "jahresangabe": "tritt am 1. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03360025",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 435,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/8/7/e/8/87e8acff0b9833276043efffd00f362b5a31802a/Doppelhaushalt_2026-2027_-_digitale_Version.pdf",
+          "abgerufen": "2026-12-17T13:07:00.449Z",
+          "sha256": "ffe877c11ff330062e7f3e8879d6274884d4a3e973f4ee455edd61788c327373",
+          "mime": "application/pdf",
+          "bytes": 41702637,
+          "archivpfad": "archiv/75/754f6f84e9158ee9140292a100b4fb58bedd4c3cd148c2d1c01b2414a3f54194.pdf",
+          "auszug": {
+            "seiten": [
+              11
+            ],
+            "sha256": "754f6f84e9158ee9140292a100b4fb58bedd4c3cd148c2d1c01b2414a3f54194"
+          }
+        },
+        "seite": 11,
+        "zitat": "Gewerbesteuer 435 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03360025",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/4/2/e/4/42e4bea53c5220a8a924a575ed23c1cbb1b9b3e0/Haushaltsplan_2023.pdf",
+          "abgerufen": "2026-12-17T13:08:08.891Z",
+          "sha256": "6bdbba7bdd50040d59886757047e106f9c642b19394ed2cc9b4c790d4b08e1ab",
+          "mime": "application/pdf",
+          "bytes": 12641890,
+          "archivpfad": "archiv/2b/2b123078fd5e086f19a9cbe20388689bdf43a88ae1bf57ae8f07a96c96db72f1.pdf",
+          "auszug": {
+            "seiten": [
+              10
+            ],
+            "sha256": "2b123078fd5e086f19a9cbe20388689bdf43a88ae1bf57ae8f07a96c96db72f1"
+          }
+        },
+        "seite": 10,
+        "zitat": "Grundsteuer A) 450 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360025",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/e/3/0/a/e30acb090a2f9cf5d257ddf72e8a9d70e4f2cd4b/Haushaltsplan_2024.pdf",
+          "abgerufen": "2026-12-17T13:07:44.308Z",
+          "sha256": "0eac957c127189fa01b8460c693b6e7e3d33f56b9ec9457f9f0973ebfa55e4fb",
+          "mime": "application/pdf",
+          "bytes": 37715311,
+          "archivpfad": "archiv/81/810ca01bb2936c895452845b71610847e2b12341638da9c0b7f9a1d1deaa6e05.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "810ca01bb2936c895452845b71610847e2b12341638da9c0b7f9a1d1deaa6e05"
+          }
+        },
+        "seite": 8,
+        "zitat": "Grundsteuer A) 450 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360025",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 475,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/d/9/c/3/d9c3482d84bd77ae91c2c244f078458c78490f10/Hebesatzsatzung_2025_fuer_Veroeffentlichung_-_16.12.2024_-__-_Sonstiges.pdf",
+          "abgerufen": "2026-12-17T13:06:55.291Z",
+          "sha256": "7cae8a8d8ead229e97d61cad2effdad02ea339ecae06f3c082f5b9cc4a8fafe8",
+          "mime": "application/pdf",
+          "bytes": 48955,
+          "archivpfad": "archiv/7c/7cae8a8d8ead229e97d61cad2effdad02ea339ecae06f3c082f5b9cc4a8fafe8.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 475 v.H.",
+        "jahresangabe": "tritt am 1. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03360025",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 475,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/8/7/e/8/87e8acff0b9833276043efffd00f362b5a31802a/Doppelhaushalt_2026-2027_-_digitale_Version.pdf",
+          "abgerufen": "2026-12-17T13:07:00.449Z",
+          "sha256": "ffe877c11ff330062e7f3e8879d6274884d4a3e973f4ee455edd61788c327373",
+          "mime": "application/pdf",
+          "bytes": 41702637,
+          "archivpfad": "archiv/75/754f6f84e9158ee9140292a100b4fb58bedd4c3cd148c2d1c01b2414a3f54194.pdf",
+          "auszug": {
+            "seiten": [
+              11
+            ],
+            "sha256": "754f6f84e9158ee9140292a100b4fb58bedd4c3cd148c2d1c01b2414a3f54194"
+          }
+        },
+        "seite": 11,
+        "zitat": "Grundsteuer A) 475 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03360025",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/4/2/e/4/42e4bea53c5220a8a924a575ed23c1cbb1b9b3e0/Haushaltsplan_2023.pdf",
+          "abgerufen": "2026-12-17T13:08:08.891Z",
+          "sha256": "6bdbba7bdd50040d59886757047e106f9c642b19394ed2cc9b4c790d4b08e1ab",
+          "mime": "application/pdf",
+          "bytes": 12641890,
+          "archivpfad": "archiv/2b/2b123078fd5e086f19a9cbe20388689bdf43a88ae1bf57ae8f07a96c96db72f1.pdf",
+          "auszug": {
+            "seiten": [
+              10
+            ],
+            "sha256": "2b123078fd5e086f19a9cbe20388689bdf43a88ae1bf57ae8f07a96c96db72f1"
+          }
+        },
+        "seite": 10,
+        "zitat": "(Grundsteuer B) 450 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360025",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/e/3/0/a/e30acb090a2f9cf5d257ddf72e8a9d70e4f2cd4b/Haushaltsplan_2024.pdf",
+          "abgerufen": "2026-12-17T13:07:44.308Z",
+          "sha256": "0eac957c127189fa01b8460c693b6e7e3d33f56b9ec9457f9f0973ebfa55e4fb",
+          "mime": "application/pdf",
+          "bytes": 37715311,
+          "archivpfad": "archiv/81/810ca01bb2936c895452845b71610847e2b12341638da9c0b7f9a1d1deaa6e05.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "810ca01bb2936c895452845b71610847e2b12341638da9c0b7f9a1d1deaa6e05"
+          }
+        },
+        "seite": 8,
+        "zitat": "(Grundsteuer B) 450 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360025",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 475,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/d/9/c/3/d9c3482d84bd77ae91c2c244f078458c78490f10/Hebesatzsatzung_2025_fuer_Veroeffentlichung_-_16.12.2024_-__-_Sonstiges.pdf",
+          "abgerufen": "2026-12-17T13:06:55.291Z",
+          "sha256": "7cae8a8d8ead229e97d61cad2effdad02ea339ecae06f3c082f5b9cc4a8fafe8",
+          "mime": "application/pdf",
+          "bytes": 48955,
+          "archivpfad": "archiv/7c/7cae8a8d8ead229e97d61cad2effdad02ea339ecae06f3c082f5b9cc4a8fafe8.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 475 v.H.",
+        "jahresangabe": "tritt am 1. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03360025",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 475,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/8/7/e/8/87e8acff0b9833276043efffd00f362b5a31802a/Doppelhaushalt_2026-2027_-_digitale_Version.pdf",
+          "abgerufen": "2026-12-17T13:07:00.449Z",
+          "sha256": "ffe877c11ff330062e7f3e8879d6274884d4a3e973f4ee455edd61788c327373",
+          "mime": "application/pdf",
+          "bytes": 41702637,
+          "archivpfad": "archiv/75/754f6f84e9158ee9140292a100b4fb58bedd4c3cd148c2d1c01b2414a3f54194.pdf",
+          "auszug": {
+            "seiten": [
+              11
+            ],
+            "sha256": "754f6f84e9158ee9140292a100b4fb58bedd4c3cd148c2d1c01b2414a3f54194"
+          }
+        },
+        "seite": 11,
+        "zitat": "(Grundsteuer B) 475 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.hansestadt-uelzen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/d/9/c/3/d9c3482d84bd77ae91c2c244f078458c78490f10/Hebesatzsatzung_2025_fuer_Veroeffentlichung_-_16.12.2024_-__-_Sonstiges.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 475"
+    },
+    {
+      "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/2/d/8/7/2d87e5a10b3fa46012fa8c7db8556907fac1955c/Ortsrecht-Inhaltsverzeichnis-Internet.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/3/5/a/7/35a7d4549255aa2fff86a44722165adbfe29052a/Bekanntmachung_Wahlergebnisse_der_Kommunalwahlen_am_13.09.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/b/8/3/4/b834acb78359384945d206ac2ac86be16a828988/Wahlbekanntmachung_2026_Auffoderung_zur_Einreichung_von_Wahlvorschlaegen.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/1/d/f/4/1df4f4d30920268ddd4899fe582a9e73cdf000f0/Bekanntmachungen%20VOL.A%202009.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/8/7/e/8/87e8acff0b9833276043efffd00f362b5a31802a/Doppelhaushalt_2026-2027_-_digitale_Version.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 475"
+    },
+    {
+      "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/a/d/1/9/ad1990a6e7b89170e0fe0361d00505e924e8c770/Haushaltsplan_2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 475"
+    },
+    {
+      "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/e/3/0/a/e30acb090a2f9cf5d257ddf72e8a9d70e4f2cd4b/Haushaltsplan_2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 450"
+    },
+    {
+      "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/4/2/e/4/42e4bea53c5220a8a924a575ed23c1cbb1b9b3e0/Haushaltsplan_2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 450"
+    },
+    {
+      "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/c/3/f/a/c3fa4938b162e88abd09d56286633049a6054a62/2.1.02_-_Satzung_ueber_die_Erhebung_von_Beitraegen_nach___6_des_Nieders._Kommunalabgabengesetz_fuer_strassenbauliche_Massnahmen.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/1/5/2/6/15267b747417dbe63eb2b0c796fcfe9a118f7e6e/2.1.04%20-%20Hundesteuersatzung%20der%20Hansestadt%20Uelzen.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/7/c/6/3/7c63f19e68a5dadac98288f71690e048193c7cae/2.1.06%20-%20Vergn%C3%BCgungssteuersatzung%20der%20Hansestadt%20Uelzen.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/7/6/7/6/7676bcbef342026f16a9740398ea9476993dd980/6.3.01_-_Friedhofssatzung_der_Hansestadt_Uelzen.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/a/a/4/4/aa44154f36aa089572942cc9fca2b1606ca02ff3/7.1.03_-_Kalkulation_der_Strassenreinigungsgebuehren_2024_-_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-uelzen.de/_Resources/Persistent/2/7/7/7/2777e9bd02cc24750ae773d05c908a6823ad2389/7.3.02_-_Entwaesserungsabgabensatzung_%28Satzung_ueber_die_Erhebung_von_Beitraegen_und_Gebuehren_fuer_die_zentrale_Entwaesserung%29.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:08:19.764Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 435
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 435
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 435
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 475
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 475
+    }
+  ]
+}

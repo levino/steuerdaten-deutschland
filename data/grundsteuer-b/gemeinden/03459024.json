@@ -1,0 +1,277 @@
+{
+  "gemeinde": {
+    "ags": "03459024",
+    "name": "Melle",
+    "landkreis": "Osnabrück"
+  },
+  "websites": [
+    "https://www.melle.info/"
+  ],
+  "belege": [
+    {
+      "ags": "03459024",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 405,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.melle.info/medien/dokumente/satzung_ueber_die_festsetzung_der_hebesaetze_fuer_die_realsteuern_hebesatzsatzung_der_stadt_melle.pdf?20250103092412",
+          "abgerufen": "2026-12-17T13:17:30.043Z",
+          "sha256": "61a0acf725e3971cdbc80143b6b3629e88712f364637f6a62a119c3dcb4562ba",
+          "mime": "application/pdf",
+          "bytes": 324217,
+          "archivpfad": "archiv/61/61a0acf725e3971cdbc80143b6b3629e88712f364637f6a62a119c3dcb4562ba.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 405 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03459024",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 365,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.melle.info/medien/dokumente/bekanntgabe_der_aufkommensneutralen_hebesaetze_fuer_die_grundsteuer_des_haushaltsjahres_2025_der_stadt_melle.pdf?20250103093148",
+          "abgerufen": "2026-12-17T13:17:29.418Z",
+          "sha256": "6f4c3dd42a44cc9f044fa5c7272d5b17b521809dbde5480d2a941c4e5faf45d9",
+          "mime": "application/pdf",
+          "bytes": 251894,
+          "archivpfad": "archiv/6f/6f4c3dd42a44cc9f044fa5c7272d5b17b521809dbde5480d2a941c4e5faf45d9.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 365 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03459024",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.melle.info/medien/dokumente/bekanntgabe_der_aufkommensneutralen_hebesaetze_fuer_die_grundsteuer_des_haushaltsjahres_2025_der_stadt_melle.pdf?20250103093148",
+          "abgerufen": "2026-12-17T13:17:29.418Z",
+          "sha256": "6f4c3dd42a44cc9f044fa5c7272d5b17b521809dbde5480d2a941c4e5faf45d9",
+          "mime": "application/pdf",
+          "bytes": 251894,
+          "archivpfad": "archiv/6f/6f4c3dd42a44cc9f044fa5c7272d5b17b521809dbde5480d2a941c4e5faf45d9.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 310 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03459024",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 365,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.melle.info/medien/dokumente/bekanntgabe_der_aufkommensneutralen_hebesaetze_fuer_die_grundsteuer_des_haushaltsjahres_2025_der_stadt_melle.pdf?20250103093148",
+          "abgerufen": "2026-12-17T13:17:29.418Z",
+          "sha256": "6f4c3dd42a44cc9f044fa5c7272d5b17b521809dbde5480d2a941c4e5faf45d9",
+          "mime": "application/pdf",
+          "bytes": 251894,
+          "archivpfad": "archiv/6f/6f4c3dd42a44cc9f044fa5c7272d5b17b521809dbde5480d2a941c4e5faf45d9.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 365 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03459024",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.melle.info/medien/dokumente/bekanntgabe_der_aufkommensneutralen_hebesaetze_fuer_die_grundsteuer_des_haushaltsjahres_2025_der_stadt_melle.pdf?20250103093148",
+          "abgerufen": "2026-12-17T13:17:29.418Z",
+          "sha256": "6f4c3dd42a44cc9f044fa5c7272d5b17b521809dbde5480d2a941c4e5faf45d9",
+          "mime": "application/pdf",
+          "bytes": 251894,
+          "archivpfad": "archiv/6f/6f4c3dd42a44cc9f044fa5c7272d5b17b521809dbde5480d2a941c4e5faf45d9.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 310 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.melle.info/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.melle.info/medien/dokumente/bekanntgabe_der_aufkommensneutralen_hebesaetze_fuer_die_grundsteuer_des_haushaltsjahres_2025_der_stadt_melle.pdf?20250103093148",
+      "ergebnis": "Regel: GrSt B 2024: 365, 2025: 310"
+    },
+    {
+      "url": "https://www.melle.info/medien/dokumente/satzung_ueber_die_festsetzung_der_hebesaetze_fuer_die_realsteuern_hebesatzsatzung_der_stadt_melle.pdf?20250103092412",
+      "ergebnis": "Regel: GrSt B 2025: 310"
+    },
+    {
+      "url": "https://www.melle.info/medien/dokumente/infoblatt_aenderung_grundsteuer.pdf?20250110094952",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.melle.info/medien/dokumente/infoblatt_fa_os_land_hinweise_zur_grundsteuer.pdf?20250110095152",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.melle.info/medien/dokumente/vordruck_sepa_lastschrift_grundsteuer.pdf?20260401123337",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.melle.info/downloads/datei/YmMzNTJhNzhhNGU3ODdlNzhyRlJjcUtkZXlybHY2NXhrNGt6VkZ1QjhwWGlyazd0a0p2RWd6cFpodzd4OWNKTGNWdGt2U1p4TnlEZ29VOWR1ZFZWdDNNN0taZW1MSU0xS1JJQm1ubUhNaWpmb1hKaDkzemdyd3dKQThWNmxwMm9QR0J3ZXJqM0lxOUNvSVgyUWhXK2tqWng2ZDl6cGZ0YklBd1pIQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.melle.info/downloads/datei/ZTc3Y2JhMzEyMmNlMzU3OEpQVU05YTVxZzFuSm52OVIxS3RYL0FQVUgvRXRnOE1kSThCVjhHM2JRL3pQTllhblNxL2tUa3U2cThxKzdaNXFUZithbXZNVGEwaDFpMXphZWY2MlhINXVIdnFtMFpxN1EwRTR5c2N3aW1XWHIyTmNDS0FCc0pGdTFyWnVLYmhOS2ZtMFRVMGVLTThrSzk1SDY4dTZSZz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.melle.info/downloads/datei/YzcwNWU1NDc3Y2JlNGE0M3pyaWFITjRMUDkxVXdlKzJGeno5VHhQWi9YQ1BWOUpvU20vQ0VaZElZUjNSZ0toWXhvZWt3amM0NCtzS2JPREFCTVNaMFlkZVRxWnl5RlZwZ3U4Y2Z0ZGViN0pETFpHeHhXWGFtQ0J3Ujl0cEk1dzBMUklVMVkzdC9LNjhSZS9nNWtMMUFvd1FuZmU4SG9uckk5c3RNZz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.melle.info/downloads/datei/MzI4OTJjZDg3NmM5MDRjY1A3dmtNRmJwUTJBL091cEtLcmFHMTU0cUhuajdRL1R3SzZCcFRwNzZpQW9ORW9VcmM0SGFiTnlqMlkrakRlYWhJY2VMK1BPbHZwb1dzNThVYi9UaUk4RlVWYi94blNXOVNmQ1ZkTzRZWmZOclhKQVVwcklZeW5tcTBxSWllaEc2SXU1blpnaCtVbEFwTElpSHNZUDdwZz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.melle.info/downloads/datei/MmMwMjQyMzg1ZDllZGJmMGtwMXl4WURsUDJqUzhNdTNvS2JLZ1hCcW9lSFNWNDNIOFh4YjJaZkJLRVB0VXFFMGUzRm01RmhTOTFxMFBHY2pOb3hHMlY1WVE5elNJWnV3eXVhOWkrSThQVkxYck1FVVdrc2pOOUNpNHZWM052cEFrNEJqWHdKQ2xDTndqK0MwV1Q5akZNdmlJVUMzMkxyVEZoWWtYZz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.melle.info/downloads/datei/ZDY0ZGYyOTE5YjVmZTNjN3QrVzhtTmpPR3Q2WHF6NGZ0Z2NEdVRUbUpma3Z6cVN5L2JaUGZhKzlyNWlRNSt5cUd1YklDSFNCVjNMUFpLU1RvMWVNbjlUT2I1Z1FST0p6TG53SFpXcEhjSzdad05qK1VLZnlSeENDTFZ4L2lVWnhuaG9iYWwxOFZkTVRCV3d2Q1pVb0ZzNlFka3QrNjB4ayswOVFOQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.melle.info/downloads/datei/YTJlZDgzN2NlZWQ1MjdjN0d6b2VYUW1VS0V2OFdTOUFyZERnUmNxWXVUMVRtZkpsRTFLdkNPb3UvWDhuNW9rTkZWYmJoQU9uNzdNTWkralNraEhrTlE0UXZxRkZ0R2JNaG1Ma3labUkwaGFPanRnSGZOMkN6c2crNGtKL1UxMmJrSTNKZmJ4M3Z3bnErWXNBZSs4bHZsdDdjZ1Z1YmFZOWZrNWNJZz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.melle.info/downloads/datei/YmM5ZjU4NjliOGRkOGE5MDgrSlN4elFwaFdYN0dQV3JxbnZmeVB6S0txOVVmSGNJcWZORUxRdWlTSUhkeGN1eTdlQkpReTYyeUEzd1VTY3AxYmhPblZXeTNwa2wzYzBEL0FFbWwwM3VnSjl5cFRUYWhvanMzL0V3OFJlWnA0bUdxRWViY0dZc04rZStvM1RucWNQejNWY0dDUkoxbkR6R0haS2VvUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.melle.info/downloads/datei/MDZhM2JiOTlmZmZmNTI5NytxaVhOMENpRWRnZUE1VlU2Q3hxQVV3OGxJSnFqTndjY2E1RjRBcGcxSmlabVJYVVREWVhQNTlhZXNyK2RiaDhUbWkyQmE2RitKYUg0aXlxemlXZFlZdE9Cd2xrdzJaZzMrOXhUbm1MYkh6ZCtxRjlIQjNRcGZ3M0F5cDBGdnVLYkRZZUtZenQ1V2hkUE1MNFRsWGpMUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.melle.info/downloads/datei/ZGQwNGVkMWE2MGNmZDIxNUMvTzliUGdSMEJKWC9OR24yVXlYWjRGZXQvTlZybnh5ZUJ4dkpBRXlWQ2tOUEsvd0hxQ3p0VHEzSkgycFJFSnkrWDU5K1lJa3VNT2ZhTEM3dDZCRzJuaFI3QlZsSVo0SXVsY0tUWnRrTVhKeVlyQVZwaWtPVS94V3Btb1pCclo5L3VYc1ZVZWtZUXl2TlJJK0NFT2RJZz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:17:36.977Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 305
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 305
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 305
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 305
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 305
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 305
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 345
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 345
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 345
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 345
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 345
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 345
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 345
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 345
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 365
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 310
+    }
+  ]
+}

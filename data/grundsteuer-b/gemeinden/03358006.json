@@ -1,0 +1,242 @@
+{
+  "gemeinde": {
+    "ags": "03358006",
+    "name": "Eickeloh",
+    "landkreis": "Heidekreis"
+  },
+  "websites": [
+    "http://www.ahlden.de/",
+    "http://www.ahlden.info/"
+  ],
+  "belege": [
+    {
+      "ags": "03358006",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-2025.pdf?cid=6y7",
+          "abgerufen": "2026-12-17T13:02:57.460Z",
+          "sha256": "83c6e8f3de3f67fa930b9395637eb864ef6764874c3f2745beeb699c63be5b76",
+          "mime": "application/pdf",
+          "bytes": 127147,
+          "archivpfad": "archiv/83/83c6e8f3de3f67fa930b9395637eb864ef6764874c3f2745beeb699c63be5b76.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer auf 360 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03358006",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 263,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-2025.pdf?cid=6y7",
+          "abgerufen": "2026-12-17T13:02:57.460Z",
+          "sha256": "83c6e8f3de3f67fa930b9395637eb864ef6764874c3f2745beeb699c63be5b76",
+          "mime": "application/pdf",
+          "bytes": 127147,
+          "archivpfad": "archiv/83/83c6e8f3de3f67fa930b9395637eb864ef6764874c3f2745beeb699c63be5b76.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) auf 263 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03358006",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 263,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-2025.pdf?cid=6y7",
+          "abgerufen": "2026-12-17T13:02:57.460Z",
+          "sha256": "83c6e8f3de3f67fa930b9395637eb864ef6764874c3f2745beeb699c63be5b76",
+          "mime": "application/pdf",
+          "bytes": 127147,
+          "archivpfad": "archiv/83/83c6e8f3de3f67fa930b9395637eb864ef6764874c3f2745beeb699c63be5b76.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) auf 263 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.ahlden.de/",
+      "ergebnis": "6 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.ahlden.info/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-2025.pdf?cid=6y7",
+      "ergebnis": "Regel: GrSt B 2025: 263"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2026/amtsblatt-23-2026.pdf?cid=b7p",
+      "ergebnis": "Regel: GrSt B 2026: mehrdeutig"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-2-2025.pdf?cid=2m7",
+      "ergebnis": "Regel: GrSt B 2025: mehrdeutig"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-6-2025.pdf?cid=6yj",
+      "ergebnis": "Regel: GrSt B 2025: mehrdeutig"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2025/amtsblatt-1-2025.pdf?cid=2m4",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl-m-genehmigung-01-2025.pdf?cid=7dp",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl-mitgenehmigung-2025.pdf?cid=6vv",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ahlden.info/de/flecken-ahlden-aller/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl-m-genehmigung-01-2025.pdf?cid=7dp",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-grethem/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-grethem-2025.pdf?cid=6x1",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-o.-genehmigung-04-2025.pdf?cid=6yd",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-hodenhagen/politik-verwaltung/ortsrecht-und-satzungen/bekanntmachung-hhpl.-mit-genehmigung-2025.pdf?cid=7ba",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-eickeloh/politik-verwaltung/ortsrecht-und-satzungen/haushalt-02-2025.pdf?cid=6ym",
+      "ergebnis": "Regel: GrSt B 2025: 263"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-eickeloh/politik-verwaltung/ortsrecht-und-satzungen/2026-06-02-eickeloh-satzungsaenderung-gebuehren.pdf?cid=a8s",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/gemeinde-eickeloh/politik-verwaltung/ortsrecht-und-satzungen/hundesteuersatzung-eickeloh.pdf?cid=12x",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahlden.info/de/samtgemeinde-ahlden/amtsblatt-und-bekanntgaben/amtsblatt/amtsblatt-2024/amtsblatt-1-2024.pdf?cid=2e4",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:03:06.672Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 263
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "gemeinde": {
+    "ags": "03357050",
+    "name": "Vierden",
+    "landkreis": "Rotenburg (Wümme)"
+  },
+  "websites": [
+    "http://www.sittensen.de/",
+    "http://www.vierden.de"
+  ],
+  "belege": [
+    {
+      "ags": "03357050",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2020,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Vierden-2020.pdf",
+          "abgerufen": "2026-12-17T13:02:11.996Z",
+          "sha256": "edf37c1275afb0a1282f94993bd9f84a6a9dd47045ea96520d2d7d86a580468d",
+          "mime": "application/pdf",
+          "bytes": 12227237,
+          "archivpfad": "archiv/2e/2e807d9984e34b5319c750f7c60f56bdc906126d94f95c5a72c31b345f44f5e3.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "2e807d9984e34b5319c750f7c60f56bdc906126d94f95c5a72c31b345f44f5e3"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 350 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03357050",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Vierden-2021.pdf",
+          "abgerufen": "2026-12-17T13:02:04.922Z",
+          "sha256": "acafbc27a15181e30ec0ab26b2d20d165bdd2a03b1f1d350a6185cf3811b0826",
+          "mime": "application/pdf",
+          "bytes": 28151372,
+          "archivpfad": "archiv/da/da95638a5d7a91bef617e67ef7290e89b16faaee77a97dab2b257341ed5101d9.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "da95638a5d7a91bef617e67ef7290e89b16faaee77a97dab2b257341ed5101d9"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03357050",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2025/09/Haushaltsplan-2025-Gemeinde-Vierden.pdf",
+          "abgerufen": "2026-12-17T13:01:48.937Z",
+          "sha256": "351f803560e7c2bc8defa6acb5ccaf334bb5e42986e1fd6d55ea7450c33cf8b3",
+          "mime": "application/pdf",
+          "bytes": 10143622,
+          "archivpfad": "archiv/05/05e5b72b3d816610f5ed1b9f516e0f6a6b78567e8fcda05c8266a44e975b1b26.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "05e5b72b3d816610f5ed1b9f516e0f6a6b78567e8fcda05c8266a44e975b1b26"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03357050",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2020,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Vierden-2020.pdf",
+          "abgerufen": "2026-12-17T13:02:11.996Z",
+          "sha256": "edf37c1275afb0a1282f94993bd9f84a6a9dd47045ea96520d2d7d86a580468d",
+          "mime": "application/pdf",
+          "bytes": 12227237,
+          "archivpfad": "archiv/2e/2e807d9984e34b5319c750f7c60f56bdc906126d94f95c5a72c31b345f44f5e3.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "2e807d9984e34b5319c750f7c60f56bdc906126d94f95c5a72c31b345f44f5e3"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03357050",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Vierden-2021.pdf",
+          "abgerufen": "2026-12-17T13:02:04.922Z",
+          "sha256": "acafbc27a15181e30ec0ab26b2d20d165bdd2a03b1f1d350a6185cf3811b0826",
+          "mime": "application/pdf",
+          "bytes": 28151372,
+          "archivpfad": "archiv/da/da95638a5d7a91bef617e67ef7290e89b16faaee77a97dab2b257341ed5101d9.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "da95638a5d7a91bef617e67ef7290e89b16faaee77a97dab2b257341ed5101d9"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 410 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03357050",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2025/09/Haushaltsplan-2025-Gemeinde-Vierden.pdf",
+          "abgerufen": "2026-12-17T13:01:48.937Z",
+          "sha256": "351f803560e7c2bc8defa6acb5ccaf334bb5e42986e1fd6d55ea7450c33cf8b3",
+          "mime": "application/pdf",
+          "bytes": 10143622,
+          "archivpfad": "archiv/05/05e5b72b3d816610f5ed1b9f516e0f6a6b78567e8fcda05c8266a44e975b1b26.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "05e5b72b3d816610f5ed1b9f516e0f6a6b78567e8fcda05c8266a44e975b1b26"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 450 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03357050",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2020,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Vierden-2020.pdf",
+          "abgerufen": "2026-12-17T13:02:11.996Z",
+          "sha256": "edf37c1275afb0a1282f94993bd9f84a6a9dd47045ea96520d2d7d86a580468d",
+          "mime": "application/pdf",
+          "bytes": 12227237,
+          "archivpfad": "archiv/2e/2e807d9984e34b5319c750f7c60f56bdc906126d94f95c5a72c31b345f44f5e3.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "2e807d9984e34b5319c750f7c60f56bdc906126d94f95c5a72c31b345f44f5e3"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03357050",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Vierden-2021.pdf",
+          "abgerufen": "2026-12-17T13:02:04.922Z",
+          "sha256": "acafbc27a15181e30ec0ab26b2d20d165bdd2a03b1f1d350a6185cf3811b0826",
+          "mime": "application/pdf",
+          "bytes": 28151372,
+          "archivpfad": "archiv/da/da95638a5d7a91bef617e67ef7290e89b16faaee77a97dab2b257341ed5101d9.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "da95638a5d7a91bef617e67ef7290e89b16faaee77a97dab2b257341ed5101d9"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 410 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03357050",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 223,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2025/09/Haushaltsplan-2025-Gemeinde-Vierden.pdf",
+          "abgerufen": "2026-12-17T13:01:48.937Z",
+          "sha256": "351f803560e7c2bc8defa6acb5ccaf334bb5e42986e1fd6d55ea7450c33cf8b3",
+          "mime": "application/pdf",
+          "bytes": 10143622,
+          "archivpfad": "archiv/05/05e5b72b3d816610f5ed1b9f516e0f6a6b78567e8fcda05c8266a44e975b1b26.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "05e5b72b3d816610f5ed1b9f516e0f6a6b78567e8fcda05c8266a44e975b1b26"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 223 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.sittensen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.vierden.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Vierden-ab1_1_25.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2026/07/Gross-Meckelsen_Hebesatzsatzung_2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2026/07/Kalbe_Hebesatzsatzung_2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2026/06/Haushaltsplan-2026-Gemeinde-Vierden.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2025/09/Haushaltsplan-2025-Gemeinde-Vierden.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 223"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-2024-Gemeinde-Vierden.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Vierden-2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Vierden-2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Vierden-2021.pdf",
+      "ergebnis": "Regel: GrSt B 2021: 410"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Vierden-2020.pdf",
+      "ergebnis": "Regel: GrSt B 2020: 380"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Hamersen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Klein-Meckelsen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Lengenbostel.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Sittensen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzatzung-Tiste.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:02:16.525Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 410
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 223
+    }
+  ]
+}

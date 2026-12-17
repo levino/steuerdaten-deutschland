@@ -1,0 +1,302 @@
+{
+  "gemeinde": {
+    "ags": "03454010",
+    "name": "Emsbüren",
+    "landkreis": "Emsland"
+  },
+  "websites": [
+    "https://www.emsbueren.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03454010",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=424224",
+          "abgerufen": "2026-12-17T13:10:14.645Z",
+          "sha256": "c504f4fd5f1271f22c9ece5a3eeccd42b8abec8f9cea102a3bc42657930d0b96",
+          "mime": "application/pdf",
+          "bytes": 675694,
+          "archivpfad": "archiv/c5/c504f4fd5f1271f22c9ece5a3eeccd42b8abec8f9cea102a3bc42657930d0b96.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 380 %",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03454010",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=424334",
+          "abgerufen": "2026-12-17T13:10:13.811Z",
+          "sha256": "70fca1832af50497573eaa4e2f2950719275403cc5e2097412576fd60dddc6bc",
+          "mime": "application/pdf",
+          "bytes": 688644,
+          "archivpfad": "archiv/70/70fca1832af50497573eaa4e2f2950719275403cc5e2097412576fd60dddc6bc.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 380 %",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03454010",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=424224",
+          "abgerufen": "2026-12-17T13:10:14.645Z",
+          "sha256": "c504f4fd5f1271f22c9ece5a3eeccd42b8abec8f9cea102a3bc42657930d0b96",
+          "mime": "application/pdf",
+          "bytes": 675694,
+          "archivpfad": "archiv/c5/c504f4fd5f1271f22c9ece5a3eeccd42b8abec8f9cea102a3bc42657930d0b96.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 380 %",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03454010",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=424334",
+          "abgerufen": "2026-12-17T13:10:13.811Z",
+          "sha256": "70fca1832af50497573eaa4e2f2950719275403cc5e2097412576fd60dddc6bc",
+          "mime": "application/pdf",
+          "bytes": 688644,
+          "archivpfad": "archiv/70/70fca1832af50497573eaa4e2f2950719275403cc5e2097412576fd60dddc6bc.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 380 %",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03454010",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 325,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=424224",
+          "abgerufen": "2026-12-17T13:10:14.645Z",
+          "sha256": "c504f4fd5f1271f22c9ece5a3eeccd42b8abec8f9cea102a3bc42657930d0b96",
+          "mime": "application/pdf",
+          "bytes": 675694,
+          "archivpfad": "archiv/c5/c504f4fd5f1271f22c9ece5a3eeccd42b8abec8f9cea102a3bc42657930d0b96.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 325 %",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03454010",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 325,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=424334",
+          "abgerufen": "2026-12-17T13:10:13.811Z",
+          "sha256": "70fca1832af50497573eaa4e2f2950719275403cc5e2097412576fd60dddc6bc",
+          "mime": "application/pdf",
+          "bytes": 688644,
+          "archivpfad": "archiv/70/70fca1832af50497573eaa4e2f2950719275403cc5e2097412576fd60dddc6bc.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 325 %",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.emsbueren.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=424334",
+      "ergebnis": "Regel: GrSt B 2026: 325"
+    },
+    {
+      "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=424280",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=424224",
+      "ergebnis": "Regel: GrSt B 2025: 325"
+    },
+    {
+      "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=424089",
+      "ergebnis": "Regel: GrSt B 2025: 325"
+    },
+    {
+      "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=423838",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=407587",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=423307",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=424235",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=424332",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=397868",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=397870",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=423878",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=424339",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=423501",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.emsbueren.de/city_info/display/dokument/show.cfm?region_id=463&id=396079",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T13:10:21.058Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 295
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 295
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 295
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 310
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 345
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 345
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 325
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 325
+    }
+  ]
+}

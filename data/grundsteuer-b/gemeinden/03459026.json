@@ -1,0 +1,265 @@
+{
+  "gemeinde": {
+    "ags": "03459026",
+    "name": "Merzen",
+    "landkreis": "Osnabrück"
+  },
+  "websites": [
+    "https://www.merzen.de/",
+    "https://www.neuenkirchen-os.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03459026",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.neuenkirchen-os.de/downloads/datei/NjA0Zjk3MjEzNmJhOTdhMy93aTVTSWFDQjBrenpPbDNLY01Tbnp2Qmh2YmZyUWhYZHNaa1h1WDg3NmxhV3JMU01KbUYzWkdpVUhDenFabnRuVjYyR2pjSFIzTytIWWppSnlvaGlZcVFjMUVPNkpnR1FhczJDc0p5b3gxY1kzY2xUWUFjSG03YitNSVgxam0zVmdqYms0a1RKMU81eUUxSXo4UnhIZz09",
+          "abgerufen": "2026-12-17T13:17:32.392Z",
+          "sha256": "29b2a5495f2cd49185940382657704f06b4e1de1fc8fef16a725c959def64eaf",
+          "mime": "application/pdf",
+          "bytes": 5861597,
+          "archivpfad": "archiv/08/081cca500c4f7055d61340b2791e93c09d6888d1c098bcf3a862a9f581126d00.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "081cca500c4f7055d61340b2791e93c09d6888d1c098bcf3a862a9f581126d00"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03459026",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.neuenkirchen-os.de/downloads/datei/NjA0Zjk3MjEzNmJhOTdhMy93aTVTSWFDQjBrenpPbDNLY01Tbnp2Qmh2YmZyUWhYZHNaa1h1WDg3NmxhV3JMU01KbUYzWkdpVUhDenFabnRuVjYyR2pjSFIzTytIWWppSnlvaGlZcVFjMUVPNkpnR1FhczJDc0p5b3gxY1kzY2xUWUFjSG03YitNSVgxam0zVmdqYms0a1RKMU81eUUxSXo4UnhIZz09",
+          "abgerufen": "2026-12-17T13:17:32.392Z",
+          "sha256": "29b2a5495f2cd49185940382657704f06b4e1de1fc8fef16a725c959def64eaf",
+          "mime": "application/pdf",
+          "bytes": 5861597,
+          "archivpfad": "archiv/08/081cca500c4f7055d61340b2791e93c09d6888d1c098bcf3a862a9f581126d00.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "081cca500c4f7055d61340b2791e93c09d6888d1c098bcf3a862a9f581126d00"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03459026",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 260,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.neuenkirchen-os.de/downloads/datei/NjA0Zjk3MjEzNmJhOTdhMy93aTVTSWFDQjBrenpPbDNLY01Tbnp2Qmh2YmZyUWhYZHNaa1h1WDg3NmxhV3JMU01KbUYzWkdpVUhDenFabnRuVjYyR2pjSFIzTytIWWppSnlvaGlZcVFjMUVPNkpnR1FhczJDc0p5b3gxY1kzY2xUWUFjSG03YitNSVgxam0zVmdqYms0a1RKMU81eUUxSXo4UnhIZz09",
+          "abgerufen": "2026-12-17T13:17:32.392Z",
+          "sha256": "29b2a5495f2cd49185940382657704f06b4e1de1fc8fef16a725c959def64eaf",
+          "mime": "application/pdf",
+          "bytes": 5861597,
+          "archivpfad": "archiv/08/081cca500c4f7055d61340b2791e93c09d6888d1c098bcf3a862a9f581126d00.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "081cca500c4f7055d61340b2791e93c09d6888d1c098bcf3a862a9f581126d00"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 260 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.merzen.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.neuenkirchen-os.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.neuenkirchen-os.de/downloads/datei/ZjgwM2Q0N2FjMGZhYjM2MWRtbVNaZmFIaDZsdThHaUxUMWZsRlBLTm9BWXowSVAwRGpTUWd1bXU5SmF3Q21wZmNyNVpncHRvL3VOdUFCU01TdVdNMU03RVU5bE10RHlROWlUdkJwcEs0UkUvekducnc3TXowck9nNUJLMWplK1g1NGFpVlJleGYrZUJKWC9yWVgyY2ZsSUxhbEI5S1o4NFYvUUUwbS9JemxwZHpRREpuU01ra2U4THIrcFcvN0hqUGJUOHBWZTArdy9RTFozVDkxMjZHWFd6NUpBUWQ2QUtOUlBRaGc9PQ",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.nsgb.de/wp-content/uploads/2024/02/PM-AG-KSV_MI_MF-Grundsteuerreform_o.A.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.nsgb.de/wp-content/uploads/2024/02/PM-AG-KSV_MI_MF-Grundsteuerreform-Anlage.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.neuenkirchen-os.de/downloads/datei/NjA0Zjk3MjEzNmJhOTdhMy93aTVTSWFDQjBrenpPbDNLY01Tbnp2Qmh2YmZyUWhYZHNaa1h1WDg3NmxhV3JMU01KbUYzWkdpVUhDenFabnRuVjYyR2pjSFIzTytIWWppSnlvaGlZcVFjMUVPNkpnR1FhczJDc0p5b3gxY1kzY2xUWUFjSG03YitNSVgxam0zVmdqYms0a1RKMU81eUUxSXo4UnhIZz09",
+      "ergebnis": "Regel: GrSt B 2026: 260"
+    },
+    {
+      "url": "https://www.neuenkirchen-os.de/downloads/datei/YzBiMTI5ODRkYTJmYTY3YWZVZEt1czFUZUF1WVVMWVh0REYra2VCckswZXoxN2ZBTE1hYUw1QUVucyszZU45c0hVS0tPZGVXUDlrMWd5R3pGNmRndkVnMC81NHhBaXdycGJxMjVua0Y5OGxWNXhTSnEwUS9DTzFRZFFsM09OdHdpR1BzMkJMaHJvOXM3OTZ6c0VjQkFSV28wYXdGZVljcGR4am9pYnVBQ0ZJQk1TUzlOQ1hXRXdWQ2xqbz0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.neuenkirchen-os.de/downloads/datei/YzNhYmI2MWZlYjM1NTFlM3hPVGd0aUVvNlNGYnR6cnhNbkNjcWREZFlKUnoxNHpUT0l4Qm5HdEo3WllCUDA2MnNyS0FuN3o0a2NBUExDZExFVWZNSzEyYlI3bE1Gcm5PR1ROMmpib2NDTWp3US9uZHNtbGFSSGJjOFYyZXhqRHFLYkl1TENxRzl6M2lBMVZXODNDTCtZbHZxYXNCY0FXTE1wdktCQVJxNldvalJldWtiTVRBbVhLRDRIcVFncWJlQVhQbEM0MGhxd1p5OWxUTlREa0EybnBRVkttamE5SUV3dUxkK1E9PQ",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.neuenkirchen-os.de/downloads/datei/NTdhYTM4NzAwOGQzM2VkYmhDQjFJckNXcUVnVjhjbjU5amFTajJ4ZTZXSUNCeHQwMW9jM2Y2SFIySC9RYkdFU2VLK0p5Q0RZWGkwS3RYRUNoN0MxNHlxMGVGTWZCZEE3SWhhYnljY0V4T3kyMVlEOGtkbGttUW85YjR2QTFPNVdkbFRJTUVIUDE3T3U2TzZnMkxDT21udzFscmpiYlYwTlcwWVJFaDBySHV0UmJibGpDcU02cXRoWStmQlVyNlN0T0dOT0d2aXUrb2R2SVJSYXVoRVdqWjdwZThQY3hmcXpvSDJSNlE9PQ",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.neuenkirchen-os.de/downloads/datei/ZjI4NTgwNmZjNzNjZTNkY1RtSTRsTmhZTUhLdTR5UmhpS3dGMi9mVS9NcGR6bGt1YzRwQlVDVWpiL0VleDVxd05kWGZ3KzlUc1owMjdoWjd4SGVBNnJuMDVZMXFuY0Zyc1F2NGxnRmpGOWRnZGliNjVpL0xVOHV1UjFzUWF0eVBqWnA0QjlmODYyMjhDUGlSM0NZeHVKbjBNd3NmN3RQTXVrYXcyQzh6MCtqT1RHMDQ0TW43WDJydGt5Yz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.neuenkirchen-os.de/downloads/datei/OTZlMmE1OTViODI3MTdmYjdyOVBxVzhveUpkOTREMjNPU0dwRndjVkUzZ2w1UVdSSTN0Z1U3d0ExWW0xaTdjOUdGQjBSK1VnNEZDemFnbTJGM3ZIeCtORmNLZVc5OFpHVkp2dkx1djA0YVA2TlZ0UGo1WE56OU1ZYmN4WTlPK3dmZXU0YW5laG5seDRDRVlMMGpNODhNV2o0QTBOMmhQUnZuZmdIcXdVOGZwODZjZ05WWmNwQkRrVGkwVT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.neuenkirchen-os.de/downloads/datei/YjA1N2I3YTJjM2NiN2Q5YnpsL1E5ZGtRTjhLbWh3VlQ2UlV3WjgvR0NBT0JqR0pvdW1EdEhrcTNxSGZDVk4xTGVZbFo4VUtZM3lSVHVzOTJqVjJxSERYdDJ2UEk3Z2M0T3J0ZXh5cVJUMjVEWVdMMXdLdEc0U1NZNW0vZDBWWEtQakoraXZGRE9jb005aGhtZjIyZG1lVmR3MEtPTXJ0NTg0cEN2WGdyblJvc01uVHRNSFduMzk1TzBHZz0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.neuenkirchen-os.de/downloads/datei/NTM1ZTdjMDk0Mjc0YTViMkZEOHhyVWJhcUlCOUcrYkQ5NFdsS29UcUNDV0NISnJDVXVkMm5XRjFVa3FaZFJPZHduMDRyalcrcCtwN3RtbjF2a0xPUWdYdVk0UTNVeTRVVGF3YjFDRjcxMVBoY29KT1hsUzhGOGozQjVwTXg1Y3NKSGNGSExzSi9KWkxLdnd2U3NYcTFscEZFSzlWb0RyRTBjUGhUWVVGTloyL3I2UjVzMWhXQVlpdmtudz0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.neuenkirchen-os.de/downloads/datei/NDViNjk5ZjIzZjRjMmY0MUlJZE9uaXR3bWgrblhtbXRucjdwdGJzckNlN1NSU21uNHkwY1VDNkYxUzZ5Qk1aQmlrdHFQTGNOTFliRjBQYklleXB1cjladzdRYm11b2ZiK0JCcG02WmYxSURab3ZBdWYvM3JvYWRsZjQrZElTemZGS1E3eHJRMElpcWxQS3R2a2c4SlNLaG05L01TblhZeER5WjJ1djFpcFNvbWFBWTJGVlZkS1pwT3VQYz0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.neuenkirchen-os.de/downloads/datei/ZmVjYzljNzgzNWYyNzU1Yyt4OFNNZjlEd3ppUml5ME95ZnZJaFF5SWl2YndzbEZBQnp4dkdtSXV6UXFBb0xqT3J1YWxQbVltdmI3WE1zV0NPQ3dNZXRjbi9PcUNXcmtzUVRacFJxeE9OOWJCQXZXZGJSQk1YMkozWlFvamJTdGl0V05EbWZOaVF1dDJLYmREcGphbWZjSkZuOWNXZ2VIc3drZk5CMy95cVdYNElYb24xcGlVblhwaitGZz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.neuenkirchen-os.de/downloads/datei/Y2JlZjkwYzM5MmVhMTcwMnJZRElwR3ZSR0U1VWZEY0lpaHY3akFEcjhGU0M2MWxMZzFZK1pZMk14SVQ5azI2MWlHQU9KMm5FaEh5SWpadEcyRnI2dzNMb2UySmpEVlBySXhpdWVZOWpqaGJwdG1IdFlKYVE5Y3FUSzdqa1lZN2hMRElEL0Jmc2diTzh3T21pdG9jNlN1aXJndHB1cXlNRXUwZnJaejBKUXdLSVBjRk55VU0yd25RUVhmTkp4V0FDOFM1NUlmYkRySjFZNUFOWg",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.neuenkirchen-os.de/downloads/datei/MmI4MWQ2YjQyNDE2YmNlNFhaTml3MEFDdHlOeVFWa3UreEtZRWZVNCsxT1B6d3lyV0ozQ0ZvdThEcXB1dUdRV0lTT2ZwekYyR2Q5UklEdlRZcXY0TTQ2ajhDTlRWZHJFS0xtTlpNRlFueHl5elhLWElqdXNvS08vZEpQYzd4Z0VRSkJWckR6YjJ1QlpzejRQUHBDY3JoNGZySGxvMTMvZmxSMmJodz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:17:42.595Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 260
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 260
+    }
+  ]
+}

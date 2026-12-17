@@ -1,0 +1,167 @@
+{
+  "gemeinde": {
+    "ags": "03462004",
+    "name": "Eversmeer",
+    "landkreis": "Wittmund"
+  },
+  "websites": [
+    "http://www.holtriem.de/",
+    "https://holtriem.de/ueber-uns/die-gemeinden/"
+  ],
+  "belege": [
+    {
+      "ags": "03462004",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://holtriem.de/wp-content/uploads/2025/02/Eversmeer-G-01-2.pdf",
+          "abgerufen": "2026-12-17T13:19:27.330Z",
+          "sha256": "728628c02ec5035b45a476b6f4ae776855f947c973e13b5d71132b1f1badd669",
+          "mime": "application/pdf",
+          "bytes": 12096,
+          "archivpfad": "archiv/72/728628c02ec5035b45a476b6f4ae776855f947c973e13b5d71132b1f1badd669.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03462004",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://holtriem.de/wp-content/uploads/2025/02/Eversmeer-G-01-2.pdf",
+          "abgerufen": "2026-12-17T13:19:27.330Z",
+          "sha256": "728628c02ec5035b45a476b6f4ae776855f947c973e13b5d71132b1f1badd669",
+          "mime": "application/pdf",
+          "bytes": 12096,
+          "archivpfad": "archiv/72/728628c02ec5035b45a476b6f4ae776855f947c973e13b5d71132b1f1badd669.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A 320 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03462004",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 220,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://holtriem.de/wp-content/uploads/2025/02/Eversmeer-G-01-2.pdf",
+          "abgerufen": "2026-12-17T13:19:27.330Z",
+          "sha256": "728628c02ec5035b45a476b6f4ae776855f947c973e13b5d71132b1f1badd669",
+          "mime": "application/pdf",
+          "bytes": 12096,
+          "archivpfad": "archiv/72/728628c02ec5035b45a476b6f4ae776855f947c973e13b5d71132b1f1badd669.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer B 220 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.holtriem.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://holtriem.de/ueber-uns/die-gemeinden/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/03/Gemeinde-Eversmeer-Haushaltsplan-2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/09/Bekanntmachung-Ergebnis-Gemeinderatswahl-Eversmeer.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2025/01/Beispiel_eines_GrSt_Aequi_Bescheides_01012022.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2025/02/Eversmeer-G-01-2.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 220"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2019/07/Gemeinde-Eversmeer-B-06-3.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2018/06/Gemeinde-Eversmeer-B-02-3.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2017/05/G-02-2.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2017/05/G-03-2.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2017/05/G-05-2.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/03/Samtgemeinde-Holtriem-Haushaltsplan-2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/03/Gemeinde-Blomberg-Haushaltsplan-2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/03/Gemeinde-Nenndorf-Haushaltsplan-2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/03/Gemeinde-Neuschoo-Haushaltsplan-2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/03/Gemeinde-Ochtersum-Haushaltsplan-2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://holtriem.de/wp-content/uploads/2026/03/Gemeinde-Schweindorf-Haushaltsplan-2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:19:33.108Z",
+  "abgleich": [
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 220
+    },
+    {
+      "jahr": 2026,
+      "status": "unbelegt",
+      "erwartet": 220
+    }
+  ]
+}

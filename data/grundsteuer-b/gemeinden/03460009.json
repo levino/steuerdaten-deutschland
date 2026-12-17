@@ -1,0 +1,422 @@
+{
+  "gemeinde": {
+    "ags": "03460009",
+    "name": "Vechta",
+    "landkreis": "Vechta"
+  },
+  "websites": [
+    "https://www.vechta.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03460009",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2023/Amtsblatt_05_2023_-_Haushaltssatzung_2023.pdf",
+          "abgerufen": "2026-12-17T13:18:33.202Z",
+          "sha256": "f37ace805c369b7a48933c59bf1ef74e2a482ad27f2217749912054502312618",
+          "mime": "application/pdf",
+          "bytes": 1163849,
+          "archivpfad": "archiv/f3/f37ace805c369b7a48933c59bf1ef74e2a482ad27f2217749912054502312618.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 320 %",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03460009",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2024/Amtsblatt_05_2024_-_Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T13:18:35.357Z",
+          "sha256": "a4e958e88ec2af2dde1db801f77c51eb38cb78d04d7d951c8df2509d828de7a0",
+          "mime": "application/pdf",
+          "bytes": 563758,
+          "archivpfad": "archiv/a4/a4e958e88ec2af2dde1db801f77c51eb38cb78d04d7d951c8df2509d828de7a0.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 320 %",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03460009",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2025/Amtsblatt_05_2025_Haushaltssatzung_2025.pdf",
+          "abgerufen": "2026-12-17T13:18:34.524Z",
+          "sha256": "c26b1eea3ddefddaea71e2f6f53f5b79ae28123455b8e410b2c93ab762907002",
+          "mime": "application/pdf",
+          "bytes": 912616,
+          "archivpfad": "archiv/c2/c26b1eea3ddefddaea71e2f6f53f5b79ae28123455b8e410b2c93ab762907002.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 320 %",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03460009",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2026/Haushalt2026.pdf",
+          "abgerufen": "2026-12-17T13:18:38.847Z",
+          "sha256": "472d84f513fe91e828570e8d43a06b159a771a9deb6c29f2413b419bc6ec06a8",
+          "mime": "application/pdf",
+          "bytes": 606045,
+          "archivpfad": "archiv/47/472d84f513fe91e828570e8d43a06b159a771a9deb6c29f2413b419bc6ec06a8.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 320 %",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03460009",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 280,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2023/Amtsblatt_05_2023_-_Haushaltssatzung_2023.pdf",
+          "abgerufen": "2026-12-17T13:18:33.202Z",
+          "sha256": "f37ace805c369b7a48933c59bf1ef74e2a482ad27f2217749912054502312618",
+          "mime": "application/pdf",
+          "bytes": 1163849,
+          "archivpfad": "archiv/f3/f37ace805c369b7a48933c59bf1ef74e2a482ad27f2217749912054502312618.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 280 %",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03460009",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 280,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2024/Amtsblatt_05_2024_-_Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T13:18:35.357Z",
+          "sha256": "a4e958e88ec2af2dde1db801f77c51eb38cb78d04d7d951c8df2509d828de7a0",
+          "mime": "application/pdf",
+          "bytes": 563758,
+          "archivpfad": "archiv/a4/a4e958e88ec2af2dde1db801f77c51eb38cb78d04d7d951c8df2509d828de7a0.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 280 %",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03460009",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 280,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2025/Amtsblatt_05_2025_Haushaltssatzung_2025.pdf",
+          "abgerufen": "2026-12-17T13:18:34.524Z",
+          "sha256": "c26b1eea3ddefddaea71e2f6f53f5b79ae28123455b8e410b2c93ab762907002",
+          "mime": "application/pdf",
+          "bytes": 912616,
+          "archivpfad": "archiv/c2/c26b1eea3ddefddaea71e2f6f53f5b79ae28123455b8e410b2c93ab762907002.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 280 %",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03460009",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 280,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2026/Haushalt2026.pdf",
+          "abgerufen": "2026-12-17T13:18:38.847Z",
+          "sha256": "472d84f513fe91e828570e8d43a06b159a771a9deb6c29f2413b419bc6ec06a8",
+          "mime": "application/pdf",
+          "bytes": 606045,
+          "archivpfad": "archiv/47/472d84f513fe91e828570e8d43a06b159a771a9deb6c29f2413b419bc6ec06a8.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 280 %",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03460009",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 280,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2023/Amtsblatt_05_2023_-_Haushaltssatzung_2023.pdf",
+          "abgerufen": "2026-12-17T13:18:33.202Z",
+          "sha256": "f37ace805c369b7a48933c59bf1ef74e2a482ad27f2217749912054502312618",
+          "mime": "application/pdf",
+          "bytes": 1163849,
+          "archivpfad": "archiv/f3/f37ace805c369b7a48933c59bf1ef74e2a482ad27f2217749912054502312618.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 280 %",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03460009",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 280,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2024/Amtsblatt_05_2024_-_Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T13:18:35.357Z",
+          "sha256": "a4e958e88ec2af2dde1db801f77c51eb38cb78d04d7d951c8df2509d828de7a0",
+          "mime": "application/pdf",
+          "bytes": 563758,
+          "archivpfad": "archiv/a4/a4e958e88ec2af2dde1db801f77c51eb38cb78d04d7d951c8df2509d828de7a0.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 280 %",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03460009",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 280,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2025/Amtsblatt_05_2025_Haushaltssatzung_2025.pdf",
+          "abgerufen": "2026-12-17T13:18:34.524Z",
+          "sha256": "c26b1eea3ddefddaea71e2f6f53f5b79ae28123455b8e410b2c93ab762907002",
+          "mime": "application/pdf",
+          "bytes": 912616,
+          "archivpfad": "archiv/c2/c26b1eea3ddefddaea71e2f6f53f5b79ae28123455b8e410b2c93ab762907002.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 280 %",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03460009",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 280,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2026/Haushalt2026.pdf",
+          "abgerufen": "2026-12-17T13:18:38.847Z",
+          "sha256": "472d84f513fe91e828570e8d43a06b159a771a9deb6c29f2413b419bc6ec06a8",
+          "mime": "application/pdf",
+          "bytes": 606045,
+          "archivpfad": "archiv/47/472d84f513fe91e828570e8d43a06b159a771a9deb6c29f2413b419bc6ec06a8.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 280 %",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.vechta.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2023/Amtsblatt_05_2023_-_Haushaltssatzung_2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 280"
+    },
+    {
+      "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2025/Amtsblatt_05_2025_Haushaltssatzung_2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 280"
+    },
+    {
+      "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2024/Amtsblatt_05_2024_-_Haushaltssatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 280"
+    },
+    {
+      "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2023/Amtsblatt_15_2023_-Erste_Nachtragshaushaltssatzung-neu.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2025/Amtsblatt_02_2025_Aufkommensneutraler_Hebesatz.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.vechta.de/fileadmin/01_Buergerservice/04_Stadt_Vechta/Ortsrecht/G_Entwaesserung/Korrektur_G_1.01_Abwasserabgabensatzung_-_ab_01.01.2025_-_12.12.2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.vechta.de/fileadmin/01_Buergerservice/04_Stadt_Vechta/Ortsrecht/H_Wasserversorgung/Wasserabgabensatzung_ab_01.01.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2026/Haushalt2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 280"
+    },
+    {
+      "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2024/Amtsblatt_12_2024_-_Haushaltsjahr_2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2024/Amtsblatt_15_2024_-_Nachtragshaushalt_2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2023/Amtsblatt_16_2023_-Jahresabshcluss_Haushaltsjahr_2019.pdf.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.vechta.de/fileadmin/01_Buergerservice/02_Politik/Bekanntmachungen/2023/Amtsblatt_09_2023_-_Jahresabschluss_fuer_das_Haushaltsjahr_2018.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.vechta.de/fileadmin/01_Buergerservice/04_Stadt_Vechta/Ortsrecht/N_O_Vergnuegungssteuer/N_O_1.01_Satzung_ueber_die_Erhebung_von_Vergnuegungssteuern_der_Stadt_Vechta.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.vechta.de/fileadmin/01_Buergerservice/04_Stadt_Vechta/Ortsrecht/N_O_Vergnuegungssteuer/NO_1_03_Satzung_ueber_die_Erhebung_von_Vergnuegungssteuern_fuer_den_Betrieb_von_Spielgeraeten.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.vechta.de/fileadmin/01_Buergerservice/04_Stadt_Vechta/Ortsrecht/N_O_Vergnuegungssteuer/N_O_1.04_1._Satzung_zur_AEnderung_der_Satzung_ueber_die_Erhebung_einer_Vergnuegungssteuer_fuer_den_Betrieb_von_Spielgeraeten.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:18:41.303Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 280
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 280
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 280
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 280
+    }
+  ]
+}

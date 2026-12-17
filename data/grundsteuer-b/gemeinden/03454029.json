@@ -1,0 +1,133 @@
+{
+  "gemeinde": {
+    "ags": "03454029",
+    "name": "Lathen",
+    "landkreis": "Emsland"
+  },
+  "websites": [
+    "http://www.lathen.de",
+    "http://www.lathen.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.lathen.de",
+      "ergebnis": "3 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.lathen.de/",
+      "ergebnis": "3 PDF-Kandidaten"
+    },
+    {
+      "url": "https://neu.lathen.de/wp-content/uploads/2026/03/20260130_D_Bekanntmachung-03_2026_Aufforderung-Einreichung-Wahlvorschlaege_GL.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://neu.lathen.de/wp-content/uploads/2026/03/20260130_D_Bekanntmachung-01_2026_Wahlleitung_GL.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://neu.lathen.de/wp-content/uploads/2026/03/Bekanntmachung-des-Gemeinderates-Lathen-am-25.02.2026.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    }
+  ],
+  "lauf": "2026-12-17T13:11:15.555Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 455
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 455
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 340
+    }
+  ]
+}

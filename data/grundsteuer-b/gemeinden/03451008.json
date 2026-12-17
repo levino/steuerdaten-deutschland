@@ -1,0 +1,476 @@
+{
+  "gemeinde": {
+    "ags": "03451008",
+    "name": "Wiefelstede",
+    "landkreis": "Ammerland"
+  },
+  "websites": [
+    "https://www.wiefelstede.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03451008",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://wiefelstede.de/wp-content/uploads/2025/12/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2023.pdf",
+          "abgerufen": "2026-12-17T13:07:50.554Z",
+          "sha256": "27eddbcd892791849a83e10ea281f2b8fd767646ac05284b1a92b3ce0ef1e199",
+          "mime": "application/pdf",
+          "bytes": 2813641,
+          "archivpfad": "archiv/27/27eddbcd892791849a83e10ea281f2b8fd767646ac05284b1a92b3ce0ef1e199.pdf"
+        },
+        "seite": 15,
+        "zitat": "Gewerbesteuer 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03451008",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://wiefelstede.de/wp-content/uploads/2025/11/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2024.pdf",
+          "abgerufen": "2026-12-17T13:07:48.498Z",
+          "sha256": "c962a8b69d927552b4fcf69694c19b19229611fb1c8f637bf3db7c143b8feec4",
+          "mime": "application/pdf",
+          "bytes": 3927292,
+          "archivpfad": "archiv/e4/e44492793417bed16e4e9d4e2976632b59092d776f519dc094d5090b5d46ab00.pdf",
+          "auszug": {
+            "seiten": [
+              22
+            ],
+            "sha256": "e44492793417bed16e4e9d4e2976632b59092d776f519dc094d5090b5d46ab00"
+          }
+        },
+        "seite": 22,
+        "zitat": "Gewerbesteuer 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03451008",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://wiefelstede.de/wp-content/uploads/2025/12/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2025-3.pdf",
+          "abgerufen": "2026-12-17T13:07:42.828Z",
+          "sha256": "a3ad63d4068e73f97f5fc8cf330bf6efb2116f8153ef2e460571a2a9fca112d4",
+          "mime": "application/pdf",
+          "bytes": 10908070,
+          "archivpfad": "archiv/f1/f1eaa4c67242af8c890f0d275764675a9972b51c361114beb1cf8256b0e67015.pdf",
+          "auszug": {
+            "seiten": [
+              15
+            ],
+            "sha256": "f1eaa4c67242af8c890f0d275764675a9972b51c361114beb1cf8256b0e67015"
+          }
+        },
+        "seite": 15,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03451008",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://wiefelstede.de/wp-content/uploads/2026/04/Haushalt-2026.pdf",
+          "abgerufen": "2026-12-17T13:07:51.431Z",
+          "sha256": "81320367f9c43072a978fa29dfa2bd4fa0a9c791e56b419c6d1e7f66c7a690b0",
+          "mime": "application/pdf",
+          "bytes": 17850980,
+          "archivpfad": "archiv/3f/3f82201c44be92a53d1c680b78c8c37b1da1f12d2eb9cd6617545329dfd61dce.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "3f82201c44be92a53d1c680b78c8c37b1da1f12d2eb9cd6617545329dfd61dce"
+          }
+        },
+        "seite": 7,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03451008",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://wiefelstede.de/wp-content/uploads/2025/12/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2023.pdf",
+          "abgerufen": "2026-12-17T13:07:50.554Z",
+          "sha256": "27eddbcd892791849a83e10ea281f2b8fd767646ac05284b1a92b3ce0ef1e199",
+          "mime": "application/pdf",
+          "bytes": 2813641,
+          "archivpfad": "archiv/27/27eddbcd892791849a83e10ea281f2b8fd767646ac05284b1a92b3ce0ef1e199.pdf"
+        },
+        "seite": 15,
+        "zitat": "Grundsteuer A) 320 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03451008",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://wiefelstede.de/wp-content/uploads/2025/11/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2024.pdf",
+          "abgerufen": "2026-12-17T13:07:48.498Z",
+          "sha256": "c962a8b69d927552b4fcf69694c19b19229611fb1c8f637bf3db7c143b8feec4",
+          "mime": "application/pdf",
+          "bytes": 3927292,
+          "archivpfad": "archiv/e4/e44492793417bed16e4e9d4e2976632b59092d776f519dc094d5090b5d46ab00.pdf",
+          "auszug": {
+            "seiten": [
+              22
+            ],
+            "sha256": "e44492793417bed16e4e9d4e2976632b59092d776f519dc094d5090b5d46ab00"
+          }
+        },
+        "seite": 22,
+        "zitat": "Grundsteuer A) 320 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03451008",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 285,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://wiefelstede.de/wp-content/uploads/2025/12/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2025-3.pdf",
+          "abgerufen": "2026-12-17T13:07:42.828Z",
+          "sha256": "a3ad63d4068e73f97f5fc8cf330bf6efb2116f8153ef2e460571a2a9fca112d4",
+          "mime": "application/pdf",
+          "bytes": 10908070,
+          "archivpfad": "archiv/f1/f1eaa4c67242af8c890f0d275764675a9972b51c361114beb1cf8256b0e67015.pdf",
+          "auszug": {
+            "seiten": [
+              15
+            ],
+            "sha256": "f1eaa4c67242af8c890f0d275764675a9972b51c361114beb1cf8256b0e67015"
+          }
+        },
+        "seite": 15,
+        "zitat": "Grundsteuer A) 285 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03451008",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 285,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://wiefelstede.de/wp-content/uploads/2026/04/Haushalt-2026.pdf",
+          "abgerufen": "2026-12-17T13:07:51.431Z",
+          "sha256": "81320367f9c43072a978fa29dfa2bd4fa0a9c791e56b419c6d1e7f66c7a690b0",
+          "mime": "application/pdf",
+          "bytes": 17850980,
+          "archivpfad": "archiv/3f/3f82201c44be92a53d1c680b78c8c37b1da1f12d2eb9cd6617545329dfd61dce.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "3f82201c44be92a53d1c680b78c8c37b1da1f12d2eb9cd6617545329dfd61dce"
+          }
+        },
+        "seite": 7,
+        "zitat": "Grundsteuer A) 285 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03451008",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://wiefelstede.de/wp-content/uploads/2025/12/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2023.pdf",
+          "abgerufen": "2026-12-17T13:07:50.554Z",
+          "sha256": "27eddbcd892791849a83e10ea281f2b8fd767646ac05284b1a92b3ce0ef1e199",
+          "mime": "application/pdf",
+          "bytes": 2813641,
+          "archivpfad": "archiv/27/27eddbcd892791849a83e10ea281f2b8fd767646ac05284b1a92b3ce0ef1e199.pdf"
+        },
+        "seite": 15,
+        "zitat": "(Grundsteuer B) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03451008",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://wiefelstede.de/wp-content/uploads/2025/11/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2024.pdf",
+          "abgerufen": "2026-12-17T13:07:48.498Z",
+          "sha256": "c962a8b69d927552b4fcf69694c19b19229611fb1c8f637bf3db7c143b8feec4",
+          "mime": "application/pdf",
+          "bytes": 3927292,
+          "archivpfad": "archiv/e4/e44492793417bed16e4e9d4e2976632b59092d776f519dc094d5090b5d46ab00.pdf",
+          "auszug": {
+            "seiten": [
+              22
+            ],
+            "sha256": "e44492793417bed16e4e9d4e2976632b59092d776f519dc094d5090b5d46ab00"
+          }
+        },
+        "seite": 22,
+        "zitat": "(Grundsteuer B) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03451008",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 285,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://wiefelstede.de/wp-content/uploads/2025/12/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2025-3.pdf",
+          "abgerufen": "2026-12-17T13:07:42.828Z",
+          "sha256": "a3ad63d4068e73f97f5fc8cf330bf6efb2116f8153ef2e460571a2a9fca112d4",
+          "mime": "application/pdf",
+          "bytes": 10908070,
+          "archivpfad": "archiv/f1/f1eaa4c67242af8c890f0d275764675a9972b51c361114beb1cf8256b0e67015.pdf",
+          "auszug": {
+            "seiten": [
+              15
+            ],
+            "sha256": "f1eaa4c67242af8c890f0d275764675a9972b51c361114beb1cf8256b0e67015"
+          }
+        },
+        "seite": 15,
+        "zitat": "(Grundsteuer B) 285 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03451008",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 285,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://wiefelstede.de/wp-content/uploads/2026/04/Haushalt-2026.pdf",
+          "abgerufen": "2026-12-17T13:07:51.431Z",
+          "sha256": "81320367f9c43072a978fa29dfa2bd4fa0a9c791e56b419c6d1e7f66c7a690b0",
+          "mime": "application/pdf",
+          "bytes": 17850980,
+          "archivpfad": "archiv/3f/3f82201c44be92a53d1c680b78c8c37b1da1f12d2eb9cd6617545329dfd61dce.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "3f82201c44be92a53d1c680b78c8c37b1da1f12d2eb9cd6617545329dfd61dce"
+          }
+        },
+        "seite": 7,
+        "zitat": "(Grundsteuer B) 285 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.wiefelstede.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://wiefelstede.de/wp-content/uploads/2025/12/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2025-3.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 285"
+    },
+    {
+      "url": "https://wiefelstede.de/wp-content/uploads/2025/11/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 340"
+    },
+    {
+      "url": "https://wiefelstede.de/wp-content/uploads/2025/12/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 340"
+    },
+    {
+      "url": "https://wiefelstede.de/wp-content/uploads/2025/12/Elektronisches-Amtsblatt-der-Gemeinde-Wiefelstede-Jahrgang-2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://wiefelstede.de/wp-content/uploads/2026/04/Haushalt-2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 285"
+    },
+    {
+      "url": "https://wiefelstede.de/wp-content/uploads/2025/11/Haushalt-2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 285"
+    },
+    {
+      "url": "https://wiefelstede.de/wp-content/uploads/2025/11/Haushalt-2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 340"
+    },
+    {
+      "url": "https://wiefelstede.de/wp-content/uploads/2026/11/Bekanntmachungstext-Satzungsbeschluss.-3.-Schritt.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://wiefelstede.de/wp-content/uploads/2026/11/Bekanntmachungstext-Aufstellungsbeschluss-1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://wiefelstede.de/wp-content/uploads/2026/11/Bekanntmachungstext-Veraenderungssperre.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://wiefelstede.de/wp-content/uploads/2026/07/Bekanntmachung-Wahlvorschlaege-27.07.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://wiefelstede.de/wp-content/uploads/2026/05/Bekanntmachung_bodenkundliche_faunistische_Kartierung_Wiefelstede.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/70a7fbe05d58ca4c3438686dce3bb103186653/2-04-hundesteuer.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://wiefelstede.de/wp-content/uploads/2026/11/Organigramm-Gemeindeverwaltung-1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://wiefelstede.de/wp-content/uploads/2026/09/1-02-Geschaeftsordnung-2022-2026-Stand-15.03.2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:08:07.535Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 320
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 340
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 340
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 285
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 285
+    }
+  ]
+}

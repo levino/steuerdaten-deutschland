@@ -1,0 +1,366 @@
+{
+  "gemeinde": {
+    "ags": "03360019",
+    "name": "Schwienau",
+    "landkreis": "Uelzen"
+  },
+  "websites": [
+    "http://www.bevensen-ebstorf.de/desktopdefault.aspx",
+    "https://www.bevensen-ebstorf.de/home/verwaltung-und-politik/politik/mitgliedsgemeinden/schwienau.aspx"
+  ],
+  "belege": [
+    {
+      "ags": "03360019",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Schwienau_2023.pdf",
+          "abgerufen": "2026-12-17T13:06:14.747Z",
+          "sha256": "eaee7de91bdc46945188f10069712a77b691dc7939e373180651424c19b23577",
+          "mime": "application/pdf",
+          "bytes": 1647368,
+          "archivpfad": "archiv/ea/eaee7de91bdc46945188f10069712a77b691dc7939e373180651424c19b23577.pdf"
+        },
+        "seite": 15,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360019",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Schwienau_2024.pdf",
+          "abgerufen": "2026-12-17T13:06:13.304Z",
+          "sha256": "0ef2d9b0f1b7f645058dcace20ea96132d47fffaaf6e666c054fb32e80d114c8",
+          "mime": "application/pdf",
+          "bytes": 3737175,
+          "archivpfad": "archiv/0d/0d5223c4cffae84e2e65caa95ee6455514d6d2132e15568bbc0302526108eb68.pdf",
+          "auszug": {
+            "seiten": [
+              22
+            ],
+            "sha256": "0d5223c4cffae84e2e65caa95ee6455514d6d2132e15568bbc0302526108eb68"
+          }
+        },
+        "seite": 22,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360019",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Schwienau_2025.pdf",
+          "abgerufen": "2026-12-17T13:06:11.894Z",
+          "sha256": "6dae6620b8065b9830f87c8ebc413414000a3bf164394662dc496b8cf821e989",
+          "mime": "application/pdf",
+          "bytes": 4574680,
+          "archivpfad": "archiv/c2/c2a4fb31c51196e97c5db44f3306a5bb7221099b6258520a56c2c30f9069a395.pdf",
+          "auszug": {
+            "seiten": [
+              21
+            ],
+            "sha256": "c2a4fb31c51196e97c5db44f3306a5bb7221099b6258520a56c2c30f9069a395"
+          }
+        },
+        "seite": 21,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360019",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Schwienau_2023.pdf",
+          "abgerufen": "2026-12-17T13:06:14.747Z",
+          "sha256": "eaee7de91bdc46945188f10069712a77b691dc7939e373180651424c19b23577",
+          "mime": "application/pdf",
+          "bytes": 1647368,
+          "archivpfad": "archiv/ea/eaee7de91bdc46945188f10069712a77b691dc7939e373180651424c19b23577.pdf"
+        },
+        "seite": 15,
+        "zitat": "Grundsteuer A) 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360019",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Schwienau_2024.pdf",
+          "abgerufen": "2026-12-17T13:06:13.304Z",
+          "sha256": "0ef2d9b0f1b7f645058dcace20ea96132d47fffaaf6e666c054fb32e80d114c8",
+          "mime": "application/pdf",
+          "bytes": 3737175,
+          "archivpfad": "archiv/0d/0d5223c4cffae84e2e65caa95ee6455514d6d2132e15568bbc0302526108eb68.pdf",
+          "auszug": {
+            "seiten": [
+              22
+            ],
+            "sha256": "0d5223c4cffae84e2e65caa95ee6455514d6d2132e15568bbc0302526108eb68"
+          }
+        },
+        "seite": 22,
+        "zitat": "Grundsteuer A) 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360019",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Schwienau_2025.pdf",
+          "abgerufen": "2026-12-17T13:06:11.894Z",
+          "sha256": "6dae6620b8065b9830f87c8ebc413414000a3bf164394662dc496b8cf821e989",
+          "mime": "application/pdf",
+          "bytes": 4574680,
+          "archivpfad": "archiv/c2/c2a4fb31c51196e97c5db44f3306a5bb7221099b6258520a56c2c30f9069a395.pdf",
+          "auszug": {
+            "seiten": [
+              21
+            ],
+            "sha256": "c2a4fb31c51196e97c5db44f3306a5bb7221099b6258520a56c2c30f9069a395"
+          }
+        },
+        "seite": 21,
+        "zitat": "Grundsteuer A) 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03360019",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Schwienau_2023.pdf",
+          "abgerufen": "2026-12-17T13:06:14.747Z",
+          "sha256": "eaee7de91bdc46945188f10069712a77b691dc7939e373180651424c19b23577",
+          "mime": "application/pdf",
+          "bytes": 1647368,
+          "archivpfad": "archiv/ea/eaee7de91bdc46945188f10069712a77b691dc7939e373180651424c19b23577.pdf"
+        },
+        "seite": 15,
+        "zitat": "(Grundsteuer B) 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03360019",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Schwienau_2024.pdf",
+          "abgerufen": "2026-12-17T13:06:13.304Z",
+          "sha256": "0ef2d9b0f1b7f645058dcace20ea96132d47fffaaf6e666c054fb32e80d114c8",
+          "mime": "application/pdf",
+          "bytes": 3737175,
+          "archivpfad": "archiv/0d/0d5223c4cffae84e2e65caa95ee6455514d6d2132e15568bbc0302526108eb68.pdf",
+          "auszug": {
+            "seiten": [
+              22
+            ],
+            "sha256": "0d5223c4cffae84e2e65caa95ee6455514d6d2132e15568bbc0302526108eb68"
+          }
+        },
+        "seite": 22,
+        "zitat": "(Grundsteuer B) 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03360019",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 206,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Schwienau_2025.pdf",
+          "abgerufen": "2026-12-17T13:06:11.894Z",
+          "sha256": "6dae6620b8065b9830f87c8ebc413414000a3bf164394662dc496b8cf821e989",
+          "mime": "application/pdf",
+          "bytes": 4574680,
+          "archivpfad": "archiv/c2/c2a4fb31c51196e97c5db44f3306a5bb7221099b6258520a56c2c30f9069a395.pdf",
+          "auszug": {
+            "seiten": [
+              21
+            ],
+            "sha256": "c2a4fb31c51196e97c5db44f3306a5bb7221099b6258520a56c2c30f9069a395"
+          }
+        },
+        "seite": 21,
+        "zitat": "(Grundsteuer B) 206 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.bevensen-ebstorf.de/desktopdefault.aspx",
+      "ergebnis": "4 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/home/verwaltung-und-politik/politik/mitgliedsgemeinden/schwienau.aspx",
+      "ergebnis": "3 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Homepage_Sitzungsuebersicht_beschlossene_Hebesaetze.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Schwienau_2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 206"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Schwienau_2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 360"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Haushaltsplan_Schwienau_2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 360"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/2024.12.20_Beiblatt_Grundsteuerreform.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bevensen-ebstorf.de/PortalData/5/Resources/system-dateien/system-dokumente/Kommunen_Fragen_Antwort_Katalog_Landesamt_fuer_Steuern_Nds_Stand_Juni_2024.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://lstn.niedersachsen.de/download/207909/Fragen-_Antwort-Katalog.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T13:06:18.922Z",
+  "abgleich": [
+    {
+      "jahr": 2007,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2008,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2009,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2010,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2011,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2012,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2013,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2014,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2015,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2016,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2017,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 360
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 360
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 206
+    }
+  ]
+}
