@@ -3,9 +3,9 @@
 Automatisch erzeugt von `pnpm bericht` am 2026-12-17.
 
 - Gemeinden laut amtlicher Statistik (LSN): 939
-- bisher durchsucht: 956
-- davon mit mindestens einem Beleg für Grundsteuer B: 478
-- Belege insgesamt (alle Steuerarten): 3569
+- bisher durchsucht: 938
+- davon mit mindestens einem Beleg für Grundsteuer B: 487
+- Belege insgesamt (alle Steuerarten): 3611
 
 ## Abgleich mit der amtlichen Statistik (LSN K9200002, Stand 30.06., nur durchsuchte Gemeinden)
 
@@ -13,10 +13,10 @@ Für 2026 gibt es noch keine LSN-Werte; dort zählen nur die Satzungsbelege (Sta
 
 | Jahr | bestätigt | abweichend | nur Satzung | noch ohne Beleg |
 |---|---|---|---|---|
-| 2023 | 126 | 5 | 0 | 797 |
-| 2024 | 155 | 11 | 0 | 762 |
-| 2025 | 304 | 35 | 0 | 589 |
-| 2026 | 1 | 0 | 225 | 0 |
+| 2023 | 128 | 5 | 0 | 805 |
+| 2024 | 157 | 11 | 0 | 770 |
+| 2025 | 312 | 35 | 0 | 591 |
+| 2026 | 3 | 0 | 225 | 8 |
 
 ## Abweichungen zwischen Satzung und LSN (zu prüfen, ab 2023)
 

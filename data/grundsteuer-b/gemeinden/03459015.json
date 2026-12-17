@@ -1,0 +1,414 @@
+{
+  "gemeinde": {
+    "ags": "03459015",
+    "name": "Dissen am Teutoburger Wald",
+    "landkreis": "Osnabrück"
+  },
+  "websites": [
+    "https://www.dissen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03459015",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.dissen.de/wp-content/uploads/2023/07/haushaltsplan_2023.pdf",
+          "abgerufen": "2026-12-17T13:19:47.307Z",
+          "sha256": "211df5b9247ca53bf59ac3990b7f05e10a772184ebd925bab682f1929ce95600",
+          "mime": "application/pdf",
+          "bytes": 7994592,
+          "archivpfad": "archiv/37/37489b261c44fcdefa5842ef6515688228c26dbd96462a72e884a9596a8a3049.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "37489b261c44fcdefa5842ef6515688228c26dbd96462a72e884a9596a8a3049"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03459015",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.dissen.de/wp-content/uploads/2024/04/11151-10.1024001-Haushaltsplan-20241.pdf",
+          "abgerufen": "2026-12-17T13:19:01.029Z",
+          "sha256": "7c64dc6bc5582cd057593eadaa18b1179ba780580d4ea4ff758a4d4a9f012e72",
+          "mime": "application/pdf",
+          "bytes": 7822369,
+          "archivpfad": "archiv/7c/7cc538c8e5b40db587116ff1ef68e0abbd699b7a788563cbe624cdbe0b89acb8.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "7cc538c8e5b40db587116ff1ef68e0abbd699b7a788563cbe624cdbe0b89acb8"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03459015",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.dissen.de/wp-content/uploads/2025/04/11151-10.1025001-Haushaltsplan-2025-erneute-Beschlussfassung-ohne-HSK.pdf",
+          "abgerufen": "2026-12-17T13:18:59.833Z",
+          "sha256": "f83cbde263fb67210ccc9e7ff3806bd785bd79b7f76aaeaf807d6d91b54b10e7",
+          "mime": "application/pdf",
+          "bytes": 3428240,
+          "archivpfad": "archiv/17/174589a277f7ba5e73b9ca8bc2b25be2b9db3c71ad4e9c98bb4277697d5970a0.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "174589a277f7ba5e73b9ca8bc2b25be2b9db3c71ad4e9c98bb4277697d5970a0"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03459015",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 385,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.dissen.de/wp-content/uploads/2026/01/11151-10.1026001-Haushaltsplan-2026-Beschlussfassung.pdf",
+          "abgerufen": "2026-12-17T13:18:21.659Z",
+          "sha256": "f4d4ee8c4e6b622a61bb62fe623f1fe1397f2274284adfbbd347302a2e0fbeef",
+          "mime": "application/pdf",
+          "bytes": 3652538,
+          "archivpfad": "archiv/74/749310ec0496679e0487c62a67e986b3f1c7e8257fa7f30fd2fd05411853d763.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "749310ec0496679e0487c62a67e986b3f1c7e8257fa7f30fd2fd05411853d763"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 385 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03459015",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.dissen.de/wp-content/uploads/2023/07/haushaltsplan_2023.pdf",
+          "abgerufen": "2026-12-17T13:19:47.307Z",
+          "sha256": "211df5b9247ca53bf59ac3990b7f05e10a772184ebd925bab682f1929ce95600",
+          "mime": "application/pdf",
+          "bytes": 7994592,
+          "archivpfad": "archiv/37/37489b261c44fcdefa5842ef6515688228c26dbd96462a72e884a9596a8a3049.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "37489b261c44fcdefa5842ef6515688228c26dbd96462a72e884a9596a8a3049"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03459015",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.dissen.de/wp-content/uploads/2024/04/11151-10.1024001-Haushaltsplan-20241.pdf",
+          "abgerufen": "2026-12-17T13:19:01.029Z",
+          "sha256": "7c64dc6bc5582cd057593eadaa18b1179ba780580d4ea4ff758a4d4a9f012e72",
+          "mime": "application/pdf",
+          "bytes": 7822369,
+          "archivpfad": "archiv/7c/7cc538c8e5b40db587116ff1ef68e0abbd699b7a788563cbe624cdbe0b89acb8.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "7cc538c8e5b40db587116ff1ef68e0abbd699b7a788563cbe624cdbe0b89acb8"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03459015",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.dissen.de/wp-content/uploads/2025/04/11151-10.1025001-Haushaltsplan-2025-erneute-Beschlussfassung-ohne-HSK.pdf",
+          "abgerufen": "2026-12-17T13:18:59.833Z",
+          "sha256": "f83cbde263fb67210ccc9e7ff3806bd785bd79b7f76aaeaf807d6d91b54b10e7",
+          "mime": "application/pdf",
+          "bytes": 3428240,
+          "archivpfad": "archiv/17/174589a277f7ba5e73b9ca8bc2b25be2b9db3c71ad4e9c98bb4277697d5970a0.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "174589a277f7ba5e73b9ca8bc2b25be2b9db3c71ad4e9c98bb4277697d5970a0"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03459015",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 385,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.dissen.de/wp-content/uploads/2026/01/11151-10.1026001-Haushaltsplan-2026-Beschlussfassung.pdf",
+          "abgerufen": "2026-12-17T13:18:21.659Z",
+          "sha256": "f4d4ee8c4e6b622a61bb62fe623f1fe1397f2274284adfbbd347302a2e0fbeef",
+          "mime": "application/pdf",
+          "bytes": 3652538,
+          "archivpfad": "archiv/74/749310ec0496679e0487c62a67e986b3f1c7e8257fa7f30fd2fd05411853d763.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "749310ec0496679e0487c62a67e986b3f1c7e8257fa7f30fd2fd05411853d763"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 385 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03459015",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.dissen.de/wp-content/uploads/2023/07/haushaltsplan_2023.pdf",
+          "abgerufen": "2026-12-17T13:19:47.307Z",
+          "sha256": "211df5b9247ca53bf59ac3990b7f05e10a772184ebd925bab682f1929ce95600",
+          "mime": "application/pdf",
+          "bytes": 7994592,
+          "archivpfad": "archiv/37/37489b261c44fcdefa5842ef6515688228c26dbd96462a72e884a9596a8a3049.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "37489b261c44fcdefa5842ef6515688228c26dbd96462a72e884a9596a8a3049"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03459015",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.dissen.de/wp-content/uploads/2024/04/11151-10.1024001-Haushaltsplan-20241.pdf",
+          "abgerufen": "2026-12-17T13:19:01.029Z",
+          "sha256": "7c64dc6bc5582cd057593eadaa18b1179ba780580d4ea4ff758a4d4a9f012e72",
+          "mime": "application/pdf",
+          "bytes": 7822369,
+          "archivpfad": "archiv/7c/7cc538c8e5b40db587116ff1ef68e0abbd699b7a788563cbe624cdbe0b89acb8.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "7cc538c8e5b40db587116ff1ef68e0abbd699b7a788563cbe624cdbe0b89acb8"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03459015",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 385,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.dissen.de/wp-content/uploads/2025/04/11151-10.1025001-Haushaltsplan-2025-erneute-Beschlussfassung-ohne-HSK.pdf",
+          "abgerufen": "2026-12-17T13:18:59.833Z",
+          "sha256": "f83cbde263fb67210ccc9e7ff3806bd785bd79b7f76aaeaf807d6d91b54b10e7",
+          "mime": "application/pdf",
+          "bytes": 3428240,
+          "archivpfad": "archiv/17/174589a277f7ba5e73b9ca8bc2b25be2b9db3c71ad4e9c98bb4277697d5970a0.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "174589a277f7ba5e73b9ca8bc2b25be2b9db3c71ad4e9c98bb4277697d5970a0"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 385 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03459015",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 385,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.dissen.de/wp-content/uploads/2026/01/11151-10.1026001-Haushaltsplan-2026-Beschlussfassung.pdf",
+          "abgerufen": "2026-12-17T13:18:21.659Z",
+          "sha256": "f4d4ee8c4e6b622a61bb62fe623f1fe1397f2274284adfbbd347302a2e0fbeef",
+          "mime": "application/pdf",
+          "bytes": 3652538,
+          "archivpfad": "archiv/74/749310ec0496679e0487c62a67e986b3f1c7e8257fa7f30fd2fd05411853d763.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "749310ec0496679e0487c62a67e986b3f1c7e8257fa7f30fd2fd05411853d763"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 385 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.dissen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.dissen.de/wp-content/uploads/2026/01/11151-10.1026001-Haushaltsplan-2026-Beschlussfassung.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 385"
+    },
+    {
+      "url": "https://www.dissen.de/wp-content/uploads/2026/09/11151-10.1026001-1.-Nachtragshaushaltsplan-2026-Beschlussfassung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.dissen.de/wp-content/uploads/2025/04/11151-10.1025001-Haushaltsplan-2025-erneute-Beschlussfassung-ohne-HSK.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 385"
+    },
+    {
+      "url": "https://www.dissen.de/wp-content/uploads/2024/04/11151-10.1024001-Haushaltsplan-20241.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 380"
+    },
+    {
+      "url": "https://www.dissen.de/wp-content/uploads/2024/11/11151-10.1024001-1.-Nachtragshaushaltsplan-2024-Beschlussfassung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.dissen.de/wp-content/uploads/2023/07/haushaltsplan_2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 380"
+    },
+    {
+      "url": "https://www.dissen.de/wp-content/uploads/2023/07/11151-10.1023001-1.-Nachtragshaushaltsplan-korrigierte-Fassung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.dissen.de/wp-content/uploads/2026/07/Bekanntmachung-zugelassene-Wahlvorschlaege-Direktwahl.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.dissen.de/wp-content/uploads/2026/07/Bekanntmachung-zugelassene-Wahlvorschlaege-Gemeindewahl.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.dissen.de/wp-content/uploads/2026/09/12110-20.4000005-Bekanntmachung-Rufbereitschaft-fuer-die-Erteilung-von-Wahlscheinen.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.dissen.de/wp-content/uploads/2026/09/Wahlbekanntmachung-Stichwahl.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.dissen.de/wp-content/uploads/2026/09/Bekanntmachung-Ergebnis-Stadtratswahl-13.09.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.dissen.de/wp-content/uploads/2026/09/Bekanntmachung-Ergebnis-Buergermeisterwahl-13.09.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.dissen.de/wp-content/uploads/2026/09/Bekanntmachung-Rufbereitschaft-fuer-die-Erteilung-von-Wahlscheinen.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.dissen.de/wp-content/uploads/2026/08/Wahlbekanntmachung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T13:19:54.769Z",
+  "abgleich": [
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 385
+    },
+    {
+      "jahr": 2026,
+      "status": "bestaetigt",
+      "gefunden": 385
+    }
+  ]
+}
