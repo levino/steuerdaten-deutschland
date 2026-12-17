@@ -1,0 +1,361 @@
+{
+  "gemeinde": {
+    "ags": "03159001",
+    "name": "Adelebsen",
+    "landkreis": "Göttingen"
+  },
+  "websites": [
+    "https://www.adelebsen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03159001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/Haushaltssatzung_und_-plan_2024.pdf",
+          "abgerufen": "2026-12-17T12:38:06.020Z",
+          "sha256": "6ab689ae68e6897d4c4a8e40cc39f077751c669fc9f60c33d4ad291f7b821c25",
+          "mime": "application/pdf",
+          "bytes": 7364224,
+          "archivpfad": "archiv/f4/f434e7b27d0f2629b3b585e0cff1feddd6e837597320445aaa51b14aa285a7fd.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "f434e7b27d0f2629b3b585e0cff1feddd6e837597320445aaa51b14aa285a7fd"
+          }
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer = 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03159001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/Haushalt_2025_Gesamt.pdf",
+          "abgerufen": "2026-12-17T12:38:11.465Z",
+          "sha256": "7c83a82d7c85b6b3575d29b6cba962fa09efa52260813315017e1650db72c99d",
+          "mime": "application/pdf",
+          "bytes": 3983501,
+          "archivpfad": "archiv/43/4382fb5bf068affbd168575c57ad5933a608be2689ee8122c8588fd722c15231.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "4382fb5bf068affbd168575c57ad5933a608be2689ee8122c8588fd722c15231"
+          }
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer = 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03159001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/Haushalt_2026_Gesamt.pdf",
+          "abgerufen": "2026-12-17T12:38:08.978Z",
+          "sha256": "bf8240981ffe426b54f3c8e07c376f9ab83073fb2c2c3506abcbea4bca5b4feb",
+          "mime": "application/pdf",
+          "bytes": 4011234,
+          "archivpfad": "archiv/e6/e66a88e89aa4b3ba8b49cd972e0c3368b0b1bf16fd3a594679939c63556eab1d.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "e66a88e89aa4b3ba8b49cd972e0c3368b0b1bf16fd3a594679939c63556eab1d"
+          }
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer = 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03159001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 395,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/Haushaltssatzung_und_-plan_2024.pdf",
+          "abgerufen": "2026-12-17T12:38:06.020Z",
+          "sha256": "6ab689ae68e6897d4c4a8e40cc39f077751c669fc9f60c33d4ad291f7b821c25",
+          "mime": "application/pdf",
+          "bytes": 7364224,
+          "archivpfad": "archiv/f4/f434e7b27d0f2629b3b585e0cff1feddd6e837597320445aaa51b14aa285a7fd.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "f434e7b27d0f2629b3b585e0cff1feddd6e837597320445aaa51b14aa285a7fd"
+          }
+        },
+        "seite": 3,
+        "zitat": "land- und forstwirtschaftlichen Betriebe = 395 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03159001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 395,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/Haushalt_2025_Gesamt.pdf",
+          "abgerufen": "2026-12-17T12:38:11.465Z",
+          "sha256": "7c83a82d7c85b6b3575d29b6cba962fa09efa52260813315017e1650db72c99d",
+          "mime": "application/pdf",
+          "bytes": 3983501,
+          "archivpfad": "archiv/43/4382fb5bf068affbd168575c57ad5933a608be2689ee8122c8588fd722c15231.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "4382fb5bf068affbd168575c57ad5933a608be2689ee8122c8588fd722c15231"
+          }
+        },
+        "seite": 3,
+        "zitat": "land- und forstwirtschaftlichen Betriebe = 395 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03159001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 395,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/Haushalt_2026_Gesamt.pdf",
+          "abgerufen": "2026-12-17T12:38:08.978Z",
+          "sha256": "bf8240981ffe426b54f3c8e07c376f9ab83073fb2c2c3506abcbea4bca5b4feb",
+          "mime": "application/pdf",
+          "bytes": 4011234,
+          "archivpfad": "archiv/e6/e66a88e89aa4b3ba8b49cd972e0c3368b0b1bf16fd3a594679939c63556eab1d.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "e66a88e89aa4b3ba8b49cd972e0c3368b0b1bf16fd3a594679939c63556eab1d"
+          }
+        },
+        "seite": 3,
+        "zitat": "land- und forstwirtschaftlichen Betriebe = 395 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03159001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 395,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/Haushaltssatzung_und_-plan_2024.pdf",
+          "abgerufen": "2026-12-17T12:38:06.020Z",
+          "sha256": "6ab689ae68e6897d4c4a8e40cc39f077751c669fc9f60c33d4ad291f7b821c25",
+          "mime": "application/pdf",
+          "bytes": 7364224,
+          "archivpfad": "archiv/f4/f434e7b27d0f2629b3b585e0cff1feddd6e837597320445aaa51b14aa285a7fd.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "f434e7b27d0f2629b3b585e0cff1feddd6e837597320445aaa51b14aa285a7fd"
+          }
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) = 395 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03159001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 375,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/Haushalt_2025_Gesamt.pdf",
+          "abgerufen": "2026-12-17T12:38:11.465Z",
+          "sha256": "7c83a82d7c85b6b3575d29b6cba962fa09efa52260813315017e1650db72c99d",
+          "mime": "application/pdf",
+          "bytes": 3983501,
+          "archivpfad": "archiv/43/4382fb5bf068affbd168575c57ad5933a608be2689ee8122c8588fd722c15231.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "4382fb5bf068affbd168575c57ad5933a608be2689ee8122c8588fd722c15231"
+          }
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) = 375 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03159001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 395,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/Haushalt_2026_Gesamt.pdf",
+          "abgerufen": "2026-12-17T12:38:08.978Z",
+          "sha256": "bf8240981ffe426b54f3c8e07c376f9ab83073fb2c2c3506abcbea4bca5b4feb",
+          "mime": "application/pdf",
+          "bytes": 4011234,
+          "archivpfad": "archiv/e6/e66a88e89aa4b3ba8b49cd972e0c3368b0b1bf16fd3a594679939c63556eab1d.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "e66a88e89aa4b3ba8b49cd972e0c3368b0b1bf16fd3a594679939c63556eab1d"
+          }
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) = 395 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.adelebsen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/Haushaltssatzung_und_-plan_2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 395"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/Haushalt_2026_Gesamt.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 395"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/Nachtrag_2025_Gesamt.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/Haushalt_2025_Gesamt.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 375"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/service/3/4/4/2/3/Merkblatt_Aenderungsanzeige-1.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/telefonliste.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/Bekanntmachung_Beschluss_und_Veroeffentlichung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/news/1/3/1/4/5/4/3/Pressemitteilung_Vordruck.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/pm_fleckenkarte.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/Wie_funktioniert_die_Fleckenkarte.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/zertifikat.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/261110_Waermeplan_Adelebsen_HIC_final.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/pflanzenschutz.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/77a8bf3cf7ce68e71007b144cea6d1692094/2020-10-ag_wegraine-positionspapier_-_restbiomasseverwertung_in_niedersachsen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM_final.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:38:17.794Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 395
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 375
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 395
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "gemeinde": {
+    "ags": "03157001",
+    "name": "Edemissen",
+    "landkreis": "Peine"
+  },
+  "websites": [
+    "https://www.edemissen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03157001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.edemissen.de/medien/dokumente/01_haushaltssatzung_2025_mit_veroeffentlichung.pdf?20250402091111",
+          "abgerufen": "2026-12-17T12:36:03.314Z",
+          "sha256": "f3a833b8a945c7ccced7cc1151929e38d3cd8916990d646151b1550e148f0254",
+          "mime": "application/pdf",
+          "bytes": 24383,
+          "archivpfad": "archiv/f3/f3a833b8a945c7ccced7cc1151929e38d3cd8916990d646151b1550e148f0254.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03157001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 490,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.edemissen.de/medien/dokumente/01_haushaltssatzung_2025_mit_veroeffentlichung.pdf?20250402091111",
+          "abgerufen": "2026-12-17T12:36:03.314Z",
+          "sha256": "f3a833b8a945c7ccced7cc1151929e38d3cd8916990d646151b1550e148f0254",
+          "mime": "application/pdf",
+          "bytes": 24383,
+          "archivpfad": "archiv/f3/f3a833b8a945c7ccced7cc1151929e38d3cd8916990d646151b1550e148f0254.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 490 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03157001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 490,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.edemissen.de/medien/dokumente/01_haushaltssatzung_2025_mit_veroeffentlichung.pdf?20250402091111",
+          "abgerufen": "2026-12-17T12:36:03.314Z",
+          "sha256": "f3a833b8a945c7ccced7cc1151929e38d3cd8916990d646151b1550e148f0254",
+          "mime": "application/pdf",
+          "bytes": 24383,
+          "archivpfad": "archiv/f3/f3a833b8a945c7ccced7cc1151929e38d3cd8916990d646151b1550e148f0254.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 490 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.edemissen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.edemissen.de/medien/dokumente/01_haushaltssatzung_2025_mit_veroeffentlichung.pdf?20250402091111",
+      "ergebnis": "Regel: GrSt B 2025: 490"
+    },
+    {
+      "url": "https://www.edemissen.de/medien/dokumente/oeffentliche_bekanntm._b_plan_nr._76_ffpva_oelerse_rechtskraft_u._d._ausl._amtsblatt.pdf?20261123115901",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.edemissen.de/medien/dokumente/oeffentliche_bekanntm._36._f_planaenderung_oelerse_rechtskraft_u._d._ausl._amtsblatt.pdf?20261123115225",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.edemissen.de/downloads/datei/ZjE2YTVhOWUxMDVjZGM0OEQvbEtkTk1wNkFoUXAzTWJOckk3V3ZDd1oxZXBSOC9GYzQxZWNPYm1qOVhiWVlJSVNwWGZ1WGFuVlVGSy9Za0N5WDF6bTNyTTMremlORHJ3eGp6TGZkU21WOGpaK1pvREVHbmVNbU5KOUR4Njh5bW1kUzZ6bDhMYm9KczZBZTM0SmJNaVIra0o4VTdoU0F5ZWVDeGJNTm14a1g5cmJNMitVUzliTktvYzVpL2RHNDFvVitiRkE0MitMMjZManpCbg",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.edemissen.de/medien/dokumente/anlage_geraeteaufstellung_entfernung_zur_vergnuegungssteuererklaerung_2025.pdf?20250625103936",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.edemissen.de/medien/dokumente/anlage_spielgeraete_mit_gewinnmoeglichkeit_zur_vergnuegungssteuererklaerung_2025.pdf?20250625103957",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.edemissen.de/medien/dokumente/vergnuegungssteueranmeldung_fuer_spielgeraete_spielgeraetesteuer_neu_2024.pdf?20250625104014",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.edemissen.de/medien/dokumente/oeffentliche_bekanntm._35._f_planaenderung_rechtskraft_u._d._ausl._mtbl..pdf?20261214120741",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.edemissen.de/medien/dokumente/oeffentliche_bekanntm._b_plan_nr._75_rechtskraft_und_dauernde_auslegung_mtbl.pdf?20261214120552",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.edemissen.de/downloads/datei/NjliYTY4OTI1NjQ0YzVlM3BUOVp0Rk9rUmlqcXdLMmh2T1hYb0JIb2NsRTlkVTNML2FhZ1hSaDhnVjhwd2pTVUFnRmp3TUxCRDhwa2F5dUdzNFlLSEREZExHTG5iVGlmWHV1RnpXbGJVOGRTMy9aWXpuTVFDT2ZURWFmUWROV3pDSVI3SEErdWhwRFo4a0RCOS8rRm1ETmJ4SWRpQit4MTlpbjVzTks2RERPQ2JHQnMyaHo4T0hKWGlMZ0tSTitaRktFaitQVEx4RDg0NUFoQmRidW9lMlhDdVFieStyNnJIaUd6TzZxZXpWK3duNFM0dEVVZVZTUUtkRUk9",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.edemissen.de/downloads/datei/Yjk3MmE5NjdhNjViNzAzOWQ0RCtCUVdqdWZPOStnS3RIbkNweU1CWENUMi9JTzAwVlhVcm1Xc0xzRXNKZ1dNZmYyV2lNYjJ2WEw4b0cvMHovQzRxMnRMdHdXVzFNR2o4SWFFNEhjMm5XcnNIUlhBUjMrdXFia2pwZ09tS2tJdmhHVGVZKzNJYzFIc3I3bFVBZVEvZUJFWFlZdHJaZ0dxcXpIamhINDBLODBvT1k5TlRKMkE3OHg0NUFQM0tlL241NUJzK3JvUmpFbkxaSnlUOA",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.edemissen.de/downloads/datei/N2Q1YzIxNTBlZGEzMGZiMFJSR0JGNTFYOHVzVTFtbThXMjVrR0p2ZlFncU1Uc0ZZRVlUaGhxZ2IvaDJSWUVVSTY1bzEyRithbi9GZlV0eGN6L20vOFVwZ3N1NHV4SlM4T3JKZjBBTjcyOVNGUloyRDRRWnE3cTVvR2ZFZ0d3ZUlldVVFc3hWRUdneEQzWk9WdlkvWUVEM01tUHJMK3FhaWVpUTdIUUFKcmQwaVhlUWlwbWkzcmRSTXJaQ3doNzBKU3pYUDQ5OHcrRlZjUmZRMjZDQTQ3dmR6UkMwRXBKbzA1WTgvWUE9PQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.edemissen.de/downloads/datei/MWY2YzAyMzM4Y2Y1NGZjNkpESlpGbTZmTC9PN0RBVW52LytGSlRzUElyVzlPSUZvNHhZaVI1MXZXKzlzNE5DV3VnbnpvVlgyc245eVJrRzljZmdZK2RoZFI4QVVQclROc090WEozVERlVGY3V1Z4NDNQREZCdS9FbWRwSlkyblB6L05Ydlc0SmRXYm1QSjhMTjNGZnJLd0FMTHlHb01ITEhKYWJaZz09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.edemissen.de/downloads/datei/ZmVkMWRlMzlmNjRkYmJhM0ZhNU9kUmlObCs4UU42SEphSjlOcUFXMHZ1b3lEN1dnb1dYRWVwRTJ0VmdPb0ZicXN5NTNrbGdNWDBiRHFtem8xT3JxdUZ1bWwvNWx2dThBRTBkWW1xblU1NTdZaEJmZGRVMzhhSUM3angyd0E3N0xBcEFDbllvNnROMFd6bHlBeDdxdDVXTFpQaWxNVXNBb3paNHVqQm1NZDRmaHZiUDY4QnNzRGdMaW0zaz0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.edemissen.de/downloads/datei/OGQ0ZDhkMGQyYTIyY2YwYnZHUVRxY2NvOVpKa1ppMHZoUFZXS3UwdTNvZ3N0R2dnT0hxMGxPOTk1TUJ0c2t6cUcxZ21oYU41cGpPeEtPNGdmVWJjK0d6WCtQZUQyam95c0h5QmVmc3ZNcmVVTkdGbkhoNHM1L1VPRmFVTjc2V1N0cGpSUlZSY3psbWsyQW1uY3FoZXVuVFlkeUx5VXlZbjUwZWFJdz09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:36:08.025Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 490
+    }
+  ]
+}

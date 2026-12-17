@@ -1,0 +1,426 @@
+{
+  "gemeinde": {
+    "ags": "03158022",
+    "name": "Kneitlingen",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "http://www.elm-asse.de/",
+    "https://www.elm-asse.de/samtgemeinde/mitgliedsgemeinden/kneitlingen/"
+  ],
+  "belege": [
+    {
+      "ags": "03158022",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8378/HaushaltGem.Kneitlingen2023.pdf",
+          "abgerufen": "2026-12-17T12:39:49.370Z",
+          "sha256": "4a046cef41c69d6c72508c1f5a614dad3f684309a74988164900d31a2a3057d8",
+          "mime": "application/pdf",
+          "bytes": 5527159,
+          "archivpfad": "archiv/80/803faa4a9c94720a488e521d6491f3ad5727c1bbd20b57577ea7de752fb503ec.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "803faa4a9c94720a488e521d6491f3ad5727c1bbd20b57577ea7de752fb503ec"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158022",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8761/Haushalt2024Kneitlingen.pdf",
+          "abgerufen": "2026-12-17T12:40:02.257Z",
+          "sha256": "f94032eb1dfa4f83cd2769937db1adb5713276b44218635a30fe961816bcb78a",
+          "mime": "application/pdf",
+          "bytes": 4098637,
+          "archivpfad": "archiv/9a/9aecefc1e4badd815812ba447b321327b40d1ff7c57be8a195c16f25a09d5f48.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "9aecefc1e4badd815812ba447b321327b40d1ff7c57be8a195c16f25a09d5f48"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158022",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9492/HaushaltKneitlingen2025.pdf",
+          "abgerufen": "2026-12-17T12:40:07.517Z",
+          "sha256": "13946322a3c223f54417ff14cb524469e168905025c8da8b032fc403e3ee3439",
+          "mime": "application/pdf",
+          "bytes": 2758469,
+          "archivpfad": "archiv/13/13946322a3c223f54417ff14cb524469e168905025c8da8b032fc403e3ee3439.pdf"
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158022",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10208/HaushaltGem.Kneitlingen2026.pdf",
+          "abgerufen": "2026-12-17T12:40:09.614Z",
+          "sha256": "bea34fae3f959eead4cb7b17ce392ee743d78ef8a640d9576518f3f7f89cc3f6",
+          "mime": "application/pdf",
+          "bytes": 3273253,
+          "archivpfad": "archiv/77/7761bbf2c3d6fb8d8ccebd75c49618d5a82d93f03cc88ef0a7e56b2ab47e9cc0.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "7761bbf2c3d6fb8d8ccebd75c49618d5a82d93f03cc88ef0a7e56b2ab47e9cc0"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158022",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8378/HaushaltGem.Kneitlingen2023.pdf",
+          "abgerufen": "2026-12-17T12:39:49.370Z",
+          "sha256": "4a046cef41c69d6c72508c1f5a614dad3f684309a74988164900d31a2a3057d8",
+          "mime": "application/pdf",
+          "bytes": 5527159,
+          "archivpfad": "archiv/80/803faa4a9c94720a488e521d6491f3ad5727c1bbd20b57577ea7de752fb503ec.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "803faa4a9c94720a488e521d6491f3ad5727c1bbd20b57577ea7de752fb503ec"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158022",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8761/Haushalt2024Kneitlingen.pdf",
+          "abgerufen": "2026-12-17T12:40:02.257Z",
+          "sha256": "f94032eb1dfa4f83cd2769937db1adb5713276b44218635a30fe961816bcb78a",
+          "mime": "application/pdf",
+          "bytes": 4098637,
+          "archivpfad": "archiv/9a/9aecefc1e4badd815812ba447b321327b40d1ff7c57be8a195c16f25a09d5f48.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "9aecefc1e4badd815812ba447b321327b40d1ff7c57be8a195c16f25a09d5f48"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158022",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 520,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9492/HaushaltKneitlingen2025.pdf",
+          "abgerufen": "2026-12-17T12:40:07.517Z",
+          "sha256": "13946322a3c223f54417ff14cb524469e168905025c8da8b032fc403e3ee3439",
+          "mime": "application/pdf",
+          "bytes": 2758469,
+          "archivpfad": "archiv/13/13946322a3c223f54417ff14cb524469e168905025c8da8b032fc403e3ee3439.pdf"
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 520 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158022",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 615,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10208/HaushaltGem.Kneitlingen2026.pdf",
+          "abgerufen": "2026-12-17T12:40:09.614Z",
+          "sha256": "bea34fae3f959eead4cb7b17ce392ee743d78ef8a640d9576518f3f7f89cc3f6",
+          "mime": "application/pdf",
+          "bytes": 3273253,
+          "archivpfad": "archiv/77/7761bbf2c3d6fb8d8ccebd75c49618d5a82d93f03cc88ef0a7e56b2ab47e9cc0.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "7761bbf2c3d6fb8d8ccebd75c49618d5a82d93f03cc88ef0a7e56b2ab47e9cc0"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 615 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158022",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8378/HaushaltGem.Kneitlingen2023.pdf",
+          "abgerufen": "2026-12-17T12:39:49.370Z",
+          "sha256": "4a046cef41c69d6c72508c1f5a614dad3f684309a74988164900d31a2a3057d8",
+          "mime": "application/pdf",
+          "bytes": 5527159,
+          "archivpfad": "archiv/80/803faa4a9c94720a488e521d6491f3ad5727c1bbd20b57577ea7de752fb503ec.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "803faa4a9c94720a488e521d6491f3ad5727c1bbd20b57577ea7de752fb503ec"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158022",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8761/Haushalt2024Kneitlingen.pdf",
+          "abgerufen": "2026-12-17T12:40:02.257Z",
+          "sha256": "f94032eb1dfa4f83cd2769937db1adb5713276b44218635a30fe961816bcb78a",
+          "mime": "application/pdf",
+          "bytes": 4098637,
+          "archivpfad": "archiv/9a/9aecefc1e4badd815812ba447b321327b40d1ff7c57be8a195c16f25a09d5f48.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "9aecefc1e4badd815812ba447b321327b40d1ff7c57be8a195c16f25a09d5f48"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158022",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 315,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9492/HaushaltKneitlingen2025.pdf",
+          "abgerufen": "2026-12-17T12:40:07.517Z",
+          "sha256": "13946322a3c223f54417ff14cb524469e168905025c8da8b032fc403e3ee3439",
+          "mime": "application/pdf",
+          "bytes": 2758469,
+          "archivpfad": "archiv/13/13946322a3c223f54417ff14cb524469e168905025c8da8b032fc403e3ee3439.pdf"
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 315 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158022",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10208/HaushaltGem.Kneitlingen2026.pdf",
+          "abgerufen": "2026-12-17T12:40:09.614Z",
+          "sha256": "bea34fae3f959eead4cb7b17ce392ee743d78ef8a640d9576518f3f7f89cc3f6",
+          "mime": "application/pdf",
+          "bytes": 3273253,
+          "archivpfad": "archiv/77/7761bbf2c3d6fb8d8ccebd75c49618d5a82d93f03cc88ef0a7e56b2ab47e9cc0.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "7761bbf2c3d6fb8d8ccebd75c49618d5a82d93f03cc88ef0a7e56b2ab47e9cc0"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.elm-asse.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/samtgemeinde/mitgliedsgemeinden/kneitlingen/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e8290/e9175/HebestzeSGElm-AsseStand13.01.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8378/HaushaltGem.Kneitlingen2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 440"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8761/Haushalt2024Kneitlingen.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 440"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9492/HaushaltKneitlingen2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 315"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10208/HaushaltGem.Kneitlingen2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 340"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5091/HundesteuerstzederSamtgemeindeElmab09.01.2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5105/e5106/Hundesteuersatzungvom16.10.2003.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5127/e5135/e5136/Vergngungssteuersatzungvom28.11.1985.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8408/5.nderungderAbwasserabgabensatzungvom21.03.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8732/6.nderungderAbwasserabgabensatzungvom12.12.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e9369/202412187.nderungderAbwasserabgabensatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e10224/8.nderungderAbwasserabgabensatzungvom17.11.2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5099/e8750/2.nderungHundesteuersatzungGemeindeHedeper.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5127/e5141/e9932/VergngungssteuersatzungStadtSchppenstedt.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8373/Haushalt2023SamtgemeindeElm-AsseStand21.11.2022.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:40:25.142Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 315
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 340
+    }
+  ]
+}

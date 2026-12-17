@@ -1,0 +1,226 @@
+{
+  "gemeinde": {
+    "ags": "03241013",
+    "name": "Pattensen",
+    "landkreis": "Region Hannover"
+  },
+  "websites": [
+    "https://www.pattensen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03241013",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.pattensen.de/Portals/3/Dokumente/ortsrecht/Haushaltsplan%202026_2027.pdf?ver=PtAK44P3Tefw_kJsPmz9Uw%3d%3d",
+          "abgerufen": "2026-12-17T12:41:45.247Z",
+          "sha256": "e92ee4c23e3beee100f901fef970aa49a1b5f763c93000b14473d045642b61c3",
+          "mime": "application/pdf",
+          "bytes": 4705316,
+          "archivpfad": "archiv/ea/ea2b33220185a953c10a570acc597766e93fb6471818d9fcffea5fea7e17c335.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "ea2b33220185a953c10a570acc597766e93fb6471818d9fcffea5fea7e17c335"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 2026 440 v.H.",
+        "jahresangabe": "Haushaltsjahre 2026 und 2027"
+      }
+    },
+    {
+      "ags": "03241013",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2027,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.pattensen.de/Portals/3/Dokumente/ortsrecht/Haushaltsplan%202026_2027.pdf?ver=PtAK44P3Tefw_kJsPmz9Uw%3d%3d",
+          "abgerufen": "2026-12-17T12:41:45.247Z",
+          "sha256": "e92ee4c23e3beee100f901fef970aa49a1b5f763c93000b14473d045642b61c3",
+          "mime": "application/pdf",
+          "bytes": 4705316,
+          "archivpfad": "archiv/ea/ea2b33220185a953c10a570acc597766e93fb6471818d9fcffea5fea7e17c335.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "ea2b33220185a953c10a570acc597766e93fb6471818d9fcffea5fea7e17c335"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 2026 440 v.H.",
+        "jahresangabe": "Haushaltsjahre 2026 und 2027"
+      }
+    },
+    {
+      "ags": "03241013",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 949,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.pattensen.de/Portals/3/Dokumente/ortsrecht/Haushaltsplan%202026_2027.pdf?ver=PtAK44P3Tefw_kJsPmz9Uw%3d%3d",
+          "abgerufen": "2026-12-17T12:41:45.247Z",
+          "sha256": "e92ee4c23e3beee100f901fef970aa49a1b5f763c93000b14473d045642b61c3",
+          "mime": "application/pdf",
+          "bytes": 4705316,
+          "archivpfad": "archiv/ea/ea2b33220185a953c10a570acc597766e93fb6471818d9fcffea5fea7e17c335.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "ea2b33220185a953c10a570acc597766e93fb6471818d9fcffea5fea7e17c335"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 949 v.H.",
+        "jahresangabe": "Haushaltsjahre 2026 und 2027"
+      }
+    },
+    {
+      "ags": "03241013",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2027,
+      "wert": 949,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.pattensen.de/Portals/3/Dokumente/ortsrecht/Haushaltsplan%202026_2027.pdf?ver=PtAK44P3Tefw_kJsPmz9Uw%3d%3d",
+          "abgerufen": "2026-12-17T12:41:45.247Z",
+          "sha256": "e92ee4c23e3beee100f901fef970aa49a1b5f763c93000b14473d045642b61c3",
+          "mime": "application/pdf",
+          "bytes": 4705316,
+          "archivpfad": "archiv/ea/ea2b33220185a953c10a570acc597766e93fb6471818d9fcffea5fea7e17c335.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "ea2b33220185a953c10a570acc597766e93fb6471818d9fcffea5fea7e17c335"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 949 v.H.",
+        "jahresangabe": "Haushaltsjahre 2026 und 2027"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.pattensen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.pattensen.de/Portals/3/Dokumente/download/finanzen/Steuern/210_untjGrundst_202302.pdf?ver=hskguOfe1BUJWuqgTPTWXw%3d%3d",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.pattensen.de/Portals/3/grevmath_Bekanntmachung%202026-12-10_09-02-41.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.pattensen.de/Portals/3/grevmath_Bekanntmachung%202026-12-10_09-02-41_1.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.pattensen.de/Portals/3/peckanja_2024-06-12_14-08-58.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.pattensen.de/Portals/3/Dokumente/ortsrecht/Haushaltsplan%202026_2027.pdf?ver=PtAK44P3Tefw_kJsPmz9Uw%3d%3d",
+      "ergebnis": "Regel: GrSt B 2026: mehrdeutig, 2027: mehrdeutig"
+    },
+    {
+      "url": "https://www.pattensen.de/Portals/3/Vorentwurf%2048_%20F_-Plananderung%2011_12_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.pattensen.de/Portals/3/Vorentwurf%20Begrundung%2048_%20F_-Plananderung%2011_12_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.pattensen.de/Portals/3/grevmath_2026-12-10_09-02-20.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.pattensen.de/Portals/3/Vorentwurf%20B_-Plan%20Nr_%20512%20-Alte%20Wassermuhle-11_12_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.pattensen.de/Portals/3/Vorentwurf%20Begrundung%20B_-Plan%20Nr_%20512%20-Alte%20Wassermuhle-%20mit%20Umweltbericht%2011_12_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.pattensen.de/Portals/3/Mietspiegel%202025%20-%20Pattensen-final.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.pattensen.de/Portals/3/Wahlbekanntmachung%201_Gemeindewahlleitung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.pattensen.de/Portals/3/Wahlbekanntmachung%20Nr_%202%20Einreichung%20Wahlvorschlage.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.pattensen.de/Portals/3/Wahlbekanntmachung%203.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.pattensen.de/Portals/3/Wahlbekanntmachung%20Nr_%204%20Zusammensetzung%20des%20Wahlausschusses_1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:41:49.847Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 550
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 520
+    }
+  ]
+}

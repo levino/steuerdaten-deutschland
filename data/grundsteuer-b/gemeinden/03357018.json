@@ -1,0 +1,135 @@
+{
+  "gemeinde": {
+    "ags": "03357018",
+    "name": "Gyhum",
+    "landkreis": "Rotenburg (Wümme)"
+  },
+  "websites": [
+    "http://www.gyhum.de",
+    "https://www.zeven.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03357018",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.zeven.de/city_info/display/dokument/show.cfm?region_id=5&id=2683",
+          "abgerufen": "2026-12-17T12:59:01.790Z",
+          "sha256": "b719157bb84120f358d1f6c78d2e9ce52c3642403eee53aec6fd7d763df3c0b8",
+          "mime": "application/pdf",
+          "bytes": 10834,
+          "archivpfad": "archiv/b7/b719157bb84120f358d1f6c78d2e9ce52c3642403eee53aec6fd7d763df3c0b8.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 410 v.H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03357018",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.zeven.de/city_info/display/dokument/show.cfm?region_id=5&id=2683",
+          "abgerufen": "2026-12-17T12:59:01.790Z",
+          "sha256": "b719157bb84120f358d1f6c78d2e9ce52c3642403eee53aec6fd7d763df3c0b8",
+          "mime": "application/pdf",
+          "bytes": 10834,
+          "archivpfad": "archiv/b7/b719157bb84120f358d1f6c78d2e9ce52c3642403eee53aec6fd7d763df3c0b8.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 480 v.H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03357018",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 270,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.zeven.de/city_info/display/dokument/show.cfm?region_id=5&id=2683",
+          "abgerufen": "2026-12-17T12:59:01.790Z",
+          "sha256": "b719157bb84120f358d1f6c78d2e9ce52c3642403eee53aec6fd7d763df3c0b8",
+          "mime": "application/pdf",
+          "bytes": 10834,
+          "archivpfad": "archiv/b7/b719157bb84120f358d1f6c78d2e9ce52c3642403eee53aec6fd7d763df3c0b8.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 270 v.H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.gyhum.de",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.zeven.de/",
+      "ergebnis": "2 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.zeven.de/city_info/display/dokument/show.cfm?region_id=5&id=2683",
+      "ergebnis": "Regel: GrSt B 2025: 270"
+    },
+    {
+      "url": "https://www.unhcr.org/dach/wp-content/uploads/sites/27/2017/03/Genfer_Fluechtlingskonvention_und_New_Yorker_Protokoll.pdf",
+      "ergebnis": "übersprungen (403 text/html)"
+    }
+  ],
+  "lauf": "2026-12-17T12:59:02.291Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 270
+    }
+  ]
+}

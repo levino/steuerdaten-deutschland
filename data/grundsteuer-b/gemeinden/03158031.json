@@ -1,0 +1,426 @@
+{
+  "gemeinde": {
+    "ags": "03158031",
+    "name": "Uehrde",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "http://www.elm-asse.de/",
+    "https://www.uehrde.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03158031",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8382/HaushaltGem.Uehrde2023.pdf",
+          "abgerufen": "2026-12-17T12:40:24.910Z",
+          "sha256": "8aab22b633070ccbd3fc64c4114d3b2a585b9f0e2be1f8e0285fc7136226915d",
+          "mime": "application/pdf",
+          "bytes": 4182491,
+          "archivpfad": "archiv/72/727132d950d11fcb95e86d0e04754a958bae2a76d8653c8c1d812517c3f15f27.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "727132d950d11fcb95e86d0e04754a958bae2a76d8653c8c1d812517c3f15f27"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158031",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8765/HaushaltGem.Uehrde2024.pdf",
+          "abgerufen": "2026-12-17T12:40:27.239Z",
+          "sha256": "fc87ed4977243958c6f81a5a4d434adeecc19b6d6c52d4499a158c7ac2701af5",
+          "mime": "application/pdf",
+          "bytes": 4166863,
+          "archivpfad": "archiv/97/978593f5f72f3030aeb6d9428b97d2993aba2a4f366335116f565af1e97381bd.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "978593f5f72f3030aeb6d9428b97d2993aba2a4f366335116f565af1e97381bd"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158031",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9496/HaushaltGem.Uehrde2025.pdf",
+          "abgerufen": "2026-12-17T12:40:29.641Z",
+          "sha256": "3525e891827d4c515501ab4ba807298fdf1a9b68a2c345c04dcfab9e58db2039",
+          "mime": "application/pdf",
+          "bytes": 3046418,
+          "archivpfad": "archiv/35/3525e891827d4c515501ab4ba807298fdf1a9b68a2c345c04dcfab9e58db2039.pdf"
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158031",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10213/HaushaltGemeindeUehrde2026.pdf",
+          "abgerufen": "2026-12-17T12:40:30.844Z",
+          "sha256": "f48e72eeac87d2c223f1bb555c7115800773d334ab23ce80b3d14b4491e4ca35",
+          "mime": "application/pdf",
+          "bytes": 3618590,
+          "archivpfad": "archiv/98/980ac17975eadb9ba26f3fda9b85e561acbb06a913f38acb9a43297eccef6946.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "980ac17975eadb9ba26f3fda9b85e561acbb06a913f38acb9a43297eccef6946"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158031",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8382/HaushaltGem.Uehrde2023.pdf",
+          "abgerufen": "2026-12-17T12:40:24.910Z",
+          "sha256": "8aab22b633070ccbd3fc64c4114d3b2a585b9f0e2be1f8e0285fc7136226915d",
+          "mime": "application/pdf",
+          "bytes": 4182491,
+          "archivpfad": "archiv/72/727132d950d11fcb95e86d0e04754a958bae2a76d8653c8c1d812517c3f15f27.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "727132d950d11fcb95e86d0e04754a958bae2a76d8653c8c1d812517c3f15f27"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158031",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8765/HaushaltGem.Uehrde2024.pdf",
+          "abgerufen": "2026-12-17T12:40:27.239Z",
+          "sha256": "fc87ed4977243958c6f81a5a4d434adeecc19b6d6c52d4499a158c7ac2701af5",
+          "mime": "application/pdf",
+          "bytes": 4166863,
+          "archivpfad": "archiv/97/978593f5f72f3030aeb6d9428b97d2993aba2a4f366335116f565af1e97381bd.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "978593f5f72f3030aeb6d9428b97d2993aba2a4f366335116f565af1e97381bd"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158031",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 630,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9496/HaushaltGem.Uehrde2025.pdf",
+          "abgerufen": "2026-12-17T12:40:29.641Z",
+          "sha256": "3525e891827d4c515501ab4ba807298fdf1a9b68a2c345c04dcfab9e58db2039",
+          "mime": "application/pdf",
+          "bytes": 3046418,
+          "archivpfad": "archiv/35/3525e891827d4c515501ab4ba807298fdf1a9b68a2c345c04dcfab9e58db2039.pdf"
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 630 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158031",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 630,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10213/HaushaltGemeindeUehrde2026.pdf",
+          "abgerufen": "2026-12-17T12:40:30.844Z",
+          "sha256": "f48e72eeac87d2c223f1bb555c7115800773d334ab23ce80b3d14b4491e4ca35",
+          "mime": "application/pdf",
+          "bytes": 3618590,
+          "archivpfad": "archiv/98/980ac17975eadb9ba26f3fda9b85e561acbb06a913f38acb9a43297eccef6946.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "980ac17975eadb9ba26f3fda9b85e561acbb06a913f38acb9a43297eccef6946"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 630 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158031",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8382/HaushaltGem.Uehrde2023.pdf",
+          "abgerufen": "2026-12-17T12:40:24.910Z",
+          "sha256": "8aab22b633070ccbd3fc64c4114d3b2a585b9f0e2be1f8e0285fc7136226915d",
+          "mime": "application/pdf",
+          "bytes": 4182491,
+          "archivpfad": "archiv/72/727132d950d11fcb95e86d0e04754a958bae2a76d8653c8c1d812517c3f15f27.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "727132d950d11fcb95e86d0e04754a958bae2a76d8653c8c1d812517c3f15f27"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158031",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8765/HaushaltGem.Uehrde2024.pdf",
+          "abgerufen": "2026-12-17T12:40:27.239Z",
+          "sha256": "fc87ed4977243958c6f81a5a4d434adeecc19b6d6c52d4499a158c7ac2701af5",
+          "mime": "application/pdf",
+          "bytes": 4166863,
+          "archivpfad": "archiv/97/978593f5f72f3030aeb6d9428b97d2993aba2a4f366335116f565af1e97381bd.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "978593f5f72f3030aeb6d9428b97d2993aba2a4f366335116f565af1e97381bd"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158031",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 250,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9496/HaushaltGem.Uehrde2025.pdf",
+          "abgerufen": "2026-12-17T12:40:29.641Z",
+          "sha256": "3525e891827d4c515501ab4ba807298fdf1a9b68a2c345c04dcfab9e58db2039",
+          "mime": "application/pdf",
+          "bytes": 3046418,
+          "archivpfad": "archiv/35/3525e891827d4c515501ab4ba807298fdf1a9b68a2c345c04dcfab9e58db2039.pdf"
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 250 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158031",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 250,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10213/HaushaltGemeindeUehrde2026.pdf",
+          "abgerufen": "2026-12-17T12:40:30.844Z",
+          "sha256": "f48e72eeac87d2c223f1bb555c7115800773d334ab23ce80b3d14b4491e4ca35",
+          "mime": "application/pdf",
+          "bytes": 3618590,
+          "archivpfad": "archiv/98/980ac17975eadb9ba26f3fda9b85e561acbb06a913f38acb9a43297eccef6946.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "980ac17975eadb9ba26f3fda9b85e561acbb06a913f38acb9a43297eccef6946"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 250 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.elm-asse.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.uehrde.de/",
+      "ergebnis": "4 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e8290/e9175/HebestzeSGElm-AsseStand13.01.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8382/HaushaltGem.Uehrde2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 420"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8765/HaushaltGem.Uehrde2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 420"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9496/HaushaltGem.Uehrde2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 250"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10213/HaushaltGemeindeUehrde2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 250"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5091/HundesteuerstzederSamtgemeindeElmab09.01.2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.uehrde.de/downloads/schweinekasse/Satzung_Schweinekasse_Uehrde_08_08_2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.uehrde.de/downloads/tsv/Eintrittserklaerung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5168/e5179/BenutzungsordnungDGHUehrde.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.uehrde.de/downloads/foerderverein/Flyer.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.uehrde.de/downloads/foerderverein/Eintrittserklaerung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5118/e5119/Hundesteuersatzungvom13.11.2003.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5127/e5144/e5145/Vergngungssteuersatzungvom28.11.1985.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8408/5.nderungderAbwasserabgabensatzungvom21.03.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8732/6.nderungderAbwasserabgabensatzungvom12.12.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:40:38.147Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 420
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 420
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 250
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 250
+    }
+  ]
+}

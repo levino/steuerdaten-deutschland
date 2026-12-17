@@ -1,0 +1,210 @@
+{
+  "gemeinde": {
+    "ags": "03351003",
+    "name": "Beedenbostel",
+    "landkreis": "Celle"
+  },
+  "websites": [
+    "http://www.beedenbostel.de",
+    "http://www.lachendorf.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03351003",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lachendorf.de/PDF/Haushalt_Gemeinde_Beedenbostel_2026.PDF?ObjSvrID=4036&ObjID=526&ObjLa=1&Ext=PDF&WTR=1&_ts=1764833078",
+          "abgerufen": "2026-12-17T12:48:37.434Z",
+          "sha256": "0546d4c8c40987a44015dd540849a5a457565a4fa664d10355fec41084c71d99",
+          "mime": "application/pdf",
+          "bytes": 3401062,
+          "archivpfad": "archiv/ea/eaa83d08e23a7e6db1b62444178d42b780c412735165e188c4c3e28e2e35009c.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "eaa83d08e23a7e6db1b62444178d42b780c412735165e188c4c3e28e2e35009c"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03351003",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lachendorf.de/PDF/Haushalt_Gemeinde_Beedenbostel_2026.PDF?ObjSvrID=4036&ObjID=526&ObjLa=1&Ext=PDF&WTR=1&_ts=1764833078",
+          "abgerufen": "2026-12-17T12:48:37.434Z",
+          "sha256": "0546d4c8c40987a44015dd540849a5a457565a4fa664d10355fec41084c71d99",
+          "mime": "application/pdf",
+          "bytes": 3401062,
+          "archivpfad": "archiv/ea/eaa83d08e23a7e6db1b62444178d42b780c412735165e188c4c3e28e2e35009c.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "eaa83d08e23a7e6db1b62444178d42b780c412735165e188c4c3e28e2e35009c"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03351003",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 280,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lachendorf.de/PDF/Haushalt_Gemeinde_Beedenbostel_2026.PDF?ObjSvrID=4036&ObjID=526&ObjLa=1&Ext=PDF&WTR=1&_ts=1764833078",
+          "abgerufen": "2026-12-17T12:48:37.434Z",
+          "sha256": "0546d4c8c40987a44015dd540849a5a457565a4fa664d10355fec41084c71d99",
+          "mime": "application/pdf",
+          "bytes": 3401062,
+          "archivpfad": "archiv/ea/eaa83d08e23a7e6db1b62444178d42b780c412735165e188c4c3e28e2e35009c.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "eaa83d08e23a7e6db1b62444178d42b780c412735165e188c4c3e28e2e35009c"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 280 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.beedenbostel.de",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.lachendorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/Haushalt_Gemeinde_Beedenbostel_2026.PDF?ObjSvrID=4036&ObjID=526&ObjLa=1&Ext=PDF&WTR=1&_ts=1764833078",
+      "ergebnis": "Regel: GrSt B 2026: 280"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/Benutzungsrichtlinien_f%C3%BCr_das_Dorfgemeinschaftshaus_Beedenbostel.PDF?ObjSvrID=4036&ObjID=169&ObjLa=1&Ext=PDF&WTR=1&_ts=1783059331",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/Satzung_der_B%C3%BCrgerstiftung_Beedenbostel.PDF?ObjSvrID=4036&ObjID=166&ObjLa=1&Ext=PDF&WTR=1&_ts=1744881642",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/L282_Beedenbostel_Umleitungen.PDF?ObjSvrID=4036&ObjID=590&ObjLa=1&Ext=PDF&WTR=1&_ts=1782280117",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/Haushalt_Samtgemeinde_Lachendorf_2026_2027.PDF?ObjSvrID=4036&ObjID=532&ObjLa=1&Ext=PDF&WTR=1&_ts=1765275195",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/Hundesteuersatzung.PDF?ObjSvrID=4036&ObjID=165&ObjLa=1&Ext=PDF&WTR=1&_ts=1744881619",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/Vergn%C3%BCgungssteuersatzung.PDF?ObjSvrID=4036&ObjID=168&ObjLa=1&Ext=PDF&WTR=1&_ts=1744881725",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.395.1.PDF",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.397.1.PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.399.1.PDF",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.404.1.PDF",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.402.1.PDF",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.405.1.PDF",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.398.1.PDF",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.400.1.PDF",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:48:44.094Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 280
+    }
+  ]
+}

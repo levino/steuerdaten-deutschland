@@ -1,0 +1,162 @@
+{
+  "gemeinde": {
+    "ags": "03351005",
+    "name": "Bröckel",
+    "landkreis": "Celle"
+  },
+  "websites": [
+    "http://www.flotwedel.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03351005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.flotwedel.de/downloads/datei/NDBmNWRjNDgwZDY3YzZhYTFuc3ZDdldwSmp4QzdMdUNRZll0Znl3MFZ1bWhXVXNMWlFYWERwWDFMYUdla2tCQlBadkR0UWhKbnFnRFdDY3A2RTdaVUJQNUswWXFPS3lMUkhIZHQvSnNGL2tyS1B0dXpvdjZ1ZXFsdXRlV2p5SVN2bnYybTVJeU1aclhVMUUzNjFpRzViV0t0QVdURStHdUFockJMZytSNGNUOFhHZXRCWHhtQi9nSXJkMDFMOHVMM0FycVk0T1RSWGtZTVZXZA",
+          "abgerufen": "2026-12-17T12:48:31.998Z",
+          "sha256": "858c5bc9c3b0eb7ee06936fdc3dfe24d72d78628909dafbed180081c3d2ffbc5",
+          "mime": "application/pdf",
+          "bytes": 198558,
+          "archivpfad": "archiv/85/858c5bc9c3b0eb7ee06936fdc3dfe24d72d78628909dafbed180081c3d2ffbc5.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 450 v. H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03351005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.flotwedel.de/downloads/datei/NDBmNWRjNDgwZDY3YzZhYTFuc3ZDdldwSmp4QzdMdUNRZll0Znl3MFZ1bWhXVXNMWlFYWERwWDFMYUdla2tCQlBadkR0UWhKbnFnRFdDY3A2RTdaVUJQNUswWXFPS3lMUkhIZHQvSnNGL2tyS1B0dXpvdjZ1ZXFsdXRlV2p5SVN2bnYybTVJeU1aclhVMUUzNjFpRzViV0t0QVdURStHdUFockJMZytSNGNUOFhHZXRCWHhtQi9nSXJkMDFMOHVMM0FycVk0T1RSWGtZTVZXZA",
+          "abgerufen": "2026-12-17T12:48:31.998Z",
+          "sha256": "858c5bc9c3b0eb7ee06936fdc3dfe24d72d78628909dafbed180081c3d2ffbc5",
+          "mime": "application/pdf",
+          "bytes": 198558,
+          "archivpfad": "archiv/85/858c5bc9c3b0eb7ee06936fdc3dfe24d72d78628909dafbed180081c3d2ffbc5.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 350 v. H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.flotwedel.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.flotwedel.de/downloads/datei/NDBmNWRjNDgwZDY3YzZhYTFuc3ZDdldwSmp4QzdMdUNRZll0Znl3MFZ1bWhXVXNMWlFYWERwWDFMYUdla2tCQlBadkR0UWhKbnFnRFdDY3A2RTdaVUJQNUswWXFPS3lMUkhIZHQvSnNGL2tyS1B0dXpvdjZ1ZXFsdXRlV2p5SVN2bnYybTVJeU1aclhVMUUzNjFpRzViV0t0QVdURStHdUFockJMZytSNGNUOFhHZXRCWHhtQi9nSXJkMDFMOHVMM0FycVk0T1RSWGtZTVZXZA",
+      "ergebnis": "Regel: GrSt B 2025: 350"
+    },
+    {
+      "url": "https://www.flotwedel.de/downloads/datei/MzEyMmQ3YTA4YWUwOWI2MnA3QmJNVG8rWTdIblZCYjRPV0N5dUQ5OTV5V09NL1NFRlg5SUNqVUZFVkgxczBoOE1XYlJBdGV2YkdBT25VbWFnWnFMNjhHRi9hVVRzVnpjejlha0FGZ1JEV1Bqb290TmF0QjBhcU0vbkNITi9vbzhBZFdDeUNSS29mVFBmS3NNN1ZkY3ZjVUxJa3dNcGxkY3gydGxJRE1jMTVKR0ZFM1FwdERPcGNaaGZHTT0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.flotwedel.de/downloads/datei/Y2M1NjEzMTAyOWNlYjJjMGNLTFhacVI3QUhVdVhjT2JaL29RSDVFSVpkSFNYajRpbEwwVS9yQ1NHL3FRanBRMUt3NEFHRW9QUnlTcndrWm02QndTSTNOc3RWWjlMSnpaNzZFOHA1emNoQkFCS05UMzhPcnFVd3k5V2xFSlFENE16UzlVQ2VCNUoyUm5kemVkUDhBemhaWi9wY0hlM05BWkkvVHhYQT09",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.flotwedel.de/downloads/datei/YTk5ZDA5ZDBkODk3ZjE3N3U4dHJYOE9mNUt4K2FQQmpsbnhPd2lWWVg4b1FIQlFMSy9hRGszVS9sd1hOUlRWTGlFa0dEUkd3VjFLSU9wWDBMWEFHS1RwWW5vaDI5RUhjaFlUVDNwb2FXSHZiMldRb2ZJT3M0Q2E5SjEwZEdUOU9qOG1zTmgxUGdrQkZyVVBUZVdOUWFMbWUyWVRjK2xzNmlOVW9TUTJ1UXlndHpSTVowNzRaYzhuVk5YRFo0eUtNVHRvRHdtMTRiSllVdDJ2ZQ",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.flotwedel.de/downloads/datei/MTZlMmRlODFmMDQ2YmE1YWx4cC9oUXVvREg5ZnpFVXBGUVVwM1hhekFNNXJLL1M0d1QxcnkycHZaM1BFUC80WUx4ck1MT2R5SFhXVHdTZytQZVFOcFRCWWMyN2VEOGN4M2RLUGNqVHgwSlJkeEluWGppeWp3dmpTcUpRY0prWXF1VG93ekZ6d0dDYmpPQThXZm1GU1BDMG91SVQzTGx5RGZ5ZlhqbVZCaXBacWFHK3RlR1l0ZFpoRTdSVT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.flotwedel.de/downloads/datei/MmIyNTI4MDZkMmY5OWJlOEl6ZW4xN0RzOEpkMDVXVTBqRHA1VWxOSXQ5c290KzBUN3VRQ2RLV0dSQ3I4WGdBVTdRK2wyMXp4SVJMOFRjRXY3T0hHM1MveXMrZHpjTys2SndNakRmRDU3Nm9GTzd4NENoQ1p6RmdpWjB2S1FsQ0ZSY29RUXJQWFZDQnBkdjhXSWJIM29TVEJTM0lBY29TNjFxdys4V1NuejhGWFNqOG9jODkxVzZQQW1nOD0",
+      "ergebnis": "übersprungen (410 text/html)"
+    },
+    {
+      "url": "https://www.flotwedel.de/downloads/datei/NDk4YzFiYjgwYTMyMWQ2ZEhyY09SY2xHeHRTZVIzUHV6U3MrZGFITEdoSng3UGY5T25aYy9oek1pNjNWWFhVY2NEZUEyMG1iR2xWcm5XK3d2MDF0NmFueGZONmRURGRtaGk5NUJwN3dDdmR1ZnU3d1dUOVpjZ1hvajhyT1VlKzNaViswYUQ2N1F2a2V1TTBqTjNwQUNONGJJUHVFWEtyT0EyZXgwRk9hV21wL3ByNUhDV1BrRUhySkZNTT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.flotwedel.de/downloads/datei/M2E3M2FhYmFjYWFmMjE2OGtKN1dvRmp4ekVsZXRqQ2tZdEpoS2I1K0tGcWxrWUE3eTNKODFqR09UMlF2QnVBb0FvRHErYkZucW9UelVJam51WVNVaC9YZ2RLNWlvZHhYbDhWOUE2a2U4U3Y1TlB2Zi9PUW41bVdhNDZ6NEFSU1NCcGw0WUtuYWJNUUtDbnIrc0dEWkp1TXkzN0dkb0pCdlZCcGJMQjBHS3YzYU1NaGkvNnNUczJtdmVUcz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.flotwedel.de/downloads/datei/NmExNmQ1MGZlMzViNzI4ME5IcndCdzNiUll5Rko1Tk55ekFNMzRGZmtraGh4MHAwMDhYMStxcnA2SmhyMnNhSER1VG56eWZ5MHlEZFlpTThLOVVYcmdsMDJLSVJIS1NVa096czQ1bGlPY3BYS285S21nUWs4SEhZUTVKUXNzOTJTVGVWOFJHSlkxS1lPcVdLQ0d6dWVKWS9BNlZvUHNOVWwwYWI3d0NZc1BuRnVMTytZdHhNWnlqQlNVWkpvdW9XY2x0UVJacndWQllZR1JQclU1SE9zVHpBS1hkb3RpVS9tMzF4SFE9PQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.flotwedel.de/downloads/datei/MjJjYTRkODZjOGI1MDRjM2hQdzBRYUZVR1o4Y3hHSTE0aUc0ZXFreTkxZldLQ0t4SVVJTjRHODg1Z1lXa3pPQ1BzWStTalVHVllTQ282ZC9DK1JCNmNPMUs4MzJYZ2ttMm53OGF4VzBYc3hRd0xYR2xoUUZtS09mOEdiaUlNSjBjVDR0akMwZEozdmo4MlhaSFNldUVyQmtnbUpBWEhyYXk3WXpJWmdoQjdJeDIrNDI2RE5COXZYd2VWZz0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.flotwedel.de/downloads/datei/MzIzZjljNWE4NGU4NDZhOHlFc250SDZkZzYveVY2VE1OSC9FcUFVYjFjc2l4NFd1RFdVSGw5QTNxS3dCYytwYk1TTDFZc2xsSVdTdTBBbC9tVlA3ZzI2YkVXRm1SYitVT2pyU2s2NUdhaC8rcGRMdTZxTVJtZnh1UkQxTWVmYUZOWlZaMlpZME1LTFlRRUE4UktTSXhPais4Rmk0cmxpdVM0UmY5dz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.flotwedel.de/downloads/datei/M2UwYWI0OTY0NTU3YTZmNGpKNEh0ZEVqeitkZWt3SUV2eDRzQ0VuZ1krQ0E3clNZdHc3ZHpHT1hLMFovTHVTeTQzMWNBOFgwbHVYSERrekU4UUxBZ1RDaEM3c1R4ZEh2ei9BY0Y4aWFyOGF4WFdXQUVwQXZaSk43d00yRHlPVW1YS2tTM1lXVk1wdnRmd3VMTGRERmVNWTJiRTNCaC95T0dkcXJRZz09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.flotwedel.de/downloads/datei/YjU4OTk0MTI0MGE5ZjI5Y3BIUWQxcTkwanJZdGp0MW5pa3U2Q0lxeklneld0U1BaYlVhOGlObjVzSUVnT2hxMi8xeFE1c3hWQ1UvSllFckVuaHJuRWxNOE55NGRGckxkcEZQVkxCOCs4aVl3Y0ZGU0ZBdzNkMGRtRkhSQ0cyN0gxWXdmZVlXRGlFVlJwZ3oxdjJVZHFDWkgySDlzczV4RmVyN2xMV1VwY2QwVWNvM0N4SzRJKzBsY2c5Yz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.flotwedel.de/downloads/datei/NDU2OGQxMWI0Mzg3ODJmM3VzWW0vbERuQzZROUsvVTdhQ3JiSldEM2tjUHBxbmtmclp1dmJaOVZ1YmF4L3FWVHZYZ2R0YlV4clg5UEE2VnU2c0lBZlp0NGFuTzZ4eW80V0RTaHJ0bDUzMldpNUJpbHdMSndEV0k3QkVvcDVRKzlodmFweFd4SS9yYS9tRGxUTW03OW1uQWh0eUVBM1UvWmF2YXc5V3N1VnVKKzMwSmRkK1JqRjRDQlVzdz0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.flotwedel.de/downloads/datei/ZWU1MjY5Yzk1M2Y1Mjc5NVIrQXdpVFBJdjNjc1ZWaWJvZVpqa3hVY2IvRHBUNE9wRFBmcHAzL1cxNlJNY2ttNkFLMFdONlJvMWFPMysrWkJYVzh6OXZPK3F2bEFoUkVUbWhGN0pUV3RINVJ0YUVOZHNxRFpIMXM4ZFV3bTVvNnV1eFRBMmpjMVB6eVpHdGJFNmpxVE9Mak5sVkJxU25IOVhGYkVySHVTeC9YeXVlbmVvRFA0emsxTW5nbz0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:48:43.231Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 350
+    }
+  ]
+}

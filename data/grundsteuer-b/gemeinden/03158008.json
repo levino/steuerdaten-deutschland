@@ -1,0 +1,444 @@
+{
+  "gemeinde": {
+    "ags": "03158008",
+    "name": "Denkte",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "http://www.elm-asse.de/",
+    "https://www.elm-asse.de/samtgemeinde/mitgliedsgemeinden/denkte/"
+  ],
+  "belege": [
+    {
+      "ags": "03158008",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8375/HaushaltGem.Denkte2023.pdf",
+          "abgerufen": "2026-12-17T12:39:50.571Z",
+          "sha256": "7e0425fef2c4b58e066e3bfec63227e0f1aa5ccb54ab23bc4fd3a13299bd8b1d",
+          "mime": "application/pdf",
+          "bytes": 4592791,
+          "archivpfad": "archiv/23/23c62a41aeae6ad5bced0cc3b190a76bc36b3aaa66061430983349c8aefa6835.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "23c62a41aeae6ad5bced0cc3b190a76bc36b3aaa66061430983349c8aefa6835"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158008",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8758/HaushaltGem.Denkte2024.pdf",
+          "abgerufen": "2026-12-17T12:40:02.886Z",
+          "sha256": "50a4b8e23e6c6e85e56e651b1f5b0356a9de34e8fda62ecfcff85c1201a81ea4",
+          "mime": "application/pdf",
+          "bytes": 4376117,
+          "archivpfad": "archiv/c0/c06fb2f3a1bae85e921ec78eb39f1a9dfc4f08f0b9123dbb6b79229a59985c0f.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "c06fb2f3a1bae85e921ec78eb39f1a9dfc4f08f0b9123dbb6b79229a59985c0f"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158008",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9489/HaushaltGem.Denkte2025.pdf",
+          "abgerufen": "2026-12-17T12:40:09.510Z",
+          "sha256": "b19f401db20895948aeeaf956da5f980c33a7290fbda8f6d32aa48cd8d0213e0",
+          "mime": "application/pdf",
+          "bytes": 3300604,
+          "archivpfad": "archiv/72/72dab3e34f661d38ae94c0785ce0cae3db4f438be4c1dea3466ef80434844dc2.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "72dab3e34f661d38ae94c0785ce0cae3db4f438be4c1dea3466ef80434844dc2"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158008",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10204/HaushaltGem.Denke2026.pdf",
+          "abgerufen": "2026-12-17T12:40:12.965Z",
+          "sha256": "e89e06b2cf31e72671b95df21cfcb2117a5cf9ae06052e5a707b3c1f16ad5843",
+          "mime": "application/pdf",
+          "bytes": 5084784,
+          "archivpfad": "archiv/bc/bc0c80841170b97a31c48dadf45635ec83de7dcc6a1d3a748eb7a97655a4387d.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "bc0c80841170b97a31c48dadf45635ec83de7dcc6a1d3a748eb7a97655a4387d"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158008",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8375/HaushaltGem.Denkte2023.pdf",
+          "abgerufen": "2026-12-17T12:39:50.571Z",
+          "sha256": "7e0425fef2c4b58e066e3bfec63227e0f1aa5ccb54ab23bc4fd3a13299bd8b1d",
+          "mime": "application/pdf",
+          "bytes": 4592791,
+          "archivpfad": "archiv/23/23c62a41aeae6ad5bced0cc3b190a76bc36b3aaa66061430983349c8aefa6835.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "23c62a41aeae6ad5bced0cc3b190a76bc36b3aaa66061430983349c8aefa6835"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158008",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8758/HaushaltGem.Denkte2024.pdf",
+          "abgerufen": "2026-12-17T12:40:02.886Z",
+          "sha256": "50a4b8e23e6c6e85e56e651b1f5b0356a9de34e8fda62ecfcff85c1201a81ea4",
+          "mime": "application/pdf",
+          "bytes": 4376117,
+          "archivpfad": "archiv/c0/c06fb2f3a1bae85e921ec78eb39f1a9dfc4f08f0b9123dbb6b79229a59985c0f.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "c06fb2f3a1bae85e921ec78eb39f1a9dfc4f08f0b9123dbb6b79229a59985c0f"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158008",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 485,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9489/HaushaltGem.Denkte2025.pdf",
+          "abgerufen": "2026-12-17T12:40:09.510Z",
+          "sha256": "b19f401db20895948aeeaf956da5f980c33a7290fbda8f6d32aa48cd8d0213e0",
+          "mime": "application/pdf",
+          "bytes": 3300604,
+          "archivpfad": "archiv/72/72dab3e34f661d38ae94c0785ce0cae3db4f438be4c1dea3466ef80434844dc2.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "72dab3e34f661d38ae94c0785ce0cae3db4f438be4c1dea3466ef80434844dc2"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 485 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158008",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 485,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10204/HaushaltGem.Denke2026.pdf",
+          "abgerufen": "2026-12-17T12:40:12.965Z",
+          "sha256": "e89e06b2cf31e72671b95df21cfcb2117a5cf9ae06052e5a707b3c1f16ad5843",
+          "mime": "application/pdf",
+          "bytes": 5084784,
+          "archivpfad": "archiv/bc/bc0c80841170b97a31c48dadf45635ec83de7dcc6a1d3a748eb7a97655a4387d.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "bc0c80841170b97a31c48dadf45635ec83de7dcc6a1d3a748eb7a97655a4387d"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 485 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158008",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8375/HaushaltGem.Denkte2023.pdf",
+          "abgerufen": "2026-12-17T12:39:50.571Z",
+          "sha256": "7e0425fef2c4b58e066e3bfec63227e0f1aa5ccb54ab23bc4fd3a13299bd8b1d",
+          "mime": "application/pdf",
+          "bytes": 4592791,
+          "archivpfad": "archiv/23/23c62a41aeae6ad5bced0cc3b190a76bc36b3aaa66061430983349c8aefa6835.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "23c62a41aeae6ad5bced0cc3b190a76bc36b3aaa66061430983349c8aefa6835"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158008",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8758/HaushaltGem.Denkte2024.pdf",
+          "abgerufen": "2026-12-17T12:40:02.886Z",
+          "sha256": "50a4b8e23e6c6e85e56e651b1f5b0356a9de34e8fda62ecfcff85c1201a81ea4",
+          "mime": "application/pdf",
+          "bytes": 4376117,
+          "archivpfad": "archiv/c0/c06fb2f3a1bae85e921ec78eb39f1a9dfc4f08f0b9123dbb6b79229a59985c0f.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "c06fb2f3a1bae85e921ec78eb39f1a9dfc4f08f0b9123dbb6b79229a59985c0f"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158008",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 485,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9489/HaushaltGem.Denkte2025.pdf",
+          "abgerufen": "2026-12-17T12:40:09.510Z",
+          "sha256": "b19f401db20895948aeeaf956da5f980c33a7290fbda8f6d32aa48cd8d0213e0",
+          "mime": "application/pdf",
+          "bytes": 3300604,
+          "archivpfad": "archiv/72/72dab3e34f661d38ae94c0785ce0cae3db4f438be4c1dea3466ef80434844dc2.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "72dab3e34f661d38ae94c0785ce0cae3db4f438be4c1dea3466ef80434844dc2"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 485 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158008",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 485,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10204/HaushaltGem.Denke2026.pdf",
+          "abgerufen": "2026-12-17T12:40:12.965Z",
+          "sha256": "e89e06b2cf31e72671b95df21cfcb2117a5cf9ae06052e5a707b3c1f16ad5843",
+          "mime": "application/pdf",
+          "bytes": 5084784,
+          "archivpfad": "archiv/bc/bc0c80841170b97a31c48dadf45635ec83de7dcc6a1d3a748eb7a97655a4387d.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "bc0c80841170b97a31c48dadf45635ec83de7dcc6a1d3a748eb7a97655a4387d"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 485 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.elm-asse.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/samtgemeinde/mitgliedsgemeinden/denkte/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e8290/e9175/HebestzeSGElm-AsseStand13.01.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8375/HaushaltGem.Denkte2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 440"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8758/HaushaltGem.Denkte2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 440"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9489/HaushaltGem.Denkte2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 485"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10204/HaushaltGem.Denke2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 485"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5091/HundesteuerstzederSamtgemeindeElmab09.01.2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5168/e8506/GebhrensatzungDGHGem.Denkte2023.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5168/e5169/Benutzungsordnung_fuer_die_Dorfgemeinschaftshaeuser_der_Gemeinde_Denkte.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5095/e5096/Hundesteuersatzungvom07.10.2004.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5095/e7703/3.nderungHundesteuersatzungGemeindeDenkte.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8408/5.nderungderAbwasserabgabensatzungvom21.03.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8732/6.nderungderAbwasserabgabensatzungvom12.12.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e9369/202412187.nderungderAbwasserabgabensatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e10224/8.nderungderAbwasserabgabensatzungvom17.11.2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5099/e8750/2.nderungHundesteuersatzungGemeindeHedeper.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:40:23.163Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 485
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 485
+    }
+  ]
+}

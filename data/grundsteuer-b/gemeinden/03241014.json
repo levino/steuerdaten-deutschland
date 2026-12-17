@@ -1,0 +1,284 @@
+{
+  "gemeinde": {
+    "ags": "03241014",
+    "name": "Ronnenberg",
+    "landkreis": "Region Hannover"
+  },
+  "websites": [
+    "https://www.ronnenberg.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03241014",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ronnenberg.de/downloads/datei/ZmY4ZjAyZTc3MzEwMDY3NXpLY2dKSzhyZ0RneS9NMlFwNlBabFVna3c5Zi81YkRITEtEK3pvYUV6cnVxeGZlQ2xiVGtSZ2daWXozb0FPTTVpdXoydklhUGFnU21Vd29YeEFINUxMWVJTMTBwY3FrZDlBWEJVNVVmSGNEd1pKWHRBMGdDZkIrRmFncExVQXFQajBNVkxkMlFUMVZtMXZSeVY0S0hrUT09",
+          "abgerufen": "2026-12-17T12:41:53.461Z",
+          "sha256": "401e6e1809d5d15f9c462c88aa095f39603d14738c9f04db98799db530cf66a6",
+          "mime": "application/pdf",
+          "bytes": 6226478,
+          "archivpfad": "archiv/b8/b81d439e5f06703efea9438818b085cbc39a23fd85ce8628eaa0ddb4e5aa97dc.pdf",
+          "auszug": {
+            "seiten": [
+              522
+            ],
+            "sha256": "b81d439e5f06703efea9438818b085cbc39a23fd85ce8628eaa0ddb4e5aa97dc"
+          }
+        },
+        "seite": 522,
+        "zitat": "Grundsteuer A (Anhebung von 480 v.H.",
+        "jahresangabe": "Haushaltsjahre 2022 bis 2023"
+      }
+    },
+    {
+      "ags": "03241014",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ronnenberg.de/downloads/datei/ZmY4ZjAyZTc3MzEwMDY3NXpLY2dKSzhyZ0RneS9NMlFwNlBabFVna3c5Zi81YkRITEtEK3pvYUV6cnVxeGZlQ2xiVGtSZ2daWXozb0FPTTVpdXoydklhUGFnU21Vd29YeEFINUxMWVJTMTBwY3FrZDlBWEJVNVVmSGNEd1pKWHRBMGdDZkIrRmFncExVQXFQajBNVkxkMlFUMVZtMXZSeVY0S0hrUT09",
+          "abgerufen": "2026-12-17T12:41:53.461Z",
+          "sha256": "401e6e1809d5d15f9c462c88aa095f39603d14738c9f04db98799db530cf66a6",
+          "mime": "application/pdf",
+          "bytes": 6226478,
+          "archivpfad": "archiv/b8/b81d439e5f06703efea9438818b085cbc39a23fd85ce8628eaa0ddb4e5aa97dc.pdf",
+          "auszug": {
+            "seiten": [
+              522
+            ],
+            "sha256": "b81d439e5f06703efea9438818b085cbc39a23fd85ce8628eaa0ddb4e5aa97dc"
+          }
+        },
+        "seite": 522,
+        "zitat": "Grundsteuer B (Anhebung von 480 v.H.",
+        "jahresangabe": "Haushaltsjahre 2022 bis 2023"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03241014",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2022,
+        "wert": 480,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ronnenberg.de/downloads/datei/ZmY4ZjAyZTc3MzEwMDY3NXpLY2dKSzhyZ0RneS9NMlFwNlBabFVna3c5Zi81YkRITEtEK3pvYUV6cnVxeGZlQ2xiVGtSZ2daWXozb0FPTTVpdXoydklhUGFnU21Vd29YeEFINUxMWVJTMTBwY3FrZDlBWEJVNVVmSGNEd1pKWHRBMGdDZkIrRmFncExVQXFQajBNVkxkMlFUMVZtMXZSeVY0S0hrUT09",
+            "abgerufen": "2026-12-17T12:41:53.461Z",
+            "sha256": "401e6e1809d5d15f9c462c88aa095f39603d14738c9f04db98799db530cf66a6",
+            "mime": "application/pdf",
+            "bytes": 6226478,
+            "archivpfad": "archiv/b8/b81d439e5f06703efea9438818b085cbc39a23fd85ce8628eaa0ddb4e5aa97dc.pdf",
+            "auszug": {
+              "seiten": [
+                522
+              ],
+              "sha256": "b81d439e5f06703efea9438818b085cbc39a23fd85ce8628eaa0ddb4e5aa97dc"
+            }
+          },
+          "seite": 522,
+          "zitat": "Grundsteuer B (Anhebung von 480 v.H.",
+          "jahresangabe": "Haushaltsjahre 2022 bis 2023"
+        }
+      },
+      {
+        "ags": "03241014",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2022,
+        "wert": 50,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ronnenberg.de/downloads/datei/MGRlOTFmNjRiZDczNmRmMEVoSXZrMTBjYWNRN3dYZ0ZackM1MzZBT0dmelJHVzFldlJ4VW9JOEtmRXJseURjZUl4Q2hjOVVQV3NLbXFJWWtDcjhGUUYyRDJUVWQyRU1OUWhlWXpkdE9Gc0V4RFJjWFFRakhjT09xYjdkWm1MVjJUdU0zNE9DSlV6Z0FlSFdS",
+            "abgerufen": "2026-12-17T12:42:00.903Z",
+            "sha256": "f05fd85495d90fb915aa65f535120f9c49c91335b45fe9a1fb3dd54306ce0423",
+            "mime": "application/pdf",
+            "bytes": 7928461,
+            "archivpfad": "archiv/e8/e831e7fa77e89971bf7d8cb87f5d7237dfc94bdbb2e119ad0bf06b2c72526858.pdf",
+            "auszug": {
+              "seiten": [
+                560
+              ],
+              "sha256": "e831e7fa77e89971bf7d8cb87f5d7237dfc94bdbb2e119ad0bf06b2c72526858"
+            }
+          },
+          "seite": 560,
+          "zitat": "Grundsteuer B 30120001 2023 ff. Anhebung des Hebesatzes um 50 Prozent",
+          "jahresangabe": "Haushaltsjahr 2022"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03241014",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2022,
+        "wert": 480,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ronnenberg.de/downloads/datei/ZmY4ZjAyZTc3MzEwMDY3NXpLY2dKSzhyZ0RneS9NMlFwNlBabFVna3c5Zi81YkRITEtEK3pvYUV6cnVxeGZlQ2xiVGtSZ2daWXozb0FPTTVpdXoydklhUGFnU21Vd29YeEFINUxMWVJTMTBwY3FrZDlBWEJVNVVmSGNEd1pKWHRBMGdDZkIrRmFncExVQXFQajBNVkxkMlFUMVZtMXZSeVY0S0hrUT09",
+            "abgerufen": "2026-12-17T12:41:53.461Z",
+            "sha256": "401e6e1809d5d15f9c462c88aa095f39603d14738c9f04db98799db530cf66a6",
+            "mime": "application/pdf",
+            "bytes": 6226478,
+            "archivpfad": "archiv/b8/b81d439e5f06703efea9438818b085cbc39a23fd85ce8628eaa0ddb4e5aa97dc.pdf",
+            "auszug": {
+              "seiten": [
+                522
+              ],
+              "sha256": "b81d439e5f06703efea9438818b085cbc39a23fd85ce8628eaa0ddb4e5aa97dc"
+            }
+          },
+          "seite": 522,
+          "zitat": "Grundsteuer A (Anhebung von 480 v.H.",
+          "jahresangabe": "Haushaltsjahre 2022 bis 2023"
+        }
+      },
+      {
+        "ags": "03241014",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2022,
+        "wert": 50,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.ronnenberg.de/downloads/datei/MGRlOTFmNjRiZDczNmRmMEVoSXZrMTBjYWNRN3dYZ0ZackM1MzZBT0dmelJHVzFldlJ4VW9JOEtmRXJseURjZUl4Q2hjOVVQV3NLbXFJWWtDcjhGUUYyRDJUVWQyRU1OUWhlWXpkdE9Gc0V4RFJjWFFRakhjT09xYjdkWm1MVjJUdU0zNE9DSlV6Z0FlSFdS",
+            "abgerufen": "2026-12-17T12:42:00.903Z",
+            "sha256": "f05fd85495d90fb915aa65f535120f9c49c91335b45fe9a1fb3dd54306ce0423",
+            "mime": "application/pdf",
+            "bytes": 7928461,
+            "archivpfad": "archiv/e8/e831e7fa77e89971bf7d8cb87f5d7237dfc94bdbb2e119ad0bf06b2c72526858.pdf",
+            "auszug": {
+              "seiten": [
+                560
+              ],
+              "sha256": "e831e7fa77e89971bf7d8cb87f5d7237dfc94bdbb2e119ad0bf06b2c72526858"
+            }
+          },
+          "seite": 560,
+          "zitat": "Grundsteuer A 30110001 2023 ff. Anhebung des Hebesatzes um 50 Prozent",
+          "jahresangabe": "Haushaltsjahr 2022"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "https://www.ronnenberg.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.ronnenberg.de/downloads/datei/Yzg4ZTMyNzQwNzcxZjgxNWtMT3B6U1h5Sm8xU3M0NHY5L1ByRkRDNlpyV0dFK294MXVXRnVMZjI2RVBTcVZleUdjbStpaU1tclEya1lTbzNlWGM5Z3N0b1hKdjg0L2w3cVkxZHlNTnBKVzFxaGptekgyY1p3My8wMjhnOFhlOUVWYzZYT1ZMcGJwTm9hWE1RWHB6VWxTbzJRM2w5Vk5Jay84V2diZz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ronnenberg.de/downloads/datei/NmM3MDQ1ZWI4NzczODhhMHA2VWlRVDFYcHg4dmtXL0JzT1h2NFkwOEo3UER4NGNXVTc5SWtzRGFRWGxrcTNTRG1YZU80SEdtZ00rVnkzNk9FbTRORWZMdEJDUzF1L29zS0o1elQ4TVkzNEx0RTR1UnVBQTlxRVdVNkkreEVzUHErSzE2R0x6MDJ4QTNUMk10",
+      "ergebnis": "Regel: GrSt B 2022: mehrdeutig, 2023: mehrdeutig, 2024: mehrdeutig, 2025: mehrdeutig"
+    },
+    {
+      "url": "https://www.ronnenberg.de/downloads/datei/ZmM2ZmRkYTU5ZjM2Yjc5YjR3cFAyQ0wrQVRiM01OUHpYbU8vUlNQcTFwcHN5VGJWQTR0L0RVdFpWZ1JwNlZTVVR4R2w0Ly81WXdTTGplWTljaEVjck5hZXlrVUxPWDNwcC9ZWTRTUkhpc1N1R1hYMzRROVRMeXpuSTVUNEZqekJGc2lWc3pMckJIUFdvL1VUVjNJa3BSTER2U1BnaWF6WmxRb1czQT09",
+      "ergebnis": "Regel: GrSt B 2022: mehrdeutig, 2023: mehrdeutig, 2024: mehrdeutig"
+    },
+    {
+      "url": "https://www.ronnenberg.de/downloads/datei/ZmY4ZjAyZTc3MzEwMDY3NXpLY2dKSzhyZ0RneS9NMlFwNlBabFVna3c5Zi81YkRITEtEK3pvYUV6cnVxeGZlQ2xiVGtSZ2daWXozb0FPTTVpdXoydklhUGFnU21Vd29YeEFINUxMWVJTMTBwY3FrZDlBWEJVNVVmSGNEd1pKWHRBMGdDZkIrRmFncExVQXFQajBNVkxkMlFUMVZtMXZSeVY0S0hrUT09",
+      "ergebnis": "Regel: GrSt B 2022: 480, 2023: 480"
+    },
+    {
+      "url": "https://www.ronnenberg.de/downloads/datei/OTAzOTA2ZWIzMGI2ZDcyZjBwNnh3UUxxRnVCV0xlbFlscUEvcXJJSWNGQVBuK21tVk9qdEJlQ1BEWXMrK004c3U4T0d6OGQ5NUdyVlEzanZ1MTBPL1d4elBoN081S1cwcVlNQS9IUUYvVGEyaUNlY3JxUk1jMzBDTkNPVS9pMXhMRFR6VEVsK3AyUTlGMVNZUVd0cVdodkZrRFFJaFdKMVF3WVhMZz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ronnenberg.de/downloads/datei/ZGY2YzQ0Zjk1MjU4OWQ0YlZzeWFYMDNqNm1LTFhET3FZRnZpUnluUk5zUVZVSWJpL3RTZmhSNzBlME43VW5WekU5blFDZWRNeUxweDN1a243OXh3THZCcjFXWmZYSVVZLzFEdUFYZXQ4cmNVL0xBdlkxM0Y1cEwwQkowd0UySnhCN0RhN2tXVFRDbVhPQ3Bqb1h4eWpwalRvdklvVXFHZ1BZblZjQ3U3TXA0TWYzL0psdXBhMStwT0ZRYz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ronnenberg.de/downloads/datei/MWFhYThmZWIzNGZiNzFiZG9qRUFoMUQ1NU04VURibS9wcE9PN1c2a2ZDUVhkMXJ1N2Nta0I1cWVZak1jQ3ZoYnNEUEM1c1BwRis5VUpNeHdhU0tBMnJZU25ZdWROL0owVkdDZ3A2VzBLVGZSS2ZtNzEzUCt2Yk43LzdzOHA3VTIxcElLSnk2eXFFbS9XZDNJazAxVU5kc2taTm10b1JoaG1XTXVmNnFRdVp1ZjlFNEtnajlzRlBBZDVkTT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ronnenberg.de/downloads/datei/MGRlOTFmNjRiZDczNmRmMEVoSXZrMTBjYWNRN3dYZ0ZackM1MzZBT0dmelJHVzFldlJ4VW9JOEtmRXJseURjZUl4Q2hjOVVQV3NLbXFJWWtDcjhGUUYyRDJUVWQyRU1OUWhlWXpkdE9Gc0V4RFJjWFFRakhjT09xYjdkWm1MVjJUdU0zNE9DSlV6Z0FlSFdS",
+      "ergebnis": "Regel: GrSt B 2022: 50"
+    },
+    {
+      "url": "https://www.ronnenberg.de/downloads/datei/MWI4YzY0ZmUzNGJkNWU4NnJoRjI3NTRwekRCNS9yQ2NMeGRYQnlqaUQyeW53VHhQT3A2Vy93bCt4dkF3MzJjWlZiNTU3TFZ6RTIxaTRqQ0hTQ29FQU9OMUVoOHFxdkh4UzhiWm1MOFlIajJPazlDcEZvMnFlSmFkeThiWWtLNTgvelVTYTdSdXNDeDBUeUZPMzRPdXIxYmpLVkZWZjh5TXVRTDNxdz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ronnenberg.de/downloads/datei/NTBkYWIwNTQ3NGVhOGI5MDBKdlVzcjFpZ0IxcUx0bWZCT2dOTmxaUE9xRDErOS9vUzRVVCt0TFRadDZnV3cwN1NCUkwybU96emtDSjlhRHdmbnEvbjBYNjV1V0kvTkZPajVRVW4zd0FrMlZtaWZIdjdJMkF0bWlWMjVXRy9ycWpRZjVkeG52N3ZwMmN4RDU0ZTBsNWcrbnFBYnRDd1hETHlWcVY3Zz09",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://www.ronnenberg.de/downloads/datei/YTBhMWU2NDhlNzY5MDU3MjVOV294bkpqZUhvVGxTa0hIczk0dllkd3hEM0kzWDc4TUJyRmZSRmE2VEVCZFkzRWJ5azV4ZGJtalpOSGhLTzhSYjZISmtxSi9jRWxhTllpVldtK0tvWTFLS3hsRHJucFhGcVVVaTNnRmxiTXlQZy9HZUVkcjZZYlhwYWtERTF2bjFDajNiRVhkWWtiYTdZYnp5SFRHQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ronnenberg.de/downloads/datei/MmE0YWQ3YjI4YjNiOTQwYUtsQldyU1hkWEJzOExUZ01zYlNlWmZwaGlzempjMGJpVGJ1b2FiMFBQbzIydVlxYnpRem5KYjgzdFFnN2tETFYxNkM0L0REZEFneHRuMmlxcjc4SGw5RXo5d1R3L2YvWktBT3dkQ25xRzgrV1hLY1RESTRlZnhkUFNWNEZnQXh1NkE1VEMwby9KRGZRd3FtakpMMGQ1Zz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ronnenberg.de/downloads/datei/ZTc0MDI0YjU1MTk4MmZhMm5KZDhwRHRpTmtNVktic2VncC9wMTJMcVhwc2IrVWdUN3RVN3VvQTZZQkx3Wndmb2oyeXE5QVVrWWtrekpMY3B1OXpHcndVcGJVd1ZiNmk1UDVNWmtTeGQ1aW40UDBEb1NWWnQySmRGVEJaZjNzcWdXRk9NSnlIL3FEampSYVNkd1NtOFJiWFJYMU11bzlyN2FqaEtNQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ronnenberg.de/downloads/datei/YjBiNzNlZGUyNzdhZmQ0YnVxZXE4K2FxM1ZPU0FUU1pxdk1vNVpPbWIraG9sL3QzOFVoYm9iaERsVjVDN2VGVENySkZlY2dyNkVxQy8rd1B2T1hibEV2aXpIL3FlN3E1b3R0Qlo2K0JuQ1ZlUU5EM1RPbkw0ZHFzTllFV2JnTVRvTW8ySkR6MDV2UVRON24wVk40MmdyYUlxK0o5NUdPV3F5VkVLUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ronnenberg.de/downloads/datei/ZDE4OWU1MDE2ZDgzNmVhMDZydVc3Ny9DQTlYK0F0WVhHenNWbzFrK2Qwb1dhNGZSQ3ZuTFNXNjBZWUpnRjJIS2Zwc2dSbHZ4SDgrZTJHazlDUDVpeDQxTkk1NFBnc0FmU3ZObzYweVV6S040cEY2UHR2WUxwZFBvdVF0L0drM2dpcjB5cEhCYjRiYzZXVDB0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:42:35.781Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2023,
+      "status": "abweichend",
+      "erwartet": 550,
+      "gefunden": 480
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 580
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 653
+    }
+  ]
+}

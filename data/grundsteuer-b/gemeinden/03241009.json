@@ -1,0 +1,121 @@
+{
+  "gemeinde": {
+    "ags": "03241009",
+    "name": "Laatzen",
+    "landkreis": "Region Hannover"
+  },
+  "websites": [
+    "https://www.laatzen.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.laatzen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.laatzen.de/de/datei/anzeigen/id/211586,1191/2026-09-24_2026_200_55_haushaltssatzung_mit_vo.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://www.laatzen.de/datei/anzeigen/id/74796,1191/hebesatz_satzung_2018.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://www.laatzen.de/de/datei/anzeigen/id/204251,1191/taschenhaushalt_2026.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://www.laatzen.de/de/datei/anzeigen/id/202912,1191/haushaltsplan_2026_gesamtdatei_beide_b_nde.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://www.laatzen.de/de/datei/anzeigen/id/202911,1191/haushaltsplan_2026_band_ii_teil_und_budgethaushalte.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://www.laatzen.de/de/datei/anzeigen/id/202910,1191/haushaltsplan_2026_band_i_allgemeiner_teil.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://www.laatzen.de/de/datei/anzeigen/id/186240,1191/haushaltsplan_2025_band_i_allgemeiner_teil.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://www.laatzen.de/de/datei/anzeigen/id/186241,1191/haushaltsplan_2025_band_ii_teil_und_budgethaushalte.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://www.laatzen.de/de/datei/anzeigen/id/186242,1191/haushaltsplan_2025_gesamtdatei_beider_b_nde_komprimiert.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://www.laatzen.de/de/datei/anzeigen/id/186384,1191/haushaltsplan_2025_taschenhaushalt.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://www.laatzen.de/de/datei/anzeigen/id/203111,1191/haushaltsplan_2024_-_band_i_allgemeiner_teil.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://www.laatzen.de/de/datei/anzeigen/id/203112,1191/haushaltsplan_2024_-_band_ii_teil-_und_budgethaushalte.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://www.laatzen.de/de/datei/anzeigen/id/203113,1191/haushaltsplan_2024_-_band_iii_produktbeschreibungen_und_produkthaushalte.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://www.laatzen.de/de/datei/anzeigen/id/203114,1191/haushaltsplan_2024_-_gesamtdatei_aller_drei_baende-komprimiert.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://www.laatzen.de/de/datei/anzeigen/id/203115,1191/taschenhaushalt_zum_haushaltsplan_2024.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    }
+  ],
+  "lauf": "2026-12-17T12:49:53.960Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 610
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 610
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 860
+    }
+  ]
+}

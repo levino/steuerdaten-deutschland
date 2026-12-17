@@ -1,0 +1,114 @@
+{
+  "gemeinde": {
+    "ags": "03151041",
+    "name": "Didderse",
+    "landkreis": "Gifhorn"
+  },
+  "websites": [
+    "http://www.papenteich.de/",
+    "https://www.didderse.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.papenteich.de/",
+      "ergebnis": "8 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.didderse.de/",
+      "ergebnis": "4 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.didderse.de/PDF/Gesch%C3%A4ftsordnung_02_11_2026.PDF?ObjSvrID=3729&ObjID=213&ObjLa=1&Ext=PDF&WTR=1&_ts=1796290435",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.didderse.de/PDF/Vergn%C3%BCgungssteuersatzung_03_02_2016.PDF?ObjSvrID=3729&ObjID=82&ObjLa=1&Ext=PDF&WTR=1&_ts=1685434776",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.didderse.de/PDF/Hundesteuersatzung_der_Gemeinde_Didderse.PDF?ObjSvrID=3729&ObjID=90&ObjLa=1&Ext=PDF&WTR=1&_ts=1685603027",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.didderse.de/PDF/Aufgabenverteilung_im_Rat_2026_2031.PDF?ObjSvrID=3729&ObjID=211&ObjLa=1&Ext=PDF&WTR=1&_ts=1796126527",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Bekanntmachung_der_Wahlvorschl%C3%A4ge_Gemeindewahl_Didderse.PDF?ObjSvrID=3716&ObjID=1957&ObjLa=1&Ext=PDF&WTR=1&_ts=1785305015",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Ergebnisbekanntmachung_Gemeinderatswahl_Didderse.PDF?ObjSvrID=3716&ObjID=1988&ObjLa=1&Ext=PDF&WTR=1&_ts=1789556963",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Ortsrechtsausdehnungssatzung.PDF?ObjSvrID=3716&ObjID=79&ObjLa=1&Ext=PDF&WTR=1&_ts=1665383468",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Ortsrechtsausdehnungsverordnung.PDF?ObjSvrID=3716&ObjID=80&ObjLa=1&Ext=PDF&WTR=1&_ts=1665383500",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Ergebnisbekanntmachung_Direktwahl_2026.PDF?ObjSvrID=3716&ObjID=1985&ObjLa=1&Ext=PDF&WTR=1&_ts=1789556242",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Wahlbekanntmachung_Stichwahl_2026.PDF?ObjSvrID=3716&ObjID=1994&ObjLa=1&Ext=PDF&WTR=1&_ts=1789558185",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Ergebnisbekanntmachung_Stichwahl_Direktwahl_2026.PDF?ObjSvrID=3716&ObjID=2025&ObjLa=1&Ext=PDF&WTR=1&_ts=1793174144",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Wahlbekanntmachung_Europawahl_2024.PDF?ObjSvrID=3716&ObjID=1396&ObjLa=1&Ext=PDF&WTR=1&_ts=1717055604",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:34:56.225Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 402
+    }
+  ]
+}

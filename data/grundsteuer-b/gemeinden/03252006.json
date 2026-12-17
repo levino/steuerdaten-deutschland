@@ -1,0 +1,267 @@
+{
+  "gemeinde": {
+    "ags": "03252006",
+    "name": "Hameln",
+    "landkreis": "Hameln-Pyrmont"
+  },
+  "websites": [
+    "https://www.hameln.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03252006",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2016,
+      "wert": 455,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hameln.de/fileadmin/media/Dokumente/Amtliche_Bekanntmachungen/2016/3343-haushaltssatzung-2016.pdf",
+          "abgerufen": "2026-12-17T12:45:03.246Z",
+          "sha256": "1894455f021797a69d1d22a3517067e238633c107c3469315a6e90ad0415daf0",
+          "mime": "application/pdf",
+          "bytes": 86330,
+          "archivpfad": "archiv/18/1894455f021797a69d1d22a3517067e238633c107c3469315a6e90ad0415daf0.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 455 v.H.",
+        "jahresangabe": "Haushaltsjahr 2016"
+      }
+    },
+    {
+      "ags": "03252006",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2020,
+      "wert": 455,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hameln.de/fileadmin/media/Dokumente/Amtliche_Bekanntmachungen/2020/Haushaltssatzung_2020_2021.pdf",
+          "abgerufen": "2026-12-17T12:45:01.184Z",
+          "sha256": "e5bc8402fcc36421ac89063b3d54308229ea801ecd80a220ca712159efc723dd",
+          "mime": "application/pdf",
+          "bytes": 571324,
+          "archivpfad": "archiv/e5/e5bc8402fcc36421ac89063b3d54308229ea801ecd80a220ca712159efc723dd.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 455 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03252006",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 455,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hameln.de/fileadmin/media/Dokumente/Ortsrecht/Fachbereich_1/14-10-01_Satzung_ueber_die_Festsetzung_der_Hebesaetze_2026.pdf",
+          "abgerufen": "2026-12-17T12:45:00.696Z",
+          "sha256": "d71a5e3decc8e9942c7d7f76c59a64266c77a7c29c0a19b5e36a6e386a81be63",
+          "mime": "application/pdf",
+          "bytes": 6586,
+          "archivpfad": "archiv/d7/d71a5e3decc8e9942c7d7f76c59a64266c77a7c29c0a19b5e36a6e386a81be63.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 455 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03252006",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2016,
+      "wert": 490,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hameln.de/fileadmin/media/Dokumente/Amtliche_Bekanntmachungen/2016/3343-haushaltssatzung-2016.pdf",
+          "abgerufen": "2026-12-17T12:45:03.246Z",
+          "sha256": "1894455f021797a69d1d22a3517067e238633c107c3469315a6e90ad0415daf0",
+          "mime": "application/pdf",
+          "bytes": 86330,
+          "archivpfad": "archiv/18/1894455f021797a69d1d22a3517067e238633c107c3469315a6e90ad0415daf0.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 490 v.H.",
+        "jahresangabe": "Haushaltsjahr 2016"
+      }
+    },
+    {
+      "ags": "03252006",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2020,
+      "wert": 515,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hameln.de/fileadmin/media/Dokumente/Amtliche_Bekanntmachungen/2020/Haushaltssatzung_2020_2021.pdf",
+          "abgerufen": "2026-12-17T12:45:01.184Z",
+          "sha256": "e5bc8402fcc36421ac89063b3d54308229ea801ecd80a220ca712159efc723dd",
+          "mime": "application/pdf",
+          "bytes": 571324,
+          "archivpfad": "archiv/e5/e5bc8402fcc36421ac89063b3d54308229ea801ecd80a220ca712159efc723dd.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 515 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03252006",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2016,
+      "wert": 550,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hameln.de/fileadmin/media/Dokumente/Amtliche_Bekanntmachungen/2016/3343-haushaltssatzung-2016.pdf",
+          "abgerufen": "2026-12-17T12:45:03.246Z",
+          "sha256": "1894455f021797a69d1d22a3517067e238633c107c3469315a6e90ad0415daf0",
+          "mime": "application/pdf",
+          "bytes": 86330,
+          "archivpfad": "archiv/18/1894455f021797a69d1d22a3517067e238633c107c3469315a6e90ad0415daf0.pdf"
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 550 v.H.",
+        "jahresangabe": "Haushaltsjahr 2016"
+      }
+    },
+    {
+      "ags": "03252006",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2020,
+      "wert": 600,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hameln.de/fileadmin/media/Dokumente/Amtliche_Bekanntmachungen/2020/Haushaltssatzung_2020_2021.pdf",
+          "abgerufen": "2026-12-17T12:45:01.184Z",
+          "sha256": "e5bc8402fcc36421ac89063b3d54308229ea801ecd80a220ca712159efc723dd",
+          "mime": "application/pdf",
+          "bytes": 571324,
+          "archivpfad": "archiv/e5/e5bc8402fcc36421ac89063b3d54308229ea801ecd80a220ca712159efc723dd.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 600 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.hameln.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.hameln.de/fileadmin/media/Dokumente/Abt._14_Finanzen/Bekanntmachung_Realsteuerhebesaetze_2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hameln.de/fileadmin/media/Dokumente/Ortsrecht/Fachbereich_1/14-10-01_Satzung_ueber_die_Festsetzung_der_Hebesaetze_2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: mehrdeutig"
+    },
+    {
+      "url": "https://www.hameln.de/fileadmin/media/Dokumente/Amtliche_Bekanntmachungen/2020/Bekanntmachung_DHH.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.hameln.de/fileadmin/media/Dokumente/Amtliche_Bekanntmachungen/2020/Haushaltssatzung_2020_2021.pdf",
+      "ergebnis": "Regel: GrSt B 2020: 600"
+    },
+    {
+      "url": "https://www.hameln.de/fileadmin/media/Dokumente/Abt._14_Finanzen/aktuelle_Realsteuerhebesaetze_fuer_Hameln_12-2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: mehrdeutig"
+    },
+    {
+      "url": "https://www.hameln.de/fileadmin/media/Dokumente/Amtliche_Bekanntmachungen/2021/Amt._Bekanntmachungen/14-01-11.1_1._Nachtragshaushaltssatzung_2020_2021.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hameln.de/fileadmin/media/Dokumente/Amtliche_Bekanntmachungen/2021/Bekanntmachung_2._Nachtragshaushaltssatzung_2020_2021..pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.hameln.de/fileadmin/media/Dokumente/Amtliche_Bekanntmachungen/2021/2._Nachtragshaushaltssatzung_2020_2021.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.hameln.de/fileadmin/media/Dokumente/Amtliche_Bekanntmachungen/2019/Haushaltssatzung_2019.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hameln.de/fileadmin/media/Dokumente/Amtliche_Bekanntmachungen/2019/Amt._Bekanntmachung/1._Nachtragshaushaltssatzung_2019.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.hameln.de/fileadmin/media/Dokumente/Amtliche_Bekanntmachungen/2018/14-01_1._Nachtragshaushaltssatzung_2017.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hameln.de/fileadmin/media/Dokumente/Amtliche_Bekanntmachungen/2018/14-01.1_AEB_zur__1._Nachtragshaushaltssatzung_2017.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hameln.de/fileadmin/media/Dokumente/Amtliche_Bekanntmachungen/2018/Haushaltssatzung_2018.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hameln.de/fileadmin/media/Dokumente/Amtliche_Bekanntmachungen/2017/3596.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hameln.de/fileadmin/media/Dokumente/Amtliche_Bekanntmachungen/2016/3343-haushaltssatzung-2016.pdf",
+      "ergebnis": "Regel: GrSt B 2016: 550"
+    }
+  ],
+  "lauf": "2026-12-17T12:45:03.451Z",
+  "abgleich": [
+    {
+      "jahr": 2016,
+      "status": "neu",
+      "gefunden": 550
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 550
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 550
+    },
+    {
+      "jahr": 2020,
+      "status": "bestaetigt",
+      "gefunden": 600
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 628
+    }
+  ]
+}

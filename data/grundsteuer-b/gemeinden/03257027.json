@@ -1,0 +1,210 @@
+{
+  "gemeinde": {
+    "ags": "03257027",
+    "name": "Nordsehl",
+    "landkreis": "Schaumburg"
+  },
+  "websites": [
+    "http://www.sg-niedernwoehren.de/",
+    "https://www.nordsehl-online.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03257027",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-niedernwoehren.de/downloads/datei/ZTViMDZmMTFhMTU2Y2NmNFBDbFlteFJScHV1VWpNYm9uSFoza1I5d1Y3T2MxNm9tRGV1R1NsRGFnc0dRQ0VTWTEvK2tQQkx6TnphYnQ3RkpEbFdjd1VMd0F3N0VBOGttUDhMNHVabkVVd2hRUGs1d1dlTFZ5UEQ2NXo0OWtEQmNJMUdYZGJMeXpvRTErSURGZEFtKzcxNjhTNjBNc0xFcVMwcm5sZz09",
+          "abgerufen": "2026-12-17T12:48:07.606Z",
+          "sha256": "94e0478add1ddbe6ddd7bba1826bff6c00e2bd4298a116d296bb3f8158644815",
+          "mime": "application/pdf",
+          "bytes": 1406076,
+          "archivpfad": "archiv/94/94e0478add1ddbe6ddd7bba1826bff6c00e2bd4298a116d296bb3f8158644815.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03257027",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 230,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-niedernwoehren.de/downloads/datei/ZTViMDZmMTFhMTU2Y2NmNFBDbFlteFJScHV1VWpNYm9uSFoza1I5d1Y3T2MxNm9tRGV1R1NsRGFnc0dRQ0VTWTEvK2tQQkx6TnphYnQ3RkpEbFdjd1VMd0F3N0VBOGttUDhMNHVabkVVd2hRUGs1d1dlTFZ5UEQ2NXo0OWtEQmNJMUdYZGJMeXpvRTErSURGZEFtKzcxNjhTNjBNc0xFcVMwcm5sZz09",
+          "abgerufen": "2026-12-17T12:48:07.606Z",
+          "sha256": "94e0478add1ddbe6ddd7bba1826bff6c00e2bd4298a116d296bb3f8158644815",
+          "mime": "application/pdf",
+          "bytes": 1406076,
+          "archivpfad": "archiv/94/94e0478add1ddbe6ddd7bba1826bff6c00e2bd4298a116d296bb3f8158644815.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 230 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03257027",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 223,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.sg-niedernwoehren.de/downloads/datei/OTI1NzgwZjE4YmJjYzdlZkZ4OEhOUEgvMEdwQ3hhWkpCbnRpUDk3RE5odE9ySXg5ZHRHblhZQWtkSk8vNFc3MFl1MHllYzYyTGJENmFna3I3TlBSM01hc2I1N0NUeGFpYjJVZFpTVVNNNnRMT2NpTG43aVZFRjNHYkMwWkF3cVRRM0FJL3ZlOHBpN2lDbkcySHhVNTJqUzZ5WmtRMGZmbjJvR1BCMXpOVFRDY0NpRFROVnFiMFBKQ2JROD0",
+            "abgerufen": "2026-12-17T12:48:05.169Z",
+            "sha256": "e811689d5d331221127ac59143ba0eb127d0558fb7a54b9cbcfdbcada4f78789",
+            "mime": "application/pdf",
+            "bytes": 42373,
+            "archivpfad": "archiv/e8/e811689d5d331221127ac59143ba0eb127d0558fb7a54b9cbcfdbcada4f78789.pdf"
+          },
+          "seite": 1,
+          "zitat": "Grundsteuer B Niedernwöhren 223 v.H.",
+          "jahresangabe": "ab dem 01.01.2025"
+        }
+      },
+      {
+        "ags": "03257027",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 240,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.sg-niedernwoehren.de/downloads/datei/ZTViMDZmMTFhMTU2Y2NmNFBDbFlteFJScHV1VWpNYm9uSFoza1I5d1Y3T2MxNm9tRGV1R1NsRGFnc0dRQ0VTWTEvK2tQQkx6TnphYnQ3RkpEbFdjd1VMd0F3N0VBOGttUDhMNHVabkVVd2hRUGs1d1dlTFZ5UEQ2NXo0OWtEQmNJMUdYZGJMeXpvRTErSURGZEFtKzcxNjhTNjBNc0xFcVMwcm5sZz09",
+            "abgerufen": "2026-12-17T12:48:07.606Z",
+            "sha256": "94e0478add1ddbe6ddd7bba1826bff6c00e2bd4298a116d296bb3f8158644815",
+            "mime": "application/pdf",
+            "bytes": 1406076,
+            "archivpfad": "archiv/94/94e0478add1ddbe6ddd7bba1826bff6c00e2bd4298a116d296bb3f8158644815.pdf"
+          },
+          "seite": 3,
+          "zitat": "(Grundsteuer B) 240 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "http://www.sg-niedernwoehren.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.nordsehl-online.de/",
+      "ergebnis": "1 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.sg-niedernwoehren.de/downloads/datei/OTI1NzgwZjE4YmJjYzdlZkZ4OEhOUEgvMEdwQ3hhWkpCbnRpUDk3RE5odE9ySXg5ZHRHblhZQWtkSk8vNFc3MFl1MHllYzYyTGJENmFna3I3TlBSM01hc2I1N0NUeGFpYjJVZFpTVVNNNnRMT2NpTG43aVZFRjNHYkMwWkF3cVRRM0FJL3ZlOHBpN2lDbkcySHhVNTJqUzZ5WmtRMGZmbjJvR1BCMXpOVFRDY0NpRFROVnFiMFBKQ2JROD0",
+      "ergebnis": "Regel: GrSt B 2025: 223"
+    },
+    {
+      "url": "https://www.sg-niedernwoehren.de/medien/dokumente/bekanntmachung_wahlergebnis_gem._rat_nordsehl.pdf?20260918073648",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-niedernwoehren.de/medien/dokumente/bekanntmachung_wahlausschuss_gemeinde_nordsehl__1__.pdf?20260907165227",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-niedernwoehren.de/medien/dokumente/bekanntmachung_ueber_die_zugelassenen_wahlvorschlaege_nordsehl.pdf?20260810093308",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-niedernwoehren.de/medien/dokumente/bekanntmachung_wahlausschuss_gemeinde_nordsehl.pdf?20260709164415",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-niedernwoehren.de/downloads/datei/ZTViMDZmMTFhMTU2Y2NmNFBDbFlteFJScHV1VWpNYm9uSFoza1I5d1Y3T2MxNm9tRGV1R1NsRGFnc0dRQ0VTWTEvK2tQQkx6TnphYnQ3RkpEbFdjd1VMd0F3N0VBOGttUDhMNHVabkVVd2hRUGs1d1dlTFZ5UEQ2NXo0OWtEQmNJMUdYZGJMeXpvRTErSURGZEFtKzcxNjhTNjBNc0xFcVMwcm5sZz09",
+      "ergebnis": "Regel: GrSt B 2025: 240"
+    },
+    {
+      "url": "https://www.nordsehl-online.de/app/download/15504831122/Einladung+B%C3%BCrgerversammlung+Flyer.pdf?t=1573148277",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-niedernwoehren.de/downloads/datei/YTEzYzYxZmMyZjhhMzU1MU1ldWJSaUhFbXpmTStmaFAvdnhMbmx1U05BN09uZmZaT0FldFFUbVptMVN6dm1pOVJKY2Z4UnNGb0IwdmUvR0Q4bWprMDBkeUdlNWhTNnliY1BtS1lGb0hpaWNXSnNnTWEyU1FZRUZrY0J1RFU1MmFpYzdNRjZGSHovVWk0SE11MHJNelluQkZVcUw1YTVKbm0xQzlmWlNHejVqUXZFU3lkWkttM3ZPVHBhWGZWbk1PTDkrS25vTXFobTBmNXBiWS84NnpDSlpBMHZZMUJQbmltR0VORytDTTNlVWdaSzNzcDdsa2hHR2JtZVQ5NTdZbUFPMHJtNzk4WnArUXVManU",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-niedernwoehren.de/medien/dokumente/bekanntmachung_wahlergebnis_sgbm_niedernwoehren.pdf?20260918073648",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-niedernwoehren.de/medien/dokumente/bekanntmachung_wahlergebnis_gem._rat_niedernwoehren.pdf?20260918073648",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-niedernwoehren.de/medien/dokumente/bekanntmachung_wahlergebnis_sg_rat_samtgemeinde_niedernwoehren.pdf?20260918073648",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-niedernwoehren.de/medien/dokumente/bekanntmachung_wahlergebnis_gem._rat_pollhagen.pdf?20260918073648",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-niedernwoehren.de/medien/dokumente/bekanntmachung_wahlergebnis_gem._rat_flecken_wiedensahl.pdf?20260918073648",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-niedernwoehren.de/medien/dokumente/bekanntmachung_wahlergebnis_gem._rat_lauenhagen.pdf?20260918073648",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-niedernwoehren.de/medien/dokumente/bekanntmachung_wahlergebnis_gem._rat_meerbeck.pdf?20260918073648",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:48:11.724Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 240
+    }
+  ]
+}

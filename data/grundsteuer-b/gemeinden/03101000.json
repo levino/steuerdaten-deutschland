@@ -1,0 +1,267 @@
+{
+  "gemeinde": {
+    "ags": "03101000",
+    "name": "Braunschweig",
+    "landkreis": "kreisfrei"
+  },
+  "websites": [
+    "https://www.braunschweig.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03101000",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/2_14_hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T12:32:21.527Z",
+          "sha256": "16382957f023e417ab3fc20bcae0637b8276803cb95fdcad3e91f30552f39157",
+          "mime": "application/pdf",
+          "bytes": 200389,
+          "archivpfad": "archiv/16/16382957f023e417ab3fc20bcae0637b8276803cb95fdcad3e91f30552f39157.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 450 v.H.",
+        "jahresangabe": "Wirkung zum 1. Januar 2025"
+      }
+    },
+    {
+      "ags": "03101000",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/1_07_Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:32:21.919Z",
+          "sha256": "5102e3dcfcf8a33a82fb9dca1d40af18019346b81de1867406ee562d01a9c608",
+          "mime": "application/pdf",
+          "bytes": 204061,
+          "archivpfad": "archiv/51/5102e3dcfcf8a33a82fb9dca1d40af18019346b81de1867406ee562d01a9c608.pdf"
+        },
+        "seite": 7,
+        "zitat": "Gewerbesteuer 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03101000",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.braunschweig.de/politik_verwaltung/bekanntmachungen/oeffentliche/2023-09-13_bekanntmachung_grundsteuer_2023.pdf",
+          "abgerufen": "2026-12-17T12:32:22.204Z",
+          "sha256": "e9f3d5b8a275ae00a35c9512573c77066eff062c5366e7acdaa394d36685e7c3",
+          "mime": "application/pdf",
+          "bytes": 84204,
+          "archivpfad": "archiv/e9/e9f3d5b8a275ae00a35c9512573c77066eff062c5366e7acdaa394d36685e7c3.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A 320 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03101000",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/2_14_hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T12:32:21.527Z",
+          "sha256": "16382957f023e417ab3fc20bcae0637b8276803cb95fdcad3e91f30552f39157",
+          "mime": "application/pdf",
+          "bytes": 200389,
+          "archivpfad": "archiv/16/16382957f023e417ab3fc20bcae0637b8276803cb95fdcad3e91f30552f39157.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 400 v.H.",
+        "jahresangabe": "Wirkung zum 1. Januar 2025"
+      }
+    },
+    {
+      "ags": "03101000",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.braunschweig.de/politik_verwaltung/bekanntmachungen/oeffentliche/2023-09-13_bekanntmachung_grundsteuer_2023.pdf",
+          "abgerufen": "2026-12-17T12:32:22.204Z",
+          "sha256": "e9f3d5b8a275ae00a35c9512573c77066eff062c5366e7acdaa394d36685e7c3",
+          "mime": "application/pdf",
+          "bytes": 84204,
+          "archivpfad": "archiv/e9/e9f3d5b8a275ae00a35c9512573c77066eff062c5366e7acdaa394d36685e7c3.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer B 500 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03101000",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 750,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/2_14_hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T12:32:21.527Z",
+          "sha256": "16382957f023e417ab3fc20bcae0637b8276803cb95fdcad3e91f30552f39157",
+          "mime": "application/pdf",
+          "bytes": 200389,
+          "archivpfad": "archiv/16/16382957f023e417ab3fc20bcae0637b8276803cb95fdcad3e91f30552f39157.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 750 v.H.",
+        "jahresangabe": "Wirkung zum 1. Januar 2025"
+      }
+    },
+    {
+      "ags": "03101000",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 750,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/1_07_Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:32:21.919Z",
+          "sha256": "5102e3dcfcf8a33a82fb9dca1d40af18019346b81de1867406ee562d01a9c608",
+          "mime": "application/pdf",
+          "bytes": 204061,
+          "archivpfad": "archiv/51/5102e3dcfcf8a33a82fb9dca1d40af18019346b81de1867406ee562d01a9c608.pdf"
+        },
+        "seite": 7,
+        "zitat": "(Grundsteuer B) 750 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.braunschweig.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/2_14_hebesatzsatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 750"
+    },
+    {
+      "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/1_07_Haushaltssatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 750"
+    },
+    {
+      "url": "https://www.braunschweig.de/politik_verwaltung/bekanntmachungen/oeffentliche/2023-09-13_bekanntmachung_grundsteuer_2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 500"
+    },
+    {
+      "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/amtsblatt_stadt_braunschweig_2014_12.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/2_06_Zuwendungsrichtlinien.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/6_07-Abgaben-Abwasser_25_04.11.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/2_02_Hundesteuersatzung_2020.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/Benutzungs-und-Entgeltordnung-fuer-das-Altstadtrathaus-und-das-Schloss-Richmond-2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/2_05_Vergnuegungssteuersatzung_2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/Methodenbericht-Mietspiegel-Braunschweig-2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/2_07_Mietspiegel_Braunschweig_2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/2_08_Parkgebuehrenordnung_2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/2_13_Zweitwohnungssteuersatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/1_05_Richtlinie_Rat_Nov_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunschweig.de/politik_verwaltung/politik/stadtrecht/1_10_Statistische-Dienststelle_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:32:26.421Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 500
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 750
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 750
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "gemeinde": {
+    "ags": "03255021",
+    "name": "Holenberg",
+    "landkreis": "Holzminden"
+  },
+  "websites": [
+    "http://www.bevern.de/",
+    "https://www.samtgemeinde-bevern.de/de/gemeinde-erleben/orte-und-gemeinden/holenberg.php"
+  ],
+  "belege": [
+    {
+      "ags": "03255021",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 381,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-holenberg/Hebesatzsatzung-Holenberg-2025.pdf",
+          "abgerufen": "2026-12-17T12:45:49.801Z",
+          "sha256": "cf3cc3803e59f104f3c33d60e747f8b7a9b16f50e67b44fadb6363cf60770805",
+          "mime": "application/pdf",
+          "bytes": 520687,
+          "archivpfad": "archiv/cf/cf3cc3803e59f104f3c33d60e747f8b7a9b16f50e67b44fadb6363cf60770805.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer auf 381 v.H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    },
+    {
+      "ags": "03255021",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-holenberg/Haushalt-Holenberg-2026-mit-Anlagen.pdf",
+          "abgerufen": "2026-12-17T12:45:52.263Z",
+          "sha256": "6e7a613836e78fdf0398a5683963d2afbe5f6b8f77a21cbf06b15abb8c96560a",
+          "mime": "application/pdf",
+          "bytes": 1420994,
+          "archivpfad": "archiv/6e/6e7a613836e78fdf0398a5683963d2afbe5f6b8f77a21cbf06b15abb8c96560a.pdf"
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03255021",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 491,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-holenberg/Hebesatzsatzung-Holenberg-2025.pdf",
+          "abgerufen": "2026-12-17T12:45:49.801Z",
+          "sha256": "cf3cc3803e59f104f3c33d60e747f8b7a9b16f50e67b44fadb6363cf60770805",
+          "mime": "application/pdf",
+          "bytes": 520687,
+          "archivpfad": "archiv/cf/cf3cc3803e59f104f3c33d60e747f8b7a9b16f50e67b44fadb6363cf60770805.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) auf 491 v.H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    },
+    {
+      "ags": "03255021",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 413,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-holenberg/Haushalt-Holenberg-2026-mit-Anlagen.pdf",
+          "abgerufen": "2026-12-17T12:45:52.263Z",
+          "sha256": "6e7a613836e78fdf0398a5683963d2afbe5f6b8f77a21cbf06b15abb8c96560a",
+          "mime": "application/pdf",
+          "bytes": 1420994,
+          "archivpfad": "archiv/6e/6e7a613836e78fdf0398a5683963d2afbe5f6b8f77a21cbf06b15abb8c96560a.pdf"
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 413 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03255021",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 283,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-holenberg/Hebesatzsatzung-Holenberg-2025.pdf",
+          "abgerufen": "2026-12-17T12:45:49.801Z",
+          "sha256": "cf3cc3803e59f104f3c33d60e747f8b7a9b16f50e67b44fadb6363cf60770805",
+          "mime": "application/pdf",
+          "bytes": 520687,
+          "archivpfad": "archiv/cf/cf3cc3803e59f104f3c33d60e747f8b7a9b16f50e67b44fadb6363cf60770805.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) auf 283 v.H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    },
+    {
+      "ags": "03255021",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 302,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-holenberg/Haushalt-Holenberg-2026-mit-Anlagen.pdf",
+          "abgerufen": "2026-12-17T12:45:52.263Z",
+          "sha256": "6e7a613836e78fdf0398a5683963d2afbe5f6b8f77a21cbf06b15abb8c96560a",
+          "mime": "application/pdf",
+          "bytes": 1420994,
+          "archivpfad": "archiv/6e/6e7a613836e78fdf0398a5683963d2afbe5f6b8f77a21cbf06b15abb8c96560a.pdf"
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 302 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.bevern.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de/gemeinde-erleben/orte-und-gemeinden/holenberg.php",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-holenberg/Hebesatzsatzung-Holenberg-2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 283"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-holenberg/Haushaltssatzung-Holenberg-2024-mit-Unterschriften.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/flecken-bevern/Hebesatzsatzung-Bevern-2025-gez.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-golmbach/Hebesatzsatzung-Golmbach-2025-gez.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-negenborn/Hebesatzsatzung-Negenborn-2025-gez.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-holenberg/Hundesteuersatzung-1.-Aenderung-Gemeinde-Holenberg-vom-05.07.23.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-holenberg/Hundesteuersatzung-Holenberg.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-holenberg/Vergnuegungssteuersatzung-Holenberg.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-holenberg/Haushalt-Holenberg-2026-mit-Anlagen.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 302"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-holenberg/Haushalt-Holenberg-2025-mit-Anlagen.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 283"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-holenberg/Aufwandsentschaedigungssatzung-Gemeinde-Holenberg.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-holenberg/Erschliessungsbeitragssatzung-vom-07.07.2000.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-holenberg/Hauptsatzung-der-Gemeinde-Holenberg-vom-16.12.2021.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-holenberg/Satzung-Grillplatz-und-DGH-Holenberg-vom-31.01.2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-holenberg/Strassenausbaubeitragssatzung-vom-31.01.2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:45:54.571Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 364
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 364
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 371
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 371
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 384
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 384
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 404
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 283
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 302
+    }
+  ]
+}

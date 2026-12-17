@@ -1,0 +1,307 @@
+{
+  "gemeinde": {
+    "ags": "03352011",
+    "name": "Cuxhaven",
+    "landkreis": "Cuxhaven"
+  },
+  "websites": [
+    "https://www.cuxhaven.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03352011",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2014,
+      "wert": 435,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://serviceportal.cuxhaven.de/downloads/datei/ZWUyODM2MTQ1OTVjOGI3YWY4WlVUUjg4OVMrZHArSEs0M1dnYkN5cXFZUkNsNHpUQ0llMDJqYmM3UUtTMVphT0Y0RVZHWmVuMGU4Yk04eHVJUStzWUorVVR4S3NtZXZnb0FKOS9oRnJ1VjAvajl5RzZWMkZwVi8ycUExQXhYUHM2YUJlWUlqQ1NlcGhlOU5JMHh2eTR6UXhTN2psTkdqVEoySFVjMVU2RXdOZW9EZmhESHNSSzhwd3RtVT0",
+          "abgerufen": "2026-12-17T12:49:20.462Z",
+          "sha256": "0cdc81e7295b8532f34099d79d7ae5d8caa38f65226889bb7de84c5df376802b",
+          "mime": "application/pdf",
+          "bytes": 197316,
+          "archivpfad": "archiv/0c/0cdc81e7295b8532f34099d79d7ae5d8caa38f65226889bb7de84c5df376802b.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 435 v. H.",
+        "jahresangabe": "tritt am 01.01.2014 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03352011",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2014,
+        "wert": 575,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://serviceportal.cuxhaven.de/downloads/datei/ZWUyODM2MTQ1OTVjOGI3YWY4WlVUUjg4OVMrZHArSEs0M1dnYkN5cXFZUkNsNHpUQ0llMDJqYmM3UUtTMVphT0Y0RVZHWmVuMGU4Yk04eHVJUStzWUorVVR4S3NtZXZnb0FKOS9oRnJ1VjAvajl5RzZWMkZwVi8ycUExQXhYUHM2YUJlWUlqQ1NlcGhlOU5JMHh2eTR6UXhTN2psTkdqVEoySFVjMVU2RXdOZW9EZmhESHNSSzhwd3RtVT0",
+            "abgerufen": "2026-12-17T12:49:20.462Z",
+            "sha256": "0cdc81e7295b8532f34099d79d7ae5d8caa38f65226889bb7de84c5df376802b",
+            "mime": "application/pdf",
+            "bytes": 197316,
+            "archivpfad": "archiv/0c/0cdc81e7295b8532f34099d79d7ae5d8caa38f65226889bb7de84c5df376802b.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) 575 v. H.",
+          "jahresangabe": "tritt am 01.01.2014 in Kraft"
+        }
+      },
+      {
+        "ags": "03352011",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2014,
+        "wert": 575,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.cuxhaven.de/_Resources/Persistent/a/5/e/9/a5e975e7733de809f3d4f6ed6fdd06ae3fa5f453/Hebesatzsatzung%20i.%20d.%20F.%20der%20Vierten%20%C3%84nderungssatzung.pdf",
+            "abgerufen": "2026-12-17T12:49:21.052Z",
+            "sha256": "0cdc81e7295b8532f34099d79d7ae5d8caa38f65226889bb7de84c5df376802b",
+            "mime": "application/pdf",
+            "bytes": 197316,
+            "archivpfad": "archiv/0c/0cdc81e7295b8532f34099d79d7ae5d8caa38f65226889bb7de84c5df376802b.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) 575 v. H.",
+          "jahresangabe": "tritt am 01.01.2014 in Kraft"
+        }
+      },
+      {
+        "ags": "03352011",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2014,
+        "wert": 555,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.cuxhaven.de/_Resources/Persistent/0/6/c/1/06c1b6609adca38b846cf91738b59e58ab1e2dcc/Hebesatzsatzung%20i.%20d.%20F.%20der%20Dritten%20%C3%84nderungssatzung.pdf",
+            "abgerufen": "2026-12-17T12:49:22.784Z",
+            "sha256": "2f3b361ef28b8c6ebb997ec905fde6566c68e9e6bce9da073dd59d8cc50357eb",
+            "mime": "application/pdf",
+            "bytes": 196454,
+            "archivpfad": "archiv/2f/2f3b361ef28b8c6ebb997ec905fde6566c68e9e6bce9da073dd59d8cc50357eb.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) 555 v. H.",
+          "jahresangabe": "tritt am 01.01.2014 in Kraft"
+        }
+      },
+      {
+        "ags": "03352011",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2014,
+        "wert": 505,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.cuxhaven.de/_Resources/Persistent/9/f/0/d/9f0d7da0c7df8e8585bde1bc590d220ed264f21a/Hebesatzung.pdf",
+            "abgerufen": "2026-12-17T12:49:23.077Z",
+            "sha256": "267937c0a6331261d66eaf88df0402a25a0df2e82caf56e8d2b71e7d73f29237",
+            "mime": "application/pdf",
+            "bytes": 13092,
+            "archivpfad": "archiv/26/267937c0a6331261d66eaf88df0402a25a0df2e82caf56e8d2b71e7d73f29237.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) 505 v. H.",
+          "jahresangabe": "tritt am 01.01.2014 in Kraft"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03352011",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2014,
+        "wert": 395,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://serviceportal.cuxhaven.de/downloads/datei/ZWUyODM2MTQ1OTVjOGI3YWY4WlVUUjg4OVMrZHArSEs0M1dnYkN5cXFZUkNsNHpUQ0llMDJqYmM3UUtTMVphT0Y0RVZHWmVuMGU4Yk04eHVJUStzWUorVVR4S3NtZXZnb0FKOS9oRnJ1VjAvajl5RzZWMkZwVi8ycUExQXhYUHM2YUJlWUlqQ1NlcGhlOU5JMHh2eTR6UXhTN2psTkdqVEoySFVjMVU2RXdOZW9EZmhESHNSSzhwd3RtVT0",
+            "abgerufen": "2026-12-17T12:49:20.462Z",
+            "sha256": "0cdc81e7295b8532f34099d79d7ae5d8caa38f65226889bb7de84c5df376802b",
+            "mime": "application/pdf",
+            "bytes": 197316,
+            "archivpfad": "archiv/0c/0cdc81e7295b8532f34099d79d7ae5d8caa38f65226889bb7de84c5df376802b.pdf"
+          },
+          "seite": 1,
+          "zitat": "Grundsteuer A) 395 v. H.",
+          "jahresangabe": "tritt am 01.01.2014 in Kraft"
+        }
+      },
+      {
+        "ags": "03352011",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2014,
+        "wert": 395,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.cuxhaven.de/_Resources/Persistent/a/5/e/9/a5e975e7733de809f3d4f6ed6fdd06ae3fa5f453/Hebesatzsatzung%20i.%20d.%20F.%20der%20Vierten%20%C3%84nderungssatzung.pdf",
+            "abgerufen": "2026-12-17T12:49:21.052Z",
+            "sha256": "0cdc81e7295b8532f34099d79d7ae5d8caa38f65226889bb7de84c5df376802b",
+            "mime": "application/pdf",
+            "bytes": 197316,
+            "archivpfad": "archiv/0c/0cdc81e7295b8532f34099d79d7ae5d8caa38f65226889bb7de84c5df376802b.pdf"
+          },
+          "seite": 1,
+          "zitat": "Grundsteuer A) 395 v. H.",
+          "jahresangabe": "tritt am 01.01.2014 in Kraft"
+        }
+      },
+      {
+        "ags": "03352011",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2014,
+        "wert": 395,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.cuxhaven.de/_Resources/Persistent/0/6/c/1/06c1b6609adca38b846cf91738b59e58ab1e2dcc/Hebesatzsatzung%20i.%20d.%20F.%20der%20Dritten%20%C3%84nderungssatzung.pdf",
+            "abgerufen": "2026-12-17T12:49:22.784Z",
+            "sha256": "2f3b361ef28b8c6ebb997ec905fde6566c68e9e6bce9da073dd59d8cc50357eb",
+            "mime": "application/pdf",
+            "bytes": 196454,
+            "archivpfad": "archiv/2f/2f3b361ef28b8c6ebb997ec905fde6566c68e9e6bce9da073dd59d8cc50357eb.pdf"
+          },
+          "seite": 1,
+          "zitat": "Grundsteuer A) 395 v. H.",
+          "jahresangabe": "tritt am 01.01.2014 in Kraft"
+        }
+      },
+      {
+        "ags": "03352011",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2014,
+        "wert": 430,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.cuxhaven.de/_Resources/Persistent/9/f/0/d/9f0d7da0c7df8e8585bde1bc590d220ed264f21a/Hebesatzung.pdf",
+            "abgerufen": "2026-12-17T12:49:23.077Z",
+            "sha256": "267937c0a6331261d66eaf88df0402a25a0df2e82caf56e8d2b71e7d73f29237",
+            "mime": "application/pdf",
+            "bytes": 13092,
+            "archivpfad": "archiv/26/267937c0a6331261d66eaf88df0402a25a0df2e82caf56e8d2b71e7d73f29237.pdf"
+          },
+          "seite": 1,
+          "zitat": "Grundsteuer A) 430 v. H.",
+          "jahresangabe": "tritt am 01.01.2014 in Kraft"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "https://www.cuxhaven.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://serviceportal.cuxhaven.de/downloads/datei/ZWUyODM2MTQ1OTVjOGI3YWY4WlVUUjg4OVMrZHArSEs0M1dnYkN5cXFZUkNsNHpUQ0llMDJqYmM3UUtTMVphT0Y0RVZHWmVuMGU4Yk04eHVJUStzWUorVVR4S3NtZXZnb0FKOS9oRnJ1VjAvajl5RzZWMkZwVi8ycUExQXhYUHM2YUJlWUlqQ1NlcGhlOU5JMHh2eTR6UXhTN2psTkdqVEoySFVjMVU2RXdOZW9EZmhESHNSSzhwd3RtVT0",
+      "ergebnis": "Regel: GrSt B 2014: 575"
+    },
+    {
+      "url": "https://www.cuxhaven.de/_Resources/Persistent/a/5/e/9/a5e975e7733de809f3d4f6ed6fdd06ae3fa5f453/Hebesatzsatzung%20i.%20d.%20F.%20der%20Vierten%20%C3%84nderungssatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2014: 575"
+    },
+    {
+      "url": "https://www.cuxhaven.de/_Resources/Persistent/0/6/c/1/06c1b6609adca38b846cf91738b59e58ab1e2dcc/Hebesatzsatzung%20i.%20d.%20F.%20der%20Dritten%20%C3%84nderungssatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2014: 555"
+    },
+    {
+      "url": "https://www.cuxhaven.de/_Resources/Persistent/9/f/0/d/9f0d7da0c7df8e8585bde1bc590d220ed264f21a/Hebesatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2014: 505"
+    },
+    {
+      "url": "https://www.cuxhaven.de/_Resources/Persistent/0/8/c/0/08c09041988f8841e5443e567cf52e6888c60614/CN-amtliche%20Bekanntmachung%20JR%202024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cuxhaven.de/_Resources/Persistent/5/9/9/c/599cfd469bf19475254893880a24053390010c57/Wahlbekanntmachung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cuxhaven.de/_Resources/Persistent/1/4/2/e/142e781e781120bb9869be98d5972d9c7ff1a660/Wahlbekanntmachung2%20Kandidatinnen%20und%20Kandidaten.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cuxhaven.de/_Resources/Persistent/3/a/c/4/3ac4e9f44becbdc111112125fe6f4d593bbe6de0/AllgemeinBekanntmachung%20-%2015.06.2023%20-%20Friedhofsgeb%C3%BChrensatzung%20der%20Stadt%20Cuxhaven%20-%20Neufassung%20-%20ko.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cuxhaven.de/_Resources/Persistent/c/2/0/e/c20e15543fbe2b43ee58fdd693df8c8ff36130ef/AllgemeinBekanntmachung%20-%2002.11.2023%20-%20Rettungsdienstgeb%C3%BChrensatzung%20-%20.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cuxhaven.de/_Resources/Persistent/7/8/4/9/78497eed521ec8fbf35a98fefbe5e86a7888129e/AllgemeinBekanntmachung%20-%2007.12.2023%20-%20Richtlinie%20der%20Stadt%20Cuxhaven%20zur%20Pauschalierung%20der%20Kostener.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cuxhaven.de/_Resources/Persistent/b/9/8/a/b98ac281931420545e610d76c01fbed60c725b99/AllgemeinBekanntmachung%20-%2029.11.2023%20-%20Kulturf%C3%B6rderrichtlinie%20i.d.F.%20der%20ersten%20%C3%84nderungssatzung%20vom.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cuxhaven.de/_Resources/Persistent/1/0/2/7/102708f1e1e6dad5be6729634302bdacdeed240d/AllgemeinBekanntmachung%20-%2030.04.2024%20-%20Richtlinien%20der%20Stadt%20Cuxhaven%20zur%20F%C3%B6rderung%20des%20Sports.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cuxhaven.de/_Resources/Persistent/5/7/5/5/5755cb8855bf512eb57fc53f47d5de831f1af354/AllgemeinBekanntmachung%20-%2028.09.2023%20-%20Satzung%20der%20Halweg%20Stiftung%20-%20.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cuxhaven.de/_Resources/Persistent/0/b/9/c/0b9c54e90cb2eeff6b310322700bfdd0d27dda9b/AllgemeinBekanntmachung%20-%2023.06.2023%20-%20Benutzungs-%20und%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Stadtbibliothek%20Cuxha.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cuxhaven.de/_Resources/Persistent/b/5/0/0/b500d932be5fc777c55443d111533710bcd7de9f/11.11.2026%20-%20AllgemeinBekanntmachung%20-%20Bekanntmachung_Sitzverlust%20Michael%20Reipert.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:49:25.412Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 505
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 505
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 505
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 505
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 505
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 505
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 505
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 555
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "gemeinde": {
+    "ags": "03155013",
+    "name": "Einbeck",
+    "landkreis": "Northeim"
+  },
+  "websites": [
+    "https://www.einbeck.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03155013",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.einbeck.de/downloads/datei/MzE2ZjFjM2UzYmNjYmRjOGZhWEFjaU5uUTVKQ0g0WXEweVJCY0VVSWs1aWlMcTJwUHJ5N3dqOCtEWC9UbmdIdmU1UHR2Sk54c1NwZFFJbFl0TTJmY3IvK2pzdVhIV3FqRS9tYWxkbk9LczhHYk1pOFFFRUZId1QrL3JXWjN4cFBVbjRhLzVlWHJPb0xhYm55aU10TTB2a3hHZldkcDZDYWdJaUtyZz09",
+          "abgerufen": "2026-12-17T12:36:37.814Z",
+          "sha256": "2a58154a7cfedaa36d467fdbde74d68d0c058fe66377513565fbd8ac3b1abfa5",
+          "mime": "application/pdf",
+          "bytes": 7423700,
+          "archivpfad": "archiv/dd/dd337e456e24c2ad908bcbd9e480955d364030fe21c3beba496510a5f66edb5a.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "dd337e456e24c2ad908bcbd9e480955d364030fe21c3beba496510a5f66edb5a"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03155013",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.einbeck.de/downloads/datei/MDQxMTA2MTU0OTZiZWU2MkRMeE1TNlF1WlpEQzd2MWNidEV3R21ZaTVnU3E1MmVmc0paS3E0TlFOejYrZXFlWEU1Z1ZZTHR5MFdrbnRLd1V6SDRjMkY0QUVYa0FjMEVFTjNmbFpTQmpxb2h0ZjcxWUR3eWdGOVlyVE1ubXJHcFJKd3J2d1pjeVpCdEZ4MEdBamtkcE5LY0pSSzB4OW9ESXp5T0RIUT09",
+          "abgerufen": "2026-12-17T12:36:28.890Z",
+          "sha256": "d6e167e241ea795bb4d0ee10dc1ca325592aa051713fa114ab796c99ee138b8d",
+          "mime": "application/pdf",
+          "bytes": 8290685,
+          "archivpfad": "archiv/04/0451863e2c37340723f8d60b3169940fc02f7498116062644873d9cef9cbdfd6.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "0451863e2c37340723f8d60b3169940fc02f7498116062644873d9cef9cbdfd6"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03155013",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.einbeck.de/downloads/datei/ZGJkZDI1MjQwZGQ5MzIwMktZTkZ0UU15V2EwMHVKUE4xemVKNitCall0UVJVVUtYVmg0cHRsbkpVbmRRK3UyK2ZwYVJiV0kxOUJFN0w3Q1l1VG0rdWI2UmxmQVF6eWxBVkgxVGVhTWlReFJaSHJlZ3dMVmp6R3RpQUxCV1Y1OTB5MkpPUmUrOU1UQ1ZUNnQwMmwrenRBUEFCeGhkVUllQldnWERldz09",
+          "abgerufen": "2026-12-17T12:36:16.115Z",
+          "sha256": "68e7e394737271a0a27b04975ac753564ec2e6834bca1a745f3e16acf4af14ca",
+          "mime": "application/pdf",
+          "bytes": 8010313,
+          "archivpfad": "archiv/4f/4fa699fae94014ce9602a5a2cd7fff305ec38a4e8da919154237470ecd09037e.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "4fa699fae94014ce9602a5a2cd7fff305ec38a4e8da919154237470ecd09037e"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03155013",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.einbeck.de/downloads/datei/MzE2ZjFjM2UzYmNjYmRjOGZhWEFjaU5uUTVKQ0g0WXEweVJCY0VVSWs1aWlMcTJwUHJ5N3dqOCtEWC9UbmdIdmU1UHR2Sk54c1NwZFFJbFl0TTJmY3IvK2pzdVhIV3FqRS9tYWxkbk9LczhHYk1pOFFFRUZId1QrL3JXWjN4cFBVbjRhLzVlWHJPb0xhYm55aU10TTB2a3hHZldkcDZDYWdJaUtyZz09",
+          "abgerufen": "2026-12-17T12:36:37.814Z",
+          "sha256": "2a58154a7cfedaa36d467fdbde74d68d0c058fe66377513565fbd8ac3b1abfa5",
+          "mime": "application/pdf",
+          "bytes": 7423700,
+          "archivpfad": "archiv/dd/dd337e456e24c2ad908bcbd9e480955d364030fe21c3beba496510a5f66edb5a.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "dd337e456e24c2ad908bcbd9e480955d364030fe21c3beba496510a5f66edb5a"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03155013",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.einbeck.de/downloads/datei/MDQxMTA2MTU0OTZiZWU2MkRMeE1TNlF1WlpEQzd2MWNidEV3R21ZaTVnU3E1MmVmc0paS3E0TlFOejYrZXFlWEU1Z1ZZTHR5MFdrbnRLd1V6SDRjMkY0QUVYa0FjMEVFTjNmbFpTQmpxb2h0ZjcxWUR3eWdGOVlyVE1ubXJHcFJKd3J2d1pjeVpCdEZ4MEdBamtkcE5LY0pSSzB4OW9ESXp5T0RIUT09",
+          "abgerufen": "2026-12-17T12:36:28.890Z",
+          "sha256": "d6e167e241ea795bb4d0ee10dc1ca325592aa051713fa114ab796c99ee138b8d",
+          "mime": "application/pdf",
+          "bytes": 8290685,
+          "archivpfad": "archiv/04/0451863e2c37340723f8d60b3169940fc02f7498116062644873d9cef9cbdfd6.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "0451863e2c37340723f8d60b3169940fc02f7498116062644873d9cef9cbdfd6"
+          }
+        },
+        "seite": 4,
+        "zitat": "land- und forstwirtschaftlichen Betriebe 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03155013",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 490,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.einbeck.de/downloads/datei/ZGJkZDI1MjQwZGQ5MzIwMktZTkZ0UU15V2EwMHVKUE4xemVKNitCall0UVJVVUtYVmg0cHRsbkpVbmRRK3UyK2ZwYVJiV0kxOUJFN0w3Q1l1VG0rdWI2UmxmQVF6eWxBVkgxVGVhTWlReFJaSHJlZ3dMVmp6R3RpQUxCV1Y1OTB5MkpPUmUrOU1UQ1ZUNnQwMmwrenRBUEFCeGhkVUllQldnWERldz09",
+          "abgerufen": "2026-12-17T12:36:16.115Z",
+          "sha256": "68e7e394737271a0a27b04975ac753564ec2e6834bca1a745f3e16acf4af14ca",
+          "mime": "application/pdf",
+          "bytes": 8010313,
+          "archivpfad": "archiv/4f/4fa699fae94014ce9602a5a2cd7fff305ec38a4e8da919154237470ecd09037e.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "4fa699fae94014ce9602a5a2cd7fff305ec38a4e8da919154237470ecd09037e"
+          }
+        },
+        "seite": 4,
+        "zitat": "land- und forstwirtschaftlichen Betriebe 490 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03155013",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.einbeck.de/downloads/datei/MzE2ZjFjM2UzYmNjYmRjOGZhWEFjaU5uUTVKQ0g0WXEweVJCY0VVSWs1aWlMcTJwUHJ5N3dqOCtEWC9UbmdIdmU1UHR2Sk54c1NwZFFJbFl0TTJmY3IvK2pzdVhIV3FqRS9tYWxkbk9LczhHYk1pOFFFRUZId1QrL3JXWjN4cFBVbjRhLzVlWHJPb0xhYm55aU10TTB2a3hHZldkcDZDYWdJaUtyZz09",
+          "abgerufen": "2026-12-17T12:36:37.814Z",
+          "sha256": "2a58154a7cfedaa36d467fdbde74d68d0c058fe66377513565fbd8ac3b1abfa5",
+          "mime": "application/pdf",
+          "bytes": 7423700,
+          "archivpfad": "archiv/dd/dd337e456e24c2ad908bcbd9e480955d364030fe21c3beba496510a5f66edb5a.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "dd337e456e24c2ad908bcbd9e480955d364030fe21c3beba496510a5f66edb5a"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03155013",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.einbeck.de/downloads/datei/MDQxMTA2MTU0OTZiZWU2MkRMeE1TNlF1WlpEQzd2MWNidEV3R21ZaTVnU3E1MmVmc0paS3E0TlFOejYrZXFlWEU1Z1ZZTHR5MFdrbnRLd1V6SDRjMkY0QUVYa0FjMEVFTjNmbFpTQmpxb2h0ZjcxWUR3eWdGOVlyVE1ubXJHcFJKd3J2d1pjeVpCdEZ4MEdBamtkcE5LY0pSSzB4OW9ESXp5T0RIUT09",
+          "abgerufen": "2026-12-17T12:36:28.890Z",
+          "sha256": "d6e167e241ea795bb4d0ee10dc1ca325592aa051713fa114ab796c99ee138b8d",
+          "mime": "application/pdf",
+          "bytes": 8290685,
+          "archivpfad": "archiv/04/0451863e2c37340723f8d60b3169940fc02f7498116062644873d9cef9cbdfd6.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "0451863e2c37340723f8d60b3169940fc02f7498116062644873d9cef9cbdfd6"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 420 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03155013",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 275,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.einbeck.de/downloads/datei/ZGJkZDI1MjQwZGQ5MzIwMktZTkZ0UU15V2EwMHVKUE4xemVKNitCall0UVJVVUtYVmg0cHRsbkpVbmRRK3UyK2ZwYVJiV0kxOUJFN0w3Q1l1VG0rdWI2UmxmQVF6eWxBVkgxVGVhTWlReFJaSHJlZ3dMVmp6R3RpQUxCV1Y1OTB5MkpPUmUrOU1UQ1ZUNnQwMmwrenRBUEFCeGhkVUllQldnWERldz09",
+          "abgerufen": "2026-12-17T12:36:16.115Z",
+          "sha256": "68e7e394737271a0a27b04975ac753564ec2e6834bca1a745f3e16acf4af14ca",
+          "mime": "application/pdf",
+          "bytes": 8010313,
+          "archivpfad": "archiv/4f/4fa699fae94014ce9602a5a2cd7fff305ec38a4e8da919154237470ecd09037e.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "4fa699fae94014ce9602a5a2cd7fff305ec38a4e8da919154237470ecd09037e"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 275 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.einbeck.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.einbeck.de/downloads/datei/ZjhhNjVhNjhkYzZmMWQzNy8vcTVpa1VXT3NUYkJaZDZkRExUejJiaTBQTnZ2b0ROVzB5TDRkYXlocUlFK2pwbWE3Ti8rejkvZjlFSTR2SE5na3BzS2RGNE1GVVZlOHExRVlGc2d1SU56RXRtdlRLUXRUNDJvS29JQ3pEK05RZVZOTGpwZFM0QS9aUDBORGxXZ2djQnByRmxhY2ZzTmZMMnVSVTBldz09",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://www.einbeck.de/downloads/datei/ZTU0YTljNzIwOTJiMjI2OU5JTzc0NkdSUlE3dDdBR0FxM203OVdnd2ptMHJsSlp3TlcwdlJnQXVvNXdzeTd3VTZzNjE3RzN0S3Z5Y3VEZlZwZFNCMFMwQ3gzQjRHLzFHWks1UnhkQ3NDOUhwV1NaN2ppWjhHdUhCd1IvVS93QzI1UkxHblgyK1JvVVdVcUVCOXJKRWdNS3FyK2VPWm1ITUtxWDE1a2Z3YTdyMW55RGZaRkx0R2I1RDkwMD0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.einbeck.de/downloads/datei/NzhmYWY2NTJlZTFkYjljM0xuTXFJb0FSUmN2S0EzZVpsWEc1MHlsdEh0dnBWNnNwQ0Mzd2xldm9sMThNMVpGRDRmcGowTlhZK2RxeCtLYzFwK2JCOG1qSmNCZmZDa0d1WHN6UHAwemZ2YUNGOXpvM2Jydzk0L1R0NTI2bDNOcTBGdlIza0czVUh5Q3dMbjJa",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.einbeck.de/downloads/datei/NzI2NGY2MDFmZTM5ZmNjNmw2RTByK2dJU1BRamliS1o3ZzlaMGtOMFR2elRsYnNBekFVTlhwdlJMTkY3MFBKcS9PTE4zVHpZa3JLY0dyQU1XQzRJTE9zcVhrd0tPYkhlUE44d1U3M1BjSHFCa3NENnlQOUwwUW5vWW56MmRwQS82RXNSamZaWDFHMzVDOW9wTGVicEs3c0pyRVJwc294NVdmMlRZNUpzZjdQSS9jQWNVL3ZVdFdjNnpVUT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.einbeck.de/downloads/datei/MWM1NTAzZTNhNjcyYjg1ZjNydXBnYTQ0UHp0cCt1LzNNbkpoejd2TVEvS3lmb3BlWjF2cGozVlFnVGdFb2ExVlVJMStZSzdDOWd3ZjJDd0N4NXA4R2VETHVKVThlS2ExNDBTckhGZTBIVnUzNk5RSFpvOHRwQ3hzUS9JR0tpYjN6cHBDMTVOclJ5dnJtQjFoTlpKcFVoVVVsL3pqL3JNZWpKS3BJdSs0L1YxUUhIcVBDblNZZm5sSVU3az0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.einbeck.de/downloads/datei/ZGJkZDI1MjQwZGQ5MzIwMktZTkZ0UU15V2EwMHVKUE4xemVKNitCall0UVJVVUtYVmg0cHRsbkpVbmRRK3UyK2ZwYVJiV0kxOUJFN0w3Q1l1VG0rdWI2UmxmQVF6eWxBVkgxVGVhTWlReFJaSHJlZ3dMVmp6R3RpQUxCV1Y1OTB5MkpPUmUrOU1UQ1ZUNnQwMmwrenRBUEFCeGhkVUllQldnWERldz09",
+      "ergebnis": "Regel: GrSt B 2025: 275"
+    },
+    {
+      "url": "https://www.einbeck.de/downloads/datei/MWI1MjY4NWI3YjgxZDAxOFhlM3FjZUEya0F2cnA1YitIY3ZTcG94cXBGL0ZmMjBMUEgyUFhlWERUcE5heGVYOWJkT0YrSzJrbnhRL1AySWlJYlhrdmMyNUxtWDdUdWw1MERzL0hjUTBuU2Nvdk5WOGQ3RU9IOEppMHNpbFJVdmxwNkk1MHJUQWo5V01zSnZPa0ZqajExbDl1QXFWcEtjSzRNRm5nQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.einbeck.de/downloads/datei/NGE2YThmYTg1ZDAyYWRlMEdGLy9RV0UvbUV6T0MvMkJBWTRBZ3p0UjVmNytVTDdlM09mZEZCQS9FRkxaZVh4QUUxNWkvSG8ydnMrWWxHbndKY0JUSXJLNXN1RVljOUt4NDVFSGNMM0VIVlNiMFROSWlCUmthUkd2SEFHRi9oS3lESTEwbmdnaU9IaHl3VTRXVjB5MXJzMTZyZTVuNDBBa3haY2xMQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.einbeck.de/downloads/datei/MDQxMTA2MTU0OTZiZWU2MkRMeE1TNlF1WlpEQzd2MWNidEV3R21ZaTVnU3E1MmVmc0paS3E0TlFOejYrZXFlWEU1Z1ZZTHR5MFdrbnRLd1V6SDRjMkY0QUVYa0FjMEVFTjNmbFpTQmpxb2h0ZjcxWUR3eWdGOVlyVE1ubXJHcFJKd3J2d1pjeVpCdEZ4MEdBamtkcE5LY0pSSzB4OW9ESXp5T0RIUT09",
+      "ergebnis": "Regel: GrSt B 2024: 420"
+    },
+    {
+      "url": "https://www.einbeck.de/downloads/datei/NTVhNDA3NzY2ZjNlYmI3MzErZDhmL0xTSXhkSVVUUEJuRTdMM1M1TEtxM0dCMThTQmVGaVZ5cXlYK1llQUN5SGpma3lLUDQ3NnZCSlhSeUs5Ty84MjVDRHRmN0ZodjhHcjVadHROd2gzK3dHRW02ckFvMVpKcDEzY0RVSmNtRENXKzFkZS9iVVh2NjNDVEovb3ROQmVIT2xyQUwyVmlVTXFZVUg1UT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.einbeck.de/downloads/datei/ZDc0YWVmMWI4ZTQwZmY5N2tPRS9OOHJIMHRoMkxUaThPUTJuWTNsRzBha1k2d0UyN3pXN1RJVkZlUDJ5U00vS0lPYkN5aEhIemN5VDdab1B4ZTJYOUpHMGx4cVNNWnhacitndEV2dXBqWDhGSDB2UXhicUdtcXdYNkJIV2ZYNHduZXhHVkdLWDVjOXFtTGthSTVkMElzZzJVUFZ3ZGpOT1lwNm9FQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.einbeck.de/downloads/datei/MzE2ZjFjM2UzYmNjYmRjOGZhWEFjaU5uUTVKQ0g0WXEweVJCY0VVSWs1aWlMcTJwUHJ5N3dqOCtEWC9UbmdIdmU1UHR2Sk54c1NwZFFJbFl0TTJmY3IvK2pzdVhIV3FqRS9tYWxkbk9LczhHYk1pOFFFRUZId1QrL3JXWjN4cFBVbjRhLzVlWHJPb0xhYm55aU10TTB2a3hHZldkcDZDYWdJaUtyZz09",
+      "ergebnis": "Regel: GrSt B 2023: 420"
+    },
+    {
+      "url": "https://www.einbeck.de/downloads/datei/M2Q4MzdjMzExZGE4Y2Q2MFBYMjB2S1BWYk9RZUF4RUxPa0FXY093TkZRNUVXQzZTOVY3d0t2dGU4UENHVUdNMmV2ajZ1OUJsS3NwbDFWUVB4MS9HSU5mZUJVcjEyNnF0c0xjZVgyYTVYekp6Y055YmtxTmdjZ1F0d0V3UmRwL1cyV3Jwd2pxY2F3aGFTeHVnZCtvNEs1RmM3Z2lxZ2lsNWdJRlQwdz09",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.einbeck.de/downloads/datei/ZThhYzk1Zjc1MGNkMDI5NzZhM3NiZVpvT3d6WkV1bENXc1diNGszcnBmUmxvZ3ZheHNPNHZaTytTRENoUG1OeUlzVlU0Q2ljbjlYVzRTWTlMOHpFbUU2QWdSdnBxWjBydEpHSTgySzNkTXVwNkZ1cXhHRnN3Q216QzRXVERvNHlsbFZYUW1ldXhDb3J3SWQv",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.einbeck.de/downloads/datei/YjBhZWQxMDI2Y2JhOTVhNGZVZzJ5QXN3c3MyVnQ2bXM1VjhMUzRlMlo2Mmt5UC95cXRPTzdtSkdQTWkvWDRLRkhaY1RFMVcxMHhRYTNodEdLaUdaMXRIQUZ0RG9kSGZqTzU4RHg2YmpFZHdXWnF6RjdOMFo1MXdrS015Ulgxa3JTc3VOS2R1dEs3T1Y0QjF3STJoL3haeGJjRzIxQXJpaGdTcDlDUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:36:43.736Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 420
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 420
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 275
+    }
+  ]
+}

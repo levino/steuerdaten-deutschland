@@ -1,0 +1,446 @@
+{
+  "gemeinde": {
+    "ags": "03151038",
+    "name": "Wesendorf",
+    "landkreis": "Gifhorn"
+  },
+  "websites": [
+    "http://www.wesendorf.de/",
+    "https://www.gemeinde-wesendorf.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03151038",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2019,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-wesendorf.de/app/download/15947980/Haushaltsplan+Gemeinde+Wesendorf+2019.pdf",
+          "abgerufen": "2026-12-17T12:34:58.070Z",
+          "sha256": "abb4895ff39d1945c0bbc447753d1e741869097fb740e8ee4eb63977c81462e8",
+          "mime": "application/pdf",
+          "bytes": 5615041,
+          "archivpfad": "archiv/84/848dd91a5120a3eb016764dc60c6b4fe51bb447abf210009272530a1fa92efcd.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "848dd91a5120a3eb016764dc60c6b4fe51bb447abf210009272530a1fa92efcd"
+          }
+        },
+        "seite": 8,
+        "zitat": "Gewerbesteuer 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03151038",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-wesendorf.de/app/download/19491791/Haushaltssatzung+Wesendorf+2021+2021-01-13+neu.pdf",
+          "abgerufen": "2026-12-17T12:34:53.357Z",
+          "sha256": "25561f2da2e6eeec4f581578873203b7e362aa70f98d3e9b1486014f09545c64",
+          "mime": "application/pdf",
+          "bytes": 186719,
+          "archivpfad": "archiv/25/25561f2da2e6eeec4f581578873203b7e362aa70f98d3e9b1486014f09545c64.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03151038",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2022,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-wesendorf.de/app/download/19491793/Haushaltssatzung+Wesendorf+2022.pdf",
+          "abgerufen": "2026-12-17T12:34:53.073Z",
+          "sha256": "0cb2e9986c5ccc07455302bba3258e5f0ac37a49d31ce3653165be21129a499e",
+          "mime": "application/pdf",
+          "bytes": 185660,
+          "archivpfad": "archiv/0c/0cb2e9986c5ccc07455302bba3258e5f0ac37a49d31ce3653165be21129a499e.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03151038",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-wesendorf.de/app/download/19491650/Haushaltssatzung+Wesendorf+2024+-+Stand+2023-12-01.pdf",
+          "abgerufen": "2026-12-17T12:34:51.915Z",
+          "sha256": "bdc48270e25f8697895aba3c853af7d3ff09c7cf4bb9e4f79d3344995cadc105",
+          "mime": "application/pdf",
+          "bytes": 185797,
+          "archivpfad": "archiv/bd/bdc48270e25f8697895aba3c853af7d3ff09c7cf4bb9e4f79d3344995cadc105.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03151038",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-wesendorf.de/app/download/19491501/Hebessatzsatzung+Grund-+und+Gewerbesteuer+ab+01.01.2025.pdf",
+          "abgerufen": "2026-12-17T12:34:55.830Z",
+          "sha256": "94b0dbc674090a255182bd66fc6a312d0f121c2f0a33ab43bd1436422835a59e",
+          "mime": "application/pdf",
+          "bytes": 92619,
+          "archivpfad": "archiv/94/94b0dbc674090a255182bd66fc6a312d0f121c2f0a33ab43bd1436422835a59e.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 390 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03151038",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2019,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-wesendorf.de/app/download/15947980/Haushaltsplan+Gemeinde+Wesendorf+2019.pdf",
+          "abgerufen": "2026-12-17T12:34:58.070Z",
+          "sha256": "abb4895ff39d1945c0bbc447753d1e741869097fb740e8ee4eb63977c81462e8",
+          "mime": "application/pdf",
+          "bytes": 5615041,
+          "archivpfad": "archiv/84/848dd91a5120a3eb016764dc60c6b4fe51bb447abf210009272530a1fa92efcd.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "848dd91a5120a3eb016764dc60c6b4fe51bb447abf210009272530a1fa92efcd"
+          }
+        },
+        "seite": 8,
+        "zitat": "Grundsteuer A) 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03151038",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-wesendorf.de/app/download/19491791/Haushaltssatzung+Wesendorf+2021+2021-01-13+neu.pdf",
+          "abgerufen": "2026-12-17T12:34:53.357Z",
+          "sha256": "25561f2da2e6eeec4f581578873203b7e362aa70f98d3e9b1486014f09545c64",
+          "mime": "application/pdf",
+          "bytes": 186719,
+          "archivpfad": "archiv/25/25561f2da2e6eeec4f581578873203b7e362aa70f98d3e9b1486014f09545c64.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03151038",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2022,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-wesendorf.de/app/download/19491793/Haushaltssatzung+Wesendorf+2022.pdf",
+          "abgerufen": "2026-12-17T12:34:53.073Z",
+          "sha256": "0cb2e9986c5ccc07455302bba3258e5f0ac37a49d31ce3653165be21129a499e",
+          "mime": "application/pdf",
+          "bytes": 185660,
+          "archivpfad": "archiv/0c/0cb2e9986c5ccc07455302bba3258e5f0ac37a49d31ce3653165be21129a499e.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03151038",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-wesendorf.de/app/download/19491650/Haushaltssatzung+Wesendorf+2024+-+Stand+2023-12-01.pdf",
+          "abgerufen": "2026-12-17T12:34:51.915Z",
+          "sha256": "bdc48270e25f8697895aba3c853af7d3ff09c7cf4bb9e4f79d3344995cadc105",
+          "mime": "application/pdf",
+          "bytes": 185797,
+          "archivpfad": "archiv/bd/bdc48270e25f8697895aba3c853af7d3ff09c7cf4bb9e4f79d3344995cadc105.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03151038",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-wesendorf.de/app/download/19491501/Hebessatzsatzung+Grund-+und+Gewerbesteuer+ab+01.01.2025.pdf",
+          "abgerufen": "2026-12-17T12:34:55.830Z",
+          "sha256": "94b0dbc674090a255182bd66fc6a312d0f121c2f0a33ab43bd1436422835a59e",
+          "mime": "application/pdf",
+          "bytes": 92619,
+          "archivpfad": "archiv/94/94b0dbc674090a255182bd66fc6a312d0f121c2f0a33ab43bd1436422835a59e.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 390 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03151038",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2019,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-wesendorf.de/app/download/15947980/Haushaltsplan+Gemeinde+Wesendorf+2019.pdf",
+          "abgerufen": "2026-12-17T12:34:58.070Z",
+          "sha256": "abb4895ff39d1945c0bbc447753d1e741869097fb740e8ee4eb63977c81462e8",
+          "mime": "application/pdf",
+          "bytes": 5615041,
+          "archivpfad": "archiv/84/848dd91a5120a3eb016764dc60c6b4fe51bb447abf210009272530a1fa92efcd.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "848dd91a5120a3eb016764dc60c6b4fe51bb447abf210009272530a1fa92efcd"
+          }
+        },
+        "seite": 8,
+        "zitat": "(Grundsteuer B) 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03151038",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-wesendorf.de/app/download/19491791/Haushaltssatzung+Wesendorf+2021+2021-01-13+neu.pdf",
+          "abgerufen": "2026-12-17T12:34:53.357Z",
+          "sha256": "25561f2da2e6eeec4f581578873203b7e362aa70f98d3e9b1486014f09545c64",
+          "mime": "application/pdf",
+          "bytes": 186719,
+          "archivpfad": "archiv/25/25561f2da2e6eeec4f581578873203b7e362aa70f98d3e9b1486014f09545c64.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03151038",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2022,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-wesendorf.de/app/download/19491793/Haushaltssatzung+Wesendorf+2022.pdf",
+          "abgerufen": "2026-12-17T12:34:53.073Z",
+          "sha256": "0cb2e9986c5ccc07455302bba3258e5f0ac37a49d31ce3653165be21129a499e",
+          "mime": "application/pdf",
+          "bytes": 185660,
+          "archivpfad": "archiv/0c/0cb2e9986c5ccc07455302bba3258e5f0ac37a49d31ce3653165be21129a499e.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03151038",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-wesendorf.de/app/download/19491650/Haushaltssatzung+Wesendorf+2024+-+Stand+2023-12-01.pdf",
+          "abgerufen": "2026-12-17T12:34:51.915Z",
+          "sha256": "bdc48270e25f8697895aba3c853af7d3ff09c7cf4bb9e4f79d3344995cadc105",
+          "mime": "application/pdf",
+          "bytes": 185797,
+          "archivpfad": "archiv/bd/bdc48270e25f8697895aba3c853af7d3ff09c7cf4bb9e4f79d3344995cadc105.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03151038",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-wesendorf.de/app/download/19491501/Hebessatzsatzung+Grund-+und+Gewerbesteuer+ab+01.01.2025.pdf",
+          "abgerufen": "2026-12-17T12:34:55.830Z",
+          "sha256": "94b0dbc674090a255182bd66fc6a312d0f121c2f0a33ab43bd1436422835a59e",
+          "mime": "application/pdf",
+          "bytes": 92619,
+          "archivpfad": "archiv/94/94b0dbc674090a255182bd66fc6a312d0f121c2f0a33ab43bd1436422835a59e.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 300 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.wesendorf.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.gemeinde-wesendorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.gemeinde-wesendorf.de/app/download/19491650/Haushaltssatzung+Wesendorf+2024+-+Stand+2023-12-01.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 440"
+    },
+    {
+      "url": "https://www.gemeinde-wesendorf.de/app/download/19495098/20220712++1.+Nachtragshaushaltssatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-wesendorf.de/app/download/19491793/Haushaltssatzung+Wesendorf+2022.pdf",
+      "ergebnis": "Regel: GrSt B 2022: 360"
+    },
+    {
+      "url": "https://www.gemeinde-wesendorf.de/app/download/19491791/Haushaltssatzung+Wesendorf+2021+2021-01-13+neu.pdf",
+      "ergebnis": "Regel: GrSt B 2021: 360"
+    },
+    {
+      "url": "https://www.gemeinde-wesendorf.de/app/download/19767668/Haushaltsplan+2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-wesendorf.de/app/download/19767679/Nachtragshaushalt+2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-wesendorf.de/app/download/19670124/Haushalt+02-2025+Stand+nach+Finanzausschuss.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-wesendorf.de/app/download/19092832/Haushaltsplan+Gem.+Wesendorf+2024+-+Stand+2023-12-01.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-wesendorf.de/app/download/18685827/Haushalt+2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-wesendorf.de/app/download/19491501/Hebessatzsatzung+Grund-+und+Gewerbesteuer+ab+01.01.2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 300"
+    },
+    {
+      "url": "https://www.gemeinde-wesendorf.de/app/download/19491503/Vergn%C3%BCgungssteuersatzung+ab+01.01.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-wesendorf.de/app/download/17653405/Haushalt+Wesendorf+2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-wesendorf.de/app/download/18320109/Haushaltsentwurf+Wesendorf++2021-01-13+neu.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-wesendorf.de/app/download/16836378/04+-+Haushalt+Wesendorf+2020+Entwurf+Stand+2020-01-23.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-wesendorf.de/app/download/15947980/Haushaltsplan+Gemeinde+Wesendorf+2019.pdf",
+      "ergebnis": "Regel: GrSt B 2019: 360"
+    }
+  ],
+  "lauf": "2026-12-17T12:34:59.680Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2019,
+      "status": "bestaetigt",
+      "gefunden": 360
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 360
+    },
+    {
+      "jahr": 2022,
+      "status": "abweichend",
+      "erwartet": 440,
+      "gefunden": 360
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 300
+    }
+  ]
+}

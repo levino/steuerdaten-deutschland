@@ -1,0 +1,242 @@
+{
+  "gemeinde": {
+    "ags": "03159019",
+    "name": "Herzberg am Harz",
+    "landkreis": "Göttingen"
+  },
+  "websites": [
+    "https://www.herzberg.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03159019",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2018,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.herzberg.de/downloads/datei/OTY0MDgzYzBjNGYyNTZiMmZvWkd6Skl0SnNsMThPYlhRbGtCSzNOS255cDFXZFpuTDZmZSt3YjB6RDVzS0d5NVZIUVU3QkJTZ2ZyVFVaL2l6SXNNUU9nQmhwVlk0TkV1YnRjMHdBc2JHdm42MGFTamFNTGFJdDZZbzAzZnZXQVBCek11QXN4MCsweXdxeUNuTG9SSE9YRFI2V2NOYlhGRjVoSnFoQT09",
+          "abgerufen": "2026-12-17T12:40:45.694Z",
+          "sha256": "2d484181f7ad6aceef1d2c494d792966a7d38e3ae7a41045327513690f66e503",
+          "mime": "application/pdf",
+          "bytes": 78336,
+          "archivpfad": "archiv/2d/2d484181f7ad6aceef1d2c494d792966a7d38e3ae7a41045327513690f66e503.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03159019",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2019,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.herzberg.de/medien/dokumente/haushaltssatzung_2019.pdf?20190116100524",
+          "abgerufen": "2026-12-17T12:40:46.093Z",
+          "sha256": "c57825bb70f17f15a19256d5d2d4dd00a9997a0bebfd82b982c7e80d8968e0da",
+          "mime": "application/pdf",
+          "bytes": 31818,
+          "archivpfad": "archiv/c5/c57825bb70f17f15a19256d5d2d4dd00a9997a0bebfd82b982c7e80d8968e0da.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03159019",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2018,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.herzberg.de/downloads/datei/OTY0MDgzYzBjNGYyNTZiMmZvWkd6Skl0SnNsMThPYlhRbGtCSzNOS255cDFXZFpuTDZmZSt3YjB6RDVzS0d5NVZIUVU3QkJTZ2ZyVFVaL2l6SXNNUU9nQmhwVlk0TkV1YnRjMHdBc2JHdm42MGFTamFNTGFJdDZZbzAzZnZXQVBCek11QXN4MCsweXdxeUNuTG9SSE9YRFI2V2NOYlhGRjVoSnFoQT09",
+          "abgerufen": "2026-12-17T12:40:45.694Z",
+          "sha256": "2d484181f7ad6aceef1d2c494d792966a7d38e3ae7a41045327513690f66e503",
+          "mime": "application/pdf",
+          "bytes": 78336,
+          "archivpfad": "archiv/2d/2d484181f7ad6aceef1d2c494d792966a7d38e3ae7a41045327513690f66e503.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03159019",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2019,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.herzberg.de/medien/dokumente/haushaltssatzung_2019.pdf?20190116100524",
+          "abgerufen": "2026-12-17T12:40:46.093Z",
+          "sha256": "c57825bb70f17f15a19256d5d2d4dd00a9997a0bebfd82b982c7e80d8968e0da",
+          "mime": "application/pdf",
+          "bytes": 31818,
+          "archivpfad": "archiv/c5/c57825bb70f17f15a19256d5d2d4dd00a9997a0bebfd82b982c7e80d8968e0da.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03159019",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2018,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.herzberg.de/downloads/datei/OTY0MDgzYzBjNGYyNTZiMmZvWkd6Skl0SnNsMThPYlhRbGtCSzNOS255cDFXZFpuTDZmZSt3YjB6RDVzS0d5NVZIUVU3QkJTZ2ZyVFVaL2l6SXNNUU9nQmhwVlk0TkV1YnRjMHdBc2JHdm42MGFTamFNTGFJdDZZbzAzZnZXQVBCek11QXN4MCsweXdxeUNuTG9SSE9YRFI2V2NOYlhGRjVoSnFoQT09",
+          "abgerufen": "2026-12-17T12:40:45.694Z",
+          "sha256": "2d484181f7ad6aceef1d2c494d792966a7d38e3ae7a41045327513690f66e503",
+          "mime": "application/pdf",
+          "bytes": 78336,
+          "archivpfad": "archiv/2d/2d484181f7ad6aceef1d2c494d792966a7d38e3ae7a41045327513690f66e503.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03159019",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2019,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.herzberg.de/medien/dokumente/haushaltssatzung_2019.pdf?20190116100524",
+          "abgerufen": "2026-12-17T12:40:46.093Z",
+          "sha256": "c57825bb70f17f15a19256d5d2d4dd00a9997a0bebfd82b982c7e80d8968e0da",
+          "mime": "application/pdf",
+          "bytes": 31818,
+          "archivpfad": "archiv/c5/c57825bb70f17f15a19256d5d2d4dd00a9997a0bebfd82b982c7e80d8968e0da.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.herzberg.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.herzberg.de/downloads/datei/OTY0MDgzYzBjNGYyNTZiMmZvWkd6Skl0SnNsMThPYlhRbGtCSzNOS255cDFXZFpuTDZmZSt3YjB6RDVzS0d5NVZIUVU3QkJTZ2ZyVFVaL2l6SXNNUU9nQmhwVlk0TkV1YnRjMHdBc2JHdm42MGFTamFNTGFJdDZZbzAzZnZXQVBCek11QXN4MCsweXdxeUNuTG9SSE9YRFI2V2NOYlhGRjVoSnFoQT09",
+      "ergebnis": "Regel: GrSt B 2018: 400"
+    },
+    {
+      "url": "https://www.herzberg.de/medien/dokumente/haushaltssatzung_2019.pdf?20190116100524",
+      "ergebnis": "Regel: GrSt B 2019: 400"
+    },
+    {
+      "url": "https://www.herzberg.de/downloads/datei/ZjRmZGYyYjBmNGVmNzc3YWZtVFRkdEh1NFdURWMrdVFodDFkS3RNMUN1clp0VnlsWGE5MmNTbkd3RUdTbGI3MGpzMW01UEJnMlZXbTdGV0t1MHc3bFN0eXV6V2gyZlIzNU02RkRuQkJVMEdPdUczNHNMY0hMa0dDSDE3eGkwYWtzdmxocEVJL005Q24rYTRH",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.herzberg.de/downloads/datei/NzA4N2Y4MGIzMmM3ZGM2Nk56M2loZmRtUWNadTFOUTAwTmRZQlNCR1Ixb2Q0b21IWCtidkNHai9DeDZyZWI0VUZSeFhqTEFIOTNIejJ0eXZWY0dPMXR0NTc5aG1zTFVidHQzbXM4SWdZTTVmeTBlQmRxTFM2TkNpdUxtTkczVGtMZktwTTRMMmxPNlFlSklYMlRHOTdKS1dPVVg2ZU9kdjVoUnBEL0MrUUhyM0NZb0NEdFovaFR2aHpKbUJ1OXA2UldtYjN2WFYxTFkrRFNoSg",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.herzberg.de/downloads/datei/ZThhNzcxNDI4NjMzYmNkZkYwSTNDaXhiNVdJVGRqNk5qNXpwL1ZMdEpNWGNCY3BJYUdBV1pzYTI0NW9pbm5WaGROZFowbHhQOERaekROOXluYk96eVdVZitGWVFabXlZRlNtL1BXNHZYRXNiV0VjQ1FBeUhQUGNJQnhpeVdib05VN3R6eW1zNnEvenRhakY1ZVlucDY4NkJ2aDJXUFcxbWVETkpaZz09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.herzberg.de/downloads/datei/NWRiYzg2NWZmZWIwOGQwY0M1eEh0SmVIckwxa1pKQ0R1Qk1TcGYwdnZaVXhaS3lISklKVFQwNW5KUkl1SVh0eWFCRGVmQ2ZCZnZ2bjMwcGN5MjB0UWdtUkhsWm9pUE5IZ0RiWHNPdDlaU1QzL0F3aDRYOTNLMkRxc05vRDU0aEo5b3I2azRKWXY4MDlCeDlF",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.herzberg.de/medien/dokumente/i_08.pdf?20190115141153",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.herzberg.de/downloads/datei/ODU5NzAwNzRmY2M2NTIyODYycjhkZDZSTHBidFJRY2RBWG1DcFZWOG1MM0V1UjcxWEk1UmRibmVmQXlZd0J2TmloRnc2Yy8vUU5zbTRtd1Fmcll6L3BLdGZxWU84cTJqcnd6TDhHQUlRb203ZUswa3QwSHNkajIxL1FiQ1N2RFNpRlZ6SnNrb1NOcU5EMUg3cU1PTmI1a2U4YWpvaS9pcWoxRU53dz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.herzberg.de/downloads/datei/ZTNhNjMyNGE5NmJkNDAzMzJhUTZvV1UyQlBOWExWeDM1Y21LdUJXZ1FtZnBjbVNXM0JSNXJVbFl0NlhxTkRZQmM2NmpQU2FzN1l4TmE1TUN4YUFjMjhCTWhONkR3MEhDbnBsbUo1NTQzVWk3aENpa1dkb3VyR2d2dG5MWmZzM1dvc25mYnBaWm9QWmM0aVRObitsN21GdmwzVGo2WmtGQzNEZFMwdFQzdXVKM0NTYVJTMXVTMGRjdzloMzIrb05FQ1h2TjM4a0JoTjA4MXdBcA",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.herzberg.de/downloads/datei/MThhYzM5ZWU4NDUzYmJkM0M0MXJZQmFXVUZ2YzMwazhOS1F1VG1KOS9lMURiaU55bEN5TzNLNVFlL2hkRjNETW4zVStpcnkwZllNMUFLMThxZmZaOTkzWWpyQ1ZGUnl3OHhEWFNGWkYwRXUwRUc2SitNOUR3R24yZjRQRVVVbnloL1d1bjdWeVBFSHVBN0lLQytsazJTMGhENlBJV2hkTGF6MlR5QT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.herzberg.de/downloads/datei/MjVjMmUyYjYxOWZiZjRmZDRubzljLzdiWklCclN5ZStOZWxHY2xnUmRmQnNNbmZzSTZpVG5BVlcvc3d2WFBidURpdllhQTFRcTljb1NBdzNNVnFEazVsczJIOHF4c1lTZ2FYUFFYV00remNJdFNkMTdmRU9Sb3JmME9Zc29oajhlSGhqazdMNDVCQ3RXZDI2TGlIeTBVa0tWRzF0eFlwanoweWN6RTU4TjJVbUhYc21KS1RhVnRyNGtkST0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.herzberg.de/downloads/datei/MTM1MTcxY2NiMWM4MjJlM05Vb0IzRTV1ODVTRDVpVEhyQnJ6QnRVbkxQdUlNZUxpZXB3QnU3MW1md3dUeU5uc2lOVDlGb3NFeDl6UWlXcDZjWjFXQkM5NjY0QVZqZzNidEV4eEVSS01ScWEwNy8ybGYvbDV1SUNKenI5SEx1NnpkcUk2ZHlaU2Y4anlvK3RsZ1JkdDEzZHFqTDdxcHVwK0RJcnFjeVlVcjRXZ2RIQlF0aVd6UElIRHh4RnI1OUtjdERFTmkzay9oQ3VMbmtweg",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.herzberg.de/downloads/datei/NTU0Y2YxMWRhMTA2ZTQ1ZFpyVjJOdGRqN2tzeFZUYTVJTTZBZ3didWpxb25abFQyZzRZNzdJeXQvR05MeUFOR3ZUUHJ6dWh6U25EaHNGTEdDaEZPNHc2UG1OK1JSUld6djBlckRmd3k5RzlkWWVvazdJc21ITCtZTEgxTFFRRkhZb2xXY0kzZTZwMk8vVm1DK1pHMVNzQzQzL2J1VkhQV0RYdE1JOWcwWk14dTJkdmJORXNwQ1VwQVBJTT0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.herzberg.de/downloads/datei/ZmViYTY3ZjY4NzAwMDVkZnJFalpRTFh3THhiZVVzTmZNRWZaZ29lTm51RnhwQUk0NHgyZXRucS9vcU1HSTU5R3ZjK3M3QzZzbWM4Z1N5cVVwYUt3eXBuWWlsRFRCK1ppa2wyRzcxOU5WZ295VHd0ZjRucTFFdVNubFFBYlZlMnRuOE1pcWZoeVYrNW9wWkFv",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.herzberg.de/downloads/datei/ZTllZjY2MDAzOWVkZjNkOGZlaVgwY0tBVGh2dCsvNWh4R0hVRUVPbU1LdGtkVlpxSWpVRGtxamI1cjRqb0FmS3h4MVZuNld5aSt3S3lSQTFQRTJzbHMxRVc2RlZEQTFtY0RTZFlzVXJrbldZMzVOcnl1K25VWmtDWEw4RTJNTUZNT29DYUF3ZzRrQytIdmNqMFF6UURIbW1nY2o4bG5LaUdFTEx6dz09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:40:57.406Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "bestaetigt",
+      "gefunden": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "bestaetigt",
+      "gefunden": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 305
+    }
+  ]
+}

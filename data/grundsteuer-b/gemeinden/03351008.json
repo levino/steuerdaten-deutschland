@@ -1,0 +1,201 @@
+{
+  "gemeinde": {
+    "ags": "03351008",
+    "name": "Eldingen",
+    "landkreis": "Celle"
+  },
+  "websites": [
+    "http://www.lachendorf.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03351008",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lachendorf.de/PDF/Haushalt_Gemeinde_Eldingen_2026.PDF?ObjSvrID=4036&ObjID=531&ObjLa=1&Ext=PDF&WTR=1&_ts=1765275174",
+          "abgerufen": "2026-12-17T12:48:35.239Z",
+          "sha256": "13cabe55816c1f85f41945ea6a0037ef6b3cb29e35329ca111a644be21d079cc",
+          "mime": "application/pdf",
+          "bytes": 4046061,
+          "archivpfad": "archiv/b6/b69b6f3a02adcddf919d3d1e87f20c3a28bc87d2b5878732549e50d122b906b8.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "b69b6f3a02adcddf919d3d1e87f20c3a28bc87d2b5878732549e50d122b906b8"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03351008",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lachendorf.de/PDF/Haushalt_Gemeinde_Eldingen_2026.PDF?ObjSvrID=4036&ObjID=531&ObjLa=1&Ext=PDF&WTR=1&_ts=1765275174",
+          "abgerufen": "2026-12-17T12:48:35.239Z",
+          "sha256": "13cabe55816c1f85f41945ea6a0037ef6b3cb29e35329ca111a644be21d079cc",
+          "mime": "application/pdf",
+          "bytes": 4046061,
+          "archivpfad": "archiv/b6/b69b6f3a02adcddf919d3d1e87f20c3a28bc87d2b5878732549e50d122b906b8.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "b69b6f3a02adcddf919d3d1e87f20c3a28bc87d2b5878732549e50d122b906b8"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03351008",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 280,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lachendorf.de/PDF/Haushalt_Gemeinde_Eldingen_2026.PDF?ObjSvrID=4036&ObjID=531&ObjLa=1&Ext=PDF&WTR=1&_ts=1765275174",
+          "abgerufen": "2026-12-17T12:48:35.239Z",
+          "sha256": "13cabe55816c1f85f41945ea6a0037ef6b3cb29e35329ca111a644be21d079cc",
+          "mime": "application/pdf",
+          "bytes": 4046061,
+          "archivpfad": "archiv/b6/b69b6f3a02adcddf919d3d1e87f20c3a28bc87d2b5878732549e50d122b906b8.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "b69b6f3a02adcddf919d3d1e87f20c3a28bc87d2b5878732549e50d122b906b8"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 280 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.lachendorf.de/",
+      "ergebnis": "14 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/Haushalt_Gemeinde_Eldingen_2026.PDF?ObjSvrID=4036&ObjID=531&ObjLa=1&Ext=PDF&WTR=1&_ts=1765275174",
+      "ergebnis": "Regel: GrSt B 2026: 280"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/Nutzungsordnung_f%C3%BCr_das_Dorfgemeinschaftshaus_im_Sozio%C3%B6konomischen_Zentrum_S%C3%B6Z_Eldingen.PDF?ObjSvrID=4036&ObjID=175&ObjLa=1&Ext=PDF&WTR=1&_ts=1744881955",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.395.1.PDF",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.397.1.PDF",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.399.1.PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.404.1.PDF",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.402.1.PDF",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.405.1.PDF",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.398.1.PDF",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.400.1.PDF",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.401.1.PDF",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.403.1.PDF",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.lachendorf.de/output/download.php?fid=4036.396.1.PDF",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.gemeinde-hohne.de/fileadmin/user_upload/05-Gemeinde/15-Gemeinde/406-Rundwanderwege/00-Spuren%20der%20Geschichte.pdf",
+      "ergebnis": "übersprungen (403 text/html)"
+    }
+  ],
+  "lauf": "2026-12-17T12:48:42.210Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 280
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "gemeinde": {
+    "ags": "03356002",
+    "name": "Grasberg",
+    "landkreis": "Osterholz"
+  },
+  "websites": [
+    "http://www.grasberg.de"
+  ],
+  "belege": [
+    {
+      "ags": "03356002",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.grasberg.de/images/gemeinde_grasberg/haushalt/Teil%201.pdf",
+          "abgerufen": "2026-12-17T12:55:58.757Z",
+          "sha256": "fa03b62e5524c9730e5425b08fd9de4fb560cef504b96707d3b5a4245f468d72",
+          "mime": "application/pdf",
+          "bytes": 6513389,
+          "archivpfad": "archiv/b2/b22254766e0d81e7e13590e7c79ab5fd81a1cdeeecc180da7eb7b1ad0b161f3a.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "b22254766e0d81e7e13590e7c79ab5fd81a1cdeeecc180da7eb7b1ad0b161f3a"
+          }
+        },
+        "seite": 7,
+        "zitat": "Gewerbesteuer 400 v. H",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03356002",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 520,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.grasberg.de/images/gemeinde_grasberg/haushalt/Teil%201.pdf",
+          "abgerufen": "2026-12-17T12:55:58.757Z",
+          "sha256": "fa03b62e5524c9730e5425b08fd9de4fb560cef504b96707d3b5a4245f468d72",
+          "mime": "application/pdf",
+          "bytes": 6513389,
+          "archivpfad": "archiv/b2/b22254766e0d81e7e13590e7c79ab5fd81a1cdeeecc180da7eb7b1ad0b161f3a.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "b22254766e0d81e7e13590e7c79ab5fd81a1cdeeecc180da7eb7b1ad0b161f3a"
+          }
+        },
+        "seite": 7,
+        "zitat": "Grundsteuer A) 520 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03356002",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 520,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.grasberg.de/images/gemeinde_grasberg/haushalt/Teil%201.pdf",
+          "abgerufen": "2026-12-17T12:55:58.757Z",
+          "sha256": "fa03b62e5524c9730e5425b08fd9de4fb560cef504b96707d3b5a4245f468d72",
+          "mime": "application/pdf",
+          "bytes": 6513389,
+          "archivpfad": "archiv/b2/b22254766e0d81e7e13590e7c79ab5fd81a1cdeeecc180da7eb7b1ad0b161f3a.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "b22254766e0d81e7e13590e7c79ab5fd81a1cdeeecc180da7eb7b1ad0b161f3a"
+          }
+        },
+        "seite": 7,
+        "zitat": "(Grundsteuer B) 520 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.grasberg.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.grasberg.de/images/gemeinde_grasberg/haushalt/Teil%201.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 520"
+    },
+    {
+      "url": "https://www.grasberg.de/images/gemeinde_grasberg/haushalt/Teil%202.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.grasberg.de/images/gemeinde_grasberg/Satzungen/Verordnung%20Kastrationspflicht%20Katzen.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.grasberg.de/images/gemeinde_grasberg/Satzungen/Satzung%20Festlegung%20von%20Schulbezirken.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.grasberg.de/images/gemeinde_grasberg/Satzungen/Vergnuegungssteuer_Satzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.grasberg.de/images/gemeinde_grasberg/haushalt/Bekanntmachung%20Haushalt.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.grasberg.de/images/gemeinde_grasberg/Satzungen/Verwaltungskostensatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.grasberg.de/images/gemeinde_grasberg/Satzungen/SatzungJugendparlament.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.grasberg.de/images/gemeinde_grasberg/Satzungen/1.%20Anderung%20Satzung%20Jugendparlament.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.grasberg.de/images/gemeinde_grasberg/Satzungen/2.%20Anderung%20Satzung%20Jugendparlament.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.grasberg.de/images/gemeinde_grasberg/Satzungen/Satzung%20Seniorenbeirat.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.grasberg.de/images/gemeinde_grasberg/Satzungen/1.%20Anderung%20Satzung%20Seniorenbeirat.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.grasberg.de/images/gemeinde_grasberg/Satzungen/2.%20Anderung%20Satzung%20Seniorenbeirat.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.grasberg.de/images/gemeinde_grasberg/Satzungen/Satzung%20Wohnmobilstellplatz.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.grasberg.de/images/gemeinde_grasberg/Satzungen/Geschaftsordnung%20Rat.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:56:10.756Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 520
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 470
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 520
+    }
+  ]
+}

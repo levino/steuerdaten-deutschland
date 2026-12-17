@@ -1,0 +1,806 @@
+{
+  "gemeinde": {
+    "ags": "03356007",
+    "name": "Osterholz-Scharmbeck",
+    "landkreis": "Osterholz"
+  },
+  "websites": [
+    "https://www.osterholz-scharmbeck.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03356007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/haushalt_2023_2024_gesamt.pdf?20230411102802",
+          "abgerufen": "2026-12-17T12:56:55.772Z",
+          "sha256": "f7571e2d12b2a8c154c4681c27f15d311b4070e8c3becd614b02cb0cdabc1c0b",
+          "mime": "application/pdf",
+          "bytes": 19712751,
+          "archivpfad": "archiv/75/75f602d17c4fc524f04a10e882209edbb5e61d1a567c9d228ca477d56eb861ee.pdf",
+          "auszug": {
+            "seiten": [
+              14
+            ],
+            "sha256": "75f602d17c4fc524f04a10e882209edbb5e61d1a567c9d228ca477d56eb861ee"
+          }
+        },
+        "seite": 14,
+        "zitat": "Gewerbesteuer (von 420 %",
+        "jahresangabe": "Haushaltsjahre 2023/ 2024"
+      }
+    },
+    {
+      "ags": "03356007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 550,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/hebesatzsatzung_ab_2023_stadt_ohz.pdf?20251222083838",
+          "abgerufen": "2026-12-17T12:56:00.470Z",
+          "sha256": "84891e812ba27321d6b68ebe109c720209ea2186665fb22f5982e9f084dd66ca",
+          "mime": "application/pdf",
+          "bytes": 93237,
+          "archivpfad": "archiv/84/84891e812ba27321d6b68ebe109c720209ea2186665fb22f5982e9f084dd66ca.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 550 v. H.",
+        "jahresangabe": "tritt am 01. Januar 2023 in Kraft"
+      }
+    },
+    {
+      "ags": "03356007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 492,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/haushalt_2023_2024_gesamt.pdf?20230411102802",
+          "abgerufen": "2026-12-17T12:56:55.772Z",
+          "sha256": "f7571e2d12b2a8c154c4681c27f15d311b4070e8c3becd614b02cb0cdabc1c0b",
+          "mime": "application/pdf",
+          "bytes": 19712751,
+          "archivpfad": "archiv/75/75f602d17c4fc524f04a10e882209edbb5e61d1a567c9d228ca477d56eb861ee.pdf",
+          "auszug": {
+            "seiten": [
+              14
+            ],
+            "sha256": "75f602d17c4fc524f04a10e882209edbb5e61d1a567c9d228ca477d56eb861ee"
+          }
+        },
+        "seite": 14,
+        "zitat": "Grundsteuer B (von 492 %",
+        "jahresangabe": "Haushaltsjahre 2023/ 2024"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03356007",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2023,
+        "wert": 550,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/hebesatzsatzung_ab_2023_stadt_ohz.pdf?20251222083838",
+            "abgerufen": "2026-12-17T12:56:00.470Z",
+            "sha256": "84891e812ba27321d6b68ebe109c720209ea2186665fb22f5982e9f084dd66ca",
+            "mime": "application/pdf",
+            "bytes": 93237,
+            "archivpfad": "archiv/84/84891e812ba27321d6b68ebe109c720209ea2186665fb22f5982e9f084dd66ca.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) 550 v. H.",
+          "jahresangabe": "tritt am 01. Januar 2023 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2023,
+        "wert": 550,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/downloads/datei/N2M3YzhkYTFjNDYyNGUzMzl5ZXZCa0pkVkVseVd3M2lPUTBVcHNCbW0vdzc4eXV6cmNtcXdqMno2d3h2VEZ2OUtLTTNzd0lxbWZKWUlPeWlMODRvaGVPeXJoMW1KaDdpN2lQTG9YajZvMEVOb09hMi9wbWUyOFdWajBkRXh0ZkxkSXNUejBWTi9iTktLdmxrUTFwcFNrY1ZBdFFyeGduUmNOOS9ZUFVnMHR4S21JTU1JZWtISGh2UTJudz0",
+            "abgerufen": "2026-12-17T12:56:02.508Z",
+            "sha256": "84891e812ba27321d6b68ebe109c720209ea2186665fb22f5982e9f084dd66ca",
+            "mime": "application/pdf",
+            "bytes": 93237,
+            "archivpfad": "archiv/84/84891e812ba27321d6b68ebe109c720209ea2186665fb22f5982e9f084dd66ca.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) 550 v. H.",
+          "jahresangabe": "tritt am 01. Januar 2023 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2023,
+        "wert": 492,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/haushalt_2023_2024_gesamt.pdf?20230411102802",
+            "abgerufen": "2026-12-17T12:56:55.772Z",
+            "sha256": "f7571e2d12b2a8c154c4681c27f15d311b4070e8c3becd614b02cb0cdabc1c0b",
+            "mime": "application/pdf",
+            "bytes": 19712751,
+            "archivpfad": "archiv/75/75f602d17c4fc524f04a10e882209edbb5e61d1a567c9d228ca477d56eb861ee.pdf",
+            "auszug": {
+              "seiten": [
+                14
+              ],
+              "sha256": "75f602d17c4fc524f04a10e882209edbb5e61d1a567c9d228ca477d56eb861ee"
+            }
+          },
+          "seite": 14,
+          "zitat": "Grundsteuer B (von 492 %",
+          "jahresangabe": "Haushaltsjahre 2023/ 2024"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03356007",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2023,
+        "wert": 440,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/hebesatzsatzung_ab_2023_stadt_ohz.pdf?20251222083838",
+            "abgerufen": "2026-12-17T12:56:00.470Z",
+            "sha256": "84891e812ba27321d6b68ebe109c720209ea2186665fb22f5982e9f084dd66ca",
+            "mime": "application/pdf",
+            "bytes": 93237,
+            "archivpfad": "archiv/84/84891e812ba27321d6b68ebe109c720209ea2186665fb22f5982e9f084dd66ca.pdf"
+          },
+          "seite": 1,
+          "zitat": "Gewerbesteuer 440 v. H",
+          "jahresangabe": "tritt am 01. Januar 2023 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2023,
+        "wert": 440,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/downloads/datei/N2M3YzhkYTFjNDYyNGUzMzl5ZXZCa0pkVkVseVd3M2lPUTBVcHNCbW0vdzc4eXV6cmNtcXdqMno2d3h2VEZ2OUtLTTNzd0lxbWZKWUlPeWlMODRvaGVPeXJoMW1KaDdpN2lQTG9YajZvMEVOb09hMi9wbWUyOFdWajBkRXh0ZkxkSXNUejBWTi9iTktLdmxrUTFwcFNrY1ZBdFFyeGduUmNOOS9ZUFVnMHR4S21JTU1JZWtISGh2UTJudz0",
+            "abgerufen": "2026-12-17T12:56:02.508Z",
+            "sha256": "84891e812ba27321d6b68ebe109c720209ea2186665fb22f5982e9f084dd66ca",
+            "mime": "application/pdf",
+            "bytes": 93237,
+            "archivpfad": "archiv/84/84891e812ba27321d6b68ebe109c720209ea2186665fb22f5982e9f084dd66ca.pdf"
+          },
+          "seite": 1,
+          "zitat": "Gewerbesteuer 440 v. H",
+          "jahresangabe": "tritt am 01. Januar 2023 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2023,
+        "wert": 420,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/haushalt_2023_2024_gesamt.pdf?20230411102802",
+            "abgerufen": "2026-12-17T12:56:55.772Z",
+            "sha256": "f7571e2d12b2a8c154c4681c27f15d311b4070e8c3becd614b02cb0cdabc1c0b",
+            "mime": "application/pdf",
+            "bytes": 19712751,
+            "archivpfad": "archiv/75/75f602d17c4fc524f04a10e882209edbb5e61d1a567c9d228ca477d56eb861ee.pdf",
+            "auszug": {
+              "seiten": [
+                14
+              ],
+              "sha256": "75f602d17c4fc524f04a10e882209edbb5e61d1a567c9d228ca477d56eb861ee"
+            }
+          },
+          "seite": 14,
+          "zitat": "Gewerbesteuer (von 420 %",
+          "jahresangabe": "Haushaltsjahre 2023/ 2024"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03356007",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 585,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/hebesatzsatzung_ab_2025_stadt_ohz__1__.pdf?20251222131933",
+            "abgerufen": "2026-12-17T12:56:00.909Z",
+            "sha256": "9f0377a2c1acd19e01dfceac29dd37837a68458c7d216755d08ed37492ba3208",
+            "mime": "application/pdf",
+            "bytes": 93278,
+            "archivpfad": "archiv/9f/9f0377a2c1acd19e01dfceac29dd37837a68458c7d216755d08ed37492ba3208.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) 585 v. H.",
+          "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 585,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/downloads/datei/OGM4ODExYmQ3MDQxZDcyMzVTL3pPTFV5QlRMTVJ6aU5iVEg3SXJJZGhrc3l6U0tYM3dSTTJMMWlvN2JhNUpzOHZ4NE9RaE9tUUZ1Z0JjOURNeXA0UE1UOTFySWlQNDM3NEVvSXNTZ0xkVWZHRHZXY2FjdURtaUtKL1dLQnhxakpSRzVOWFNKL3M5SURTYTkyYkwwZENRMzl0OExpd2hncklSL0c5UkxINzFsV20rYVR4WVNvYkx5U0dkND0",
+            "abgerufen": "2026-12-17T12:56:01.981Z",
+            "sha256": "9f0377a2c1acd19e01dfceac29dd37837a68458c7d216755d08ed37492ba3208",
+            "mime": "application/pdf",
+            "bytes": 93278,
+            "archivpfad": "archiv/9f/9f0377a2c1acd19e01dfceac29dd37837a68458c7d216755d08ed37492ba3208.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) 585 v. H.",
+          "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 585,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/downloads/datei/MzU4ZTc1MzFkZTQyNDdiYmZFOEc5ZjhJYkZTYTkxbERBWG10TysvdXZJdmlmbDVHRG0zcUsxKzBRemd3anpmUFlzRTNpeGNiRTcwd25CVFpZYUE1elNFczd5SVRqb3E5ekczNXdpOWkxcGx4TFhMdXF4WUJvYU9VaFZwNUVVclZHMCtQa29aeklGNDZWSHUvRXQ5NTlTTlIzSHY4YUVkQkpsWGcyWlJERnNrNEFDRk41d3lrLzdTR2IzQT0",
+            "abgerufen": "2026-12-17T12:56:02.257Z",
+            "sha256": "9f0377a2c1acd19e01dfceac29dd37837a68458c7d216755d08ed37492ba3208",
+            "mime": "application/pdf",
+            "bytes": 93278,
+            "archivpfad": "archiv/9f/9f0377a2c1acd19e01dfceac29dd37837a68458c7d216755d08ed37492ba3208.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) 585 v. H.",
+          "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 492,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/haushalt_25_26_final.pdf?20260304141446",
+            "abgerufen": "2026-12-17T12:56:03.226Z",
+            "sha256": "16383e0d62b434ea63225333193d82fc178d73a34a259c31c553c68b6e712a64",
+            "mime": "application/pdf",
+            "bytes": 42990574,
+            "archivpfad": "archiv/6e/6ef60bae971afe2383c7487388f6bc3ffa33a6ec658e39ef53a31bc2ccace52a.pdf",
+            "auszug": {
+              "seiten": [
+                13,
+                14
+              ],
+              "sha256": "6ef60bae971afe2383c7487388f6bc3ffa33a6ec658e39ef53a31bc2ccace52a"
+            }
+          },
+          "seite": 13,
+          "zitat": "Grundsteuer B (von 492 %",
+          "jahresangabe": "Haushaltsjahre 2025/ 2026"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03356007",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 585,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/hebesatzsatzung_ab_2025_stadt_ohz__1__.pdf?20251222131933",
+            "abgerufen": "2026-12-17T12:56:00.909Z",
+            "sha256": "9f0377a2c1acd19e01dfceac29dd37837a68458c7d216755d08ed37492ba3208",
+            "mime": "application/pdf",
+            "bytes": 93278,
+            "archivpfad": "archiv/9f/9f0377a2c1acd19e01dfceac29dd37837a68458c7d216755d08ed37492ba3208.pdf"
+          },
+          "seite": 1,
+          "zitat": "Grundsteuer A) 585 v. H.",
+          "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 585,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/downloads/datei/OGM4ODExYmQ3MDQxZDcyMzVTL3pPTFV5QlRMTVJ6aU5iVEg3SXJJZGhrc3l6U0tYM3dSTTJMMWlvN2JhNUpzOHZ4NE9RaE9tUUZ1Z0JjOURNeXA0UE1UOTFySWlQNDM3NEVvSXNTZ0xkVWZHRHZXY2FjdURtaUtKL1dLQnhxakpSRzVOWFNKL3M5SURTYTkyYkwwZENRMzl0OExpd2hncklSL0c5UkxINzFsV20rYVR4WVNvYkx5U0dkND0",
+            "abgerufen": "2026-12-17T12:56:01.981Z",
+            "sha256": "9f0377a2c1acd19e01dfceac29dd37837a68458c7d216755d08ed37492ba3208",
+            "mime": "application/pdf",
+            "bytes": 93278,
+            "archivpfad": "archiv/9f/9f0377a2c1acd19e01dfceac29dd37837a68458c7d216755d08ed37492ba3208.pdf"
+          },
+          "seite": 1,
+          "zitat": "Grundsteuer A) 585 v. H.",
+          "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 585,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/downloads/datei/MzU4ZTc1MzFkZTQyNDdiYmZFOEc5ZjhJYkZTYTkxbERBWG10TysvdXZJdmlmbDVHRG0zcUsxKzBRemd3anpmUFlzRTNpeGNiRTcwd25CVFpZYUE1elNFczd5SVRqb3E5ekczNXdpOWkxcGx4TFhMdXF4WUJvYU9VaFZwNUVVclZHMCtQa29aeklGNDZWSHUvRXQ5NTlTTlIzSHY4YUVkQkpsWGcyWlJERnNrNEFDRk41d3lrLzdTR2IzQT0",
+            "abgerufen": "2026-12-17T12:56:02.257Z",
+            "sha256": "9f0377a2c1acd19e01dfceac29dd37837a68458c7d216755d08ed37492ba3208",
+            "mime": "application/pdf",
+            "bytes": 93278,
+            "archivpfad": "archiv/9f/9f0377a2c1acd19e01dfceac29dd37837a68458c7d216755d08ed37492ba3208.pdf"
+          },
+          "seite": 1,
+          "zitat": "Grundsteuer A) 585 v. H.",
+          "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 450,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/haushalt_25_26_final.pdf?20260304141446",
+            "abgerufen": "2026-12-17T12:56:03.226Z",
+            "sha256": "16383e0d62b434ea63225333193d82fc178d73a34a259c31c553c68b6e712a64",
+            "mime": "application/pdf",
+            "bytes": 42990574,
+            "archivpfad": "archiv/6e/6ef60bae971afe2383c7487388f6bc3ffa33a6ec658e39ef53a31bc2ccace52a.pdf",
+            "auszug": {
+              "seiten": [
+                13,
+                14
+              ],
+              "sha256": "6ef60bae971afe2383c7487388f6bc3ffa33a6ec658e39ef53a31bc2ccace52a"
+            }
+          },
+          "seite": 13,
+          "zitat": "Grundsteuer A (von 450 %",
+          "jahresangabe": "Haushaltsjahre 2025/ 2026"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03356007",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2025,
+        "wert": 440,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/hebesatzsatzung_ab_2025_stadt_ohz__1__.pdf?20251222131933",
+            "abgerufen": "2026-12-17T12:56:00.909Z",
+            "sha256": "9f0377a2c1acd19e01dfceac29dd37837a68458c7d216755d08ed37492ba3208",
+            "mime": "application/pdf",
+            "bytes": 93278,
+            "archivpfad": "archiv/9f/9f0377a2c1acd19e01dfceac29dd37837a68458c7d216755d08ed37492ba3208.pdf"
+          },
+          "seite": 1,
+          "zitat": "Gewerbesteuer 440 v. H",
+          "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2025,
+        "wert": 440,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/downloads/datei/OGM4ODExYmQ3MDQxZDcyMzVTL3pPTFV5QlRMTVJ6aU5iVEg3SXJJZGhrc3l6U0tYM3dSTTJMMWlvN2JhNUpzOHZ4NE9RaE9tUUZ1Z0JjOURNeXA0UE1UOTFySWlQNDM3NEVvSXNTZ0xkVWZHRHZXY2FjdURtaUtKL1dLQnhxakpSRzVOWFNKL3M5SURTYTkyYkwwZENRMzl0OExpd2hncklSL0c5UkxINzFsV20rYVR4WVNvYkx5U0dkND0",
+            "abgerufen": "2026-12-17T12:56:01.981Z",
+            "sha256": "9f0377a2c1acd19e01dfceac29dd37837a68458c7d216755d08ed37492ba3208",
+            "mime": "application/pdf",
+            "bytes": 93278,
+            "archivpfad": "archiv/9f/9f0377a2c1acd19e01dfceac29dd37837a68458c7d216755d08ed37492ba3208.pdf"
+          },
+          "seite": 1,
+          "zitat": "Gewerbesteuer 440 v. H",
+          "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2025,
+        "wert": 440,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/downloads/datei/MzU4ZTc1MzFkZTQyNDdiYmZFOEc5ZjhJYkZTYTkxbERBWG10TysvdXZJdmlmbDVHRG0zcUsxKzBRemd3anpmUFlzRTNpeGNiRTcwd25CVFpZYUE1elNFczd5SVRqb3E5ekczNXdpOWkxcGx4TFhMdXF4WUJvYU9VaFZwNUVVclZHMCtQa29aeklGNDZWSHUvRXQ5NTlTTlIzSHY4YUVkQkpsWGcyWlJERnNrNEFDRk41d3lrLzdTR2IzQT0",
+            "abgerufen": "2026-12-17T12:56:02.257Z",
+            "sha256": "9f0377a2c1acd19e01dfceac29dd37837a68458c7d216755d08ed37492ba3208",
+            "mime": "application/pdf",
+            "bytes": 93278,
+            "archivpfad": "archiv/9f/9f0377a2c1acd19e01dfceac29dd37837a68458c7d216755d08ed37492ba3208.pdf"
+          },
+          "seite": 1,
+          "zitat": "Gewerbesteuer 440 v. H",
+          "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2025,
+        "wert": 420,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/haushalt_25_26_final.pdf?20260304141446",
+            "abgerufen": "2026-12-17T12:56:03.226Z",
+            "sha256": "16383e0d62b434ea63225333193d82fc178d73a34a259c31c553c68b6e712a64",
+            "mime": "application/pdf",
+            "bytes": 42990574,
+            "archivpfad": "archiv/6e/6ef60bae971afe2383c7487388f6bc3ffa33a6ec658e39ef53a31bc2ccace52a.pdf",
+            "auszug": {
+              "seiten": [
+                13,
+                14
+              ],
+              "sha256": "6ef60bae971afe2383c7487388f6bc3ffa33a6ec658e39ef53a31bc2ccace52a"
+            }
+          },
+          "seite": 14,
+          "zitat": "Gewerbesteuer (von 420 %",
+          "jahresangabe": "Haushaltsjahre 2025/ 2026"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03356007",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2026,
+        "wert": 615,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/satzung_ueber_die_festsetzung_der_realsteuerhebesaetze_vom_18.12.2025__2__.pdf?20260304141446",
+            "abgerufen": "2026-12-17T12:56:01.123Z",
+            "sha256": "0c90e14a6dd78cbfca1785a6dff38e2ef51235ed71bb80a06def4387337aaf7c",
+            "mime": "application/pdf",
+            "bytes": 56446,
+            "archivpfad": "archiv/0c/0c90e14a6dd78cbfca1785a6dff38e2ef51235ed71bb80a06def4387337aaf7c.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) 615 v. H.",
+          "jahresangabe": "tritt am 01. Januar 2026 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2026,
+        "wert": 615,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/downloads/datei/NmRhYjgwMDIzMmRhODRiYm9sL3Q4QjdvNWRZL0pZYldDV05lVjE0N3NkU0xObmJROCtrcFVjWnJKOU56Skl4SUtRZE96Ym5wRG1CaHVGMWZzT1BZZ2JtUjBMZHRsM1VKUitlUnk1WWxsVERJeERUK21KZUwxK1AraVJBdjFqMVZyTDM1VGVyK2Z3NVRpbFlhR3I0MFMvcXFUMGN2TGR0Z1BhSVBKbmRkTy9BQ2V3eThNTDlDdVpXeVZEY3E0Z2M0TUhZZ1BTM01DQlhqNkFzVkIyNWl6R2t3aWRRVEV3SE11NjJraXc9PQ",
+            "abgerufen": "2026-12-17T12:56:01.741Z",
+            "sha256": "0cd0c13014e3f9cf56d934bfa2fd7a5211ddad53390ec2aa0a88936e96ea543c",
+            "mime": "application/pdf",
+            "bytes": 59424,
+            "archivpfad": "archiv/0c/0cd0c13014e3f9cf56d934bfa2fd7a5211ddad53390ec2aa0a88936e96ea543c.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) 615 v. H.",
+          "jahresangabe": "tritt am 01. Januar 2026 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2026,
+        "wert": 492,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/haushalt_25_26_final.pdf?20260304141446",
+            "abgerufen": "2026-12-17T12:56:03.226Z",
+            "sha256": "16383e0d62b434ea63225333193d82fc178d73a34a259c31c553c68b6e712a64",
+            "mime": "application/pdf",
+            "bytes": 42990574,
+            "archivpfad": "archiv/6e/6ef60bae971afe2383c7487388f6bc3ffa33a6ec658e39ef53a31bc2ccace52a.pdf",
+            "auszug": {
+              "seiten": [
+                13,
+                14
+              ],
+              "sha256": "6ef60bae971afe2383c7487388f6bc3ffa33a6ec658e39ef53a31bc2ccace52a"
+            }
+          },
+          "seite": 13,
+          "zitat": "Grundsteuer B (von 492 %",
+          "jahresangabe": "Haushaltsjahre 2025/ 2026"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03356007",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2026,
+        "wert": 615,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/satzung_ueber_die_festsetzung_der_realsteuerhebesaetze_vom_18.12.2025__2__.pdf?20260304141446",
+            "abgerufen": "2026-12-17T12:56:01.123Z",
+            "sha256": "0c90e14a6dd78cbfca1785a6dff38e2ef51235ed71bb80a06def4387337aaf7c",
+            "mime": "application/pdf",
+            "bytes": 56446,
+            "archivpfad": "archiv/0c/0c90e14a6dd78cbfca1785a6dff38e2ef51235ed71bb80a06def4387337aaf7c.pdf"
+          },
+          "seite": 1,
+          "zitat": "Grundsteuer A) 615 v. H.",
+          "jahresangabe": "tritt am 01. Januar 2026 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2026,
+        "wert": 615,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/downloads/datei/NmRhYjgwMDIzMmRhODRiYm9sL3Q4QjdvNWRZL0pZYldDV05lVjE0N3NkU0xObmJROCtrcFVjWnJKOU56Skl4SUtRZE96Ym5wRG1CaHVGMWZzT1BZZ2JtUjBMZHRsM1VKUitlUnk1WWxsVERJeERUK21KZUwxK1AraVJBdjFqMVZyTDM1VGVyK2Z3NVRpbFlhR3I0MFMvcXFUMGN2TGR0Z1BhSVBKbmRkTy9BQ2V3eThNTDlDdVpXeVZEY3E0Z2M0TUhZZ1BTM01DQlhqNkFzVkIyNWl6R2t3aWRRVEV3SE11NjJraXc9PQ",
+            "abgerufen": "2026-12-17T12:56:01.741Z",
+            "sha256": "0cd0c13014e3f9cf56d934bfa2fd7a5211ddad53390ec2aa0a88936e96ea543c",
+            "mime": "application/pdf",
+            "bytes": 59424,
+            "archivpfad": "archiv/0c/0cd0c13014e3f9cf56d934bfa2fd7a5211ddad53390ec2aa0a88936e96ea543c.pdf"
+          },
+          "seite": 1,
+          "zitat": "Grundsteuer A) 615 v. H.",
+          "jahresangabe": "tritt am 01. Januar 2026 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2026,
+        "wert": 450,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/haushalt_25_26_final.pdf?20260304141446",
+            "abgerufen": "2026-12-17T12:56:03.226Z",
+            "sha256": "16383e0d62b434ea63225333193d82fc178d73a34a259c31c553c68b6e712a64",
+            "mime": "application/pdf",
+            "bytes": 42990574,
+            "archivpfad": "archiv/6e/6ef60bae971afe2383c7487388f6bc3ffa33a6ec658e39ef53a31bc2ccace52a.pdf",
+            "auszug": {
+              "seiten": [
+                13,
+                14
+              ],
+              "sha256": "6ef60bae971afe2383c7487388f6bc3ffa33a6ec658e39ef53a31bc2ccace52a"
+            }
+          },
+          "seite": 13,
+          "zitat": "Grundsteuer A (von 450 %",
+          "jahresangabe": "Haushaltsjahre 2025/ 2026"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03356007",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2026,
+        "wert": 440,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/satzung_ueber_die_festsetzung_der_realsteuerhebesaetze_vom_18.12.2025__2__.pdf?20260304141446",
+            "abgerufen": "2026-12-17T12:56:01.123Z",
+            "sha256": "0c90e14a6dd78cbfca1785a6dff38e2ef51235ed71bb80a06def4387337aaf7c",
+            "mime": "application/pdf",
+            "bytes": 56446,
+            "archivpfad": "archiv/0c/0c90e14a6dd78cbfca1785a6dff38e2ef51235ed71bb80a06def4387337aaf7c.pdf"
+          },
+          "seite": 1,
+          "zitat": "Gewerbesteuer 440 v. H",
+          "jahresangabe": "tritt am 01. Januar 2026 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2026,
+        "wert": 440,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/downloads/datei/NmRhYjgwMDIzMmRhODRiYm9sL3Q4QjdvNWRZL0pZYldDV05lVjE0N3NkU0xObmJROCtrcFVjWnJKOU56Skl4SUtRZE96Ym5wRG1CaHVGMWZzT1BZZ2JtUjBMZHRsM1VKUitlUnk1WWxsVERJeERUK21KZUwxK1AraVJBdjFqMVZyTDM1VGVyK2Z3NVRpbFlhR3I0MFMvcXFUMGN2TGR0Z1BhSVBKbmRkTy9BQ2V3eThNTDlDdVpXeVZEY3E0Z2M0TUhZZ1BTM01DQlhqNkFzVkIyNWl6R2t3aWRRVEV3SE11NjJraXc9PQ",
+            "abgerufen": "2026-12-17T12:56:01.741Z",
+            "sha256": "0cd0c13014e3f9cf56d934bfa2fd7a5211ddad53390ec2aa0a88936e96ea543c",
+            "mime": "application/pdf",
+            "bytes": 59424,
+            "archivpfad": "archiv/0c/0cd0c13014e3f9cf56d934bfa2fd7a5211ddad53390ec2aa0a88936e96ea543c.pdf"
+          },
+          "seite": 1,
+          "zitat": "Gewerbesteuer 440 v. H",
+          "jahresangabe": "tritt am 01. Januar 2026 in Kraft"
+        }
+      },
+      {
+        "ags": "03356007",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2026,
+        "wert": 420,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/haushalt_25_26_final.pdf?20260304141446",
+            "abgerufen": "2026-12-17T12:56:03.226Z",
+            "sha256": "16383e0d62b434ea63225333193d82fc178d73a34a259c31c553c68b6e712a64",
+            "mime": "application/pdf",
+            "bytes": 42990574,
+            "archivpfad": "archiv/6e/6ef60bae971afe2383c7487388f6bc3ffa33a6ec658e39ef53a31bc2ccace52a.pdf",
+            "auszug": {
+              "seiten": [
+                13,
+                14
+              ],
+              "sha256": "6ef60bae971afe2383c7487388f6bc3ffa33a6ec658e39ef53a31bc2ccace52a"
+            }
+          },
+          "seite": 14,
+          "zitat": "Gewerbesteuer (von 420 %",
+          "jahresangabe": "Haushaltsjahre 2025/ 2026"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "https://www.osterholz-scharmbeck.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/hebesatzsatzung_ab_2023_stadt_ohz.pdf?20251222083838",
+      "ergebnis": "Regel: GrSt B 2023: 550"
+    },
+    {
+      "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/hebesatzsatzung_ab_2025_stadt_ohz__1__.pdf?20251222131933",
+      "ergebnis": "Regel: GrSt B 2025: 585"
+    },
+    {
+      "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/satzung_ueber_die_festsetzung_der_realsteuerhebesaetze_vom_18.12.2025__2__.pdf?20260304141446",
+      "ergebnis": "Regel: GrSt B 2026: 615"
+    },
+    {
+      "url": "https://www.osterholz-scharmbeck.de/downloads/datei/NmRhYjgwMDIzMmRhODRiYm9sL3Q4QjdvNWRZL0pZYldDV05lVjE0N3NkU0xObmJROCtrcFVjWnJKOU56Skl4SUtRZE96Ym5wRG1CaHVGMWZzT1BZZ2JtUjBMZHRsM1VKUitlUnk1WWxsVERJeERUK21KZUwxK1AraVJBdjFqMVZyTDM1VGVyK2Z3NVRpbFlhR3I0MFMvcXFUMGN2TGR0Z1BhSVBKbmRkTy9BQ2V3eThNTDlDdVpXeVZEY3E0Z2M0TUhZZ1BTM01DQlhqNkFzVkIyNWl6R2t3aWRRVEV3SE11NjJraXc9PQ",
+      "ergebnis": "Regel: GrSt B 2026: 615"
+    },
+    {
+      "url": "https://www.osterholz-scharmbeck.de/downloads/datei/OGM4ODExYmQ3MDQxZDcyMzVTL3pPTFV5QlRMTVJ6aU5iVEg3SXJJZGhrc3l6U0tYM3dSTTJMMWlvN2JhNUpzOHZ4NE9RaE9tUUZ1Z0JjOURNeXA0UE1UOTFySWlQNDM3NEVvSXNTZ0xkVWZHRHZXY2FjdURtaUtKL1dLQnhxakpSRzVOWFNKL3M5SURTYTkyYkwwZENRMzl0OExpd2hncklSL0c5UkxINzFsV20rYVR4WVNvYkx5U0dkND0",
+      "ergebnis": "Regel: GrSt B 2025: 585"
+    },
+    {
+      "url": "https://www.osterholz-scharmbeck.de/downloads/datei/MzU4ZTc1MzFkZTQyNDdiYmZFOEc5ZjhJYkZTYTkxbERBWG10TysvdXZJdmlmbDVHRG0zcUsxKzBRemd3anpmUFlzRTNpeGNiRTcwd25CVFpZYUE1elNFczd5SVRqb3E5ekczNXdpOWkxcGx4TFhMdXF4WUJvYU9VaFZwNUVVclZHMCtQa29aeklGNDZWSHUvRXQ5NTlTTlIzSHY4YUVkQkpsWGcyWlJERnNrNEFDRk41d3lrLzdTR2IzQT0",
+      "ergebnis": "Regel: GrSt B 2025: 585"
+    },
+    {
+      "url": "https://www.osterholz-scharmbeck.de/downloads/datei/N2M3YzhkYTFjNDYyNGUzMzl5ZXZCa0pkVkVseVd3M2lPUTBVcHNCbW0vdzc4eXV6cmNtcXdqMno2d3h2VEZ2OUtLTTNzd0lxbWZKWUlPeWlMODRvaGVPeXJoMW1KaDdpN2lQTG9YajZvMEVOb09hMi9wbWUyOFdWajBkRXh0ZkxkSXNUejBWTi9iTktLdmxrUTFwcFNrY1ZBdFFyeGduUmNOOS9ZUFVnMHR4S21JTU1JZWtISGh2UTJudz0",
+      "ergebnis": "Regel: GrSt B 2023: 550"
+    },
+    {
+      "url": "https://www.osterholz-scharmbeck.de/downloads/datei/YzE3ZTJjYzE1OTRhZDA2NHV0Qk92WjlLTC9hZHovbllHUFhIOFpKMTl0eWZOQXhxOEIrMjZOc0RRQ3RINUZXc3lmSlRxNGtsa1lScWsrR2EvUFJmeUtKWHZuSEdZQ0RLUHlPajdGaERaU0pkdXAybGljblBZbnZxVTNmalkvNy9jTGRlQmhyNzlMTGJCSnpDZStFZkptbzZLVmlmK1pMM0NEMDE0MzRVdFNuVVJ3cHg2T2RDMytDSGx6eTFTdTF2NThlaUNsRVZsaENxaGw3TQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.osterholz-scharmbeck.de/downloads/datei/MDk0ZGZiZDg2ZDJjZDEwNG81TEQrdzhNZHh3cFNGVUliRndFcldIQlowY1FZcWJoaTh2a0R5U2YyeG1IUHhSRk5TNEVLMFUzNkp4bHpnZ0RxVmFvVElqcnNvdjduMFEzVkpIck9DVUpjclFzYm5NMTJabEFXRU8xTlcvVHMrekQxZHFtalN4dDl5RXkxUkVZRTQzb0ZTZm5CRkVSbnUvRGtOM0hiSTdkdGx5OU9UeldpR2VaeXBZSTJpST0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/haushalt_25_26_final.pdf?20260304141446",
+      "ergebnis": "Regel: GrSt B 2025: 492, 2026: 492"
+    },
+    {
+      "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/haushalt_2023_2024_gesamt.pdf?20230411102802",
+      "ergebnis": "Regel: GrSt B 2023: 492, 2024: 492"
+    },
+    {
+      "url": "https://www.osterholz-scharmbeck.de/medien/dokumente/haushalt_2022_gesamt.pdf?20260304141446",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.osterholz-scharmbeck.de/downloads/datei/NDNhOGExMGFjZGI2NzZhYWdPS2M5MVYxa1JDcTBSWDh0eUp4ZG4vUlZCUDJ4QzhKSXZBUFdqbkxoYkJZZ3lYdGlOSW9WMDdENXNZSUlhQ3pMcDJWM1VIRk1UdTlKY0QxWklWdklXNFRYT0E1aWkxT0VQcFRFQjRRN3owclcyWkNUWW1KRThmNG13RDFPWHpvWTdwVzJTeWJmUUtkZFE0VGlLdngrU3lDbnBLZ1lUZUZaVXNrUHVRYmtZMkFDVHM4RW9ZbDYyVy9YNGY3bUpEN1I2ckkweU5ISGtuazU5L1QrREVMVWRJcVJMV0sxN04wYmsxVjJ2cFlnSCs1WWdVL3Z2RngyWFFNUEQ5YkV6Q0Q",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.osterholz-scharmbeck.de/downloads/datei/NTFmNTZhNGMxNmExMGY2Y3RhWEdsVlpGV3dVbzBOSHkxSEk2d1NWY2d3Vmw5d2g4T1RSVC9sRnphNUROU2RNMGtkTW0xcWQ0em9wYnVFQWNYblloRGpWUWk2aE9RY0JwZ29XSVZoUUZncDh3UGQwc0ZFN0VWUmNXWHhuNmpEN2JlZzRETjlNMDBlRDJmUU9XZ0JONkg4VE9kbk9KdEF4aEllNDVXTTNtR0o4eXB6YjdGYjVrR3pMbjNteDh6YW0xL21SdUhsQ24xbHA3bzI5bmxkdHRJdlZ0OFY5b3dybmp1V28wTDhEbytCOTJ6SDR6L1hBWllkMzFEbUU9",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.osterholz-scharmbeck.de/downloads/datei/MjE0ZTk0YjU4ZDlhYjQyMU5QS3FvY2NldUkzdlg3bm1oTUVGcWlUSG5qeitDbmsvdkxwdnpCY0tjVWdBOHpaYXI4dnJ5VlZBWEhrNWc3RzBwSjFqZlU3cGs2eDc0YlF2YjhsUCtGSW5TeGpuNnVQK1d2YmJJL3NLMGNJU1d3R2hla1RxZ3k2U1JnUXVVRmZMak9GcUFWemJzTTJZTTZRbjE3bHFQaEFNWndVRWxKNmFmZURBL0NjcXN0bmh4WjlzcG0wMWlOK2RCMzlCTEhjVnVzOFArZHBNRXROcjdmSEhZWjV5Nkp5RUtoSnBNalJZYVN0UzR1MDc3eEk9",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:57:35.006Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 550
+    },
+    {
+      "jahr": 2024,
+      "status": "abweichend",
+      "erwartet": 550,
+      "gefunden": 492
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 585
+    }
+  ]
+}

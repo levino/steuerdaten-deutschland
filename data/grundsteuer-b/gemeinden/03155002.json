@@ -1,0 +1,187 @@
+{
+  "gemeinde": {
+    "ags": "03155002",
+    "name": "Bodenfelde",
+    "landkreis": "Northeim"
+  },
+  "websites": [
+    "https://www.bodenfelde.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03155002",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bodenfelde.de/downloads/datei/ZDhlOGU0ZjJhM2UzZDBhNjJSY0VtNFlvdjh0b013ZmdmS3RPR3NOUTRkWlFlcFYwQVlicVpvUlNZQWpoekt4NDlDQXgxcytqQkdOSXZRL3FlOWowclRkcStLdnRTaWVxOENPRmlJUmkySnh6OHk0Z0tabG9BK0lTNXZCRG40aTRIeHpoelRhTURLb1BVNVhhVFBIUHR5ZWxMMmhhZnd2OEM5WjJmUT09",
+          "abgerufen": "2026-12-17T12:35:47.422Z",
+          "sha256": "953a839bd827bb5abe01210348509eb429df9c432ed59e526629997d3b623d7a",
+          "mime": "application/pdf",
+          "bytes": 95336,
+          "archivpfad": "archiv/95/953a839bd827bb5abe01210348509eb429df9c432ed59e526629997d3b623d7a.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03155002",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bodenfelde.de/downloads/datei/ZDhlOGU0ZjJhM2UzZDBhNjJSY0VtNFlvdjh0b013ZmdmS3RPR3NOUTRkWlFlcFYwQVlicVpvUlNZQWpoekt4NDlDQXgxcytqQkdOSXZRL3FlOWowclRkcStLdnRTaWVxOENPRmlJUmkySnh6OHk0Z0tabG9BK0lTNXZCRG40aTRIeHpoelRhTURLb1BVNVhhVFBIUHR5ZWxMMmhhZnd2OEM5WjJmUT09",
+          "abgerufen": "2026-12-17T12:35:47.422Z",
+          "sha256": "953a839bd827bb5abe01210348509eb429df9c432ed59e526629997d3b623d7a",
+          "mime": "application/pdf",
+          "bytes": 95336,
+          "archivpfad": "archiv/95/953a839bd827bb5abe01210348509eb429df9c432ed59e526629997d3b623d7a.pdf"
+        },
+        "seite": 1,
+        "zitat": "land- und forstwirtschaftlichen Betriebe (Gundsteuer A) 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03155002",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bodenfelde.de/downloads/datei/ZDhlOGU0ZjJhM2UzZDBhNjJSY0VtNFlvdjh0b013ZmdmS3RPR3NOUTRkWlFlcFYwQVlicVpvUlNZQWpoekt4NDlDQXgxcytqQkdOSXZRL3FlOWowclRkcStLdnRTaWVxOENPRmlJUmkySnh6OHk0Z0tabG9BK0lTNXZCRG40aTRIeHpoelRhTURLb1BVNVhhVFBIUHR5ZWxMMmhhZnd2OEM5WjJmUT09",
+          "abgerufen": "2026-12-17T12:35:47.422Z",
+          "sha256": "953a839bd827bb5abe01210348509eb429df9c432ed59e526629997d3b623d7a",
+          "mime": "application/pdf",
+          "bytes": 95336,
+          "archivpfad": "archiv/95/953a839bd827bb5abe01210348509eb429df9c432ed59e526629997d3b623d7a.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 310 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.bodenfelde.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bodenfelde.de/downloads/datei/ZDhlOGU0ZjJhM2UzZDBhNjJSY0VtNFlvdjh0b013ZmdmS3RPR3NOUTRkWlFlcFYwQVlicVpvUlNZQWpoekt4NDlDQXgxcytqQkdOSXZRL3FlOWowclRkcStLdnRTaWVxOENPRmlJUmkySnh6OHk0Z0tabG9BK0lTNXZCRG40aTRIeHpoelRhTURLb1BVNVhhVFBIUHR5ZWxMMmhhZnd2OEM5WjJmUT09",
+      "ergebnis": "Regel: GrSt B 2026: 310"
+    },
+    {
+      "url": "https://www.bodenfelde.de/downloads/datei/ZTAxMmRhMmIyMzZiZGY4ZHJLVDh1cUU3WmNSbyt5KzZiLzBqWjRuYmsxVExsUzUrdlozRklEeU1OM0VNU0JYYy9Od1pWTUV3dUNPemZCU3VJQVlZZzNYRm9uRXlOc1J6a1RsNlFFVnRRRUhwYUlhQUpxSytRaDlFL0F3NE01SzJhMHA4MUt5eDBCMkZUV1RreXkxZDlPU2pPR1VLdGxUcWwyZDhWdz09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bodenfelde.de/downloads/datei/OTk3MzcyZThlMDMwZTNkNkZFYnZPVFVrcEFBRldFbXNBRWliNmpMREpoWmZ1L2VFNXBWVGVMVk9xNmh5bjV5K3lzdWo3WUZEbkp3c3ZIL0lnQTJrdDd1QmZhWmVmeXJlblpleW5JN005WC80VG0xQnlwS1o1aitFZHd5NURROFE4NXFQSWhqZHJMMnlUQzFuOXBYV1dOVW9YODJ0cnhUSDF5cEFzOXdkck1DSGh1RUZlMUpZYlltZExtemdUbTE3ZGRpSngwT3g0MTJ0S2x2RmpyR0xncVRmSVR5aEU2ZlNQTEl2VHc9PQ",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bodenfelde.de/downloads/datei/ODA1MTA3MjZhY2QyOTZjNTM5d2VuSzlzRjV0RThQUUNackJFdDhzSFJGQm9HQS9pR3laWlRUc1cxdWNFYWIwQU5xSUQzalpMVWx3TkY4SVNKeGJxZkNkQ1d0QTlOdDRLc3lFd2F2MzNwc3hzdU8yS3E2cFpKdDRwSDlRQVRwQnV5L2Y3bCswQ0k3QlJFcTIyajlLN2NQWFVrcERJTEhXc0p6WCtPcW81VEx0YzVGeTVabnNzelozazhwVWxiMVFWNHJMQXBGci84WVUyQXRqaTJFNkxjdnJ3ak9yQ2FoZzFUOEh6VE11SDNQdHlvOW91b2ZOeDNXWHlRNkE9",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bodenfelde.de/downloads/datei/M2IwZmFhNDU1NGVlYTg4OExwaThHNGlRS0Y0SDIzcWNrSmNoU2NrOU5tb2FUbWdIYTRZTFk3U083VjU3YmxrYjlGMDlCVEZybktaK01LaU5RSVMvcE5QOHlqeEZ2SnVESXpwcjM1ejFVMEVsdUlzUDMvVXhMSnVucWtmTHg2TmNHWE9kK3dOZGJ1YmdKRk1mck84dVlWYXlsemhOVTBYalhqNXU5ZUhrWklzWk1ZVURJY202dHJpaWhtWT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bodenfelde.de/downloads/datei/ZjgwOWFlYzFhZTU1YjRiY0Zrdkk2K0RPdnhNa0FPdmJPWUZhanpkNlJoM0ZOaXVWM0o5dU1jRHVPRlErWFJ1VFhOdEt1SmRITEpvTEVlZHVPdzczdlg0YTRmV1RMOExMdkg4N3IyVHVNMjJjMlloTXRTa2U3cUg1eXpkT1AzKzYrTFB6VGY1K0FFOFRKSjRaZWVDdjAySkxaQVpESmhGWDZXeXpxWkRnN2FjN29sUGtFQXZLaFhwdGdLYWt4OFJ1WjE0OG44MDRRdURVdFhTVw",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bodenfelde.de/downloads/datei/NjJkNzhkODI3MGY4MDUzYUY1R2c5ZDYwc0xZOGNocVJKZUw0TjZwbEN2RDFjcllmN0ZxdTdRSXJ2d0xsVmYrZnJYa1pQNlFwZms2V25OUEZobWhpWG55OEh3a0Q2R0tFUlpTWGpGWXJqRzU4aHhIbTIzV0kzTnF2MDJmRk0yTlM5MlhYN2MxOXhIQ1dGUTFjVlVIOTNocjRkWnEvYlREdjQzSTVmdz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bodenfelde.de/downloads/datei/MGVmOTRhNGVhNGNlYmFlOVE4Y2kvWGo3L1hKdmlFNXlsSDlBbElEeTlHUEVkTU1wTCtwR0QzNytLbFU5WlJkelh1YjR4QnFHU1diZDQxd2ZvSTN3UmIyRG4vTDdWQUREcldMd0FPcVNOTUpxZVQ2WWVLS3NJVk1Bb1d5TUwzakdxZmZ2eDN6Z0JnaVNKUjVTYkpXR3dvSE9WSmZFbU5wZ0ZvMFlzVjVtTTFXUHZaeXU3S0NEVzJHU0VuZWhVUnlrR3E3aUtWaGs4ZjQveTZVYw",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bodenfelde.de/downloads/datei/ZGFmODAzYzA2ZGUyMjAxOTFROTMrU0IxR0t0ZUZPTFM0MVMxWmdUWFJrU1A4bkJwUGVXb1NLdXFNMENZc0FzY05yRmplMFlCZXBkWHBCQkdXL2V2OVNnWGRVYVo2WGt3ZnRiZUprb3htbjF5L2VIRVFJckNGMzh2M3dBT212N0F1MnpEUGlsSUF5bWE3c012SkFyM05hd3lwd3luOTB4bFhMTmJKQT09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bodenfelde.de/downloads/datei/MzM0YTc1MTk5ZmMxMzRiODBiMVE1c2ZZdFoza01LTW9kanFmb2ZRSnAzbTZRNWJaVmVKMkJLUWFNa0VjZEp6RDY5MHpZazRCTDVocVZSVFdCOTNMTnVQWndGUkplcmZPTnJ0M3JtUFJsWUR1UWt5c3EvV3FDNHpFN2JVRmdLNkNwMEZrYnE3Y0J6YXhQT1YvSkRzWDB4UUxRb1dpSTNnNUFyV1FSRGRBTHhnVERRbGhHU2NaVWRYTEpGUT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bodenfelde.de/downloads/datei/YzRmNDhkYzViNGNjNmIyOWcrYVJ5d3d3OS9aN0hOVTNOUS9XYnRma0FVT20zNEZud3N1Sk5TalpaR2JlOWExS2FORnc4Qzg0ekNGMU9aQ1BGVmlSK3ROblFBYlpvelZGQzQxalM1YWxWaVZ4U1pmU2dETkZqRnZxM0Z5K0QyMWdMN29XaE9OK1d2dEU0WTRGNDBGQjRrNldjNU03RFdDblIzTy8zRmtSejg3RjdGSzZtVXZBclZnNGhnST0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bodenfelde.de/downloads/datei/NWNhMmU5OWExMDZlODYxZWNNUnVaVnYxdjlRUEUwbnBjOWJwRlpmaWNYK2dtZ2lXSlhBTkdMemw0RkFkdTlNR2ZvNkxVeGIzNmxxRnVwZlFiQ255bG1mVXYwRHlpWGMzWTArd1BoeElRaHlPRXYvcklvYyt4dmpnRXdOQmR0a0xkTE52TjRQU0xhRzBxUk9qNWovWG5nVzlhdGduVzRHdDBHZFVFRHN2NGptRElGTTJNeHFxQUtTMWQwOWZ1eS83UThoeEVrWjhrSTY1d2R1ZktzRFlyaFJtdDkydkFZNVkxU1k4WGc9PQ",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bodenfelde.de/downloads/datei/ZjA5MWVlZTY1ZjQxOWFjNTVaeE91RFkwRzd1MGVxTFdZd0RhZTFERVdEb09POXlqdXZiVUcvY3loZlV2bEo1UUY4UkIvc1JmN3BTTkYvT1hYZU8vTnpCVU5RcDdENWFabkVXMm5PRnlJY1BtaXZsSmxwcjJFYUVnQTlRVFRjYlRoQjQ4alQwZzdyTjVKR1FhQ3VuS0h6cFI3emNoL3hQZlRNZHlZZz09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bodenfelde.de/downloads/datei/NzZjNTI0MTUxOWYyNjk4Nys1S1lSSndad0F4NXJXOWxiSjJkWkIzOWMvL0ZsV1IyZjdJbklMZ0JYYkI2Q01rbDZ4cWZ4UUYveHllT2UraXFWVmNGeHI3VGo0bk45d08rajZXQys3K241N3JlalpteXRLU0ZCZHZWd1h0Sy9YMTQrMzMrNnl5NHJyb0dVQjFSZm5sVDBMM2FNRklJS05ad2VuLzZudz09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bodenfelde.de/downloads/datei/OGI0MzNkNGVkMDUzN2RiZXJUN0ZDUGJUQUh4bi8wRU9RMjI5Z2JKWEhJWW04MkxyRmt4TFVadGxpcUpUT1F4YXg1OWRiTEFMVDlPTUxhRnhlRXZ2bFQrUVBJcVU2T1NIanFyL1Nka3hsNjdGSXJwTGdQVnM3SzRsTkVqU3NTMnJ0VlllQ1Y1UmpxdEU1c0NGVlJFUG5oL216bEttMzNEU1VOUU1Wdz09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:35:53.619Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 455
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 545
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 545
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 545
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 545
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 545
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 545
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 303
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 310
+    }
+  ]
+}

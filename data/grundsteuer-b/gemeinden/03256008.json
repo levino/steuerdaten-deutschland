@@ -1,0 +1,70 @@
+{
+  "gemeinde": {
+    "ags": "03256008",
+    "name": "Gandesbergen",
+    "landkreis": "Nienburg (Weser)"
+  },
+  "websites": [
+    "http://www.gandesbergen.de",
+    "http://www.hoya-weser.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.gandesbergen.de",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.hoya-weser.de/",
+      "ergebnis": "1 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.grafschaft-hoya.de/medien/dokumente/telefonverzeichnis_samtgemeinde_grafschaft_hoya_stand_01_dezember_2026.pdf?20261207100426",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:46:20.494Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 335
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 335
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 335
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 335
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 335
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 335
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 335
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 200
+    }
+  ]
+}

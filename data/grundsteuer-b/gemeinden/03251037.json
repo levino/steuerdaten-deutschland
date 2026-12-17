@@ -1,0 +1,265 @@
+{
+  "gemeinde": {
+    "ags": "03251037",
+    "name": "Stuhr",
+    "landkreis": "Diepholz"
+  },
+  "websites": [
+    "https://www.stuhr.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03251037",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stuhr.de/downloads/datei/ZmNjZjhlZmJlNTA3YWIxNm05K2J6OWxNdkd1Y0tYSWhNYU5TM3Z5UnJlaytiSzQ5VExwZUI4MWovS3pPTlgySEF5NVZMZ3l6TEZQRFExM3doeXpJY1dwY3JOZFRGdE1CWEVtUStlWnJTM2tBU1RWbEplL1RzL0trTFZYMndRckkrNUI5RFdsdlp2aEsvL3pm",
+          "abgerufen": "2026-12-17T12:43:33.742Z",
+          "sha256": "324487a4f6544193fb52fa5257a1a18419a195876b4f652d3acef97ce405385d",
+          "mime": "application/pdf",
+          "bytes": 7658,
+          "archivpfad": "archiv/32/324487a4f6544193fb52fa5257a1a18419a195876b4f652d3acef97ce405385d.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 450 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03251037",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stuhr.de/downloads/datei/NDM0Zjk1ZDBjYmZlNmQ2Ync3cldhbjFybkFZSDR0RjZVV3o0OXpaVFB2TUxqM095S1NxaDhFWFB5L3N4WUxQZVZsMEVoM3NmWCtZNTNpeDl5SDdhSWh0VkRFR3IzVm43dFZwWGNZcTFndFhWZkRBZTZncTVuaFg5dW5mcjE0cTZldTRla2NhQTR1RVhKVHdO",
+          "abgerufen": "2026-12-17T12:43:33.948Z",
+          "sha256": "19d063cff173f73cb5fe60405c994320646632056454272883feb165ddb31ad7",
+          "mime": "application/pdf",
+          "bytes": 5447167,
+          "archivpfad": "archiv/b0/b007938e2383b853ca2ecb092a48cf7c650a1f4c4d8788eb1d3cef5df3b1de25.pdf",
+          "auszug": {
+            "seiten": [
+              219
+            ],
+            "sha256": "b007938e2383b853ca2ecb092a48cf7c650a1f4c4d8788eb1d3cef5df3b1de25"
+          }
+        },
+        "seite": 219,
+        "zitat": "Gewerbesteuer 450 v.H.",
+        "jahresangabe": "Haushaltssatzung und Haushaltsplan 2026"
+      }
+    },
+    {
+      "ags": "03251037",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stuhr.de/downloads/datei/ZmNjZjhlZmJlNTA3YWIxNm05K2J6OWxNdkd1Y0tYSWhNYU5TM3Z5UnJlaytiSzQ5VExwZUI4MWovS3pPTlgySEF5NVZMZ3l6TEZQRFExM3doeXpJY1dwY3JOZFRGdE1CWEVtUStlWnJTM2tBU1RWbEplL1RzL0trTFZYMndRckkrNUI5RFdsdlp2aEsvL3pm",
+          "abgerufen": "2026-12-17T12:43:33.742Z",
+          "sha256": "324487a4f6544193fb52fa5257a1a18419a195876b4f652d3acef97ce405385d",
+          "mime": "application/pdf",
+          "bytes": 7658,
+          "archivpfad": "archiv/32/324487a4f6544193fb52fa5257a1a18419a195876b4f652d3acef97ce405385d.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03251037",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stuhr.de/downloads/datei/NDM0Zjk1ZDBjYmZlNmQ2Ync3cldhbjFybkFZSDR0RjZVV3o0OXpaVFB2TUxqM095S1NxaDhFWFB5L3N4WUxQZVZsMEVoM3NmWCtZNTNpeDl5SDdhSWh0VkRFR3IzVm43dFZwWGNZcTFndFhWZkRBZTZncTVuaFg5dW5mcjE0cTZldTRla2NhQTR1RVhKVHdO",
+          "abgerufen": "2026-12-17T12:43:33.948Z",
+          "sha256": "19d063cff173f73cb5fe60405c994320646632056454272883feb165ddb31ad7",
+          "mime": "application/pdf",
+          "bytes": 5447167,
+          "archivpfad": "archiv/b0/b007938e2383b853ca2ecb092a48cf7c650a1f4c4d8788eb1d3cef5df3b1de25.pdf",
+          "auszug": {
+            "seiten": [
+              219
+            ],
+            "sha256": "b007938e2383b853ca2ecb092a48cf7c650a1f4c4d8788eb1d3cef5df3b1de25"
+          }
+        },
+        "seite": 219,
+        "zitat": "Grundsteuer A 400 v.H.",
+        "jahresangabe": "Haushaltssatzung und Haushaltsplan 2026"
+      }
+    },
+    {
+      "ags": "03251037",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stuhr.de/downloads/datei/ZmNjZjhlZmJlNTA3YWIxNm05K2J6OWxNdkd1Y0tYSWhNYU5TM3Z5UnJlaytiSzQ5VExwZUI4MWovS3pPTlgySEF5NVZMZ3l6TEZQRFExM3doeXpJY1dwY3JOZFRGdE1CWEVtUStlWnJTM2tBU1RWbEplL1RzL0trTFZYMndRckkrNUI5RFdsdlp2aEsvL3pm",
+          "abgerufen": "2026-12-17T12:43:33.742Z",
+          "sha256": "324487a4f6544193fb52fa5257a1a18419a195876b4f652d3acef97ce405385d",
+          "mime": "application/pdf",
+          "bytes": 7658,
+          "archivpfad": "archiv/32/324487a4f6544193fb52fa5257a1a18419a195876b4f652d3acef97ce405385d.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03251037",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stuhr.de/downloads/datei/NDM0Zjk1ZDBjYmZlNmQ2Ync3cldhbjFybkFZSDR0RjZVV3o0OXpaVFB2TUxqM095S1NxaDhFWFB5L3N4WUxQZVZsMEVoM3NmWCtZNTNpeDl5SDdhSWh0VkRFR3IzVm43dFZwWGNZcTFndFhWZkRBZTZncTVuaFg5dW5mcjE0cTZldTRla2NhQTR1RVhKVHdO",
+          "abgerufen": "2026-12-17T12:43:33.948Z",
+          "sha256": "19d063cff173f73cb5fe60405c994320646632056454272883feb165ddb31ad7",
+          "mime": "application/pdf",
+          "bytes": 5447167,
+          "archivpfad": "archiv/b0/b007938e2383b853ca2ecb092a48cf7c650a1f4c4d8788eb1d3cef5df3b1de25.pdf",
+          "auszug": {
+            "seiten": [
+              219
+            ],
+            "sha256": "b007938e2383b853ca2ecb092a48cf7c650a1f4c4d8788eb1d3cef5df3b1de25"
+          }
+        },
+        "seite": 219,
+        "zitat": "Grundsteuer B 400 v.H.",
+        "jahresangabe": "Haushaltssatzung und Haushaltsplan 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.stuhr.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.stuhr.de/downloads/datei/ZmNjZjhlZmJlNTA3YWIxNm05K2J6OWxNdkd1Y0tYSWhNYU5TM3Z5UnJlaytiSzQ5VExwZUI4MWovS3pPTlgySEF5NVZMZ3l6TEZQRFExM3doeXpJY1dwY3JOZFRGdE1CWEVtUStlWnJTM2tBU1RWbEplL1RzL0trTFZYMndRckkrNUI5RFdsdlp2aEsvL3pm",
+      "ergebnis": "Regel: GrSt B 2025: 400"
+    },
+    {
+      "url": "https://www.stuhr.de/downloads/datei/NDM0Zjk1ZDBjYmZlNmQ2Ync3cldhbjFybkFZSDR0RjZVV3o0OXpaVFB2TUxqM095S1NxaDhFWFB5L3N4WUxQZVZsMEVoM3NmWCtZNTNpeDl5SDdhSWh0VkRFR3IzVm43dFZwWGNZcTFndFhWZkRBZTZncTVuaFg5dW5mcjE0cTZldTRla2NhQTR1RVhKVHdO",
+      "ergebnis": "Regel: GrSt B 2026: 400"
+    },
+    {
+      "url": "https://www.stuhr.de/downloads/datei/ZmJlMzU0MmNmNDMxMTcyZFZNajNXa2I3enNzbTgxMU9ralNJcWppeEpBT1duVURIc084eFA4RjVrUmkxV240bTk4Qm80WTgvZmN0a0ErOElZellGR0VYdVc4bnhYRnVnc1lqRlZUYlUxTGFGbndpcW5OekN4L2oxcGc3ZzR6Z1lXSlRpZnNnbWwreStpSXduR3JqaXJlWTk4OFlEQUNvNm4rRU41QT09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stuhr.de/downloads/datei/YTFkMDdjNGZhMmRlYzQ2ZkhhRjdkZURHYkRkNkYvYjdXYTVkK0NWWnlTZzVGdWVTalhxRTZZdk0vV1lEdVVHTGZQSXRIUWg0N1dDb3B2a3lGc3l3Qi9iV0NOeG5YTkdDeUVWVTdhOU1OUnJmQUtCK0M3TmptUHdneHBvOERlY21KWGVNR2Q3eVhHVDlWU2Uzbys3VUtNNDdDZVN0V0JpQ1RHVnZJKzYyM0xqdFR1Tm82VHpXRzF1YXNxVT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stuhr.de/downloads/datei/ZTJlZDJmOTIyNGIzNTJmOGp3WUlKUFFLanRuRktmV2IwbVNtU0F4a2pYcGZTdDlQeDBSQUVHNlNZYVZZS3VSRjZjZnM2SmQ0am0yZTJ6WmwxbUtLdzBWVHphVnRUY3RFVkxRbklyb0xhNjVQaHBjZmtKREtLZGYwMk5QRDBlcmJuMDZCRFBZUnFEMlpac3Vw",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stuhr.de/downloads/datei/Njk4ZjY3MjM2MzM5ZDk0MExmMFl5WnJwczBVRHpoODNBNUd4b1g5azBJdU1hQVdyeGhBZzNpRW1qc0JkOWZPME4xdVlmUVVJbm1KTmpzUjdlVi9wVlZEVnl4M0VEMjBReEZ2SlIvZlJsNXpGR0JNUFRjOGxTT3Z3WDA2bHVTWXhUWm5OQkhMdnFiNUFWNVMw",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.stuhr.de/downloads/datei/YWE0ODdjN2VhZDYwNGU1NnNQT21sRkduRjhKcmJVMmVQdEkycDhlYk01MkNUSGk4aFo1azQwT2R2OHBsR2cxOWhpY0pMVFNYQXFBUlp0SW1LbndDY0d2QUVzdFhzSGRYM0dVSC9OY0dhQmJ5NEVWekRHbFdRNzRSYVYvTHc3aGg4WERrajdTeDVid0lpVWlWVVFhdm5aSXRxN2d4NUpKSCs1T2VoWnZYcUhTQkIzQUtZNmZ6YlgraDFiZz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stuhr.de/downloads/datei/NDE0MmIyMTkwNjBmMjRjNnJiMmh2NDFJK2IrTHE2VS95SU5aUFJjT3FPb3hzOUxGRVNWVE1iREMxazhMNTFhNkR0WHpwcFdYSDFrQU5vZjg5YmhMZVg2Z1NWelliNXlTRDgxQVd4UWlwK0gwOEVsOGIzbkpCYytzZ3B0cFdtN0ZHd0R0NW9iZlp0Y0Y4bWxvYm8yTjJXRndGZHUvNVFyR1duVU8wQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stuhr.de/downloads/datei/MTk4MzZmZWI2MDhmNmU2ZER4TUI2a25xUWczamkwKzR3azdFMERVaEk3bVhJWGNSTDdrcTRBVjd6V1llb2o1eHUxcTVJNXVCYVlkQ3A1a3V1MXdSWWFrM0dsSFUyaHlHbmJpSnVDZkppSERMenpUSU1nelppcWdlUVFIeC8xR2QrVFBTRjNiNklxSmN3LzlReWVSV3d6Z1EzVTlRNGlVajBEaTIzdz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stuhr.de/downloads/datei/NGI0NmVjZDI1OTRjMzQyNUxGNUU2M2lnUDVjWHRvd1JabW1YZXUxWVRYd2hPSjY2SFJGcEcydXFUaFp1TEZZMDM1S2ZqRW8vbGgyOGk4QWhsazI3Z3pUVU9qRW9pWUxmamg2UGtIVVFYRHBhZlk4TjhPaUt2QlF2YkZaU0NVRWNZYkd5anRYTktwRDU0RXpH",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stuhr.de/downloads/datei/YjFlYTVjYThhZGY5MjJjNlpoWjZTSVgyWU1ObSt2UW1DYUNLVmMyNi9Da2p3UHlONzNERExmMTUzWFQ0SHY5ZGN3c1BCSDhkYWVyMmxBaDNLaXlNdTdzc2V1akpSUktseGttdW1DY2RicldCWjBabExIWGdSSHZFaGozbmhtd3R4T1k5Tm80Yi9WZTRwTXpjS3RwR3JadWdtM3JwZllEN3crVTd1RnpIT1lyckJtd3M0allJNVF3YXl5UT0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.stuhr.de/downloads/datei/OTlmM2NlMjA5Njc4Yjc5ZHBOa0ZuYUhEZEtrMUYwdGdSSytaNUIxZ1hDZmZuMHNrSlpmUVRoaVVBNG9TWE1Ud0tHNE9vb25wbldVTFhyYnVEUEtuSGRBODJrZEsyb2orbUdJVWJsTzdKZFhsbWtzLzFsNGxzK2dFWi9odEEzWWlTNE5KUjNhL2FKNkNXWm9ya3ZWOWdVTU5mS0VLcElHREJHTXUwTnlYOW1rbldrWEFnS2xXVjNoaHlLbWRGUDlUMUNGTEJCZkJPVFVYSHZOcg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stuhr.de/downloads/datei/NTBiNGU3ZDY0YTc5YjFiZmgzOHJXNHRBdHlITUxhWXNlUmVsMUQ4b1pRVDB5SVpzbUVXU0kzRU1wcjdMUVBhN1BZNXRTMUhxa0lWRzNJZVBTbjgwUEloOS9kRW5KcDVidzNSTUV2YTJHeTZQemIrMGMvcTl6OGZlTFhxSjBnazJDMnpscVBBSUpLL0o5M3lmNWdtT3Bna244Yms1Y1JjS3RGeVVxYjJrVmtLNlErc21DTHVDanQ5YUVrRT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stuhr.de/downloads/datei/YzdiZDBiOWRlMjk3M2M1Zm40czA1L1lBTmRUWk5FY2duaVB4ZXo2eUJVdFcvbnhINTBPLzdpaEJkbWVqYXFSMEdZeEhiaUZFRVdBWldHS1dCcmhLRlAralMrcmtsQ0hvQ3NwdVRGS0lWTVllUjZmT0xRTHdhUDVnUERlZHFlZEVrTkVZMnRCTmN2bHl2L2VBeFduUXBiR2tOaDRKZ2dkUEN3Y1hPQnhhWFVmUzBWaWJiK0orVjFmY3ZXRT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stuhr.de/downloads/datei/OWM4ZTBmYWUzNTlmYjgzM3FXSk5lRUk4QWRTbVZLRk5GRkVQdEJVQ00rN1hpSDVCbm4xRU94ZXRwMUVwODFrKzdLaUluTHF6bzVJZHpQdWJHYkRFVTE1aGpyT2hnZzJBZmxsdDBtcUVtL3JmaTUwYTJKblRIbWduNElQMTZDTnlkZzRKK2Q3MU9jZkdLSG1I",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:43:40.550Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 400
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 400
+    }
+  ]
+}

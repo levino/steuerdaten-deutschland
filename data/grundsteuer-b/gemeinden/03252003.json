@@ -1,0 +1,265 @@
+{
+  "gemeinde": {
+    "ags": "03252003",
+    "name": "Bad Pyrmont",
+    "landkreis": "Hameln-Pyrmont"
+  },
+  "websites": [
+    "https://www.stadt-badpyrmont.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03252003",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 405,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/haushalt-dokumente/haushaltsplan-stadt-2021.pdf?cid=dqp",
+          "abgerufen": "2026-12-17T12:44:50.290Z",
+          "sha256": "d41bcc0a9f5658db77177d8ca083fba37b155f73159af4759ca2598431127cc3",
+          "mime": "application/pdf",
+          "bytes": 6777582,
+          "archivpfad": "archiv/1c/1cc9b4416be7ba24922891803062fa7a69e98b5b17890aea9c9e0180c1888a5e.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "1cc9b4416be7ba24922891803062fa7a69e98b5b17890aea9c9e0180c1888a5e"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 405 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03252003",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/steuern-dokumente/hebesatz-satzung-01.01.2026.pdf?cid=ycd",
+          "abgerufen": "2026-12-17T12:44:44.838Z",
+          "sha256": "9e014cf97459ab81a5f424a6d1ab952a79a3b85da4749d2e239073e531e48f46",
+          "mime": "application/pdf",
+          "bytes": 101639,
+          "archivpfad": "archiv/9e/9e014cf97459ab81a5f424a6d1ab952a79a3b85da4749d2e239073e531e48f46.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 430 v. H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03252003",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 405,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/haushalt-dokumente/haushaltsplan-stadt-2021.pdf?cid=dqp",
+          "abgerufen": "2026-12-17T12:44:50.290Z",
+          "sha256": "d41bcc0a9f5658db77177d8ca083fba37b155f73159af4759ca2598431127cc3",
+          "mime": "application/pdf",
+          "bytes": 6777582,
+          "archivpfad": "archiv/1c/1cc9b4416be7ba24922891803062fa7a69e98b5b17890aea9c9e0180c1888a5e.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "1cc9b4416be7ba24922891803062fa7a69e98b5b17890aea9c9e0180c1888a5e"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 405 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03252003",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 435,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/steuern-dokumente/hebesatz-satzung-01.01.2026.pdf?cid=ycd",
+          "abgerufen": "2026-12-17T12:44:44.838Z",
+          "sha256": "9e014cf97459ab81a5f424a6d1ab952a79a3b85da4749d2e239073e531e48f46",
+          "mime": "application/pdf",
+          "bytes": 101639,
+          "archivpfad": "archiv/9e/9e014cf97459ab81a5f424a6d1ab952a79a3b85da4749d2e239073e531e48f46.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 435 v. H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03252003",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 405,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/haushalt-dokumente/haushaltsplan-stadt-2021.pdf?cid=dqp",
+          "abgerufen": "2026-12-17T12:44:50.290Z",
+          "sha256": "d41bcc0a9f5658db77177d8ca083fba37b155f73159af4759ca2598431127cc3",
+          "mime": "application/pdf",
+          "bytes": 6777582,
+          "archivpfad": "archiv/1c/1cc9b4416be7ba24922891803062fa7a69e98b5b17890aea9c9e0180c1888a5e.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "1cc9b4416be7ba24922891803062fa7a69e98b5b17890aea9c9e0180c1888a5e"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 405 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03252003",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 456,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/steuern-dokumente/hebesatz-satzung-01.01.2026.pdf?cid=ycd",
+          "abgerufen": "2026-12-17T12:44:44.838Z",
+          "sha256": "9e014cf97459ab81a5f424a6d1ab952a79a3b85da4749d2e239073e531e48f46",
+          "mime": "application/pdf",
+          "bytes": 101639,
+          "archivpfad": "archiv/9e/9e014cf97459ab81a5f424a6d1ab952a79a3b85da4749d2e239073e531e48f46.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 456 v. H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.stadt-badpyrmont.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/steuern-dokumente/hebesatz-satzung-01.01.2026.pdf?cid=ycd",
+      "ergebnis": "Regel: GrSt B 2026: 456"
+    },
+    {
+      "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/abwasser-dokumente/01-unternehmenssatzung-der-entsorgung-bad-pyrmont-aoer?cid=4pd",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/feuerwehr-dokumente/satzung-fuer-die-freiwillige-feuerwehr-der-stadt-bad-pyrmont-1.pdf?cid=6ys",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/feuerwehr-dokumente/satzung-ueber-die-erhebung-von-gebuehren-fuer-dienst-und-sachleistungen-der-freiwilligen-feuerwehr-der-stadt-bad-pyrmont-ausserhalb-der-unentgeltlich-zu-erfuellenden-pflichtaufgaben.pdf?cid=v1s",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/ordnung-dokumente/satzung-ueber-die-unterbringung-von-obdachlosen-und-die-benutzung-der-obdachlosenunterkuenfte-in-der-stadt-bad-pyrmont.pdf?cid=wxg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/ordnung-dokumente/satzung-ueber-erlaubnisse-fuer-sondernutzungen-an-ortsstrassen-und-ortsdurchfahrten-in-der-stadt-bad-pyrmont.pdf?cid=uw7",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/ordnung-dokumente/kostensatzung-zur-satzung-obdachlosenunterkuenfte.pdf?cid=yja",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/strassenreinigung-dokumente/01-unternehmenssatzung-der-entsorgung-bad-pyrmont-aoer?cid=4pd",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/strassenreinigung-dokumente/02-strassenreinigungsverordnung-der-stadt-bad-pyrmont?cid=4pp",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/sonstiges-dokumente/08-benutzungsordnung-fuer-die-stadtbibliothek-bad-pyrmont.pdf?cid=49j",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/sonstiges-dokumente/11-gebuehrenordnung-fuer-die-stadtbibliothek-bad-pyrmont.pdf?cid=49s",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-badpyrmont.de/themen/wirtschaft-steuern/wirtschaftsfoerderung/medizinische-versorgung-in-bad-pyrmont/richtlinie-zur-foerderung-und-reduzierung-der-medizinischen-versorgung-in-der-stadt-bad-pyrmont-1.-aenderung.pdf?cid=wyd",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-badpyrmont.de/themen/wirtschaft-steuern/wirtschaftsfoerderung/medizinische-versorgung-in-bad-pyrmont/antrag-auf-foerderung-gemaess-der-richtlinie-zur-foerderung-der-ansiedlung-von-aerztinnen-und-aerzten-beschreibbar.pdf?cid=wz1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/steuern-dokumente/1-vergnuegungssteuersatzung-ab-01.01.2026.pdf?cid=yc7",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-badpyrmont.de/service/ortsrecht/haushalt-dokumente/haushaltsplan-stadt-2021.pdf?cid=dqp",
+      "ergebnis": "Regel: GrSt B 2021: 405"
+    }
+  ],
+  "lauf": "2026-12-17T12:44:54.733Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 365
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 405
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 405
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 405
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 405
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 405
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 435
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 456
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "gemeinde": {
+    "ags": "03255027",
+    "name": "Lenne",
+    "landkreis": "Holzminden"
+  },
+  "websites": [
+    "http://www.eschershausen-stadtoldendorf.de",
+    "http://www.stadtoldendorf.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03255027",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 444,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://eschershausen-stadtoldendorf.de/wp-content/uploads/2026/09/Amtsblatt-Nr.-06-2026-vom-01.09.2026.pdf",
+          "abgerufen": "2026-12-17T12:46:09.066Z",
+          "sha256": "79eccf30a30b747e178b39f0aa92921aca6365ea705add47a1327ac554553b82",
+          "mime": "application/pdf",
+          "bytes": 110699,
+          "archivpfad": "archiv/79/79eccf30a30b747e178b39f0aa92921aca6365ea705add47a1327ac554553b82.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 444 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03255027",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://eschershausen-stadtoldendorf.de/wp-content/uploads/2026/09/Amtsblatt-Nr.-06-2026-vom-01.09.2026.pdf",
+          "abgerufen": "2026-12-17T12:46:09.066Z",
+          "sha256": "79eccf30a30b747e178b39f0aa92921aca6365ea705add47a1327ac554553b82",
+          "mime": "application/pdf",
+          "bytes": 110699,
+          "archivpfad": "archiv/79/79eccf30a30b747e178b39f0aa92921aca6365ea705add47a1327ac554553b82.pdf"
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 300 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03255027",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2026,
+        "wert": 350,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://eschershausen-stadtoldendorf.de/wp-content/uploads/2026/10/Amtsblatt-Nr.-07-2026-vom-30.10.2026.pdf",
+            "abgerufen": "2026-12-17T12:46:07.885Z",
+            "sha256": "bc0baf3b3c11f963665ceeefe18f7f56aa3edbc75a6542a873eda8c21451d6ca",
+            "mime": "application/pdf",
+            "bytes": 808790,
+            "archivpfad": "archiv/bc/bc0baf3b3c11f963665ceeefe18f7f56aa3edbc75a6542a873eda8c21451d6ca.pdf"
+          },
+          "seite": 3,
+          "zitat": "Gewerbesteuer 350 v. H.",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      },
+      {
+        "ags": "03255027",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2026,
+        "wert": 375,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://eschershausen-stadtoldendorf.de/wp-content/uploads/2026/09/Amtsblatt-Nr.-06-2026-vom-01.09.2026.pdf",
+            "abgerufen": "2026-12-17T12:46:09.066Z",
+            "sha256": "79eccf30a30b747e178b39f0aa92921aca6365ea705add47a1327ac554553b82",
+            "mime": "application/pdf",
+            "bytes": 110699,
+            "archivpfad": "archiv/79/79eccf30a30b747e178b39f0aa92921aca6365ea705add47a1327ac554553b82.pdf"
+          },
+          "seite": 3,
+          "zitat": "Gewerbesteuer 375 v. H.",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      },
+      {
+        "ags": "03255027",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2026,
+        "wert": 350,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://eschershausen-stadtoldendorf.de/wp-content/uploads/2026/06/Amtsblatt-Nr-04-2026-vom-11.06.2026.pdf",
+            "abgerufen": "2026-12-17T12:46:10.995Z",
+            "sha256": "117db6830f3999c7500a4dd2968b1f953a143e1dc26007905a327db8d3fa6eb5",
+            "mime": "application/pdf",
+            "bytes": 427182,
+            "archivpfad": "archiv/11/117db6830f3999c7500a4dd2968b1f953a143e1dc26007905a327db8d3fa6eb5.pdf"
+          },
+          "seite": 3,
+          "zitat": "Gewerbesteuer 350 v. H.",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      },
+      {
+        "ags": "03255027",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2026,
+        "wert": 350,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://eschershausen-stadtoldendorf.de/wp-content/uploads/2026/04/Amtsblatt-Nr.-03-2026-vom-24.04.2026.pdf",
+            "abgerufen": "2026-12-17T12:46:12.204Z",
+            "sha256": "dddb594e044170a75eafb396b40b5a65a505c5642210de3a08ea3fe914d25ec4",
+            "mime": "application/pdf",
+            "bytes": 3336034,
+            "archivpfad": "archiv/92/9257c2b92a4caacb7ebd8299777106ff35d7b228488e4956d8dbf467f9380384.pdf",
+            "auszug": {
+              "seiten": [
+                5
+              ],
+              "sha256": "9257c2b92a4caacb7ebd8299777106ff35d7b228488e4956d8dbf467f9380384"
+            }
+          },
+          "seite": 5,
+          "zitat": "Gewerbesteuer 350 v. H.",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "http://www.eschershausen-stadtoldendorf.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.stadtoldendorf.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://samtgemeindeverwaltung.de/wp-content/uploads/2025/07/Bekanntmachung-Auftragsvergabe-Trockenbau.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://samtgemeindeverwaltung.de/wp-content/uploads/2025/07/Bekanntmachung-Auftragsvergabe-Abbruch-Rohbau-Putz.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://samtgemeindeverwaltung.de/wp-content/uploads/2025/07/Bekanntmachung-Auftragsvergabe-Elektro.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://samtgemeindeverwaltung.de/wp-content/uploads/2025/07/Bekanntmachung-Auftragsvergabe-Estrich-Fliesen-Beton.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://eschershausen-stadtoldendorf.de/wp-content/uploads/2026/09/Wahlbekanntmachung-Stichwahl.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://eschershausen-stadtoldendorf.de/wp-content/uploads/2026/09/AllgemeinBekanntmachung-10.09.2026-BP039_Bekanntmachung_Auslegung_%C2%A7%C2%A73242-BP039_Bekanntmach.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://eschershausen-stadtoldendorf.de/wp-content/uploads/2026/09/CSX-21-Bekanntmachung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://eschershausen-stadtoldendorf.de/wp-content/uploads/2026/09/VVB-121-Bekanntmachung-Oeffentliche-Ausschreibung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://eschershausen-stadtoldendorf.de/wp-content/uploads/2026/12/Amtsblatt-Nr.-08-2026-vom-17.12.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://eschershausen-stadtoldendorf.de/wp-content/uploads/2026/10/Amtsblatt-Nr.-07-2026-vom-30.10.2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: mehrdeutig"
+    },
+    {
+      "url": "https://eschershausen-stadtoldendorf.de/wp-content/uploads/2026/09/Amtsblatt-Nr.-06-2026-vom-01.09.2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 300"
+    },
+    {
+      "url": "https://eschershausen-stadtoldendorf.de/wp-content/uploads/2026/07/Amtsblatt-Nr.-05-2026-vom-13.07.2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: mehrdeutig"
+    },
+    {
+      "url": "https://eschershausen-stadtoldendorf.de/wp-content/uploads/2026/06/Amtsblatt-Nr-04-2026-vom-11.06.2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: mehrdeutig"
+    },
+    {
+      "url": "https://eschershausen-stadtoldendorf.de/wp-content/uploads/2026/04/Amtsblatt-Nr.-03-2026-vom-24.04.2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: mehrdeutig"
+    },
+    {
+      "url": "https://eschershausen-stadtoldendorf.de/wp-content/uploads/2026/04/Amtsblatt-Nr.-02-2026-vom-09.04.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:46:15.774Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 194
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 300
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "gemeinde": {
+    "ags": "03151018",
+    "name": "Müden (Aller)",
+    "landkreis": "Gifhorn"
+  },
+  "websites": [
+    "http://www.sg-meinersen.de/",
+    "https://www.sg-meinersen.de/samtgemeinde/gemeinde-mueden-aller"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.sg-meinersen.de/",
+      "ergebnis": "8 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.sg-meinersen.de/samtgemeinde/gemeinde-mueden-aller",
+      "ergebnis": "8 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.sg-meinersen.de/PDF/Dorfentwicklungsplan_M%C3%BCden_Bekanntmachung.PDF?ObjSvrID=4019&ObjID=1016&ObjLa=1&Ext=PDF&WTR=1&_ts=1722323714",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.sg-meinersen.de/output/download.php?fid=4019.1021.1.DOCX",
+      "ergebnis": "übersprungen (200 application/vnd.openxmlformats-officedocument.wordprocessingml.document)"
+    },
+    {
+      "url": "https://www.sg-meinersen.de/output/download.php?fid=4019.1022.1.PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-meinersen.de/output/download.php?fid=4019.105.1.PDF",
+      "ergebnis": "übersprungen (403 text/html)"
+    },
+    {
+      "url": "https://www.sg-meinersen.de/output/download.php?fid=4019.2612.1.PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-meinersen.de/output/download.php?fid=4019.2610.1.PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-meinersen.de/output/download.php?fid=4019.139.1.PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sg-meinersen.de/output/download.php?fid=4019.140.1.PDF",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:33:59.114Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 330
+    }
+  ]
+}

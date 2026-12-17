@@ -1,0 +1,708 @@
+{
+  "gemeinde": {
+    "ags": "03355001",
+    "name": "Adendorf",
+    "landkreis": "Lüneburg"
+  },
+  "websites": [
+    "http://www.adendorf.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03355001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 405,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.adendorf.de/1/wp-content/uploads/2022/12/Haushalt2023.pdf",
+          "abgerufen": "2026-12-17T12:54:41.187Z",
+          "sha256": "031a484669343bf99d72cb91f5699375f2a9cfa2401a868bbf1d33d86882622f",
+          "mime": "application/pdf",
+          "bytes": 4948552,
+          "archivpfad": "archiv/70/707c168ca9ad56145754bb7194fa8e5928486ea5bb5cdbb1eafe119622d443f7.pdf",
+          "auszug": {
+            "seiten": [
+              14,
+              49
+            ],
+            "sha256": "707c168ca9ad56145754bb7194fa8e5928486ea5bb5cdbb1eafe119622d443f7"
+          }
+        },
+        "seite": 14,
+        "zitat": "Gewerbesteuer 405 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03355001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 405,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.adendorf.de/1/wp-content/uploads/2024/05/Haushalt-2024.pdf",
+          "abgerufen": "2026-12-17T12:54:23.210Z",
+          "sha256": "fbd3d27b9d50213aa10d10a8c076c19846057f9866ce6e6971023be38f795f69",
+          "mime": "application/pdf",
+          "bytes": 5484456,
+          "archivpfad": "archiv/ad/ad2608e8ca40e6771536eb7edb562011617f221f8b56504dd3e72e5e317821b9.pdf",
+          "auszug": {
+            "seiten": [
+              16,
+              51
+            ],
+            "sha256": "ad2608e8ca40e6771536eb7edb562011617f221f8b56504dd3e72e5e317821b9"
+          }
+        },
+        "seite": 16,
+        "zitat": "Gewerbesteuer 405 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03355001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 405,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.adendorf.de/1/wp-content/uploads/2024/12/2025-Haushalt.pdf",
+          "abgerufen": "2026-12-17T12:54:21.455Z",
+          "sha256": "61bcbd46da7e8f84d5162def40c74e868d5d76c5e098ca3b36e1688bb28ba74a",
+          "mime": "application/pdf",
+          "bytes": 5110260,
+          "archivpfad": "archiv/cf/cf560d33205a04712b881defed44a584a6c8586873415699cac6e931b9bf5721.pdf",
+          "auszug": {
+            "seiten": [
+              16,
+              53
+            ],
+            "sha256": "cf560d33205a04712b881defed44a584a6c8586873415699cac6e931b9bf5721"
+          }
+        },
+        "seite": 16,
+        "zitat": "Gewerbesteuer 405 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03355001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 405,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.adendorf.de/1/wp-content/uploads/2025/12/2026-Haushalt.pdf",
+          "abgerufen": "2026-12-17T12:54:16.981Z",
+          "sha256": "f9d3bfb8622ff8d603e52e54fc6d18c34ef38fc9d7e2c868f9a8e4671b31ce87",
+          "mime": "application/pdf",
+          "bytes": 6891271,
+          "archivpfad": "archiv/b7/b7448aa3c501aaa545aad0e9bbe6c01ef4d8883e14acfe9bfa976cbe8c7c5b45.pdf",
+          "auszug": {
+            "seiten": [
+              16,
+              54
+            ],
+            "sha256": "b7448aa3c501aaa545aad0e9bbe6c01ef4d8883e14acfe9bfa976cbe8c7c5b45"
+          }
+        },
+        "seite": 16,
+        "zitat": "Gewerbesteuer 405 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03355001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2017,
+      "wert": 315,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.adendorf.de/1/wp-content/uploads/2025/12/2026-Haushalt.pdf",
+          "abgerufen": "2026-12-17T12:54:16.981Z",
+          "sha256": "f9d3bfb8622ff8d603e52e54fc6d18c34ef38fc9d7e2c868f9a8e4671b31ce87",
+          "mime": "application/pdf",
+          "bytes": 6891271,
+          "archivpfad": "archiv/b7/b7448aa3c501aaa545aad0e9bbe6c01ef4d8883e14acfe9bfa976cbe8c7c5b45.pdf",
+          "auszug": {
+            "seiten": [
+              16,
+              54
+            ],
+            "sha256": "b7448aa3c501aaa545aad0e9bbe6c01ef4d8883e14acfe9bfa976cbe8c7c5b45"
+          }
+        },
+        "seite": 54,
+        "zitat": "Grundsteuer A und B betrugen seit dem 1. Januar 2005 einheitlich 315 %",
+        "jahresangabe": "Haushaltsjahr 2017"
+      }
+    },
+    {
+      "ags": "03355001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2018,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.adendorf.de/1/wp-content/uploads/2025/12/2026-Haushalt.pdf",
+          "abgerufen": "2026-12-17T12:54:16.981Z",
+          "sha256": "f9d3bfb8622ff8d603e52e54fc6d18c34ef38fc9d7e2c868f9a8e4671b31ce87",
+          "mime": "application/pdf",
+          "bytes": 6891271,
+          "archivpfad": "archiv/b7/b7448aa3c501aaa545aad0e9bbe6c01ef4d8883e14acfe9bfa976cbe8c7c5b45.pdf",
+          "auszug": {
+            "seiten": [
+              16,
+              54
+            ],
+            "sha256": "b7448aa3c501aaa545aad0e9bbe6c01ef4d8883e14acfe9bfa976cbe8c7c5b45"
+          }
+        },
+        "seite": 54,
+        "zitat": "Grundsteuer A auf 400 %",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03355001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2022,
+      "wert": 315,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.adendorf.de/1/wp-content/uploads/2022/12/Haushalt2023.pdf",
+          "abgerufen": "2026-12-17T12:54:41.187Z",
+          "sha256": "031a484669343bf99d72cb91f5699375f2a9cfa2401a868bbf1d33d86882622f",
+          "mime": "application/pdf",
+          "bytes": 4948552,
+          "archivpfad": "archiv/70/707c168ca9ad56145754bb7194fa8e5928486ea5bb5cdbb1eafe119622d443f7.pdf",
+          "auszug": {
+            "seiten": [
+              14,
+              49
+            ],
+            "sha256": "707c168ca9ad56145754bb7194fa8e5928486ea5bb5cdbb1eafe119622d443f7"
+          }
+        },
+        "seite": 49,
+        "zitat": "Grundsteuer A und B betrugen seit dem 1. Januar 2005 einheitlich 315 %",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03355001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.adendorf.de/1/wp-content/uploads/2024/12/2025-Haushalt.pdf",
+          "abgerufen": "2026-12-17T12:54:21.455Z",
+          "sha256": "61bcbd46da7e8f84d5162def40c74e868d5d76c5e098ca3b36e1688bb28ba74a",
+          "mime": "application/pdf",
+          "bytes": 5110260,
+          "archivpfad": "archiv/cf/cf560d33205a04712b881defed44a584a6c8586873415699cac6e931b9bf5721.pdf",
+          "auszug": {
+            "seiten": [
+              16,
+              53
+            ],
+            "sha256": "cf560d33205a04712b881defed44a584a6c8586873415699cac6e931b9bf5721"
+          }
+        },
+        "seite": 16,
+        "zitat": "Grundsteuer A) 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03355001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.adendorf.de/1/wp-content/uploads/2025/12/2026-Haushalt.pdf",
+          "abgerufen": "2026-12-17T12:54:16.981Z",
+          "sha256": "f9d3bfb8622ff8d603e52e54fc6d18c34ef38fc9d7e2c868f9a8e4671b31ce87",
+          "mime": "application/pdf",
+          "bytes": 6891271,
+          "archivpfad": "archiv/b7/b7448aa3c501aaa545aad0e9bbe6c01ef4d8883e14acfe9bfa976cbe8c7c5b45.pdf",
+          "auszug": {
+            "seiten": [
+              16,
+              54
+            ],
+            "sha256": "b7448aa3c501aaa545aad0e9bbe6c01ef4d8883e14acfe9bfa976cbe8c7c5b45"
+          }
+        },
+        "seite": 16,
+        "zitat": "Grundsteuer A) 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03355001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2017,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.adendorf.de/1/wp-content/uploads/2025/12/2026-Haushalt.pdf",
+          "abgerufen": "2026-12-17T12:54:16.981Z",
+          "sha256": "f9d3bfb8622ff8d603e52e54fc6d18c34ef38fc9d7e2c868f9a8e4671b31ce87",
+          "mime": "application/pdf",
+          "bytes": 6891271,
+          "archivpfad": "archiv/b7/b7448aa3c501aaa545aad0e9bbe6c01ef4d8883e14acfe9bfa976cbe8c7c5b45.pdf",
+          "auszug": {
+            "seiten": [
+              16,
+              54
+            ],
+            "sha256": "b7448aa3c501aaa545aad0e9bbe6c01ef4d8883e14acfe9bfa976cbe8c7c5b45"
+          }
+        },
+        "seite": 54,
+        "zitat": "Grundsteuer B von 350 %",
+        "jahresangabe": "Haushaltsjahr 2017"
+      }
+    },
+    {
+      "ags": "03355001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2018,
+      "wert": 439,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.adendorf.de/1/wp-content/uploads/2025/12/2026-Haushalt.pdf",
+          "abgerufen": "2026-12-17T12:54:16.981Z",
+          "sha256": "f9d3bfb8622ff8d603e52e54fc6d18c34ef38fc9d7e2c868f9a8e4671b31ce87",
+          "mime": "application/pdf",
+          "bytes": 6891271,
+          "archivpfad": "archiv/b7/b7448aa3c501aaa545aad0e9bbe6c01ef4d8883e14acfe9bfa976cbe8c7c5b45.pdf",
+          "auszug": {
+            "seiten": [
+              16,
+              54
+            ],
+            "sha256": "b7448aa3c501aaa545aad0e9bbe6c01ef4d8883e14acfe9bfa976cbe8c7c5b45"
+          }
+        },
+        "seite": 54,
+        "zitat": "Grundsteuer B in 2025 mit 2,18 Mio. Euro im Gegensatz zum Jahr 2024 angepasst (2024 = 1,98 Mio. Euro). Im Jahr 2023 war die Erhöhung des Hebesatzes auf 439 %",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03355001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2022,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.adendorf.de/1/wp-content/uploads/2022/12/Haushalt2023.pdf",
+          "abgerufen": "2026-12-17T12:54:41.187Z",
+          "sha256": "031a484669343bf99d72cb91f5699375f2a9cfa2401a868bbf1d33d86882622f",
+          "mime": "application/pdf",
+          "bytes": 4948552,
+          "archivpfad": "archiv/70/707c168ca9ad56145754bb7194fa8e5928486ea5bb5cdbb1eafe119622d443f7.pdf",
+          "auszug": {
+            "seiten": [
+              14,
+              49
+            ],
+            "sha256": "707c168ca9ad56145754bb7194fa8e5928486ea5bb5cdbb1eafe119622d443f7"
+          }
+        },
+        "seite": 49,
+        "zitat": "Grundsteuer B von 350 %",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03355001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 439,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.adendorf.de/1/wp-content/uploads/2024/05/Haushalt-2024.pdf",
+          "abgerufen": "2026-12-17T12:54:23.210Z",
+          "sha256": "fbd3d27b9d50213aa10d10a8c076c19846057f9866ce6e6971023be38f795f69",
+          "mime": "application/pdf",
+          "bytes": 5484456,
+          "archivpfad": "archiv/ad/ad2608e8ca40e6771536eb7edb562011617f221f8b56504dd3e72e5e317821b9.pdf",
+          "auszug": {
+            "seiten": [
+              16,
+              51
+            ],
+            "sha256": "ad2608e8ca40e6771536eb7edb562011617f221f8b56504dd3e72e5e317821b9"
+          }
+        },
+        "seite": 16,
+        "zitat": "(Grundsteuer B) 439 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03355001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 490,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.adendorf.de/1/wp-content/uploads/2024/12/2025-Haushalt.pdf",
+          "abgerufen": "2026-12-17T12:54:21.455Z",
+          "sha256": "61bcbd46da7e8f84d5162def40c74e868d5d76c5e098ca3b36e1688bb28ba74a",
+          "mime": "application/pdf",
+          "bytes": 5110260,
+          "archivpfad": "archiv/cf/cf560d33205a04712b881defed44a584a6c8586873415699cac6e931b9bf5721.pdf",
+          "auszug": {
+            "seiten": [
+              16,
+              53
+            ],
+            "sha256": "cf560d33205a04712b881defed44a584a6c8586873415699cac6e931b9bf5721"
+          }
+        },
+        "seite": 16,
+        "zitat": "(Grundsteuer B) 490 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03355001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 490,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.adendorf.de/1/wp-content/uploads/2025/12/2026-Haushalt.pdf",
+          "abgerufen": "2026-12-17T12:54:16.981Z",
+          "sha256": "f9d3bfb8622ff8d603e52e54fc6d18c34ef38fc9d7e2c868f9a8e4671b31ce87",
+          "mime": "application/pdf",
+          "bytes": 6891271,
+          "archivpfad": "archiv/b7/b7448aa3c501aaa545aad0e9bbe6c01ef4d8883e14acfe9bfa976cbe8c7c5b45.pdf",
+          "auszug": {
+            "seiten": [
+              16,
+              54
+            ],
+            "sha256": "b7448aa3c501aaa545aad0e9bbe6c01ef4d8883e14acfe9bfa976cbe8c7c5b45"
+          }
+        },
+        "seite": 16,
+        "zitat": "(Grundsteuer B) 490 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03355001",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2024,
+        "wert": 315,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.adendorf.de/1/wp-content/uploads/2024/12/2025-Haushalt.pdf",
+            "abgerufen": "2026-12-17T12:54:21.455Z",
+            "sha256": "61bcbd46da7e8f84d5162def40c74e868d5d76c5e098ca3b36e1688bb28ba74a",
+            "mime": "application/pdf",
+            "bytes": 5110260,
+            "archivpfad": "archiv/cf/cf560d33205a04712b881defed44a584a6c8586873415699cac6e931b9bf5721.pdf",
+            "auszug": {
+              "seiten": [
+                16,
+                53
+              ],
+              "sha256": "cf560d33205a04712b881defed44a584a6c8586873415699cac6e931b9bf5721"
+            }
+          },
+          "seite": 53,
+          "zitat": "Grundsteuer A und B betrugen seit dem 1. Januar 2005 einheitlich 315 %",
+          "jahresangabe": "Haushaltsjahr 2024"
+        }
+      },
+      {
+        "ags": "03355001",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2024,
+        "wert": 400,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.adendorf.de/1/wp-content/uploads/2024/05/Haushalt-2024.pdf",
+            "abgerufen": "2026-12-17T12:54:23.210Z",
+            "sha256": "fbd3d27b9d50213aa10d10a8c076c19846057f9866ce6e6971023be38f795f69",
+            "mime": "application/pdf",
+            "bytes": 5484456,
+            "archivpfad": "archiv/ad/ad2608e8ca40e6771536eb7edb562011617f221f8b56504dd3e72e5e317821b9.pdf",
+            "auszug": {
+              "seiten": [
+                16,
+                51
+              ],
+              "sha256": "ad2608e8ca40e6771536eb7edb562011617f221f8b56504dd3e72e5e317821b9"
+            }
+          },
+          "seite": 16,
+          "zitat": "Grundsteuer A) 400 v.H.",
+          "jahresangabe": "Haushaltsjahr 2024"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03355001",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2023,
+        "wert": 350,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.adendorf.de/1/wp-content/uploads/2024/05/Haushalt-2024.pdf",
+            "abgerufen": "2026-12-17T12:54:23.210Z",
+            "sha256": "fbd3d27b9d50213aa10d10a8c076c19846057f9866ce6e6971023be38f795f69",
+            "mime": "application/pdf",
+            "bytes": 5484456,
+            "archivpfad": "archiv/ad/ad2608e8ca40e6771536eb7edb562011617f221f8b56504dd3e72e5e317821b9.pdf",
+            "auszug": {
+              "seiten": [
+                16,
+                51
+              ],
+              "sha256": "ad2608e8ca40e6771536eb7edb562011617f221f8b56504dd3e72e5e317821b9"
+            }
+          },
+          "seite": 51,
+          "zitat": "Grundsteuer B von 350 %",
+          "jahresangabe": "Haushaltsjahr 2023"
+        }
+      },
+      {
+        "ags": "03355001",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2023,
+        "wert": 439,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.adendorf.de/1/wp-content/uploads/2022/12/Haushalt2023.pdf",
+            "abgerufen": "2026-12-17T12:54:41.187Z",
+            "sha256": "031a484669343bf99d72cb91f5699375f2a9cfa2401a868bbf1d33d86882622f",
+            "mime": "application/pdf",
+            "bytes": 4948552,
+            "archivpfad": "archiv/70/707c168ca9ad56145754bb7194fa8e5928486ea5bb5cdbb1eafe119622d443f7.pdf",
+            "auszug": {
+              "seiten": [
+                14,
+                49
+              ],
+              "sha256": "707c168ca9ad56145754bb7194fa8e5928486ea5bb5cdbb1eafe119622d443f7"
+            }
+          },
+          "seite": 14,
+          "zitat": "(Grundsteuer B) 439 v.H.",
+          "jahresangabe": "Haushaltsjahr 2023"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03355001",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2023,
+        "wert": 315,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.adendorf.de/1/wp-content/uploads/2024/05/Haushalt-2024.pdf",
+            "abgerufen": "2026-12-17T12:54:23.210Z",
+            "sha256": "fbd3d27b9d50213aa10d10a8c076c19846057f9866ce6e6971023be38f795f69",
+            "mime": "application/pdf",
+            "bytes": 5484456,
+            "archivpfad": "archiv/ad/ad2608e8ca40e6771536eb7edb562011617f221f8b56504dd3e72e5e317821b9.pdf",
+            "auszug": {
+              "seiten": [
+                16,
+                51
+              ],
+              "sha256": "ad2608e8ca40e6771536eb7edb562011617f221f8b56504dd3e72e5e317821b9"
+            }
+          },
+          "seite": 51,
+          "zitat": "Grundsteuer A und B betrugen seit dem 1. Januar 2005 einheitlich 315 %",
+          "jahresangabe": "Haushaltsjahr 2023"
+        }
+      },
+      {
+        "ags": "03355001",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2023,
+        "wert": 400,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.adendorf.de/1/wp-content/uploads/2022/12/Haushalt2023.pdf",
+            "abgerufen": "2026-12-17T12:54:41.187Z",
+            "sha256": "031a484669343bf99d72cb91f5699375f2a9cfa2401a868bbf1d33d86882622f",
+            "mime": "application/pdf",
+            "bytes": 4948552,
+            "archivpfad": "archiv/70/707c168ca9ad56145754bb7194fa8e5928486ea5bb5cdbb1eafe119622d443f7.pdf",
+            "auszug": {
+              "seiten": [
+                14,
+                49
+              ],
+              "sha256": "707c168ca9ad56145754bb7194fa8e5928486ea5bb5cdbb1eafe119622d443f7"
+            }
+          },
+          "seite": 14,
+          "zitat": "Grundsteuer A) 400 v.H.",
+          "jahresangabe": "Haushaltsjahr 2023"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "http://www.adendorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.adendorf.de/1/wp-content/uploads/2026/06/2026-1.-Nachtragshaushalt.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.adendorf.de/1/wp-content/uploads/2025/12/2026-Haushalt.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 490, 2017: 350, 2018: 439"
+    },
+    {
+      "url": "https://www.adendorf.de/1/wp-content/uploads/2025/09/2025-2.-Nachtragshaushalt.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.adendorf.de/1/wp-content/uploads/2025/03/2025-1.-Nachtragshaushalt.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.adendorf.de/1/wp-content/uploads/2024/12/2025-Haushalt.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 490, 2024: mehrdeutig, 2018: 439"
+    },
+    {
+      "url": "https://www.adendorf.de/1/wp-content/uploads/2024/05/Haushalt-2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 439, 2023: 350, 2018: 439"
+    },
+    {
+      "url": "https://www.adendorf.de/1/wp-content/uploads/2023/05/1.-Nachtragshaushalt-2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.adendorf.de/1/wp-content/uploads/2022/12/Haushalt2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 439, 2022: 350, 2018: 439"
+    },
+    {
+      "url": "https://www.adendorf.de/1/wp-content/uploads/2024/10/entwaesserungsabgabensatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.adendorf.de/1/wp-content/uploads/2023/06/Beherbergungssteuer_Satzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.adendorf.de/1/wp-content/uploads/2024/01/Zweitwohnungssteuersatzung_zum_01072023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.adendorf.de/1/wp-content/uploads/2024/01/Zweitwohnungssteuersatzung-Adendorf.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "http://www.adendorf.de/1/wp-content/uploads/2026/04/hundesteuersatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.adendorf.de/1/wp-content/uploads/2023/06/Beherbergungssteuer_Formular_Steuererklaerung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.adendorf.de/1/wp-content/uploads/2023/06/Beherbergungssteuer_FAQ.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:54:47.283Z",
+  "abgleich": [
+    {
+      "jahr": 2017,
+      "status": "neu",
+      "gefunden": 350
+    },
+    {
+      "jahr": 2018,
+      "status": "abweichend",
+      "erwartet": 400,
+      "gefunden": 439
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "abweichend",
+      "erwartet": 400,
+      "gefunden": 350
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 439
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 439
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 490
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 490
+    }
+  ]
+}

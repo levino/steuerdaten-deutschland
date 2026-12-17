@@ -1,0 +1,70 @@
+{
+  "gemeinde": {
+    "ags": "03256010",
+    "name": "Hassel (Weser)",
+    "landkreis": "Nienburg (Weser)"
+  },
+  "websites": [
+    "http://www.hoya-weser.de/",
+    "https://www.hassel-weser.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.hoya-weser.de/",
+      "ergebnis": "1 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.hassel-weser.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.grafschaft-hoya.de/medien/dokumente/telefonverzeichnis_samtgemeinde_grafschaft_hoya_stand_01_dezember_2026.pdf?20261207100426",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:46:21.995Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 210
+    }
+  ]
+}

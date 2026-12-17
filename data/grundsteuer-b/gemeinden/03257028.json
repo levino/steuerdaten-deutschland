@@ -1,0 +1,194 @@
+{
+  "gemeinde": {
+    "ags": "03257028",
+    "name": "Obernkirchen",
+    "landkreis": "Schaumburg"
+  },
+  "websites": [
+    "https://www.obernkirchen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03257028",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 415,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.obernkirchen.de/downloads/datei/ZDMzZmRkYjFlYjEzYTdlNGN4STJhb1ZqbDFvK3RuWm1qdDdZdG5WazM3WGQzNnNtL1loUWlkbTA3UHFUckJNcVp0QlhpRy9WM3pRR3lPQVN0WXBZZFcvWVV0S3FwSVRUakdWM2RnbzY2bW9XenplMUlFejZHdk9VMnczaU1RZklaaE5oeENwNk0wRDA0Yjl6V3FQZ0ZKQ2Eza3gyRWtMNkovQXlmUT09",
+          "abgerufen": "2026-12-17T12:48:12.431Z",
+          "sha256": "fcae23a4ca2b77c0db0ba940f1970283953e9709b5d31c10101bc0af1d96e7be",
+          "mime": "application/pdf",
+          "bytes": 46326,
+          "archivpfad": "archiv/fc/fcae23a4ca2b77c0db0ba940f1970283953e9709b5d31c10101bc0af1d96e7be.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 415 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03257028",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 270,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.obernkirchen.de/downloads/datei/MjU0OTU2OTliYjU2MWIwM3VteTh0UlZGZStBYktxM2lzOGwrOEN6RzVBbkNQTnBFbk0ybDhIWmZBd0xGajBtUTZkeW4rMyt0amVDS1l3WmZpb3lpcEtEVTR6a2FoKzgrMnJ2MWF0dG0vVVJOMlNjT3g5TEtEZUoxdGlTVWUyNzdncWxBTVpocjh2b1pNVnJCUUtWSHZRYm11S2R0UkxQUGhLNUhVQT09",
+          "abgerufen": "2026-12-17T12:48:15.051Z",
+          "sha256": "a1acc5ce4c78816c2042c3e33f8ecd21ee3e5987a93e7290d3859606c9d41a06",
+          "mime": "application/pdf",
+          "bytes": 3787360,
+          "archivpfad": "archiv/f4/f4a893f503df3cf5ca67f212b371fc1ca377bd454c3c68672cd6a9b2675b3db8.pdf",
+          "auszug": {
+            "seiten": [
+              45
+            ],
+            "sha256": "f4a893f503df3cf5ca67f212b371fc1ca377bd454c3c68672cd6a9b2675b3db8"
+          }
+        },
+        "seite": 45,
+        "zitat": "Grundsteuer A 270 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03257028",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 270,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.obernkirchen.de/downloads/datei/MjU0OTU2OTliYjU2MWIwM3VteTh0UlZGZStBYktxM2lzOGwrOEN6RzVBbkNQTnBFbk0ybDhIWmZBd0xGajBtUTZkeW4rMyt0amVDS1l3WmZpb3lpcEtEVTR6a2FoKzgrMnJ2MWF0dG0vVVJOMlNjT3g5TEtEZUoxdGlTVWUyNzdncWxBTVpocjh2b1pNVnJCUUtWSHZRYm11S2R0UkxQUGhLNUhVQT09",
+          "abgerufen": "2026-12-17T12:48:15.051Z",
+          "sha256": "a1acc5ce4c78816c2042c3e33f8ecd21ee3e5987a93e7290d3859606c9d41a06",
+          "mime": "application/pdf",
+          "bytes": 3787360,
+          "archivpfad": "archiv/f4/f4a893f503df3cf5ca67f212b371fc1ca377bd454c3c68672cd6a9b2675b3db8.pdf",
+          "auszug": {
+            "seiten": [
+              45
+            ],
+            "sha256": "f4a893f503df3cf5ca67f212b371fc1ca377bd454c3c68672cd6a9b2675b3db8"
+          }
+        },
+        "seite": 45,
+        "zitat": "Grundsteuer B 270 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.obernkirchen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.obernkirchen.de/downloads/datei/ZDMzZmRkYjFlYjEzYTdlNGN4STJhb1ZqbDFvK3RuWm1qdDdZdG5WazM3WGQzNnNtL1loUWlkbTA3UHFUckJNcVp0QlhpRy9WM3pRR3lPQVN0WXBZZFcvWVV0S3FwSVRUakdWM2RnbzY2bW9XenplMUlFejZHdk9VMnczaU1RZklaaE5oeENwNk0wRDA0Yjl6V3FQZ0ZKQ2Eza3gyRWtMNkovQXlmUT09",
+      "ergebnis": "Regel: GrSt B 2025: mehrdeutig"
+    },
+    {
+      "url": "https://www.obernkirchen.de/downloads/datei/NTJiNjBkN2NlYjVjNjc5YVlpZitlbHMwVnpWTFZUWXdadnBVeXIyeFgwdUMrVDlvVG0rb0dxcERBNGxjQ0ZzVzNBMUtBMFR5Rm1GeHN2NG5XT1pSaWZ0K29JMWhjdngweCtWS1pZelcvS0VCVTN1aDVVbGFhRFVCdHBIRXFHZ2ViRy84bmVvekc2OHp5azNNSTRPUVlkN1VoTzY0TW1uOGZqWWJiUT09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.obernkirchen.de/downloads/datei/OWQ2OThlM2VlYTQwNDBiM1prQk92YVR2RGJMRTlSN2t2OHpJSnhuSm9UVWJ2Wnl1T3BCbWtNWjdsWUdBcEI0R3JwQzVzK2FBZGl6TWw2SDA5c1UxQkxVSlljOFRQOWRyZitmSGJqN1VQRFhHSktQT3ZOT2YxUzJyYWVqdGE0T0xhSFh0MlRmMytHaGc2QWhyNVkyQUpoSndGT0E0bWNLckVZT1ljNDBGbkNhVmdlMzZxNDUxUkdVS0pWR2UrVlJWbU5saHloaWdZVGVkaXAzbw",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.obernkirchen.de/downloads/datei/NmY1NjBiYmI5NzI0ZjhmM0ZiNWJYNXBTU0s2ejhnU2VGakMxVVl1dWVLWnFtckVYbktjV2EyMTkvN292Q3NIeTFaWk5QcWFaVFJHTGdTcnQ4K1pyVlYyTE1vdTNibzdjVHFabHMyT3Fza3ZmNVlrMXFEMTFxdmRZMGZtcE9MZUEzbjlGVUUySlBBcjY0b1BVZ3RCVXpEVXdGWHg1cHBtYU1iNE42bmpWVDNYdGNoMHJjRWI2clFhLytIdHlzZ1FxT0M4WVBVbnptMWtzL1IvTVNyZEt3dW5VQmtncFdjV3ViSlFCTnc9PQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.obernkirchen.de/downloads/datei/NjExMWU1YjIzOTBmN2UwOXhwY0VkQTdKYnlUYldUSTdMU0RsNnFGQzZUTVBMTnZ1c2ZycGVJeW1uZWdQbzYxZ3lta1BIdkxkbisyUGJDemFYRFNBUCtQN3VPeTNFTXM3eUJkRUVlS2ZJVnVVOWFVNmFRaTlPMXQ3Z0JjOWJzOERlcDNYUGZ5UzZWRXlPVllzRC9EcTJjNE8vTVA0bTM5N0wyaHFwUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.obernkirchen.de/downloads/datei/ZGI1Zjk0ODhmMWNiOWYyNnhpR3Fna1NXaHkwOFFKNm4vZGF0K1dYTHNvZUE0UU1MU0tWc2x2RmZiVGxMQVBQaVdrQTY4SFhTVGJJNGUrclpaZDJXN1JGWWRPMG9sN2Nhd0lxQnQ1Z2tlbS9DcjRkT05pbTNWaER0aUplQjdKVW5VSTc3RjNmaEZpZUdYb2hvNTducEQzNkFtT0s4aTU1Sm1ENjlkNVg5aTB3cUk4V1dNQzFNVXFRb0wwaz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.obernkirchen.de/downloads/datei/NzZjY2Y4NDkxZmJkNWZmNU5KSExPZ2sxWnNSb0N1WmN5RmNSbVFUd01IY094cEZtRDQwYU9yZXlhMW1SKy9SL0RKYVNnTjNlQkVua0VPUUZ5TkRBTFNWS01EZFg2bm52L09QeG5FT2pmTWdGUFlqeWsrZ3QrRnNMcHV1aWhYSzhGQ1hQUEI3SmF1Zlg1SEhPOEtNZklJdHpmaXl1WVFYdkZvWm0wQ2lEVHU1MGtkaFlwTXVkbmx0ZzBBZzFseDJSRkJBMmxnSnBtYzZoMzRlbGxYYmQvTitwczZYRk80bkQwMG5KUUx6WGR2NGlOcklZSUlNQ2kyMVJNQk09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.obernkirchen.de/downloads/datei/MjFlNGFhOGJiZWZlNjM3ZlRJeU5uRWJxUmpQcjVydFQwMUZFNk1JeE9JNDd3SVJjYk5tWlF2b1JCSTRXRUdkcyt0RWtHR0dWc2xSUy9JRnpUVzhMbWtEdnlObDFwekpYcStkT0xoRWVIUDZYSnpmdXUzS3orYWV5QUgwMENSSTlxRE1saXV2MFBDZXp2ZGNhTmdYRDlNTWkvcEROMk91dllYb3JaU0VHalZQRTN6Wk5uZjllaXZaWHFuZFdZQnhDQTRXVWRhcjlPQlllRDNsMkpwT0dqdmJSckNicWY4RnVXQUV1WjN0eWZiNFFWNElnajUvRDlTUmNXTTg9",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.obernkirchen.de/downloads/datei/MjU0OTU2OTliYjU2MWIwM3VteTh0UlZGZStBYktxM2lzOGwrOEN6RzVBbkNQTnBFbk0ybDhIWmZBd0xGajBtUTZkeW4rMyt0amVDS1l3WmZpb3lpcEtEVTR6a2FoKzgrMnJ2MWF0dG0vVVJOMlNjT3g5TEtEZUoxdGlTVWUyNzdncWxBTVpocjh2b1pNVnJCUUtWSHZRYm11S2R0UkxQUGhLNUhVQT09",
+      "ergebnis": "Regel: GrSt B 2025: 270"
+    },
+    {
+      "url": "https://www.obernkirchen.de/downloads/datei/MDI1ZDc1ODExMGI1MDI2ZWVrbVNDYkkyL09XVGlrTUpVSE9NandWWVhoR0lFWkNUdU1BRVdoM3d0aDh5U21IMnlqQ290dHg3SjNORHRCcFhhelAxejZ3MlJuMk1qWkRjaG90LzhVeW1pY1NGWUxoS2VDY251ZXRBVUhWMUdnblUxTnpEVjBBcGFzU1FMV2hTWHBHYWtEVzNDY2k0dHo0R2JtS3F0K3BjZWgweXVqS2FnVC92WXVYMS9UYUpxa3NiSnJ4enBFZEZ2aDNubmgyZA",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.obernkirchen.de/downloads/datei/MjU3NGI4NjlkMGRlZjI1MldoTnRpM1NSOTd1MkloVVh4V1hlTkwyUjBZd1BIOGhJeUlBWmN2N0JoL1ZnV0sydStLTHhFSjdvdm5uYWNWNUtWd1hJZTIrSCtWeURna2MvenE1N1dHdjlEL3VXelM2UHhQT29NZ1VVaUk1aksxalNqR2hRZU9YdmxQa29aQ1V5cFROcDBVamNGU00rWlBaQXFyc3c3US9jOEtXTkVvMGRLRGJmak1VOTIvK1BzM0dzSHZTMlBKT2NXanJPOTVsQm5YMUo0ZmdjWmROTDdFeGswamR0dGFhb3hVV0FyQnk0a3E2OEUwcEptMUE9",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.obernkirchen.de/downloads/datei/MTk3OTIxNjZhNzA1MzhmY2RrL3NPOUFLbStFL0tXVUhVdEhOSmxTT21GaVFJYWJHZHlzY014My8rWWpVTzhWbC9oV3FHdmtsSmVKekVrUkVDQ0NJZlZEeUJlbnc1S1FheVpmNjZ0bW9aK0NYTGx5ZzhlU1I4ZnY4NlByL1orYVRTd1R5ZDVEMkdvSkRneTFaVTc1ekpBaDc1MzJ1YlJqRkNVcXhqUmJoMVZyaWZULzhaYkpvN1ZUdHY1NU5FSUV0bGYzVWVoYS9SSTBFeEtqck1zWXBaRDFuZEdIL2JKU1c1bHBBU2Vxc1d2ajRTR25oNFlZMU5GY2lqSUE9",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.obernkirchen.de/downloads/datei/YThmYzA1ODEwZGVhYmM5OG1TR3BFako4NmlEU01BQzBoNjYza1FxOFZxbFp3TS9oYkNxZEFSZldvakVRVktvRytXeTRiUmtWMTZJeXdRKzVXL05mV3R3cDcwV1VlekxlbDNNbEI1UG9RVWJzb0h3S2haVFFKWXh6SWhjdmdrVDJFbWRqUW9lZTFENmUzaUlzVjZBU3o2aVVxVC9LdFZ5ZlowSGVpS3ZhcHdZQ1VZbGpsNE5hRlFzTnUxaz0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.obernkirchen.de/downloads/datei/NTM5ZjFmNjQyMDUwMWUwNitlYnM2bFVtN0dEQzZQRWdZNmRrb0xPcVNZWGZ2QzRqWFM1WXJoOHpSbG9hWjM0Vno2VW45eUl5eThobnJ2WE1Pbmw1ZkM0aGUzcWZteFI4Q01RY0t2MDVMZ0VrNlVFeEIybUdpK3NIaENwQ3cxZXZuamFnZ1ZZVjROQUZWeXhJMlZyYjFsTzJCUU1aRGlCeXcrSisyOHk4V2NTRkRuSlZvdzhvbTdReVVXVGdUMDgzTDdqNytjNXZzK2FFeTlMeHJwbzdUZmpQbzcremppOEJ0czNyeEE9PQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.obernkirchen.de/downloads/datei/Mjk4Nzg1ZGM3N2I2ZWJkYzBvMEtTMGdGNXZhZHVONG1YWHNWdXR2dEw4dkR0dXFRMXFnMDQyRTZrWG05RjNILzJQY3VXYnFxNEZpTWJ5UGs1eUhKV0hzWmY1cTZ2U00vNTRUWGVYOTlKa0szUlJINklrcHlRd0Y4cE13Q2FmeGxGTUswSVRxMzJGWC9GYzlhN3RDd0lIUlNsTWRXbVgrOGNiSXBidz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:48:17.938Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 270
+    }
+  ]
+}

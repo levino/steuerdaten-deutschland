@@ -1,0 +1,187 @@
+{
+  "gemeinde": {
+    "ags": "03151006",
+    "name": "Calberlah",
+    "landkreis": "Gifhorn"
+  },
+  "websites": [
+    "https://www.isenbuettel.de/rathaus-politik-gemeinden/mitgliedsgemeinden/gemeinde-calberlah/"
+  ],
+  "belege": [
+    {
+      "ags": "03151006",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isenbuettel.de/PDF/Haushalt_Gemeinde_Calberlah_2026.PDF?ObjSvrID=4131&ObjID=1112&ObjLa=1&Ext=PDF&WTR=1&_ts=1790790701",
+          "abgerufen": "2026-12-17T12:32:36.470Z",
+          "sha256": "002aed27b99d9e1fc7f14f3736823f0f1e77cc1c7933bf07ea12b7477c30021a",
+          "mime": "application/pdf",
+          "bytes": 2439252,
+          "archivpfad": "archiv/00/002aed27b99d9e1fc7f14f3736823f0f1e77cc1c7933bf07ea12b7477c30021a.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03151006",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isenbuettel.de/PDF/Haushalt_Gemeinde_Calberlah_2026.PDF?ObjSvrID=4131&ObjID=1112&ObjLa=1&Ext=PDF&WTR=1&_ts=1790790701",
+          "abgerufen": "2026-12-17T12:32:36.470Z",
+          "sha256": "002aed27b99d9e1fc7f14f3736823f0f1e77cc1c7933bf07ea12b7477c30021a",
+          "mime": "application/pdf",
+          "bytes": 2439252,
+          "archivpfad": "archiv/00/002aed27b99d9e1fc7f14f3736823f0f1e77cc1c7933bf07ea12b7477c30021a.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 500 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03151006",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 363,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isenbuettel.de/PDF/Haushalt_Gemeinde_Calberlah_2026.PDF?ObjSvrID=4131&ObjID=1112&ObjLa=1&Ext=PDF&WTR=1&_ts=1790790701",
+          "abgerufen": "2026-12-17T12:32:36.470Z",
+          "sha256": "002aed27b99d9e1fc7f14f3736823f0f1e77cc1c7933bf07ea12b7477c30021a",
+          "mime": "application/pdf",
+          "bytes": 2439252,
+          "archivpfad": "archiv/00/002aed27b99d9e1fc7f14f3736823f0f1e77cc1c7933bf07ea12b7477c30021a.pdf"
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 363 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.isenbuettel.de/rathaus-politik-gemeinden/mitgliedsgemeinden/gemeinde-calberlah/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Haushalt_Gemeinde_Calberlah_2026.PDF?ObjSvrID=4131&ObjID=1112&ObjLa=1&Ext=PDF&WTR=1&_ts=1790790701",
+      "ergebnis": "Regel: GrSt B 2026: 363"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Hundesteuersatzung_der_Gemeinde_Calberlah.PDF?ObjSvrID=4131&ObjID=150&ObjLa=1&Ext=PDF&WTR=1&_ts=1738152764",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Vergn%C3%BCgungssteuersatzung_der_Gemeinde_Calberlah.PDF?ObjSvrID=4131&ObjID=158&ObjLa=1&Ext=PDF&WTR=1&_ts=1738152795",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/1_%C3%84nderung_der_Verwaltungskostensatzung_der_Gemeinde_Calberlah.PDF?ObjSvrID=4131&ObjID=773&ObjLa=1&Ext=PDF&WTR=1&_ts=1761720107",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Kostentarif_zur_Verwaltungskostensatzung_der_Gemeinde_Calberlah.PDF?ObjSvrID=4131&ObjID=774&ObjLa=1&Ext=PDF&WTR=1&_ts=1761720192",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Baumschutzsatzung_der_Gemeinde_Calberlah.PDF?ObjSvrID=4131&ObjID=142&ObjLa=1&Ext=PDF&WTR=1&_ts=1738152827",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Benutzungssatzung_f%C3%BCr_die_Dorfgemeinschaftseinrichtungen_der_Gemeinde_Calberlah.PDF?ObjSvrID=4131&ObjID=143&ObjLa=1&Ext=PDF&WTR=1&_ts=1738152900",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/F%C3%B6rderrichtlinie_zur_Baumpflege_und_Baumschutz_in_der_Gemeinde_Calberlah.PDF?ObjSvrID=4131&ObjID=145&ObjLa=1&Ext=PDF&WTR=1&_ts=1738153450",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Gesch%C3%A4ftsordnung_des_Rates_der_Gemeinde_Calberlah.PDF?ObjSvrID=4131&ObjID=147&ObjLa=1&Ext=PDF&WTR=1&_ts=1738152652",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Hauptsatzung_der_Gemeinde_Calberlah.PDF?ObjSvrID=4131&ObjID=148&ObjLa=1&Ext=PDF&WTR=1&_ts=1738152619",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Satzung_%C3%BCber_Aufwands_Verdienstausfall_und_Auslagenentsch%C3%A4digung_f%C3%BCr_Ratsmitglieder_Ehrenbeamtinnen_und_Ehrenbeamte_sowie_ehrenamtlich_t%C3%A4tige_Personen_in_der_Gemeinde_Calberlah.PDF?ObjSvrID=4131&ObjID=141&ObjLa=1&Ext=PDF&WTR=1&_ts=1738152734",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Satzung_%C3%BCber_die_Erhebung_von_Geb%C3%BChren_f%C3%BCr_die_Dorfgemeinschaftseinrichtungen_der_Gemeinde_Calberlah.PDF?ObjSvrID=4131&ObjID=146&ObjLa=1&Ext=PDF&WTR=1&_ts=1738152951",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Satzung_%C3%BCber_die_Geb%C3%BChren_f%C3%BCr_den_Wochenmarkt_in_der_Gemeinde_Calberlah_Marktgeb%C3%BChrenordnung_.PDF?ObjSvrID=4131&ObjID=159&ObjLa=1&Ext=PDF&WTR=1&_ts=1738153347",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Satzung_%C3%BCber_die_Teilnahme_am_Wochenmarktverkehr_in_der_Gemeinde_Calberlah_Wochenmarktsatzung_.PDF?ObjSvrID=4131&ObjID=160&ObjLa=1&Ext=PDF&WTR=1&_ts=1738153315",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Sondernutzungsgeb%C3%BChrensatzung_der_Gemeinde_Calberlah.PDF?ObjSvrID=4131&ObjID=156&ObjLa=1&Ext=PDF&WTR=1&_ts=1738153284",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:32:42.262Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 363
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 363
+    }
+  ]
+}

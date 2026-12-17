@@ -1,0 +1,77 @@
+{
+  "gemeinde": {
+    "ags": "03158037",
+    "name": "Wolfenbüttel",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "https://www.wolfenbuettel.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.wolfenbuettel.de/",
+      "ergebnis": "4 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.wolfenbuettel.de/media/custom/2672_9222_1.PDF?1621325936",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wolfenbuettel.de/media/custom/2672_9220_1.PDF?1621325807",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wolfenbuettel.de/media/custom/205_390_1.PDF?1046952030",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.wolfenbuettel.de/media/custom/205_330_1.PDF?1790849663",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:37:44.500Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 470
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 670
+    }
+  ]
+}

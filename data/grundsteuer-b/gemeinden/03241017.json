@@ -1,0 +1,482 @@
+{
+  "gemeinde": {
+    "ags": "03241017",
+    "name": "Springe",
+    "landkreis": "Region Hannover"
+  },
+  "websites": [
+    "https://www.springe.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03241017",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 395,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.springe.de/downloads/datei/OTQyY2RjNjhjMTEyN2VlMVhkYkRpS1FVMXI5Rld6blgvenhnVWRKRjlMUmQ0RDlwcldQNlQ2RDd3akpSRUdrME9rUjRXT3k4NUswa2VRYU5LV0JJWHJpOHNyQkI1SldyTTZ4ZGgvUWdTQ0lmMytlcWoxMlRjWGZQVkN5VjJ6eC8ySkM1ZjZWRWlHSUJHN3g5",
+          "abgerufen": "2026-12-17T12:41:56.189Z",
+          "sha256": "309c6c69a3e681312c61da002912f198c54e1b5568858456a38372d94334dfc0",
+          "mime": "application/pdf",
+          "bytes": 266340,
+          "archivpfad": "archiv/30/309c6c69a3e681312c61da002912f198c54e1b5568858456a38372d94334dfc0.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 395 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03241017",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.springe.de/downloads/datei/NjFiOTIxZDgwYWYwOGYyYlRyNFNqdTcyelkxckQ5b2RXQUZBMEZaQjRORWdzNjltZkpjbDlVYzJoU3N5Q2lBdkpjcWw5cmE4Mnl1eWZuUis2KzBaSEIvaDlMRlhYSkU5QUV3NGd4Zk1TMC9DcjJqNUd3TFpOUWF2cGxBYnBKL25FS29UTTBFVkdkemxnbWhOSzRyTExPNVc1WGpnQktTOU9QQzJTUT09",
+          "abgerufen": "2026-12-17T12:41:57.641Z",
+          "sha256": "0c9a354d8bad766a57d67afaa2286cb4e211c2dd42fca41e6e0c0cddfcd2190d",
+          "mime": "application/pdf",
+          "bytes": 20712803,
+          "archivpfad": "archiv/8c/8cba0484d5412a0a9b4bdb736da440c5bb3a08e2934609de10d5472519d1640d.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "8cba0484d5412a0a9b4bdb736da440c5bb3a08e2934609de10d5472519d1640d"
+          }
+        },
+        "seite": 8,
+        "zitat": "Gewerbesteuer 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03241017",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.springe.de/downloads/datei/MjdmNzc3NTE5NGU0N2FlYmNnK0dqQ1hCZ25sVjczWi9JRWZ4UlNERUQxOHNvWmtUenVvT3JjcWF0SFZKQVBEZlRzMjFCdjRPWWtYanNuY2pDU2ZoRmIrSHpCdW43YmdmeGswdFZ5WnZocEw3NFRyTDRndEJMUWxhL0pFZjBBbW1XNzh2MzM3SitIcDdKY3I3cGlDZ2p2c3M2bWc1YWlnM1V3a2lBUT09",
+          "abgerufen": "2026-12-17T12:42:12.359Z",
+          "sha256": "1dd2dd5a2d4fa62ed103e6599d0f1355fda2b84e81fd0f9da70d2519d8f406b4",
+          "mime": "application/pdf",
+          "bytes": 20481018,
+          "archivpfad": "archiv/7f/7fba6c77e7aee39a339e3b745c8119d2fd2767d94b224e531a7319300c93c9f1.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "7fba6c77e7aee39a339e3b745c8119d2fd2767d94b224e531a7319300c93c9f1"
+          }
+        },
+        "seite": 8,
+        "zitat": "Gewerbesteuer 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03241017",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.springe.de/downloads/datei/NzU4MDcyOTI1M2RlYWYxZGZHckhxTnlHcmFEdk93dGR6SnQ2cmk2S2o1c0tBWWN3VEkwcUtUVFRWT09Hd21LbTZMNWpBZFpaTVdLUWtNL0FETGNWaUo3QzNhM0ZlSjdWTUdzOFpOeTIzRml3eWZHRmU0eUFWZTh3MzNLbGlieEdkNFF0NmtrTCsxMllPM0ZGcDBmSnUzV055RWQ1SFF4N0RyanprUT09",
+          "abgerufen": "2026-12-17T12:42:39.946Z",
+          "sha256": "7baa789434dd4068c36f5f2140b8341f37c9eef5ff41c3aea6a62a035e3eb549",
+          "mime": "application/pdf",
+          "bytes": 22442871,
+          "archivpfad": "archiv/fd/fda157f78d58599eb0427bb99c76359246927a24d3dd02dc1fa41b69c4ce8fd9.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "fda157f78d58599eb0427bb99c76359246927a24d3dd02dc1fa41b69c4ce8fd9"
+          }
+        },
+        "seite": 8,
+        "zitat": "Gewerbesteuer 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03241017",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.springe.de/downloads/datei/YThjOGQzMzVkZDBjY2ZhNmNraDl6Qi90NTFsd3FtZVlmVFRqcE5ONzdGdGJzU255ZTY0aVdxSnJ4Z3V2Y0xCY3ZpYklVcVExSG5OYS80Zkw2aDJaM0M4Nk5zYWw0ZXI0di8yV0pVYU9RZEtVeC9kVWlSS0hsbUZrK2RkU2xXSkNxdTd1TzQvSVJBaTF3Z1RsS1RHOThFZHZyWmxiOW5Ea0JGRi9ldz09",
+          "abgerufen": "2026-12-17T12:41:55.766Z",
+          "sha256": "4f7f927148ac3490f41a99f6f4f0c9e222cc163364e4fe99b00cabc79c11de67",
+          "mime": "application/pdf",
+          "bytes": 288711,
+          "archivpfad": "archiv/4f/4f7f927148ac3490f41a99f6f4f0c9e222cc163364e4fe99b00cabc79c11de67.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer beträgt unverändert 450 v. H.",
+        "jahresangabe": "Wirkung zum 01.01.2026"
+      }
+    },
+    {
+      "ags": "03241017",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.springe.de/downloads/datei/OTQyY2RjNjhjMTEyN2VlMVhkYkRpS1FVMXI5Rld6blgvenhnVWRKRjlMUmQ0RDlwcldQNlQ2RDd3akpSRUdrME9rUjRXT3k4NUswa2VRYU5LV0JJWHJpOHNyQkI1SldyTTZ4ZGgvUWdTQ0lmMytlcWoxMlRjWGZQVkN5VjJ6eC8ySkM1ZjZWRWlHSUJHN3g5",
+          "abgerufen": "2026-12-17T12:41:56.189Z",
+          "sha256": "309c6c69a3e681312c61da002912f198c54e1b5568858456a38372d94334dfc0",
+          "mime": "application/pdf",
+          "bytes": 266340,
+          "archivpfad": "archiv/30/309c6c69a3e681312c61da002912f198c54e1b5568858456a38372d94334dfc0.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03241017",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.springe.de/downloads/datei/NjFiOTIxZDgwYWYwOGYyYlRyNFNqdTcyelkxckQ5b2RXQUZBMEZaQjRORWdzNjltZkpjbDlVYzJoU3N5Q2lBdkpjcWw5cmE4Mnl1eWZuUis2KzBaSEIvaDlMRlhYSkU5QUV3NGd4Zk1TMC9DcjJqNUd3TFpOUWF2cGxBYnBKL25FS29UTTBFVkdkemxnbWhOSzRyTExPNVc1WGpnQktTOU9QQzJTUT09",
+          "abgerufen": "2026-12-17T12:41:57.641Z",
+          "sha256": "0c9a354d8bad766a57d67afaa2286cb4e211c2dd42fca41e6e0c0cddfcd2190d",
+          "mime": "application/pdf",
+          "bytes": 20712803,
+          "archivpfad": "archiv/8c/8cba0484d5412a0a9b4bdb736da440c5bb3a08e2934609de10d5472519d1640d.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "8cba0484d5412a0a9b4bdb736da440c5bb3a08e2934609de10d5472519d1640d"
+          }
+        },
+        "seite": 8,
+        "zitat": "Grundsteuer A) 500 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03241017",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 504,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.springe.de/downloads/datei/MjdmNzc3NTE5NGU0N2FlYmNnK0dqQ1hCZ25sVjczWi9JRWZ4UlNERUQxOHNvWmtUenVvT3JjcWF0SFZKQVBEZlRzMjFCdjRPWWtYanNuY2pDU2ZoRmIrSHpCdW43YmdmeGswdFZ5WnZocEw3NFRyTDRndEJMUWxhL0pFZjBBbW1XNzh2MzM3SitIcDdKY3I3cGlDZ2p2c3M2bWc1YWlnM1V3a2lBUT09",
+          "abgerufen": "2026-12-17T12:42:12.359Z",
+          "sha256": "1dd2dd5a2d4fa62ed103e6599d0f1355fda2b84e81fd0f9da70d2519d8f406b4",
+          "mime": "application/pdf",
+          "bytes": 20481018,
+          "archivpfad": "archiv/7f/7fba6c77e7aee39a339e3b745c8119d2fd2767d94b224e531a7319300c93c9f1.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "7fba6c77e7aee39a339e3b745c8119d2fd2767d94b224e531a7319300c93c9f1"
+          }
+        },
+        "seite": 8,
+        "zitat": "Grundsteuer A) 504 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03241017",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.springe.de/downloads/datei/NzU4MDcyOTI1M2RlYWYxZGZHckhxTnlHcmFEdk93dGR6SnQ2cmk2S2o1c0tBWWN3VEkwcUtUVFRWT09Hd21LbTZMNWpBZFpaTVdLUWtNL0FETGNWaUo3QzNhM0ZlSjdWTUdzOFpOeTIzRml3eWZHRmU0eUFWZTh3MzNLbGlieEdkNFF0NmtrTCsxMllPM0ZGcDBmSnUzV055RWQ1SFF4N0RyanprUT09",
+          "abgerufen": "2026-12-17T12:42:39.946Z",
+          "sha256": "7baa789434dd4068c36f5f2140b8341f37c9eef5ff41c3aea6a62a035e3eb549",
+          "mime": "application/pdf",
+          "bytes": 22442871,
+          "archivpfad": "archiv/fd/fda157f78d58599eb0427bb99c76359246927a24d3dd02dc1fa41b69c4ce8fd9.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "fda157f78d58599eb0427bb99c76359246927a24d3dd02dc1fa41b69c4ce8fd9"
+          }
+        },
+        "seite": 8,
+        "zitat": "Grundsteuer A) 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03241017",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 600,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.springe.de/downloads/datei/YThjOGQzMzVkZDBjY2ZhNmNraDl6Qi90NTFsd3FtZVlmVFRqcE5ONzdGdGJzU255ZTY0aVdxSnJ4Z3V2Y0xCY3ZpYklVcVExSG5OYS80Zkw2aDJaM0M4Nk5zYWw0ZXI0di8yV0pVYU9RZEtVeC9kVWlSS0hsbUZrK2RkU2xXSkNxdTd1TzQvSVJBaTF3Z1RsS1RHOThFZHZyWmxiOW5Ea0JGRi9ldz09",
+          "abgerufen": "2026-12-17T12:41:55.766Z",
+          "sha256": "4f7f927148ac3490f41a99f6f4f0c9e222cc163364e4fe99b00cabc79c11de67",
+          "mime": "application/pdf",
+          "bytes": 288711,
+          "archivpfad": "archiv/4f/4f7f927148ac3490f41a99f6f4f0c9e222cc163364e4fe99b00cabc79c11de67.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) auf 600 v. H.",
+        "jahresangabe": "Wirkung zum 01.01.2026"
+      }
+    },
+    {
+      "ags": "03241017",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.springe.de/downloads/datei/OTQyY2RjNjhjMTEyN2VlMVhkYkRpS1FVMXI5Rld6blgvenhnVWRKRjlMUmQ0RDlwcldQNlQ2RDd3akpSRUdrME9rUjRXT3k4NUswa2VRYU5LV0JJWHJpOHNyQkI1SldyTTZ4ZGgvUWdTQ0lmMytlcWoxMlRjWGZQVkN5VjJ6eC8ySkM1ZjZWRWlHSUJHN3g5",
+          "abgerufen": "2026-12-17T12:41:56.189Z",
+          "sha256": "309c6c69a3e681312c61da002912f198c54e1b5568858456a38372d94334dfc0",
+          "mime": "application/pdf",
+          "bytes": 266340,
+          "archivpfad": "archiv/30/309c6c69a3e681312c61da002912f198c54e1b5568858456a38372d94334dfc0.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03241017",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.springe.de/downloads/datei/NjFiOTIxZDgwYWYwOGYyYlRyNFNqdTcyelkxckQ5b2RXQUZBMEZaQjRORWdzNjltZkpjbDlVYzJoU3N5Q2lBdkpjcWw5cmE4Mnl1eWZuUis2KzBaSEIvaDlMRlhYSkU5QUV3NGd4Zk1TMC9DcjJqNUd3TFpOUWF2cGxBYnBKL25FS29UTTBFVkdkemxnbWhOSzRyTExPNVc1WGpnQktTOU9QQzJTUT09",
+          "abgerufen": "2026-12-17T12:41:57.641Z",
+          "sha256": "0c9a354d8bad766a57d67afaa2286cb4e211c2dd42fca41e6e0c0cddfcd2190d",
+          "mime": "application/pdf",
+          "bytes": 20712803,
+          "archivpfad": "archiv/8c/8cba0484d5412a0a9b4bdb736da440c5bb3a08e2934609de10d5472519d1640d.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "8cba0484d5412a0a9b4bdb736da440c5bb3a08e2934609de10d5472519d1640d"
+          }
+        },
+        "seite": 8,
+        "zitat": "(Grundsteuer B) 500 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03241017",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 504,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.springe.de/downloads/datei/MjdmNzc3NTE5NGU0N2FlYmNnK0dqQ1hCZ25sVjczWi9JRWZ4UlNERUQxOHNvWmtUenVvT3JjcWF0SFZKQVBEZlRzMjFCdjRPWWtYanNuY2pDU2ZoRmIrSHpCdW43YmdmeGswdFZ5WnZocEw3NFRyTDRndEJMUWxhL0pFZjBBbW1XNzh2MzM3SitIcDdKY3I3cGlDZ2p2c3M2bWc1YWlnM1V3a2lBUT09",
+          "abgerufen": "2026-12-17T12:42:12.359Z",
+          "sha256": "1dd2dd5a2d4fa62ed103e6599d0f1355fda2b84e81fd0f9da70d2519d8f406b4",
+          "mime": "application/pdf",
+          "bytes": 20481018,
+          "archivpfad": "archiv/7f/7fba6c77e7aee39a339e3b745c8119d2fd2767d94b224e531a7319300c93c9f1.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "7fba6c77e7aee39a339e3b745c8119d2fd2767d94b224e531a7319300c93c9f1"
+          }
+        },
+        "seite": 8,
+        "zitat": "(Grundsteuer B) 504 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03241017",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.springe.de/downloads/datei/NzU4MDcyOTI1M2RlYWYxZGZHckhxTnlHcmFEdk93dGR6SnQ2cmk2S2o1c0tBWWN3VEkwcUtUVFRWT09Hd21LbTZMNWpBZFpaTVdLUWtNL0FETGNWaUo3QzNhM0ZlSjdWTUdzOFpOeTIzRml3eWZHRmU0eUFWZTh3MzNLbGlieEdkNFF0NmtrTCsxMllPM0ZGcDBmSnUzV055RWQ1SFF4N0RyanprUT09",
+          "abgerufen": "2026-12-17T12:42:39.946Z",
+          "sha256": "7baa789434dd4068c36f5f2140b8341f37c9eef5ff41c3aea6a62a035e3eb549",
+          "mime": "application/pdf",
+          "bytes": 22442871,
+          "archivpfad": "archiv/fd/fda157f78d58599eb0427bb99c76359246927a24d3dd02dc1fa41b69c4ce8fd9.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "fda157f78d58599eb0427bb99c76359246927a24d3dd02dc1fa41b69c4ce8fd9"
+          }
+        },
+        "seite": 8,
+        "zitat": "(Grundsteuer B) 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03241017",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 600,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.springe.de/downloads/datei/YThjOGQzMzVkZDBjY2ZhNmNraDl6Qi90NTFsd3FtZVlmVFRqcE5ONzdGdGJzU255ZTY0aVdxSnJ4Z3V2Y0xCY3ZpYklVcVExSG5OYS80Zkw2aDJaM0M4Nk5zYWw0ZXI0di8yV0pVYU9RZEtVeC9kVWlSS0hsbUZrK2RkU2xXSkNxdTd1TzQvSVJBaTF3Z1RsS1RHOThFZHZyWmxiOW5Ea0JGRi9ldz09",
+          "abgerufen": "2026-12-17T12:41:55.766Z",
+          "sha256": "4f7f927148ac3490f41a99f6f4f0c9e222cc163364e4fe99b00cabc79c11de67",
+          "mime": "application/pdf",
+          "bytes": 288711,
+          "archivpfad": "archiv/4f/4f7f927148ac3490f41a99f6f4f0c9e222cc163364e4fe99b00cabc79c11de67.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) auf 600 v. H.",
+        "jahresangabe": "Wirkung zum 01.01.2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.springe.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.springe.de/downloads/datei/YThjOGQzMzVkZDBjY2ZhNmNraDl6Qi90NTFsd3FtZVlmVFRqcE5ONzdGdGJzU255ZTY0aVdxSnJ4Z3V2Y0xCY3ZpYklVcVExSG5OYS80Zkw2aDJaM0M4Nk5zYWw0ZXI0di8yV0pVYU9RZEtVeC9kVWlSS0hsbUZrK2RkU2xXSkNxdTd1TzQvSVJBaTF3Z1RsS1RHOThFZHZyWmxiOW5Ea0JGRi9ldz09",
+      "ergebnis": "Regel: GrSt B 2026: 600"
+    },
+    {
+      "url": "https://www.springe.de/downloads/datei/OTQyY2RjNjhjMTEyN2VlMVhkYkRpS1FVMXI5Rld6blgvenhnVWRKRjlMUmQ0RDlwcldQNlQ2RDd3akpSRUdrME9rUjRXT3k4NUswa2VRYU5LV0JJWHJpOHNyQkI1SldyTTZ4ZGgvUWdTQ0lmMytlcWoxMlRjWGZQVkN5VjJ6eC8ySkM1ZjZWRWlHSUJHN3g5",
+      "ergebnis": "Regel: GrSt B 2021: 450"
+    },
+    {
+      "url": "https://www.springe.de/downloads/datei/NWIxMWYxMzY3NWE5MDZlZW5XSzU4QnBQYTYydEUvVXZHWkFFS2ZFMmd1aGNJQXQzVWV6N0lwUjJZcnA1bkRPRHhVQVY4ZmVhN0EzeFFuVlJ0SlErQ1hnVWp2S2RoYjVyR3hKT0llSmJrRDI4RjRtc2JHMlhqc1JsbWNWb1lNLzJCdSt2NGNTdSt6WmZCdW9JOC90ajhvV09uYTBEMzR5a1Y1ekRscjdNRFYxU2dRQ2tFWlF0aU9kaXpWTT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.springe.de/downloads/datei/ZTgyNTI2M2Q4NjQ4YzZjMGNrVElteTNpd1czbWdOQUx6Z1U1aEdiK1d0a0JKUi9FSm9DcklpaWpLTUtQNW9GMGRBUjdocE5lYzkxRzZPallzNWZGU29iYnRuWm1KcmNxTUNWWmVkM1JwaDBubFFpQjZmVm1PVmN3NGducHk1SGozRndhamdVV2NxNFlVQlRZdlUveFJhdjdwL3lDRFJhSHJqM3Q3SU1LQlp1Y0hWN2E1T2N5U2xjYkJlVT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.springe.de/downloads/datei/MmQzMDE2ZDMwODI4MDQzMHJNVEJIOHg5YmFXVW9QS3YrMnhmSWxBTW5aK2pCb1VSWUNDN3UrMFVkVmxmd0ZBaEd1ZWdBbDRtZGI5UEt6eVowS1hXcS9TN1k2eWsxcWhXa3pQYUh5U2g5Tkw2YTdBcmR0SWZqeUdoS1U5cFVhYlpnbDU1d2Y2dnBzbmZVTm5KQXArWWJ5QTZ6dlQrWk1WRTB1TVU2R21zUVRrdzQ0TUhLZFRsUXBXTUliZ2dBN0I0Sk03UnRQK01zckVmZ1A1Vg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.springe.de/medien/dokumente/bekanntmachung_eisenbahnbundesamt.pdf?20230302085137",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.springe.de/downloads/datei/ZGRmYWUzOTRhNDQ5NTAxNUVhUnN1Z2dPbmUwRnlDQ2hybTNhR3NCeFE4aUlxb3FOcEJ4WWZSSkxNMWxkVHNNbGNJbHQvdkd4YXFjeUNnQzhJN2VIeHJPY1RYRngveHR5UHRSWXd3Q0pNQk8zbHlocUx3QWRHaFVZTHp5ODJGNXdac0NETFU1c2pPcGE4SU5T",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.springe.de/downloads/datei/NjFiOTIxZDgwYWYwOGYyYlRyNFNqdTcyelkxckQ5b2RXQUZBMEZaQjRORWdzNjltZkpjbDlVYzJoU3N5Q2lBdkpjcWw5cmE4Mnl1eWZuUis2KzBaSEIvaDlMRlhYSkU5QUV3NGd4Zk1TMC9DcjJqNUd3TFpOUWF2cGxBYnBKL25FS29UTTBFVkdkemxnbWhOSzRyTExPNVc1WGpnQktTOU9QQzJTUT09",
+      "ergebnis": "Regel: GrSt B 2023: 500"
+    },
+    {
+      "url": "https://www.springe.de/downloads/datei/MjdmNzc3NTE5NGU0N2FlYmNnK0dqQ1hCZ25sVjczWi9JRWZ4UlNERUQxOHNvWmtUenVvT3JjcWF0SFZKQVBEZlRzMjFCdjRPWWtYanNuY2pDU2ZoRmIrSHpCdW43YmdmeGswdFZ5WnZocEw3NFRyTDRndEJMUWxhL0pFZjBBbW1XNzh2MzM3SitIcDdKY3I3cGlDZ2p2c3M2bWc1YWlnM1V3a2lBUT09",
+      "ergebnis": "Regel: GrSt B 2024: 504"
+    },
+    {
+      "url": "https://www.springe.de/downloads/datei/ZGUxM2YyZDQ3NGMzZGM1NVVvQk1GNFVFS1d0N29FbWJ1L2pHTDBtZXYzSU5XQm5ZKzVpeTM3TWFlZ3ZJekowZEc0dkFTQ3VZREpCc2lNenNMNVhrS1UrZlQ4c215QUxOZWNXNEJnTDBJMnVjbTBVV0RzQURLSUdUc0ZqYXMxeFk1V0wyaGVkZlExR0hpclJlUGZiczFEbjJPdS9GVDI2czJGSEp0YVcyeWxIVkFDTFRmZnVjSmhOSTdiL3pPenBITzlWb1k0VEdJYmdwcGowQg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.springe.de/downloads/datei/NzU4MDcyOTI1M2RlYWYxZGZHckhxTnlHcmFEdk93dGR6SnQ2cmk2S2o1c0tBWWN3VEkwcUtUVFRWT09Hd21LbTZMNWpBZFpaTVdLUWtNL0FETGNWaUo3QzNhM0ZlSjdWTUdzOFpOeTIzRml3eWZHRmU0eUFWZTh3MzNLbGlieEdkNFF0NmtrTCsxMllPM0ZGcDBmSnUzV055RWQ1SFF4N0RyanprUT09",
+      "ergebnis": "Regel: GrSt B 2025: 460"
+    },
+    {
+      "url": "https://www.springe.de/downloads/datei/YmE1NmY0MzZjZjUzZjY3M3U5dm5VNmovUlBsYSt4eFdnQ3kvTmRQQTZiUzZaNDhHKzNrblh2b0lOL3JaVjBxMlZ1MlBRT2dodE8vaWszc0x0Y05xRVdZSlllWldNaVFMeGdRR3JpUlRkbkVObHpULzRPMFQraFFsQ1dqN0JYL2hpaVVha3o0OE0vY3YvSE5wZ3MxQzZxckIreVFEM1lJdnJtWThpcmhzT2VZRHZPaHJ4d0RRc0VTakVpQT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.springe.de/downloads/datei/MDlhMTY2NTcwNDkyOTQ0YkxlVUI2YjUrYVVRTkROaTJwRFlJM0FnWHRhWVdqdUphN1dRMnFZSGJheFIvcTlzUXFGZW00aXdRQnplNEo0OUlDSGNVTFlGUUhXK2srbjEzMXBjYjdBb1BHbmJsTEVBSnpEV09KeVZwRkVXK3lkcXFoMk45ZUM0cVhYZHFVMXhkMmFBUnBna0h4U0tMSXFJVmQvdk0rZz09",
+      "ergebnis": "Regel: GrSt B 2026: 600"
+    },
+    {
+      "url": "https://www.springe.de/downloads/datei/MGMwMDY0MTJmMTUwNmQxMzRIS3lzUWliblVBVlBHK2ZNMlh3ck9BUkhqdEhoUm9qRk5uKzFZOGRQajRES2hIUjc2a2grTXJrKzFWUkNiamhmOUd5cUJ2TEhnOGUxVzZFaHl5OHlGWG5hUjZIYnpaaW9HU21SNjI0U3FkU2NjMVY1TmxydUFXVVR2VVhoTG5QSGcxT0ZZNjVaZk9QY2lGVWlDc2hqaXN5RnRiWWtRR1U0OXRnTXNOT3pBYnhBY1pHTC9CY2R3SnJoSVc2M1hTRQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.springe.de/downloads/datei/ZGI1NWQ1NTc1MGEyMzI2ODN6NVJqNXBwaXAyS2dHdmp6VVo4S09Dc0hvMSt2TDIvVWVlNVpQTFMrMG1obEhhZVJRd3R6TGx6Vnc4UDE2Mkd0ZFFxSlBHWm1hQmtZRmp5azR0YW1hYjUzY1JQZSszSXd1QVplWFFoM0ZVRmVZeE9hRGo1Q0FIZUhXaVFycDdGa3dRVXdTS1Z4RDRSV0s5WTdRaTNsZz09",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:43:08.200Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 500
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 504
+    },
+    {
+      "jahr": 2025,
+      "status": "abweichend",
+      "erwartet": 489,
+      "gefunden": 460
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 600
+    }
+  ]
+}

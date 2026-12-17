@@ -1,0 +1,66 @@
+{
+  "gemeinde": {
+    "ags": "03356001",
+    "name": "Axstedt",
+    "landkreis": "Osterholz"
+  },
+  "websites": [
+    "http://www.axstedt.de/",
+    "https://www.hambergen.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.axstedt.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.hambergen.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    }
+  ],
+  "lauf": "2026-12-17T12:55:22.740Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 360
+    }
+  ]
+}

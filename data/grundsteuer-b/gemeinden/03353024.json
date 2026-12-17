@@ -1,0 +1,167 @@
+{
+  "gemeinde": {
+    "ags": "03353024",
+    "name": "Marxen",
+    "landkreis": "Harburg"
+  },
+  "websites": [
+    "http://www.hanstedt.de/",
+    "https://www.hanstedt.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03353024",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hanstedt.de/downloads/datei/NWYyYWYzYjkyNWJhM2Q2YXphQm12dFdJOVBRMFRhZUlSUHRKT3JZTWRXUDh0RXBPK1huNlFOQUVXRTVLZEI3TDhpT3lrWHczWmZvanBObDNmS1BpS20yV3lMT0VPelNjTnNvSDZ5Wm9ocUJxQkhOWC9JaFh1TzNUMTRRRjl5SDFpY2dBaEE2cmQrNXZ1ek9GWHV4TUVaUWpEaEx1TFB1dW9WSWVPMm1XMjZqMUIzZ0N5L1k4ZU9DMnFlQT0",
+          "abgerufen": "2026-12-17T12:50:47.965Z",
+          "sha256": "166be14b8b9ab603bb78208b8afa046e8a5a4c72387184668191db7b2053fe65",
+          "mime": "application/pdf",
+          "bytes": 78732,
+          "archivpfad": "archiv/16/166be14b8b9ab603bb78208b8afa046e8a5a4c72387184668191db7b2053fe65.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) auf ......... 450 v. H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03353024",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 361,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hanstedt.de/downloads/datei/NWYyYWYzYjkyNWJhM2Q2YXphQm12dFdJOVBRMFRhZUlSUHRKT3JZTWRXUDh0RXBPK1huNlFOQUVXRTVLZEI3TDhpT3lrWHczWmZvanBObDNmS1BpS20yV3lMT0VPelNjTnNvSDZ5Wm9ocUJxQkhOWC9JaFh1TzNUMTRRRjl5SDFpY2dBaEE2cmQrNXZ1ek9GWHV4TUVaUWpEaEx1TFB1dW9WSWVPMm1XMjZqMUIzZ0N5L1k4ZU9DMnFlQT0",
+          "abgerufen": "2026-12-17T12:50:47.965Z",
+          "sha256": "166be14b8b9ab603bb78208b8afa046e8a5a4c72387184668191db7b2053fe65",
+          "mime": "application/pdf",
+          "bytes": 78732,
+          "archivpfad": "archiv/16/166be14b8b9ab603bb78208b8afa046e8a5a4c72387184668191db7b2053fe65.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) auf .................................................. 361 v. H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.hanstedt.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.hanstedt.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.hanstedt.de/downloads/datei/NWYyYWYzYjkyNWJhM2Q2YXphQm12dFdJOVBRMFRhZUlSUHRKT3JZTWRXUDh0RXBPK1huNlFOQUVXRTVLZEI3TDhpT3lrWHczWmZvanBObDNmS1BpS20yV3lMT0VPelNjTnNvSDZ5Wm9ocUJxQkhOWC9JaFh1TzNUMTRRRjl5SDFpY2dBaEE2cmQrNXZ1ek9GWHV4TUVaUWpEaEx1TFB1dW9WSWVPMm1XMjZqMUIzZ0N5L1k4ZU9DMnFlQT0",
+      "ergebnis": "Regel: GrSt B 2025: 361"
+    },
+    {
+      "url": "https://www.hanstedt.de/downloads/datei/Mjk5ZjU2YzRlNDRlMGIzNG5kdXNhcVcvTkl2QWd0OHRLTTJKUUg5MGVKdTNWUkMzakpxeVNGSmI2TnVIekF6RWg4OFNKOXJOU05LQ2s0QmpHNFl6SmY4SXl0Vmt5TDlwdFpaWTJ3OFFUM3NtcFIzR3ZrTFZFZ0RHQi80QllLcXVMR2lub3pqR1YrbElSOFJJUkZnQndaRWlUTHFPMy9OVldmTVhFdz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hanstedt.de/downloads/datei/MTc3MzkwZTkzZDFhZWE5MG9Qb1BFRnlmUlZRa3F1VDV2QlFxK3NGVkRkdWNDcVRWWHNCNVN5dWZOOTkxNzA3K3YrQmVmUS8rS2EzZnRLVjZTK1VjUTFTblZNU3JDL3I1OERYcEJzaldDdkZEU1dQdjd3QW5DcHNuOG9LdjJNM2gwYTQ2OWpxTkIyS2ZCNlZDd2FjbVU3NEtmeEhWQ0hiNFVkMkFkS0RXVjY2VlRZam9lMkVtOXE3UGk0WT0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.hanstedt.de/downloads/datei/ODA1ODI2MmQ2YmJiZDg4YzBBN3cyc3c5RkdmenJjQXVEbHNONHVvb2hSbGh3bWtpeU04d0hWTy9iVnVaS0pQNkQ5eFh4azR5aUZyVXZMaTM2N1VrWkgzaG5ZSkkrYzZPNjB0S2gxVWxzSjBLMkpsMnhQSkkxTzQ1ak8weVBXSEo1LzlwNDJuOGx5eExldUF0S3g3Wm5tNDNRdGYvOTltL2djNEtJUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hanstedt.de/downloads/datei/YzQ3YjMxNzRmNDE5NmNiMDRRd2JKWC91NzVDODdBYjRnOVZ2V1FrUW93RldHRTZIWURrUng4R3NCaGVsWXR1dTh0cUszUG1rQmZiVkltKzVXVUFSUDZjY25JdWdSbmdSN3hWUzd4NGRudi9wN3o4Z2ZmMWdITmZaR1dxNk0xY0M3bG9nbDdYL25tSGZ2TW9oSUtsNjR6NHI5UXp5TDVoTnFqMnU2cldabUo3aHVxYjA5NWI5TnNWS2s4ST0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hanstedt.de/downloads/datei/OTcwZjdiNjA4YzQwYjg2NkJvbDdWemxKNmdTOUV6U2ZNT0lHT2MyQjQwVVVzR1d5VGx1NWVOOXlVZElQMEJzUnhZcCs1WWZOWTRjVzQ3SlA2RVBZeTVwcEN2TVBiaDMrU1hyQ1pVSlJPcUM4bHV6TzV4Qi83TmFFSmdnOVZIbncvWXpTQ2diSjFjZnVKbkFlVmFKcnVVMnhSRDFNcS8ySkI0MmJ3WUF6L0I1NktSZ1JUc0tOT1c2dVdHUitqcmFJRm5PQi9FU2VWZmYrQkRRWA",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hanstedt.de/downloads/datei/NTUwMWU2ZTEwMGMxNTNhYmI5RWFKVEkvd1RoUE1rZW9XUlAvSDBOR05pZ21kNlFnT2dObm5HbXo0VFZQQXFQbDNwSS9naVBmM3ptRjgzaFBMMnJ1OXlkRFlidWRLTkRJRk9IWE05aFJ2cERSNWJ0b2pnVnY0OU9vRDBlTDVBeFFvVnNrL3dwdGJUbktST1dERUxMc0QyYzd6MTdxQTBKMzZPRERBNG03WDZtRGVwKzhNQ1ZFTkJEMmxOMD0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hanstedt.de/downloads/datei/ZjliMWI0MTRjMDFjMGI5NjNZd3BnUkFZNHc3cFMwSG92U1pqN21tNDZXVVZWMHhMalJ1cmdWSTRJcDBCVmxXS2dRb1dSYlhQaHpqTkhLK0ROQUFsZWV5eGlFTGUzT2tqVE04OVA2NDZpbzlqV25pRzBkMDFnOC9TSW15V2gxSjE2YzVYek5JYjZkM1IwbFJJenBJQWt5dllVd0tKZ2NPRytoeHAwZm1mbms1OUhpN3o5eWFVR1k5M3I0QTdLZFA3SElGZ1dWNmU5eFo1Z1h6TlBRM0ZRS3BMeENXdGRNbzA4M3hzQnc9PQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hanstedt.de/downloads/datei/MmMyZjMxNDIzZjQ2NDY0ZFRjdC82SG90MGJpWmpUdVpOSWs3dnBjWVZka1lhS2g2dXozV3RJTndSVzdDWk9lWDRGY2hHY241SWI3YXBVeFZvR3k1ZHkxem92RnpxMUN1bWxPbllXYi9ZQWFQWXZ4Wlk3ZHpJVExaMWRTZG1xbDJlTmVQV1VMeWZyVHF4R2I4TDd3ZmZheU9vaTRMTktZeVhtRXdiazhhVGs1SVlhQVI2aWhTVVNtRTZ6QT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hanstedt.de/downloads/datei/ZDMyMzRiNWNmMzIxZmYyYjJoY3d3VHNiamwvLzI0WldIK2RJWUZjaHdRVHF1VS9GbWF6S1pvT2ZlMmY3bkc3MDdSTTc0ZzJ4b3ZzUlNDc0srUVg3Uk9NRHcwUEU0UEdsWFlaTGV0dXZpRkNwV1ZHcVd6WVUyNmloZzd6ZDZxWnZ5L1RhUTM4cC8vZ0R3UUt2RGFIbDRGT2pLNEVONzB1UlQ1S1RjVklGUzdkWWQ5VmFDTWFTUmlrY0NOMTZxK0gyVm1XWXNndGwxL2U3OElxbg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hanstedt.de/downloads/datei/MTBiZWJmNTBiNjE1N2EwMzlkYjZUVlhTa1VkdnRSTlVvSmlBTytzUmtMQzJzY1k0RmR0NStyd2p4VUhrU1UzRUJ2M3FJanBRaUw3ZitDeWcwSzF3REV4VDdXZTFzK0xRRUUvTGVvUVEzclAzUGpKY25lTnBRUDhLdXdlS0hORzRZK3NZVGpmb3BWenI2am50VFpneHplRnUveThOWHoreHNkRHQzZz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hanstedt.de/downloads/datei/ZTE0NmVkZDc5Yzk0YTNmMnRFWTlBNXRjZmRHdGViOFBvM3gzQXNUeUorK1pqNHNoWDlYOTFCR3dhTGtZQ3Q2c0FXZzJuZmZQTGdiUURob3BzdlZ0OUF1b0lGNllreERPRDJjdVdxMUZkNFcrUVl0R3pMM2xNeVNWcFRhT0NXQTVuN1dCTURUd29Rbko1MXJkWkREQkgyQWg5MmlRMFhvbVA3bjlNZ0ZqcUVWV0VDZ0RySlV6YjhPcXNlOD0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hanstedt.de/downloads/datei/YTNiNGU0MmJjZmQyMTY0M2JTYjVnS3hMWUlyMDVpdTZOd0l6Nm9kSkxEWmVITFZpOU96bGh4eWZ2YWMzbnc3OFc4eHVCUE1NZUx1Z1hqMjNQTU5PSUtJRkFZTEg0TXNsbHNvZFUwOUh2RTM3Y1BGMThGdncrY09HS2liRTZmb1BMWDJhZlE1YURyK1p1TmxDV2tEVmhFYmdXR2wxVXd4NlQxb1Ftc2MrME8yTUJ3UHdFeDFVRmlvQmFlTT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hanstedt.de/downloads/datei/ZTVhYmE3MmJjYWUyNmI5OGxzd1d1WTdqVzU4S002bVVUM1JIOGtRRmJwS1pINWxLVDBDcVZCc01LcExkZVZWY0FoODB6eHdmSnpndFl4WnJtSVdqVWp0a0FRa1ZpeW5CM29wVjBGeEZPMEptVG8rOFNhVzBkR09LR3NkUzJNMmZZRGZYMk53THNxNHRPc0xrYWlmNzhReEdGWE42VDZzRk81ZktCNW1RZ1lFdHhaWU82UzZUYlUrQlBRUlBNbThtVHlaSmhXNHZWYlBnTUVDeQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hanstedt.de/downloads/datei/ZmQ1NjdiY2UxNGZmZmY1ZllSd3VjazFoc3ZvU1BlTiswRWY1bkZoK1JmM3NkU0RMZEp3RUZSTnRXYUxUZ3dMUUdUV3I2d2pITFVPTzlka0dEbUVpTmhUWkE4T0t2RCt5ZDY4QTg2UGVzYkNTYmw5bytxSVR2OG5SOVl2dUJvLzdxKzBIVTYyTHVuNk5udHNxUXJjYkZubWlrLytEZ2FKajdYT0NWeUVrc2M2RHo0ZU9pYVpiUGVBU3ZjUFl1WnNPUWtGdG4yeTkybWx3VDdTbg",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:50:54.842Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 361
+    }
+  ]
+}

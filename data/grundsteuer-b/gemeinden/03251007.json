@@ -1,0 +1,182 @@
+{
+  "gemeinde": {
+    "ags": "03251007",
+    "name": "Bassum",
+    "landkreis": "Diepholz"
+  },
+  "websites": [
+    "https://www.bassum.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03251007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bassum.de/downloads/datei/MGM4ODJkZjgzY2FmZjZiZG1TRjRFb3ZHU3BmSGE3bzArZHY2L1REaWlzSUlyeTBIajg3UmlUWm92OTY4eXZJZDFyTUZPVm8yNE9QMSt0cXhuQjBNSjMydFhKSzdDS20yMi9OWXBjOHdzelRha0pjaDVibndFWElyTkhpbHRwazNuVEcwMDJZZFJudVYxYVk5WGMzZm8xMU1UUnlMMzZSZEJzemxIMkNhMG9YK1ZvUVhWZHAzS3BUQVBlbndreGJRcWRaK0k3dCtzQmR0MEtodUY5RmlUS3lIUGFJd0dQeTYvVnVEeWc9PQ",
+          "abgerufen": "2026-12-17T12:42:26.301Z",
+          "sha256": "de64f635de54068e8054c7c5a002cf1b93958bb6d48a92d4e3625b6321e9c450",
+          "mime": "application/pdf",
+          "bytes": 194566,
+          "archivpfad": "archiv/de/de64f635de54068e8054c7c5a002cf1b93958bb6d48a92d4e3625b6321e9c450.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 440 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03251007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bassum.de/downloads/datei/MGM4ODJkZjgzY2FmZjZiZG1TRjRFb3ZHU3BmSGE3bzArZHY2L1REaWlzSUlyeTBIajg3UmlUWm92OTY4eXZJZDFyTUZPVm8yNE9QMSt0cXhuQjBNSjMydFhKSzdDS20yMi9OWXBjOHdzelRha0pjaDVibndFWElyTkhpbHRwazNuVEcwMDJZZFJudVYxYVk5WGMzZm8xMU1UUnlMMzZSZEJzemxIMkNhMG9YK1ZvUVhWZHAzS3BUQVBlbndreGJRcWRaK0k3dCtzQmR0MEtodUY5RmlUS3lIUGFJd0dQeTYvVnVEeWc9PQ",
+          "abgerufen": "2026-12-17T12:42:26.301Z",
+          "sha256": "de64f635de54068e8054c7c5a002cf1b93958bb6d48a92d4e3625b6321e9c450",
+          "mime": "application/pdf",
+          "bytes": 194566,
+          "archivpfad": "archiv/de/de64f635de54068e8054c7c5a002cf1b93958bb6d48a92d4e3625b6321e9c450.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03251007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bassum.de/downloads/datei/MGM4ODJkZjgzY2FmZjZiZG1TRjRFb3ZHU3BmSGE3bzArZHY2L1REaWlzSUlyeTBIajg3UmlUWm92OTY4eXZJZDFyTUZPVm8yNE9QMSt0cXhuQjBNSjMydFhKSzdDS20yMi9OWXBjOHdzelRha0pjaDVibndFWElyTkhpbHRwazNuVEcwMDJZZFJudVYxYVk5WGMzZm8xMU1UUnlMMzZSZEJzemxIMkNhMG9YK1ZvUVhWZHAzS3BUQVBlbndreGJRcWRaK0k3dCtzQmR0MEtodUY5RmlUS3lIUGFJd0dQeTYvVnVEeWc9PQ",
+          "abgerufen": "2026-12-17T12:42:26.301Z",
+          "sha256": "de64f635de54068e8054c7c5a002cf1b93958bb6d48a92d4e3625b6321e9c450",
+          "mime": "application/pdf",
+          "bytes": 194566,
+          "archivpfad": "archiv/de/de64f635de54068e8054c7c5a002cf1b93958bb6d48a92d4e3625b6321e9c450.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.bassum.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bassum.de/downloads/datei/MGM4ODJkZjgzY2FmZjZiZG1TRjRFb3ZHU3BmSGE3bzArZHY2L1REaWlzSUlyeTBIajg3UmlUWm92OTY4eXZJZDFyTUZPVm8yNE9QMSt0cXhuQjBNSjMydFhKSzdDS20yMi9OWXBjOHdzelRha0pjaDVibndFWElyTkhpbHRwazNuVEcwMDJZZFJudVYxYVk5WGMzZm8xMU1UUnlMMzZSZEJzemxIMkNhMG9YK1ZvUVhWZHAzS3BUQVBlbndreGJRcWRaK0k3dCtzQmR0MEtodUY5RmlUS3lIUGFJd0dQeTYvVnVEeWc9PQ",
+      "ergebnis": "Regel: GrSt B 2025: 390"
+    },
+    {
+      "url": "https://www.bassum.de/medien/dokumente/ex_post_bekanntmachung_asphaltsanierung_nienstedt_weg_nr._006.pdf?20260903065719",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bassum.de/medien/dokumente/ex_post_bekanntmachung_wegeausbau_osterbinde_weg_nr._012.pdf?20260903065548",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bassum.de/medien/dokumente/ex_post_bekanntmachung_asphaltsanierungen_stadtgebiet_stadt_bassum.pdf?20260903065449",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bassum.de/medien/dokumente/ex_post_bekanntmachung_sanierung_v._fahrbahnen_durch_oberflaechenbehandlung.pdf?20260730093801",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bassum.de/medien/dokumente/ex_post_bekanntmachung_gs_nordwohlde_umbau_und_erweiterung_aussenanlagen.pdf?20260730093407",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bassum.de/medien/dokumente/ex_post_bekanntmachung_wegeausbau_im_ot_gr._ringmar.pdf?20260715114225",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bassum.de/medien/dokumente/ex_post_bekanntmachung_gs_petermoor_umbau_und_erweiterung_entwaesserungsarbeiten.pdf?20260715113435",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bassum.de/medien/dokumente/ex_post_bekanntmachung_gs_petermoor_umbau_und_erweiterung_aussenanlagen.pdf?20260714131025",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bassum.de/medien/dokumente/bekanntmachung_24.07.2024_stadt_bassum_lw_eschenhausen_weg_37_und_39_auftrag_strassenbauarbeiten.pdf?20240725093013",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bassum.de/medien/dokumente/bekanntmachung_24.07.2024_stadt_bassum_lw_fesenfelder_strasse_weg_056_auftrag_strassenbauarbeiten.pdf?20240725092253",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bassum.de/medien/dokumente/2022_08_29_ltw_2022_gemeinsame_bekanntmachung_waehlerverzeichnis_002_.pdf?20220902123012",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bassum.de/downloads/datei/MTZhYzRhYzk1MmQ3N2MyY3dLSWxpa3I2WDNKb2RvM1Z1R0Z2dzNFaXdhWWo2UkxEbDFsWlRkdnM1MStkRzB6cHZrZDdzRUU1Z0p4Z203VDE4S2JVWTJKYTNwZWgxbkdaUDIxdkFDV3hCSXpEWDhCSEcxTDQ3MXpmNFNrNGVkb1QrWVUrRzg1c3VUWHE1WUpZN085OUVBWDNjUU5FQnFJTXByeURZWDVoZmV5MHNyVXFnN1haUFZQWk0vQkFzUFI1SHo0dG9WMGdnV29GbEJsUy91U1ErVW9PRk5uYkhuclhaV2tLek5yRDlmRVNDZnE3eTFpdWdXTDMrN3g0eDZTeGNrSTl6bnk2cEc0blhNZURCMGxsWEtIZkhzdlh4cnlFUnkraGlnPT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bassum.de/downloads/datei/YTM5YmUyMWU4ZWQxMzBmOEJYY3hkY3hsRXJobTlsSUdWRUJKbmt5NU5VdUtjaFRNWjN1eGkvVzlYV3pnT3FTeTUxdlVSMk82eTVHdWY1TnhVbzNrQ2h2VHBTZEgyRHhoMlF6MHJmZzFpdjhoWkQwQ2xja05PRHBINHF5c2NYamlkeSs4R1VqVE9FU2R4blEz",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bassum.de/downloads/datei/ODg0ODVkY2Q4YWVlZWQ4NXBvUVE2RnRkRUVBQk5Hc1pZMUNkN2tjK3UveDU0NUsrVlg1L0FRNWgweno2UHJZL3pSK2hOUW51L1pEVG5iODJib1Q1WTFVQlBWRFNjdUdkRkY5VXlYN3BGNkgvNEpwNk1lZXQyTjltWHVrUHVNcHAxVHQ0dkR2Q3diNlRBaGNQNGdBeUltNUl3RmFEZWUzczh5a0JGZz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:42:32.981Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 390
+    }
+  ]
+}

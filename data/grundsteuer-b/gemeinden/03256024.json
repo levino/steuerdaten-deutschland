@@ -1,0 +1,187 @@
+{
+  "gemeinde": {
+    "ags": "03256024",
+    "name": "Raddestorf",
+    "landkreis": "Nienburg (Weser)"
+  },
+  "websites": [
+    "http://www.uchte.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03256024",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2027,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6311592&type=do",
+          "abgerufen": "2026-12-17T12:47:03.797Z",
+          "sha256": "b3dd0dd398f3967bb967f9fee692255812fd76acddd98f1ec3a885537d1fe514",
+          "mime": "application/pdf",
+          "bytes": 1198253,
+          "archivpfad": "archiv/b3/b3dd0dd398f3967bb967f9fee692255812fd76acddd98f1ec3a885537d1fe514.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2027"
+      }
+    },
+    {
+      "ags": "03256024",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2027,
+      "wert": 230,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6311592&type=do",
+          "abgerufen": "2026-12-17T12:47:03.797Z",
+          "sha256": "b3dd0dd398f3967bb967f9fee692255812fd76acddd98f1ec3a885537d1fe514",
+          "mime": "application/pdf",
+          "bytes": 1198253,
+          "archivpfad": "archiv/b3/b3dd0dd398f3967bb967f9fee692255812fd76acddd98f1ec3a885537d1fe514.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 230 v. H.",
+        "jahresangabe": "Haushaltsjahr 2027"
+      }
+    },
+    {
+      "ags": "03256024",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2027,
+      "wert": 250,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6311592&type=do",
+          "abgerufen": "2026-12-17T12:47:03.797Z",
+          "sha256": "b3dd0dd398f3967bb967f9fee692255812fd76acddd98f1ec3a885537d1fe514",
+          "mime": "application/pdf",
+          "bytes": 1198253,
+          "archivpfad": "archiv/b3/b3dd0dd398f3967bb967f9fee692255812fd76acddd98f1ec3a885537d1fe514.pdf"
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 250 v. H.",
+        "jahresangabe": "Haushaltsjahr 2027"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.uchte.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6312421&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6312440&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6311592&type=do",
+      "ergebnis": "Regel: GrSt B 2027: 250"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6312105&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6311154&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6305585&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6306297&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6307857&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6308196&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6309446&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6311593&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6312553&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6312554&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6311204&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6311202&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:47:17.046Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 163
+    },
+    {
+      "jahr": 2027,
+      "status": "neu",
+      "gefunden": 250
+    }
+  ]
+}

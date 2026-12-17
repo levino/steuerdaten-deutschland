@@ -1,0 +1,232 @@
+{
+  "gemeinde": {
+    "ags": "03354015",
+    "name": "Lemgow",
+    "landkreis": "Lüchow-Dannenberg"
+  },
+  "websites": [
+    "http://www.luechow-wendland.de/",
+    "https://www.luechow-wendland.de/portal/seiten/gemeinde-lemgow-900000120-38130.html"
+  ],
+  "belege": [
+    {
+      "ags": "03354015",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.luechow-wendland.de/downloads/datei/N2IxM2I3MmRhOTY3YThjOFppNGhrakxSOHExa0VNU3ZLb3ZvNWdNK0lQL3FhQzNRZVhKUitER0RzeCtyZ0lXM3NxbVNCVllCMVRQYWZDMlNHRHByWTl6YXNTTzZKRmIrTHRLODBKRi9PVXIya0ZidUZQRkl3Y1lrKyt2OUx2am1qcU9jZkIrT0VPcGNWWEFteTNHWHRzMGhMUUVLc0J4elVMRzZWeVg2ZkVhRkdmQzZLSW1XMSttekhDZz0",
+          "abgerufen": "2026-12-17T12:51:49.342Z",
+          "sha256": "f10969139e15771705384b1b20d8e610c25e30c56cf249eada7131223a15c697",
+          "mime": "application/pdf",
+          "bytes": 1818036,
+          "archivpfad": "archiv/f1/f10969139e15771705384b1b20d8e610c25e30c56cf249eada7131223a15c697.pdf"
+        },
+        "seite": 12,
+        "zitat": "Gewerbesteuer blieb weiterhin bei 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03354015",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 170,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.luechow-wendland.de/downloads/datei/N2IxM2I3MmRhOTY3YThjOFppNGhrakxSOHExa0VNU3ZLb3ZvNWdNK0lQL3FhQzNRZVhKUitER0RzeCtyZ0lXM3NxbVNCVllCMVRQYWZDMlNHRHByWTl6YXNTTzZKRmIrTHRLODBKRi9PVXIya0ZidUZQRkl3Y1lrKyt2OUx2am1qcU9jZkIrT0VPcGNWWEFteTNHWHRzMGhMUUVLc0J4elVMRzZWeVg2ZkVhRkdmQzZLSW1XMSttekhDZz0",
+            "abgerufen": "2026-12-17T12:51:49.342Z",
+            "sha256": "f10969139e15771705384b1b20d8e610c25e30c56cf249eada7131223a15c697",
+            "mime": "application/pdf",
+            "bytes": 1818036,
+            "archivpfad": "archiv/f1/f10969139e15771705384b1b20d8e610c25e30c56cf249eada7131223a15c697.pdf"
+          },
+          "seite": 12,
+          "zitat": "Grundsteuer B auf 170 v. H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03354015",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 160,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.luechow-wendland.de/downloads/datei/NDg3YWQxYWExYTZhYTEyZDRnMzhxTVQwUnE2eEZqK21od0R4c2NlZWFzb1A0TjY0RktCU2daTlFoT1FHbmVIMW5WaStNZ1BpMUJtRUZuSjBwQUthblRnbTB1V1NhVG56eHYyVHRDa3VLTng0bzdCY3JWQk4ybHMxWW0rNmZqN3greUhCeGtnL3hCQXZUVThGSG1SMnQ3SmtqYkdWcGQrQ3lkTFlOQT09",
+            "abgerufen": "2026-12-17T12:51:50.879Z",
+            "sha256": "e9348716bcd673f2378c1f8ff83f9a3e355caa5b4fd208fb7281e20a18a3c5ef",
+            "mime": "application/pdf",
+            "bytes": 1452783,
+            "archivpfad": "archiv/e9/e9348716bcd673f2378c1f8ff83f9a3e355caa5b4fd208fb7281e20a18a3c5ef.pdf"
+          },
+          "seite": 5,
+          "zitat": "(Grundsteuer B) 160 v.H.",
+          "jahresangabe": "Wirkung vom 1. Januar 2025"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03354015",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 300,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.luechow-wendland.de/downloads/datei/N2IxM2I3MmRhOTY3YThjOFppNGhrakxSOHExa0VNU3ZLb3ZvNWdNK0lQL3FhQzNRZVhKUitER0RzeCtyZ0lXM3NxbVNCVllCMVRQYWZDMlNHRHByWTl6YXNTTzZKRmIrTHRLODBKRi9PVXIya0ZidUZQRkl3Y1lrKyt2OUx2am1qcU9jZkIrT0VPcGNWWEFteTNHWHRzMGhMUUVLc0J4elVMRzZWeVg2ZkVhRkdmQzZLSW1XMSttekhDZz0",
+            "abgerufen": "2026-12-17T12:51:49.342Z",
+            "sha256": "f10969139e15771705384b1b20d8e610c25e30c56cf249eada7131223a15c697",
+            "mime": "application/pdf",
+            "bytes": 1818036,
+            "archivpfad": "archiv/f1/f10969139e15771705384b1b20d8e610c25e30c56cf249eada7131223a15c697.pdf"
+          },
+          "seite": 12,
+          "zitat": "Grundsteuer A auf 300 v. H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03354015",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 290,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.luechow-wendland.de/downloads/datei/NDg3YWQxYWExYTZhYTEyZDRnMzhxTVQwUnE2eEZqK21od0R4c2NlZWFzb1A0TjY0RktCU2daTlFoT1FHbmVIMW5WaStNZ1BpMUJtRUZuSjBwQUthblRnbTB1V1NhVG56eHYyVHRDa3VLTng0bzdCY3JWQk4ybHMxWW0rNmZqN3greUhCeGtnL3hCQXZUVThGSG1SMnQ3SmtqYkdWcGQrQ3lkTFlOQT09",
+            "abgerufen": "2026-12-17T12:51:50.879Z",
+            "sha256": "e9348716bcd673f2378c1f8ff83f9a3e355caa5b4fd208fb7281e20a18a3c5ef",
+            "mime": "application/pdf",
+            "bytes": 1452783,
+            "archivpfad": "archiv/e9/e9348716bcd673f2378c1f8ff83f9a3e355caa5b4fd208fb7281e20a18a3c5ef.pdf"
+          },
+          "seite": 5,
+          "zitat": "Grundsteuer A) 290 v.H.",
+          "jahresangabe": "Wirkung vom 1. Januar 2025"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "http://www.luechow-wendland.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/portal/seiten/gemeinde-lemgow-900000120-38130.html",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/N2IxM2I3MmRhOTY3YThjOFppNGhrakxSOHExa0VNU3ZLb3ZvNWdNK0lQL3FhQzNRZVhKUitER0RzeCtyZ0lXM3NxbVNCVllCMVRQYWZDMlNHRHByWTl6YXNTTzZKRmIrTHRLODBKRi9PVXIya0ZidUZQRkl3Y1lrKyt2OUx2am1qcU9jZkIrT0VPcGNWWEFteTNHWHRzMGhMUUVLc0J4elVMRzZWeVg2ZkVhRkdmQzZLSW1XMSttekhDZz0",
+      "ergebnis": "Regel: GrSt B 2025: 170"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/NDg3YWQxYWExYTZhYTEyZDRnMzhxTVQwUnE2eEZqK21od0R4c2NlZWFzb1A0TjY0RktCU2daTlFoT1FHbmVIMW5WaStNZ1BpMUJtRUZuSjBwQUthblRnbTB1V1NhVG56eHYyVHRDa3VLTng0bzdCY3JWQk4ybHMxWW0rNmZqN3greUhCeGtnL3hCQXZUVThGSG1SMnQ3SmtqYkdWcGQrQ3lkTFlOQT09",
+      "ergebnis": "Regel: GrSt B 2025: 160"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/medien/dokumente/gemeinsame_wahlbekanntmachung_2026.pdf?20261217035927",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/MjBkZWUyYmQ1ZDAzMjEyOFNOV3Rab2lsSkdER3VrdHZJWTY1bnFpdzQyYzk4V3UvUUUwMm9WaGhSelp2NHQ5MTN1bVU5Zm50bTdsY2J1NGtWQnlXenhZL1VxMnQwcDB3WEpDTmx3MU9KT0RrZnlOSUcyWnBRSG5ZQlpOTmM0ZGRxU2g3WHNrbjJtdlNsdEdiWUJielJtdS9pSldBWS9TUGtKeXhBQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/NTExODAyYmNlZTkxZDBiN1pRaFZMT29HNTUvNW14M0R2aG9xbzF2eWh2U0NWV0dqTkI3ZWJuVUE5R3g4bk1xaEVURGVlbS9RVUVFa3hDVDVrSDM4QXJOWjVpUFkveW54VTQ1YWhjSyt1dnNRcTJDbUtHOFovcUNHKzdONmdUVGo2VS9mQzVzd3JBV3dzOVBxYVdPczAwaC9LSkJuN3lJeWorYlZhQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/MWExMWFiYzQzNzUzMDI3ODlVYlM5TXRGaXJ5dlc3bzVaRmdWaHFFWkdZeE8wK21xa0oyOGh4VXhIeDhLNUREZGlRVlQ3ZHRmNFEwL0ZCcjUyc3k5cFJNeFA2QzFVQ1VtSlZtT0JVNWhqZ3I1anJIUUZZeGhHUmxvSEFvWm5jV0lDSmZXeXE2ckpidUx4OWtj",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/MjEyZDVhY2NkYTliOWFlMWhwRk9hVTBYdDB3Z3hRTEVJM3JUZHROamFzRTg2SW5TajlBU0ROdm00S2czWldrWm82S3F3czhDbWxjdTc2RGdUZnFnZWdPNXFjajVIVU9FRWV3T2xPejRvSkJka1VuSCtJUy9SMklTVVFHd2VJc2ZSMVg4SlliVUE1cE5GRGhC",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/NjM5NDYwMTI2NDU2MGVhZWFaVGxDZ05oNUQxRHBSRDZuOWtSczdVRnhaOTRDTysvRFV1MDZmeGtQSW54RGZqSjE0S0NXVGZpWEUyZEZqWXRVN3lqbXllaWlEOHBnem5mMXAvdmFHbXRMZUVnbGpkK0l3c1AvdExLSDNmMTNSNmg1ei9QMjZEb3ZzMmJMbmNZbmpBT3RFcHR4cXBUY01WZlZnWU1jK3VJckQ0MjBPWEJGV200SXRtdzk1Zz0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/ZjcyYjhiNzNlZmQ1NzA2ZXNNTVZFZHJRbW9GMUJEaERWdVpYZEtkQ0NJSzV0Q1hPMVJDNDkvZXg0VFlpdWJrczNQQ2RpbXNFelZzb01nOVVDS0ViaWFXb1lmaSsxRDl3VXh2SFd1ZmJsS0VQUUkra0o0bTFMeU11eU11TEpOL21QNHd1MFhxd1d3REs5bWY5YkREQzh0Z3d4ajI4WXk2Rmc1aGJlNUpUbGFDL05NMWh2UVVWb2VYb3dCcz0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/Y2ZiN2UwODI1ZDEyZmZmOTM3SU5MeGpZVEdpSVh0YXVXcmlOWXQ1QnFzSUlYTlo2TnI2M2Q0aGVrYjlHcEdjeTZYdHg5YlErSkU1OVlKRlhSZU5kMlJoOHRZVmsrNmtsMWxGOXNVbTJ1MUJFdlNGWEdYbk5JVG1pZUxzUXpjYmwwOWdzMlR5cFZsdUxPc1ZrSEROU2wySlMrS1ZJbFpybzVxTUJ3NXRBQVdmMXhoR2ZuZllPbmxKQXQ5Yz0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/NTE5ZTljYjQ2Y2NhNzFkZE93SWd6Zjh2aUYyNHJjYnAyZE9IZXhKZXNqZk5hWkgza3ZXOWNzdHFneFFBbndhdEEwaUJJQ1FtaHdCMnhMMGFGSGxtOGRXZm5yS3grcmE4eUF2T3ZKWVZidEVzS2cvcXRDM2NveTJHek5IeUxNZ0Fua2txTDUyMlpGNStsRGxvc0lkOFdTQnpnUm5aR2ZZRTFaakh2WDVSNHpJb3hSS1JGeTlWdTdZV2VQVT0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/MTg0ODExMmY0OTg3NzFlOEYvKytHc25meWhpZ0t6U1d3engxL1BHQXZuK3B5bHI0RXc5VUkxQ0cvakR5YVExTCtMK0JQZWpONjNpU2x4QUJVVFJ4ZTNsS3lFcXg4ZTJyRVRWcDEwWkQzMVRWR3Nic0dtWFN1aUtSelE3L29hMUlTQ3RXSUR4N1dYWUlSQ0tJZksxYUpvTXQzaFkzc0xkY0FtZTlGaVpEL0dKeDIrdjgwVzFwVFg5TDFqcz0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/ZWY3YzRkMTkyNTE1ZTBhNVBXZjB0L01qQmxuN1dvaWNJejFFQ2RLQ1FxUEc5cWhteUpZd3ppWDd3L1d2MFNGc0xUaWpQUnFubm5jSVZQcE92QjkrZ1ZRNys3Qnh0TEpVczh2OThKMzFVMktGNGdKQ1VLVWovWFQxdHQ2djNrOStqZjk4VEhaWjBZSlZ3RXdRZXNDSlpNNWg3UXpaUXVGQjNYdzZGUT09",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/MzlmZTdlODdmYjg2N2M0MGFpelRFNEg5eXQ1VUZIQXpzbjN4ckt5M09ic2N2ZXNLMlNwb2RiSGQxVUtwdDR6MU03T2VnMFp3SkVsbVJvQnF6eHBoZ0lxcUZIQ2E4bjYzbnFtU25SWENyaTh5TnBXSldFT1o3MU91cUt4YW9PZXJzR2ttc2dUNUlTdjBHWlVacU1xSFR5aDR1NVFuSlNpaHFXai9oc3B6NEUxR0d1T3ZlRlp1b2xCM2lGMD0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/Mzg1ODA3OTk2Y2RlMjg3NGZEZFR3dUl1cDA5RytFenliaXdISU9leTNZUUgzc1lWd1VVTmNRbThvS0ZsbnNSZ3ZuZlhnc3dhcE0waFl5QkJ4S2pvdTlWNXZpcXZkOGZ5Mm5WUUEzQzVVN1pXUkVjNXI4V3cvVTAxYXRNSGdsVDZDeUNrMW1NTVJUVGY0RjNWMldCY1daWGpzcEQ1UXlTUVhkRzRySXd3NVg3M0I2YVIrYnBGS0w1aVhsRT0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:52:24.872Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 170
+    }
+  ]
+}

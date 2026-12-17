@@ -1,0 +1,283 @@
+{
+  "gemeinde": {
+    "ags": "03159004",
+    "name": "Bad Sachsa",
+    "landkreis": "Göttingen"
+  },
+  "websites": [
+    "https://www.bad-sachsa.com/"
+  ],
+  "belege": [
+    {
+      "ags": "03159004",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bad-sachsa.com/downloads/datei/MDNmY2VjZmRmZjQwMDAzNVFQVUF3Q1NjMUYxMWVQS0U4TDBiM3dqdHA1Wm5WdGlvVEkxL0ptczJON1NpSy8rdElMREw0ZmVTN1JDQjFzUzNEVk1DUnFwZU5xUCtoQXRhZmlCQk1iTWc5VmkwWWFtZzVoWCtUWXJBSjVqTXR2QUZWWGlPTCtMY3dNV2xJVnFH",
+          "abgerufen": "2026-12-17T12:38:36.260Z",
+          "sha256": "f5ca1a098fc1bb15a1a32876e317aac9ab01b21f298d4b0997472928b8e13736",
+          "mime": "application/pdf",
+          "bytes": 5180415,
+          "archivpfad": "archiv/e7/e79d6737bca5d79486425b00da071c3a5ca178777fd420546a4d987c4e6d9510.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "e79d6737bca5d79486425b00da071c3a5ca178777fd420546a4d987c4e6d9510"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03159004",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bad-sachsa.com/downloads/datei/YjZmYTVhYzIzNGNlNGNmZkZBcERldW9lYnRJdGFBb3pYZTBPNGR3eWQvVktsblBpN0Zjb09wNHdCSUVGeFZ1L0tFUmtqM3lrN3BxUUxaU2dPRXpGVWlwS05sKy8wZFVDMzNBK1hJaEI2Uk56SnZMUkVCR1ZmajUzamVmMGdqZC9Cam1saW0vaWlsUGFGY2luTFB3QnVMZDJ1Nk1HaWJOUlQ5S0o2SmpZWjZiMHpScnRiRlBZQTRtMHJ3OD0",
+          "abgerufen": "2026-12-17T12:38:28.540Z",
+          "sha256": "d5b1ec09a703259e9fbb45d13073422160a95508f4f554854a2318f1525235c5",
+          "mime": "application/pdf",
+          "bytes": 8687878,
+          "archivpfad": "archiv/94/94fc5fd2ca4cddafeb932baa7a0ca09b54f2329989accb23d400e828ccf17f8a.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "94fc5fd2ca4cddafeb932baa7a0ca09b54f2329989accb23d400e828ccf17f8a"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03159004",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bad-sachsa.com/downloads/datei/MDNmY2VjZmRmZjQwMDAzNVFQVUF3Q1NjMUYxMWVQS0U4TDBiM3dqdHA1Wm5WdGlvVEkxL0ptczJON1NpSy8rdElMREw0ZmVTN1JDQjFzUzNEVk1DUnFwZU5xUCtoQXRhZmlCQk1iTWc5VmkwWWFtZzVoWCtUWXJBSjVqTXR2QUZWWGlPTCtMY3dNV2xJVnFH",
+          "abgerufen": "2026-12-17T12:38:36.260Z",
+          "sha256": "f5ca1a098fc1bb15a1a32876e317aac9ab01b21f298d4b0997472928b8e13736",
+          "mime": "application/pdf",
+          "bytes": 5180415,
+          "archivpfad": "archiv/e7/e79d6737bca5d79486425b00da071c3a5ca178777fd420546a4d987c4e6d9510.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "e79d6737bca5d79486425b00da071c3a5ca178777fd420546a4d987c4e6d9510"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03159004",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bad-sachsa.com/downloads/datei/YjZmYTVhYzIzNGNlNGNmZkZBcERldW9lYnRJdGFBb3pYZTBPNGR3eWQvVktsblBpN0Zjb09wNHdCSUVGeFZ1L0tFUmtqM3lrN3BxUUxaU2dPRXpGVWlwS05sKy8wZFVDMzNBK1hJaEI2Uk56SnZMUkVCR1ZmajUzamVmMGdqZC9Cam1saW0vaWlsUGFGY2luTFB3QnVMZDJ1Nk1HaWJOUlQ5S0o2SmpZWjZiMHpScnRiRlBZQTRtMHJ3OD0",
+          "abgerufen": "2026-12-17T12:38:28.540Z",
+          "sha256": "d5b1ec09a703259e9fbb45d13073422160a95508f4f554854a2318f1525235c5",
+          "mime": "application/pdf",
+          "bytes": 8687878,
+          "archivpfad": "archiv/94/94fc5fd2ca4cddafeb932baa7a0ca09b54f2329989accb23d400e828ccf17f8a.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "94fc5fd2ca4cddafeb932baa7a0ca09b54f2329989accb23d400e828ccf17f8a"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03159004",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bad-sachsa.com/downloads/datei/MDNmY2VjZmRmZjQwMDAzNVFQVUF3Q1NjMUYxMWVQS0U4TDBiM3dqdHA1Wm5WdGlvVEkxL0ptczJON1NpSy8rdElMREw0ZmVTN1JDQjFzUzNEVk1DUnFwZU5xUCtoQXRhZmlCQk1iTWc5VmkwWWFtZzVoWCtUWXJBSjVqTXR2QUZWWGlPTCtMY3dNV2xJVnFH",
+          "abgerufen": "2026-12-17T12:38:36.260Z",
+          "sha256": "f5ca1a098fc1bb15a1a32876e317aac9ab01b21f298d4b0997472928b8e13736",
+          "mime": "application/pdf",
+          "bytes": 5180415,
+          "archivpfad": "archiv/e7/e79d6737bca5d79486425b00da071c3a5ca178777fd420546a4d987c4e6d9510.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "e79d6737bca5d79486425b00da071c3a5ca178777fd420546a4d987c4e6d9510"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03159004",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bad-sachsa.com/downloads/datei/YjZmYTVhYzIzNGNlNGNmZkZBcERldW9lYnRJdGFBb3pYZTBPNGR3eWQvVktsblBpN0Zjb09wNHdCSUVGeFZ1L0tFUmtqM3lrN3BxUUxaU2dPRXpGVWlwS05sKy8wZFVDMzNBK1hJaEI2Uk56SnZMUkVCR1ZmajUzamVmMGdqZC9Cam1saW0vaWlsUGFGY2luTFB3QnVMZDJ1Nk1HaWJOUlQ5S0o2SmpZWjZiMHpScnRiRlBZQTRtMHJ3OD0",
+          "abgerufen": "2026-12-17T12:38:28.540Z",
+          "sha256": "d5b1ec09a703259e9fbb45d13073422160a95508f4f554854a2318f1525235c5",
+          "mime": "application/pdf",
+          "bytes": 8687878,
+          "archivpfad": "archiv/94/94fc5fd2ca4cddafeb932baa7a0ca09b54f2329989accb23d400e828ccf17f8a.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "94fc5fd2ca4cddafeb932baa7a0ca09b54f2329989accb23d400e828ccf17f8a"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.bad-sachsa.com/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bad-sachsa.com/downloads/datei/ZWFmN2E0ZDk3NzczZjZiMWppSmU1SGlvZllDdmkrSDlTRzVUK3h2cmtOWkJrQXRuT0lMVEJjR21Sd05JSnB0SWlrSnM0NzNtYWFUZFdxdGd0bVM4RW5qRE4rR01GTzFKUlpIMG5ScnptekZJSjVnRXVTdFJ3NkZhYjFjM1BvYVNNZ085QjRCb1F3OExJaUpjZCttUzBFZ1R6WXFTZjBwbmJFYUpmaWFSWWdWMXN6djFIcm5JamhnOGx4bWlaaWhaejJLNFJUQ1gxOVNheTB4cVh0RkFhcXMxZWdFOWJmWE9Hb1EzajNIam1LMk5na05zOW02c1pzZklBbS85c2l0dDAxbktzU0R4YUtWV0JtZ2dYNXh3SjhSMHA2bzZyR1BJZFFJdi9BPT0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-sachsa.com/downloads/datei/YjZmYTVhYzIzNGNlNGNmZkZBcERldW9lYnRJdGFBb3pYZTBPNGR3eWQvVktsblBpN0Zjb09wNHdCSUVGeFZ1L0tFUmtqM3lrN3BxUUxaU2dPRXpGVWlwS05sKy8wZFVDMzNBK1hJaEI2Uk56SnZMUkVCR1ZmajUzamVmMGdqZC9Cam1saW0vaWlsUGFGY2luTFB3QnVMZDJ1Nk1HaWJOUlQ5S0o2SmpZWjZiMHpScnRiRlBZQTRtMHJ3OD0",
+      "ergebnis": "Regel: GrSt B 2026: 390"
+    },
+    {
+      "url": "https://www.bad-sachsa.com/downloads/datei/MDNmY2VjZmRmZjQwMDAzNVFQVUF3Q1NjMUYxMWVQS0U4TDBiM3dqdHA1Wm5WdGlvVEkxL0ptczJON1NpSy8rdElMREw0ZmVTN1JDQjFzUzNEVk1DUnFwZU5xUCtoQXRhZmlCQk1iTWc5VmkwWWFtZzVoWCtUWXJBSjVqTXR2QUZWWGlPTCtMY3dNV2xJVnFH",
+      "ergebnis": "Regel: GrSt B 2025: 360"
+    },
+    {
+      "url": "https://www.bad-sachsa.com/downloads/datei/ZmZhY2I2OGVmZGYwZWE0OUxRMm5TSmgyeGhvdTY0ck5Xcy9oalk1YlZjbzBRRUdyUnVKM2pNenpId1VVaHNHSHBMTmJQREVZYWJNMHlpdFNNbFp6NzZxdjFYRHhYcGFaSVhEQm5tZll1U3NZS3hNNm13SFZrZDJHbEZtVm4xaFc5SkxJbVV2eUF6UlF4ckU1RjdaRFlDR1lFNlRZTStUMnhSME1VUXRaaWttdlE4MXlRUlBSRU1TeXkwakNqSjZwdzRMWFlHU0hYTDBnUUdiZ3c2RkFBR1dOcmFFUWRyK29vRlREU0VDNjZkOTFmdmZrQ2QyY2VMcDRxellKT3JPQ0haSG45S2kzUnN4TC9ydGNNaUNXSm9kRDJjanErYWUrTklIeXVtWitRQkZSV3M3bGNjSDBuVHkwYys0QjRsUE9qUVU5WDRnZ0Zoa3BnMWc0djhWRTBJbU00dmhUUWF3V25rekpLMlJOZHorQzZzV3A2TnVsNEpqdFZvNEpOQjRnN2p4ekJXY01OaUlMUGxMMg",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-sachsa.com/downloads/datei/ZDcxZDE4MmNhNTcwYzM2Mi9HamV4VWFGb1N1OFdabVBzQThWRmtMbE5Md1NDUjVHSENuTFMvMWVXY1A3aS9VSkIzbG13NXM0RzVramN5UVhydkdXT0o3akdRSHZPQk92c1RuNlJiZHpEMW1HSGw2NFFxd3hnK28vMHdBYkZjQ2RGTEJzbkNOOWIvbjUrWnJVbE5YMzN5Q2FsV2lUTmorVmJYUDRoTXZ4cGRBcnN3OU8xeUYvWS9IaGdNTHc0RWhpMkRxMDloKy9jTTJiQ3UzckFWL0ZhdVMvNU9QWlRtcysxRnRFWVp3dGd0M0dSdjFxNDZicUpUWXZvenV1N3drUjVsbit6czJmRHNCTUhzOUU",
+      "ergebnis": "Regel: GrSt B 2026: 390"
+    },
+    {
+      "url": "https://www.bad-sachsa.com/downloads/datei/YzA4MGE4ZTU2NTkzODcwY0ZQa3RsNzFmWEgwRGVQbE12SjBYVlN3ODJndFJLUTlLR2VUUisvU29lVTF6clM3MTZLckNwTjZEZS9xV2JGekpFWlNvVCtod2NYTkN4aWEyZW1GaVpmdFlXUUIvRVhZNkVQMFQ3WWNNdnM0bC8wdHRpeFN1a0NEU1RuNUp2WEVuNU4wSm5iSUR3OEkyOWtYTHI4cnJmYmcxNG44a1JiUUg3ZDY4Nnl4SGQ5bzNwV013VGd5b2FUaExwVGVzb1NPVEQ3MlNBVDJhVFVDeDVGZklZOFBBMFJ0VE9EL0hSVnRRZC9jaCtzUjk0eFBrSEpWam12WnJMQTEvQXphTys5Q2dRRFRyM3lqY3pidGIzTCtKOXFWOVpYV1kxRTJMU3NydTlyRDNGbmgvUjNlYzFQcHVIYTZqSjkyQUYwY0dLS1U5ZmI4MEdJVUJINkVoVFhXRHBqNEJUQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bad-sachsa.com/downloads/datei/ZTc0NWYzZDMwZTFiYmIzMHNCUzhwQTBMNDNyUkFIMmRuaVNrSWhXRjlOMDFQUjB1M3JZbzhXbEpnN0xYTnprSlJza2V4eU0rZzZmZGltUHJDcUdmR1RBQ2YxeFhYVGdGWVEvWnd1NHFVOVlxWnoxV0FMQnR2V1FBSFU3QWpEMjJxNlZWTlZyTWJvcHNDMkdtQ3lBSGNMbmx0VEpvMFFyVmNsZE9vcmdBUURjRHRYNGJGMlVXclBwQ0ptQUdEb2tFb3JEYzdKS05QbUVlNlQwQzM5bFBiL044YzJvTVBKaXFWMXFKbnpNZXl6YlhVUUk1QWlLQlBHd3VxS0s5K3RHWC92b3d4eWxDZzkzL2lseGFBRTF6bHBzdU4wZkFxbVRRSmFwMUFFUmpuSlI5eVhQcWJYRUd3NXdQM2VXU3BxU1NNbUdmVCt3VU1weHdRQzc0eWVJYnI1QTFPVXlnTnNsOHpMZUIyZmc0bi9DTzAzNEgwWCs5TVFNUFl6WFZaL255OEN2b3BiR1F2WFNhSXg0eg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bad-sachsa.com/downloads/datei/MTRjMjA2OWE4YzdhOWNhOEI0bFZndXpqYU16R0FkSHZOd0dBNzhVeDltQzBPdjNSUGVjaFlkeE5haCtKVnZhM0dwdFpTdkRvWmk2THVVa3BacmZzSnNUempUdHhEUTNyTndSZ3JrZG1lZTAzaytGbC9HZ0ZuVFJGZ05pY0hPZ3o1b29mdyszeXgyQThOVitZNGdJMWtEb0Z2bjZJUGI3ekFILzBjSzNhNlROZkR3Wm1Rb0JiejgydVU4UHJiMElESklnY3FFcDlncHNlTTI2WEVPZ2VHbjYxNjFUS2VJSTJId0tEaWIyK1h1Nml3YkFNazM0K0IvMXVCK3dpYzYxSU9MUi9DSUpIOXJMVkxpaVR6OWduc1RRa3kzQVg4WEpKcTF1WGd0NHhnK1RSTTlCSDNnaE13S1JnUVVFPQ",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-sachsa.com/downloads/datei/N2Q4MDUyZDg2ZTcwYjUxZXJPblZyWm9XTVNPYTMwc2k0bjdSSzY2TVI4VnRvSXgrb2RQbVhTNFE1cVhseHRzZWZ1WjFRcGZWQ3RCU09semc3eU1OVXc5L3AyT1cyNWhRaWJnNXZoYW9uZFJtRDRRZ2FUNnlEQjh0UExRc3N1SC9lT3JRdC95ZWV5Qnl1bEd2NTllZDZ3cjFTNzB2WWdOQXE3c3V2UW5FdWJUNE9sb1pWZmk0UnpyT2dlbmFMV3hlcXpGTnAyVmZLVnBXcTRPcVhMTjZPTEhUVG5HMFRlM2J0MnIzUUoyM0lyNG9uVFQ4NjQ3ZzFRTDBla2llc2JpTmtlWjRuMUZBODZxR0xKNDU3bEwxMHZYOWRvVmk3eWdORGl1SEh3WXZhZFlneDNLNmIxZmVMY3hZYytpOUY1T0pzYXo2MGE5Wmx6RzBZbjJS",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bad-sachsa.com/downloads/datei/NDA4NDNjMGZlYzZhZmJkZnJ5dUl1ckJJMnp1eDlzVHBBQ3ZNZnI3eGZXSlZ3Q1lCZTRicjd1bUM4QjFrN0R0NVhBSGpQNi9qWVdySVlWb3lNTDk2cmljd0d1aUNOdjVlRjdRT1FmY1pYcENaamFxemlydk81OGFaSHhmNERod0dUS3pEVzh2QXpBTUZnUEtjaE5qcHNFUVIvYXdoSmh0MjRFcms1d2FSUThudFFmcFN2QnBPNmp1UTY3akc1ZHJyUk9KbUZTc1JxZS90OFA2dFBuK3VEc0lXcXNWSCtFZTVxdXZHOXhuS08xNDkxRjl2ZnhncUdsVTljWGxEa09ETXZScnRYd29PZitoM0V6czk",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-sachsa.com/downloads/datei/ODBjOTMwODhkNDE1YWY0OTVyNkxoNDB5Q1dYeXBVM0p6U0gyWEV2Z0cwSGZtU1p6MlFmckRIRjNNd1pVR3dobGFkMUxuUE56UnVoWFhFN3Q4aTBtWEhNZXNFR1YyTU1zSjdleFFCaXE2TDRHdkVuZ2xqNS9vTE1zUHE3ZGxXOXdNTWZqbmpDdGZ2OUZrTVdObnFRdTcrVFA4QzVOa2ZRRHRIaklVSTJNTTFFOVNqQ1V0dXh1dVV6NVdVcVNWdjhnZzkzdGRiY3FPaEh4Sy9iMkxubVFTQ0FlUVJyV1hSQ3ZyTkVTVkxRNzU4RCtaTjFGTlpmcVd6Rk95Q0h4SnZoQXg2NGFvVkhyem9BcGFTWS8rN1JZQjhRZWZNenBQdjZraWpGQktSdWlnSkdFb0VBc2RsV3NPbFpQOGJsTFFDUlgrQmhJcTlOSHIzZ2VSZkd6",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bad-sachsa.com/downloads/datei/MDI3OTk5Y2U4MGVhNGQ3ZlY1dTFqdkx1YndaVXQ1YUp3YmYvTEdySTRmTVhXSjI1YXJBVHdXbmRQc21KNEdvMzVGNnhJcmFUbGhLYUtDV0QvWnZ5bTM0VkF4VDA1Znc4ZEJqVjJBOC9xSGJ3aENXMnd6d0c1Nmp3M1M3b3FIR0pQMVdQMFBzMTcrU2pNMkN3MVVSemhTOWZQUmVsV1Y3M2xDY1k1YitRNU1xeGJBSWxBMElaL0ZKZExBOUdrbjE3TUJNSVR2Wm9WZEZ5aHhYWA",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bad-sachsa.com/downloads/datei/OTVlOTU0NjU1NjBhYjE3MGdwNHY0aTM0YTJ1V04zaE10VUF4dnNEM203WWdDSGJma3VQaVpZOFQ2RThmNTY0UENxSS9nbDB6SGx0M0VHb0RDbTJjaHlGYzBJZ0FwWnRlZUZ1eWdHSWhPa09naklkSVdSbUtoZzNXUlpFN09aTzhrRVJacDk3Vk5MOTRBRW9ZdGszL2I0cm05UTdLeld0VGpBMFdoZkFFK05pQklxR1I4RWJoM0t6UG9lY3ROejQyUnhTVExla2FwbDJQZzJ2Sg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bad-sachsa.com/downloads/datei/ZWI0NGY1ODY2NzZlZGUxZmF4dUswbXdGVTdnOVYzR0VBSTZJMmsxYTBhVkZtNmlwcm9IVWN6TG1aYjlCeVBoWUdyWHBaYnl0WU43Y2UrUThUYzZNRGwxcVRVTC8zbGR6cWtWbUtreDFZNzM5MUJWMzNhMXBtWjJZaFdFS1ladWtWZW5qbHBDMVI4OHNNMlZlNzFTN1VjenNkMVIvaVcwOER0MlNDdzBWdWFGbnVqRDZReHYvSjBmNzNQbz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bad-sachsa.com/downloads/datei/ZTA1ZThhMjQyODdlMDNhNndjbkUxUnNJc0VrOVRicDM2UDg0OVdpM3NTMFdkbXlWQTVKMXVrWXJLeEJGalMzNHMxYVNMdGhWODhJOXhnSnJpK1Y5U2lOM3pyTm5ac2l0QW9yRVRZTVNQZmJxWXZsWnUrNFlheUZYOXZacmJxNXRNT3FBK3RxMm5qNTZTb1dzaEpkL3ZGUC9PQzN3YXR3bnk3L0N2MXNnMVF4N1loeWdmQjkrdlRNUGVwUT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:38:42.015Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 360
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 390
+    }
+  ]
+}

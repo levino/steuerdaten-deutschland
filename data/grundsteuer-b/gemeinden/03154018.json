@@ -1,0 +1,228 @@
+{
+  "gemeinde": {
+    "ags": "03154018",
+    "name": "Rennau",
+    "landkreis": "Helmstedt"
+  },
+  "websites": [
+    "http://www.samtgemeinde-grasleben.de/",
+    "https://www.samtgemeinde-grasleben.de/verzeichnis/objekt.php?mandat=118146"
+  ],
+  "belege": [
+    {
+      "ags": "03154018",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/6/Hebesatzsatzung_Rennau.pdf",
+          "abgerufen": "2026-12-17T12:35:25.157Z",
+          "sha256": "70665aa7c0161fcea6da4316eab379126785a3c2877821e118c43e893ec5ae2b",
+          "mime": "application/pdf",
+          "bytes": 54952,
+          "archivpfad": "archiv/70/70665aa7c0161fcea6da4316eab379126785a3c2877821e118c43e893ec5ae2b.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03154018",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 230,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/6/Hebesatzsatzung_Rennau.pdf",
+            "abgerufen": "2026-12-17T12:35:25.157Z",
+            "sha256": "70665aa7c0161fcea6da4316eab379126785a3c2877821e118c43e893ec5ae2b",
+            "mime": "application/pdf",
+            "bytes": 54952,
+            "archivpfad": "archiv/70/70665aa7c0161fcea6da4316eab379126785a3c2877821e118c43e893ec5ae2b.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) 230 v. H.",
+          "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03154018",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 465,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/10b58992b0517ba9627fb45a74b100c9105688/FAQ_-_Grundsteuerreform.pdf",
+            "abgerufen": "2026-12-17T12:35:27.564Z",
+            "sha256": "279685d772f7c09ad9d13632cf111999eaae2039fadc79508cfa78646355a3f0",
+            "mime": "application/pdf",
+            "bytes": 139461,
+            "archivpfad": "archiv/27/279685d772f7c09ad9d13632cf111999eaae2039fadc79508cfa78646355a3f0.pdf"
+          },
+          "seite": 2,
+          "zitat": "Grundsteuer B Grasleben 465 %",
+          "jahresangabe": "ab dem 01.01.2025"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03154018",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 400,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/6/Hebesatzsatzung_Rennau.pdf",
+            "abgerufen": "2026-12-17T12:35:25.157Z",
+            "sha256": "70665aa7c0161fcea6da4316eab379126785a3c2877821e118c43e893ec5ae2b",
+            "mime": "application/pdf",
+            "bytes": 54952,
+            "archivpfad": "archiv/70/70665aa7c0161fcea6da4316eab379126785a3c2877821e118c43e893ec5ae2b.pdf"
+          },
+          "seite": 1,
+          "zitat": "Grundsteuer A) 400 v. H.",
+          "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+        }
+      },
+      {
+        "ags": "03154018",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 450,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/10b58992b0517ba9627fb45a74b100c9105688/FAQ_-_Grundsteuerreform.pdf",
+            "abgerufen": "2026-12-17T12:35:27.564Z",
+            "sha256": "279685d772f7c09ad9d13632cf111999eaae2039fadc79508cfa78646355a3f0",
+            "mime": "application/pdf",
+            "bytes": 139461,
+            "archivpfad": "archiv/27/279685d772f7c09ad9d13632cf111999eaae2039fadc79508cfa78646355a3f0.pdf"
+          },
+          "seite": 2,
+          "zitat": "Grundsteuer A/B in allen Gemeinden: 450 %",
+          "jahresangabe": "ab dem 01.01.2025"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "http://www.samtgemeinde-grasleben.de/",
+      "ergebnis": "14 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-grasleben.de/verzeichnis/objekt.php?mandat=118146",
+      "ergebnis": "14 PDF-Kandidaten"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/6/Hebesatzsatzung_Rennau.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 230"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/1/7/9/1.Aenderung_der_Satzung_ueber_die_Festsetzung_der_Hebesaetze_der_Realsteuern_in_der_Gemeinde_Mariental_1.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/5/Hebesatzsatzung_Gem._Grasleben.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/7/Satzung_ueber_die_Festsetzung_der_Hebesaetze_der_Realsteuern_in_der_Gemeinde_Mariental.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/4/Satzung_ueber_die_Festsetzung_der_Hebesaetze_der_Realsteuern_in_der_Gemeinde_Querenhorst.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/rechtsgrundlagen/hundesteuer_2015_rennau.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/3/2/9/4/9/Geschaeftsordnung_Gem._Rennau_ab_18.11.2026_1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/2/6/3/3/1/Hauptsatzung_Gem._Rennau_ab_18.11.2026_1_1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/2/6/3/3/3/Aufwandsentsch_digungssatzung_Gem._Rennau_01.01.2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/rechtsgrundlagen/benutzungsordnung-20und20gebc3bchrensatzung20fc3bcr20das20hasenwinkelhaus20in20rennau.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/rechtsgrundlagen/satzung20der20gemeinde20rennau20zur20erhebung20von20kostenerstattungsbeitrc3a4ge20nach20c2a7c2a720135a20bis20135c20baugb.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/10b58992b0517ba9627fb45a74b100c9105688/FAQ_-_Grundsteuerreform.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 465"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/rechtsgrundlagen/erschliec39fungsbeitragssatzung20rennau.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/rechtsgrundlagen/strac39fenausbaubeitragssatzung20rennau.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:35:28.349Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 230
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "gemeinde": {
+    "ags": "03158013",
+    "name": "Evessen",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "https://www.sickte.de/",
+    "https://www.sickte.de/content/evessen"
+  ],
+  "belege": [
+    {
+      "ags": "03158013",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sickte.de/PDF/Hebes%C3%A4tzze_Gemeinde_Evessen_ab_01_01_2025.PDF?ObjSvrID=4008&ObjID=409&ObjLa=1&Ext=PDF&WTR=1&_ts=1754401037",
+          "abgerufen": "2026-12-17T12:36:48.348Z",
+          "sha256": "a7008a2442520a1c1f7893dd61a475ee8bb3f198f5e48362b7d7342e2134372b",
+          "mime": "application/pdf",
+          "bytes": 45205,
+          "archivpfad": "archiv/a7/a7008a2442520a1c1f7893dd61a475ee8bb3f198f5e48362b7d7342e2134372b.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 400 v.H",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03158013",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Evessen_2026.PDF?ObjSvrID=4008&ObjID=470&ObjLa=1&Ext=PDF&WTR=1&_ts=1776091419",
+          "abgerufen": "2026-12-17T12:36:47.629Z",
+          "sha256": "d412db736555b6e9915db29b25057122070fcb1a15480a912cbe71e79f791bbd",
+          "mime": "application/pdf",
+          "bytes": 3640398,
+          "archivpfad": "archiv/e3/e3991367a6a61ffe97eacd4cfd2c9b1d66de6e2748478ae1aefa03e9d7f94dc0.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "e3991367a6a61ffe97eacd4cfd2c9b1d66de6e2748478ae1aefa03e9d7f94dc0"
+          }
+        },
+        "seite": 8,
+        "zitat": "Gewerbesteuer 400v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158013",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sickte.de/PDF/Hebes%C3%A4tzze_Gemeinde_Evessen_ab_01_01_2025.PDF?ObjSvrID=4008&ObjID=409&ObjLa=1&Ext=PDF&WTR=1&_ts=1754401037",
+          "abgerufen": "2026-12-17T12:36:48.348Z",
+          "sha256": "a7008a2442520a1c1f7893dd61a475ee8bb3f198f5e48362b7d7342e2134372b",
+          "mime": "application/pdf",
+          "bytes": 45205,
+          "archivpfad": "archiv/a7/a7008a2442520a1c1f7893dd61a475ee8bb3f198f5e48362b7d7342e2134372b.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 430 v. H",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03158013",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Evessen_2026.PDF?ObjSvrID=4008&ObjID=470&ObjLa=1&Ext=PDF&WTR=1&_ts=1776091419",
+          "abgerufen": "2026-12-17T12:36:47.629Z",
+          "sha256": "d412db736555b6e9915db29b25057122070fcb1a15480a912cbe71e79f791bbd",
+          "mime": "application/pdf",
+          "bytes": 3640398,
+          "archivpfad": "archiv/e3/e3991367a6a61ffe97eacd4cfd2c9b1d66de6e2748478ae1aefa03e9d7f94dc0.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "e3991367a6a61ffe97eacd4cfd2c9b1d66de6e2748478ae1aefa03e9d7f94dc0"
+          }
+        },
+        "seite": 8,
+        "zitat": "Grundsteuer A) 430 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158013",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sickte.de/PDF/Hebes%C3%A4tzze_Gemeinde_Evessen_ab_01_01_2025.PDF?ObjSvrID=4008&ObjID=409&ObjLa=1&Ext=PDF&WTR=1&_ts=1754401037",
+          "abgerufen": "2026-12-17T12:36:48.348Z",
+          "sha256": "a7008a2442520a1c1f7893dd61a475ee8bb3f198f5e48362b7d7342e2134372b",
+          "mime": "application/pdf",
+          "bytes": 45205,
+          "archivpfad": "archiv/a7/a7008a2442520a1c1f7893dd61a475ee8bb3f198f5e48362b7d7342e2134372b.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 310 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03158013",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Evessen_2026.PDF?ObjSvrID=4008&ObjID=470&ObjLa=1&Ext=PDF&WTR=1&_ts=1776091419",
+          "abgerufen": "2026-12-17T12:36:47.629Z",
+          "sha256": "d412db736555b6e9915db29b25057122070fcb1a15480a912cbe71e79f791bbd",
+          "mime": "application/pdf",
+          "bytes": 3640398,
+          "archivpfad": "archiv/e3/e3991367a6a61ffe97eacd4cfd2c9b1d66de6e2748478ae1aefa03e9d7f94dc0.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "e3991367a6a61ffe97eacd4cfd2c9b1d66de6e2748478ae1aefa03e9d7f94dc0"
+          }
+        },
+        "seite": 8,
+        "zitat": "(Grundsteuer B) 310 V. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.sickte.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.sickte.de/content/evessen",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Evessen_2026.PDF?ObjSvrID=4008&ObjID=470&ObjLa=1&Ext=PDF&WTR=1&_ts=1776091419",
+      "ergebnis": "Regel: GrSt B 2026: 310"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tzze_Gemeinde_Evessen_ab_01_01_2025.PDF?ObjSvrID=4008&ObjID=409&ObjLa=1&Ext=PDF&WTR=1&_ts=1754401037",
+      "ergebnis": "Regel: GrSt B 2025: 310"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Evessen_ab_01_01_25.PDF?ObjSvrID=4008&ObjID=266&ObjLa=1&Ext=PDF&WTR=1&_ts=1734073051",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Samtgemeinde_Sickte_2026.PDF?ObjSvrID=4008&ObjID=417&ObjLa=1&Ext=PDF&WTR=1&_ts=1776249737",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Dettum_2026.PDF?ObjSvrID=4008&ObjID=386&ObjLa=1&Ext=PDF&WTR=1&_ts=1776250044",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Erkerode_2026.PDF?ObjSvrID=4008&ObjID=502&ObjLa=1&Ext=PDF&WTR=1&_ts=1776250354",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Sickte_2026.PDF?ObjSvrID=4008&ObjID=503&ObjLa=1&Ext=PDF&WTR=1&_ts=1776250371",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Veltheim_Ohe_2026.PDF?ObjSvrID=4008&ObjID=498&ObjLa=1&Ext=PDF&WTR=1&_ts=1776091323",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Dettum_ab_01_01_25.PDF?ObjSvrID=4008&ObjID=259&ObjLa=1&Ext=PDF&WTR=1&_ts=1732875007",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Erkerode_ab_01_01_25.PDF?ObjSvrID=4008&ObjID=250&ObjLa=1&Ext=PDF&WTR=1&_ts=1731929558",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Sickte_ab_01_01_25.PDF?ObjSvrID=4008&ObjID=267&ObjLa=1&Ext=PDF&WTR=1&_ts=1734073010",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Veltheim_Ohe_ab_01_01_25.PDF?ObjSvrID=4008&ObjID=268&ObjLa=1&Ext=PDF&WTR=1&_ts=1734073032",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Sickte.PDF?ObjSvrID=4008&ObjID=410&ObjLa=1&Ext=PDF&WTR=1&_ts=1754401151",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Veltheim_Ohe_.PDF?ObjSvrID=4008&ObjID=414&ObjLa=1&Ext=PDF&WTR=1&_ts=1754401289",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Festsetzung_der_Grundsteuer_A_und_B_2023.PDF?ObjSvrID=4008&ObjID=44&ObjLa=1&Ext=PDF&WTR=1&_ts=1717404295",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:36:55.329Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 310
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 310
+    }
+  ]
+}

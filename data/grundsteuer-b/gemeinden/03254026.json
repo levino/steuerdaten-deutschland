@@ -297,6 +297,31 @@
   "lauf": "2026-12-17T12:16:57.975Z",
   "abgleich": [
     {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
       "jahr": 2023,
       "status": "unbelegt",
       "erwartet": 390
@@ -313,7 +338,7 @@
     },
     {
       "jahr": 2026,
-      "status": "bestaetigt",
+      "status": "neu",
       "gefunden": 370
     }
   ]

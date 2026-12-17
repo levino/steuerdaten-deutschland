@@ -1,0 +1,212 @@
+{
+  "gemeinde": {
+    "ags": "03158028",
+    "name": "Sehlde",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "http://www.baddeckenstedt.de/",
+    "https://www.baddeckenstedt.de/Rathaus-Politik/Mitgliedsgemeinden/Gemeinde-Sehlde/"
+  ],
+  "belege": [
+    {
+      "ags": "03158028",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Gemeinde_Sehlde_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=696&ObjLa=1&Ext=PDF&WTR=1&_ts=1777445654",
+          "abgerufen": "2026-12-17T12:37:00.399Z",
+          "sha256": "62b785ce1ae968e3df47cdb3ad46dc056ae9865ce2e72ac303a384e97f3bcc06",
+          "mime": "application/pdf",
+          "bytes": 595152,
+          "archivpfad": "archiv/62/62b785ce1ae968e3df47cdb3ad46dc056ae9865ce2e72ac303a384e97f3bcc06.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer ……………………………………..…………….…………………………..420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158028",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 315,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Gemeinde_Sehlde_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=696&ObjLa=1&Ext=PDF&WTR=1&_ts=1777445654",
+          "abgerufen": "2026-12-17T12:37:00.399Z",
+          "sha256": "62b785ce1ae968e3df47cdb3ad46dc056ae9865ce2e72ac303a384e97f3bcc06",
+          "mime": "application/pdf",
+          "bytes": 595152,
+          "archivpfad": "archiv/62/62b785ce1ae968e3df47cdb3ad46dc056ae9865ce2e72ac303a384e97f3bcc06.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A)……………….…….315 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158028",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.baddeckenstedt.de/PDF/Haushalt_Gemeinde_Sehlde_2026_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=959&ObjLa=1&Ext=PDF&WTR=1&_ts=1777445544",
+          "abgerufen": "2026-12-17T12:37:03.351Z",
+          "sha256": "0240130321f7c236e72e05e27891224d6eef11066ae1d3b522ee9ef35259d34e",
+          "mime": "application/pdf",
+          "bytes": 1405959,
+          "archivpfad": "archiv/02/0240130321f7c236e72e05e27891224d6eef11066ae1d3b522ee9ef35259d34e.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A)..........................360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158028",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 315,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Gemeinde_Sehlde_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=696&ObjLa=1&Ext=PDF&WTR=1&_ts=1777445654",
+          "abgerufen": "2026-12-17T12:37:00.399Z",
+          "sha256": "62b785ce1ae968e3df47cdb3ad46dc056ae9865ce2e72ac303a384e97f3bcc06",
+          "mime": "application/pdf",
+          "bytes": 595152,
+          "archivpfad": "archiv/62/62b785ce1ae968e3df47cdb3ad46dc056ae9865ce2e72ac303a384e97f3bcc06.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B)…………………………………………………….315 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158028",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.baddeckenstedt.de/PDF/Haushalt_Gemeinde_Sehlde_2026_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=959&ObjLa=1&Ext=PDF&WTR=1&_ts=1777445544",
+          "abgerufen": "2026-12-17T12:37:03.351Z",
+          "sha256": "0240130321f7c236e72e05e27891224d6eef11066ae1d3b522ee9ef35259d34e",
+          "mime": "application/pdf",
+          "bytes": 1405959,
+          "archivpfad": "archiv/02/0240130321f7c236e72e05e27891224d6eef11066ae1d3b522ee9ef35259d34e.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B).............................................................360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.baddeckenstedt.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/Rathaus-Politik/Mitgliedsgemeinden/Gemeinde-Sehlde/",
+      "ergebnis": "10 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Gemeinde_Sehlde_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=696&ObjLa=1&Ext=PDF&WTR=1&_ts=1777445654",
+      "ergebnis": "Regel: GrSt B 2025: 315"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Gemeinde_Baddeckenstedt_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=642&ObjLa=1&Ext=PDF&WTR=1&_ts=1773332655",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Gemeinde_Burgdorf_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=643&ObjLa=1&Ext=PDF&WTR=1&_ts=1779093559",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Gemeinde_Elbe_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=648&ObjLa=1&Ext=PDF&WTR=1&_ts=1777445335",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Gemeinde_Haverlah_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=649&ObjLa=1&Ext=PDF&WTR=1&_ts=1773333923",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Gemeinde_Heere_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=651&ObjLa=1&Ext=PDF&WTR=1&_ts=1773135671",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Samtgemeinde_Baddeckenstedt_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=654&ObjLa=1&Ext=PDF&WTR=1&_ts=1782213943",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushalt_Gemeinde_Sehlde_2026_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=959&ObjLa=1&Ext=PDF&WTR=1&_ts=1777445544",
+      "ergebnis": "Regel: GrSt B 2026: 360"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushalt_Gemeinde_Baddeckenstedt_2026_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=845&ObjLa=1&Ext=PDF&WTR=1&_ts=1773332263",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushalt_Gemeinde_Burgdorf_2026_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=974&ObjLa=1&Ext=PDF&WTR=1&_ts=1779093416",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:37:05.230Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 315
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 360
+    }
+  ]
+}

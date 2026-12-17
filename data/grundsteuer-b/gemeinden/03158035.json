@@ -1,0 +1,444 @@
+{
+  "gemeinde": {
+    "ags": "03158035",
+    "name": "Winnigstedt",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "http://www.elm-asse.de/",
+    "https://www.winnigstedt.info/"
+  ],
+  "belege": [
+    {
+      "ags": "03158035",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8384/HaushaltGem.Winnigstedt2023.pdf",
+          "abgerufen": "2026-12-17T12:39:59.929Z",
+          "sha256": "ebd28528922cd5633dde58d07c7a6c61e4bbbea00721a61beb73826836d2deaf",
+          "mime": "application/pdf",
+          "bytes": 6644317,
+          "archivpfad": "archiv/1c/1cbe0df620410cb8785cd661f91de898105e149339f939f7271faf6a691e8cab.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "1cbe0df620410cb8785cd661f91de898105e149339f939f7271faf6a691e8cab"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158035",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8767/HaushaltGem.Winnigstedt2024.pdf",
+          "abgerufen": "2026-12-17T12:40:05.549Z",
+          "sha256": "7fe2769f354e675985fc5286752b5cdcb2a65c5d9a702e33f0fb023bc9ce74b2",
+          "mime": "application/pdf",
+          "bytes": 4088694,
+          "archivpfad": "archiv/a2/a23d219e46894fe88111220f2f522c38ec6e08ad7ce313bf27ae3de4090e09c6.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "a23d219e46894fe88111220f2f522c38ec6e08ad7ce313bf27ae3de4090e09c6"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158035",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9498/HaushaltGem.Winnigstedt2025.pdf",
+          "abgerufen": "2026-12-17T12:40:09.014Z",
+          "sha256": "a8b2a66ac09e157227fc418c8247ede2b9cff6eb1bfcdc88c658923472b81236",
+          "mime": "application/pdf",
+          "bytes": 3369951,
+          "archivpfad": "archiv/d2/d26d11a428797057d39b4628b94f1d3576db3a491cc5687496cd51bced449b94.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "d26d11a428797057d39b4628b94f1d3576db3a491cc5687496cd51bced449b94"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158035",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10216/HaushaltWinnigstedt2026.pdf",
+          "abgerufen": "2026-12-17T12:40:11.026Z",
+          "sha256": "eb89a7f2c84496c66b4cc49ad2970796f35110c8da29d5862a9a6732e9e9f6a0",
+          "mime": "application/pdf",
+          "bytes": 3886657,
+          "archivpfad": "archiv/20/205df63fb8ff537602c76acefea33796e26db69901011bb53312ed6113308736.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "205df63fb8ff537602c76acefea33796e26db69901011bb53312ed6113308736"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158035",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8384/HaushaltGem.Winnigstedt2023.pdf",
+          "abgerufen": "2026-12-17T12:39:59.929Z",
+          "sha256": "ebd28528922cd5633dde58d07c7a6c61e4bbbea00721a61beb73826836d2deaf",
+          "mime": "application/pdf",
+          "bytes": 6644317,
+          "archivpfad": "archiv/1c/1cbe0df620410cb8785cd661f91de898105e149339f939f7271faf6a691e8cab.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "1cbe0df620410cb8785cd661f91de898105e149339f939f7271faf6a691e8cab"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158035",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8767/HaushaltGem.Winnigstedt2024.pdf",
+          "abgerufen": "2026-12-17T12:40:05.549Z",
+          "sha256": "7fe2769f354e675985fc5286752b5cdcb2a65c5d9a702e33f0fb023bc9ce74b2",
+          "mime": "application/pdf",
+          "bytes": 4088694,
+          "archivpfad": "archiv/a2/a23d219e46894fe88111220f2f522c38ec6e08ad7ce313bf27ae3de4090e09c6.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "a23d219e46894fe88111220f2f522c38ec6e08ad7ce313bf27ae3de4090e09c6"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158035",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 700,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9498/HaushaltGem.Winnigstedt2025.pdf",
+          "abgerufen": "2026-12-17T12:40:09.014Z",
+          "sha256": "a8b2a66ac09e157227fc418c8247ede2b9cff6eb1bfcdc88c658923472b81236",
+          "mime": "application/pdf",
+          "bytes": 3369951,
+          "archivpfad": "archiv/d2/d26d11a428797057d39b4628b94f1d3576db3a491cc5687496cd51bced449b94.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "d26d11a428797057d39b4628b94f1d3576db3a491cc5687496cd51bced449b94"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 700 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158035",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 615,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10216/HaushaltWinnigstedt2026.pdf",
+          "abgerufen": "2026-12-17T12:40:11.026Z",
+          "sha256": "eb89a7f2c84496c66b4cc49ad2970796f35110c8da29d5862a9a6732e9e9f6a0",
+          "mime": "application/pdf",
+          "bytes": 3886657,
+          "archivpfad": "archiv/20/205df63fb8ff537602c76acefea33796e26db69901011bb53312ed6113308736.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "205df63fb8ff537602c76acefea33796e26db69901011bb53312ed6113308736"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 615 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158035",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8384/HaushaltGem.Winnigstedt2023.pdf",
+          "abgerufen": "2026-12-17T12:39:59.929Z",
+          "sha256": "ebd28528922cd5633dde58d07c7a6c61e4bbbea00721a61beb73826836d2deaf",
+          "mime": "application/pdf",
+          "bytes": 6644317,
+          "archivpfad": "archiv/1c/1cbe0df620410cb8785cd661f91de898105e149339f939f7271faf6a691e8cab.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "1cbe0df620410cb8785cd661f91de898105e149339f939f7271faf6a691e8cab"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158035",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8767/HaushaltGem.Winnigstedt2024.pdf",
+          "abgerufen": "2026-12-17T12:40:05.549Z",
+          "sha256": "7fe2769f354e675985fc5286752b5cdcb2a65c5d9a702e33f0fb023bc9ce74b2",
+          "mime": "application/pdf",
+          "bytes": 4088694,
+          "archivpfad": "archiv/a2/a23d219e46894fe88111220f2f522c38ec6e08ad7ce313bf27ae3de4090e09c6.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "a23d219e46894fe88111220f2f522c38ec6e08ad7ce313bf27ae3de4090e09c6"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158035",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 255,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9498/HaushaltGem.Winnigstedt2025.pdf",
+          "abgerufen": "2026-12-17T12:40:09.014Z",
+          "sha256": "a8b2a66ac09e157227fc418c8247ede2b9cff6eb1bfcdc88c658923472b81236",
+          "mime": "application/pdf",
+          "bytes": 3369951,
+          "archivpfad": "archiv/d2/d26d11a428797057d39b4628b94f1d3576db3a491cc5687496cd51bced449b94.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "d26d11a428797057d39b4628b94f1d3576db3a491cc5687496cd51bced449b94"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 255 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158035",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 255,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10216/HaushaltWinnigstedt2026.pdf",
+          "abgerufen": "2026-12-17T12:40:11.026Z",
+          "sha256": "eb89a7f2c84496c66b4cc49ad2970796f35110c8da29d5862a9a6732e9e9f6a0",
+          "mime": "application/pdf",
+          "bytes": 3886657,
+          "archivpfad": "archiv/20/205df63fb8ff537602c76acefea33796e26db69901011bb53312ed6113308736.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "205df63fb8ff537602c76acefea33796e26db69901011bb53312ed6113308736"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 255 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.elm-asse.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.winnigstedt.info/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e8290/e9175/HebestzeSGElm-AsseStand13.01.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8384/HaushaltGem.Winnigstedt2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 440"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8767/HaushaltGem.Winnigstedt2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 440"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9498/HaushaltGem.Winnigstedt2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 255"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10216/HaushaltWinnigstedt2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 255"
+    },
+    {
+      "url": "https://www.winnigstedt.info/wp-content/uploads/2026/08/20191216-Hauptsatzung-2019.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.winnigstedt.info/wp-content/uploads/2026/08/20220929-Aenderungen-Hauptsatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.winnigstedt.info/wp-content/uploads/2025/10/Geschaeftsordnung-2021.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.winnigstedt.info/wp-content/uploads/2023/01/20220303-Satzung-Aufwandsentschaedigungen-2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.winnigstedt.info/wp-content/uploads/2024/09/20230403-Neufassung-Benutzungssatzung-Schuetzenhaus.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.winnigstedt.info/wp-content/uploads/2025/11/20251022-Richtlinien-Vereinsfoerderung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.winnigstedt.info/wp-content/uploads/2026/11/20261111-Lebendiger-Adventskalender.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.winnigstedt.info/wp-content/uploads/2026/11/20261111-Ankuendigung-Lebendiger-Adventskalender.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.winnigstedt.info/wp-content/uploads/2026/05/6000000438-WP-Gevensleben-38170-Winnigstedt.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.winnigstedt.info/wp-content/uploads/2026/04/Flyer-Wimpelketten.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:40:17.535Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 255
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 255
+    }
+  ]
+}

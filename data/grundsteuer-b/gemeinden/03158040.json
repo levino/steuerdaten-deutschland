@@ -1,0 +1,444 @@
+{
+  "gemeinde": {
+    "ags": "03158040",
+    "name": "Remlingen-Semmenstedt",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "http://www.elm-asse.de/",
+    "https://www.elm-asse.de/samtgemeinde/mitgliedsgemeinden/remlingen_semmenstedt/"
+  ],
+  "belege": [
+    {
+      "ags": "03158040",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8379/HaushaltGem.Remlingen-Semmenstedt2023.pdf",
+          "abgerufen": "2026-12-17T12:40:01.431Z",
+          "sha256": "4ec41060f39e770d6913bf9ab7da04d63317fe25cb2edaed6f814bad0993fa82",
+          "mime": "application/pdf",
+          "bytes": 5627193,
+          "archivpfad": "archiv/48/48139de6a7f8ac75274ee7f3d4c4150964239a23a179bcb8fd8e03345e08de94.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "48139de6a7f8ac75274ee7f3d4c4150964239a23a179bcb8fd8e03345e08de94"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158040",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8762/HaushaltGem.Rem-Sem2024.pdf",
+          "abgerufen": "2026-12-17T12:40:08.758Z",
+          "sha256": "58f141500b06104dd39eb898c0aa4b2ccdb632766f69717a004ed58e0d5558d2",
+          "mime": "application/pdf",
+          "bytes": 5043962,
+          "archivpfad": "archiv/38/380ac45058dd1053386ae8f0aa6fc30f9b9cc3e5be17dca3a6a33bceb5090073.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "380ac45058dd1053386ae8f0aa6fc30f9b9cc3e5be17dca3a6a33bceb5090073"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158040",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9493/Haushalt2025GemeindeRemlingen-Semmenstedt.pdf",
+          "abgerufen": "2026-12-17T12:40:12.372Z",
+          "sha256": "4e40c728be5ebc9e89559630d60e96dff04f9ba81a9cb9ffc1b60533ca1f2035",
+          "mime": "application/pdf",
+          "bytes": 4467334,
+          "archivpfad": "archiv/a6/a6b7e063902a7f2aa30e507c5ff6f1c4136a0394d10443158e9c48a2c8ec498f.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "a6b7e063902a7f2aa30e507c5ff6f1c4136a0394d10443158e9c48a2c8ec498f"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158040",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10209/HaushaltRemlingen-Semmenstedt2026.pdf",
+          "abgerufen": "2026-12-17T12:40:16.252Z",
+          "sha256": "217f8d64b0c9d26d71f75862316a2f1f57cc4dee8cac6fc380b8897e4f748325",
+          "mime": "application/pdf",
+          "bytes": 4389917,
+          "archivpfad": "archiv/bc/bc909853a0279eff5f94da20248b3ecc1b7b038ae826b5d05bc2db991f95861c.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "bc909853a0279eff5f94da20248b3ecc1b7b038ae826b5d05bc2db991f95861c"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158040",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8379/HaushaltGem.Remlingen-Semmenstedt2023.pdf",
+          "abgerufen": "2026-12-17T12:40:01.431Z",
+          "sha256": "4ec41060f39e770d6913bf9ab7da04d63317fe25cb2edaed6f814bad0993fa82",
+          "mime": "application/pdf",
+          "bytes": 5627193,
+          "archivpfad": "archiv/48/48139de6a7f8ac75274ee7f3d4c4150964239a23a179bcb8fd8e03345e08de94.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "48139de6a7f8ac75274ee7f3d4c4150964239a23a179bcb8fd8e03345e08de94"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158040",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8762/HaushaltGem.Rem-Sem2024.pdf",
+          "abgerufen": "2026-12-17T12:40:08.758Z",
+          "sha256": "58f141500b06104dd39eb898c0aa4b2ccdb632766f69717a004ed58e0d5558d2",
+          "mime": "application/pdf",
+          "bytes": 5043962,
+          "archivpfad": "archiv/38/380ac45058dd1053386ae8f0aa6fc30f9b9cc3e5be17dca3a6a33bceb5090073.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "380ac45058dd1053386ae8f0aa6fc30f9b9cc3e5be17dca3a6a33bceb5090073"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158040",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9493/Haushalt2025GemeindeRemlingen-Semmenstedt.pdf",
+          "abgerufen": "2026-12-17T12:40:12.372Z",
+          "sha256": "4e40c728be5ebc9e89559630d60e96dff04f9ba81a9cb9ffc1b60533ca1f2035",
+          "mime": "application/pdf",
+          "bytes": 4467334,
+          "archivpfad": "archiv/a6/a6b7e063902a7f2aa30e507c5ff6f1c4136a0394d10443158e9c48a2c8ec498f.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "a6b7e063902a7f2aa30e507c5ff6f1c4136a0394d10443158e9c48a2c8ec498f"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158040",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10209/HaushaltRemlingen-Semmenstedt2026.pdf",
+          "abgerufen": "2026-12-17T12:40:16.252Z",
+          "sha256": "217f8d64b0c9d26d71f75862316a2f1f57cc4dee8cac6fc380b8897e4f748325",
+          "mime": "application/pdf",
+          "bytes": 4389917,
+          "archivpfad": "archiv/bc/bc909853a0279eff5f94da20248b3ecc1b7b038ae826b5d05bc2db991f95861c.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "bc909853a0279eff5f94da20248b3ecc1b7b038ae826b5d05bc2db991f95861c"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158040",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8379/HaushaltGem.Remlingen-Semmenstedt2023.pdf",
+          "abgerufen": "2026-12-17T12:40:01.431Z",
+          "sha256": "4ec41060f39e770d6913bf9ab7da04d63317fe25cb2edaed6f814bad0993fa82",
+          "mime": "application/pdf",
+          "bytes": 5627193,
+          "archivpfad": "archiv/48/48139de6a7f8ac75274ee7f3d4c4150964239a23a179bcb8fd8e03345e08de94.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "48139de6a7f8ac75274ee7f3d4c4150964239a23a179bcb8fd8e03345e08de94"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158040",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8762/HaushaltGem.Rem-Sem2024.pdf",
+          "abgerufen": "2026-12-17T12:40:08.758Z",
+          "sha256": "58f141500b06104dd39eb898c0aa4b2ccdb632766f69717a004ed58e0d5558d2",
+          "mime": "application/pdf",
+          "bytes": 5043962,
+          "archivpfad": "archiv/38/380ac45058dd1053386ae8f0aa6fc30f9b9cc3e5be17dca3a6a33bceb5090073.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "380ac45058dd1053386ae8f0aa6fc30f9b9cc3e5be17dca3a6a33bceb5090073"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158040",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9493/Haushalt2025GemeindeRemlingen-Semmenstedt.pdf",
+          "abgerufen": "2026-12-17T12:40:12.372Z",
+          "sha256": "4e40c728be5ebc9e89559630d60e96dff04f9ba81a9cb9ffc1b60533ca1f2035",
+          "mime": "application/pdf",
+          "bytes": 4467334,
+          "archivpfad": "archiv/a6/a6b7e063902a7f2aa30e507c5ff6f1c4136a0394d10443158e9c48a2c8ec498f.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "a6b7e063902a7f2aa30e507c5ff6f1c4136a0394d10443158e9c48a2c8ec498f"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158040",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10209/HaushaltRemlingen-Semmenstedt2026.pdf",
+          "abgerufen": "2026-12-17T12:40:16.252Z",
+          "sha256": "217f8d64b0c9d26d71f75862316a2f1f57cc4dee8cac6fc380b8897e4f748325",
+          "mime": "application/pdf",
+          "bytes": 4389917,
+          "archivpfad": "archiv/bc/bc909853a0279eff5f94da20248b3ecc1b7b038ae826b5d05bc2db991f95861c.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "bc909853a0279eff5f94da20248b3ecc1b7b038ae826b5d05bc2db991f95861c"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.elm-asse.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/samtgemeinde/mitgliedsgemeinden/remlingen_semmenstedt/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e8290/e9175/HebestzeSGElm-AsseStand13.01.2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8379/HaushaltGem.Remlingen-Semmenstedt2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 420"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8762/HaushaltGem.Rem-Sem2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 420"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9493/Haushalt2025GemeindeRemlingen-Semmenstedt.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 370"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10209/HaushaltRemlingen-Semmenstedt2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 370"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5091/HundesteuerstzederSamtgemeindeElmab09.01.2024.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5108/e5109/Hundesteuersatzungvom09.02.2017.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5108/e5110/1.nderungHundesteuersatzungRemlingen-Semmenstedt.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8408/5.nderungderAbwasserabgabensatzungvom21.03.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8732/6.nderungderAbwasserabgabensatzungvom12.12.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e9369/202412187.nderungderAbwasserabgabensatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e10224/8.nderungderAbwasserabgabensatzungvom17.11.2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5099/e8750/2.nderungHundesteuersatzungGemeindeHedeper.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5127/e5141/e9932/VergngungssteuersatzungStadtSchppenstedt.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8373/Haushalt2023SamtgemeindeElm-AsseStand21.11.2022.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:40:28.226Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 420
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 420
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 370
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 370
+    }
+  ]
+}

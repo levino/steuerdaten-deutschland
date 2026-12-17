@@ -1,0 +1,93 @@
+{
+  "gemeinde": {
+    "ags": "03256025",
+    "name": "Rehburg-Loccum",
+    "landkreis": "Nienburg (Weser)"
+  },
+  "websites": [
+    "https://www.rehburg-loccum.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.rehburg-loccum.de/",
+      "ergebnis": "8 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.rehburg-loccum.de/dokumente/kfz/c-antrag-steuerverguenstigung-3a-schwerbehinderung.pdf?cid=6oy",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.rehburg-loccum.de/dokumente/kfz/d-antrag-steuerbefreiung-fahrzeuge-der-land-und-forstwirtschaft.pdf?cid=6p1",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.rehburg-loccum.de/dokumente/buergerbuero/widerspruchserklaerung-datenuebermittlung.pdf?cid=8o7",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.rehburg-loccum.de/dokumente/buergerbuero/wohnungsgeberbestaetigung.pdf?cid=8oa",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.rehburg-loccum.de/dokumente/kfz/a-vollmacht-zur-fahrzeugzulassung.pdf?cid=6os",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.rehburg-loccum.de/dokumente/kfz/b-sepa-lastschriftmandat.pdf?cid=6ov",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.rehburg-loccum.de/dokumente/kfz/e-einwilligung-zulassung-auf-minderjaehrigen-halter.pdf?cid=6p4",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.rehburg-loccum.de/dokumente/kfz/f-verlusterklaerung-fahrzeugschein.pdf?cid=6p7",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:47:16.350Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 345
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 400
+    }
+  ]
+}

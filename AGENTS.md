@@ -21,7 +21,7 @@ Es läuft **lokal**, nicht in CI. Ergebnisse und Quellen werden committet.
 2. `git checkout -b update-$(date +%Y-%m-%d)`
 3. `pnpm install`
 4. `pnpm aktualisieren`
-   (Websites aus Wikidata, alle Gemeinden neu durchsuchen, Bericht, Schemaprüfung; dauert einige Stunden.
+   (Websites aus Wikidata, neuer LSN-Jahrgang, Vergleichsbasis, alle Gemeinden neu durchsuchen, Bericht, Schemaprüfung; dauert einige Stunden.
    Zum Fortsetzen nach Abbruch: `pnpm sammeln --alle --offen` und danach `pnpm bericht && pnpm validieren`.)
 5. Commit mit Zusammenfassung aus `data/grundsteuer-b/STAND.md` (neu belegt, geändert, Abweichungen, Widersprüche).
 6. Push (Forge: `forge.levinkeller.de/levino/steuerdaten-deutschland`), PR öffnen und **direkt mergen**.
@@ -42,7 +42,8 @@ bedient die ASP-Formulare mit Sitzungscookie (Ablauf in `src/lsn/sitzung.ts` und
   Rohantwort gzip-komprimiert in `archiv/lsn/` mit SHA-256.
 - Fortsetzbar: vorhandene Dateien werden übersprungen. Standardpause 3 s zwischen Anfragen (`--pause`);
   nicht verkürzen, der Server ist alt.
-- Der Daueranlauf läuft auf dem Mac Studio (tmux). Ergebnisse täglich als PR committen und direkt mergen.
+- Der Daueranlauf läuft auf dem Mac Studio (tmux). Ablauf Schritt für Schritt: `docs/MAC-STUDIO.md`.
+  Ergebnisse täglich als PR committen und direkt mergen.
 
 ## Wenn etwas nicht gefunden wird
 

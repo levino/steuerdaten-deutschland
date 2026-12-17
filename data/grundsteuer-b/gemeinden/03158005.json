@@ -1,0 +1,94 @@
+{
+  "gemeinde": {
+    "ags": "03158005",
+    "name": "Cramme",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "http://www.sg-oderwald.de/",
+    "https://www.cramme.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.sg-oderwald.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.cramme.de/",
+      "ergebnis": "7 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.cramme.de/app/download/13625239127/Anmeldung+Hundesteuer+NEU.pdf?t=1600147509",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.cramme.de/app/download/13625233927/20180320_Hundesteuersatzung_ORIGINAL.pdf?t=1536304170",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cramme.de/app/download/13625213727/Protokoll_1_Sitzung_allg.PDF?t=1536299246",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cramme.de/app/download/13625214227/Protokoll_2_Sitzung_allg.PDF?t=1536299252",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cramme.de/app/download/13625214427/Protokoll_3_Sitzung_allg.PDF?t=1536299260",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.cramme.de/app/download/13625218127/Nutzeranalyse.PDF?t=1536304342",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.cramme.de/app/download/13625218427/Handhabung_der_Nutzeranalyse.PDF?t=1536304355",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:36:26.109Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 342
+    }
+  ]
+}

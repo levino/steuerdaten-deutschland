@@ -1,0 +1,192 @@
+{
+  "gemeinde": {
+    "ags": "03256034",
+    "name": "Warmsen",
+    "landkreis": "Nienburg (Weser)"
+  },
+  "websites": [
+    "http://www.uchte.de/",
+    "http://www.warmsen.de"
+  ],
+  "belege": [
+    {
+      "ags": "03256034",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2027,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6312383&type=do",
+          "abgerufen": "2026-12-17T12:47:28.177Z",
+          "sha256": "925634b582e979d37a0ac5c83dfffa16a562b73f84c311f5896609dcc810d14a",
+          "mime": "application/pdf",
+          "bytes": 75603,
+          "archivpfad": "archiv/92/925634b582e979d37a0ac5c83dfffa16a562b73f84c311f5896609dcc810d14a.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 480 v.H.",
+        "jahresangabe": "Wirkung zum 01.01.2027"
+      }
+    },
+    {
+      "ags": "03256034",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2027,
+      "wert": 290,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6312383&type=do",
+          "abgerufen": "2026-12-17T12:47:28.177Z",
+          "sha256": "925634b582e979d37a0ac5c83dfffa16a562b73f84c311f5896609dcc810d14a",
+          "mime": "application/pdf",
+          "bytes": 75603,
+          "archivpfad": "archiv/92/925634b582e979d37a0ac5c83dfffa16a562b73f84c311f5896609dcc810d14a.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 290 v.H.",
+        "jahresangabe": "Wirkung zum 01.01.2027"
+      }
+    },
+    {
+      "ags": "03256034",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2027,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6312383&type=do",
+          "abgerufen": "2026-12-17T12:47:28.177Z",
+          "sha256": "925634b582e979d37a0ac5c83dfffa16a562b73f84c311f5896609dcc810d14a",
+          "mime": "application/pdf",
+          "bytes": 75603,
+          "archivpfad": "archiv/92/925634b582e979d37a0ac5c83dfffa16a562b73f84c311f5896609dcc810d14a.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 390 v.H.",
+        "jahresangabe": "Wirkung zum 01.01.2027"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.uchte.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.warmsen.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6312383&type=do",
+      "ergebnis": "Regel: GrSt B 2027: 390"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6312185&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6312384&type=do",
+      "ergebnis": "Regel: GrSt B 2027: 390"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6311153&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6311453&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6306047&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6306596&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6307983&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6308197&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6309101&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6309450&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6310222&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6312312&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6312385&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6312398&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:47:45.618Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 211
+    },
+    {
+      "jahr": 2027,
+      "status": "neu",
+      "gefunden": 390
+    }
+  ]
+}

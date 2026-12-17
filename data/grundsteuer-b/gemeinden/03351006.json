@@ -1,0 +1,182 @@
+{
+  "gemeinde": {
+    "ags": "03351006",
+    "name": "Celle",
+    "landkreis": "Celle"
+  },
+  "websites": [
+    "https://www.celle.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03351006",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.celle.de/output/download.php?fid=3747.3039.1.PDF",
+          "abgerufen": "2026-12-17T12:48:45.818Z",
+          "sha256": "fa3756c677272958892764a24b1024e8e64cc3731ea799ba4bbdd7f8c2af318f",
+          "mime": "application/pdf",
+          "bytes": 76986,
+          "archivpfad": "archiv/fa/fa3756c677272958892764a24b1024e8e64cc3731ea799ba4bbdd7f8c2af318f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 440 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03351006",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 355,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.celle.de/output/download.php?fid=3747.3039.1.PDF",
+          "abgerufen": "2026-12-17T12:48:45.818Z",
+          "sha256": "fa3756c677272958892764a24b1024e8e64cc3731ea799ba4bbdd7f8c2af318f",
+          "mime": "application/pdf",
+          "bytes": 76986,
+          "archivpfad": "archiv/fa/fa3756c677272958892764a24b1024e8e64cc3731ea799ba4bbdd7f8c2af318f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 355 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03351006",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 545,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.celle.de/output/download.php?fid=3747.3039.1.PDF",
+          "abgerufen": "2026-12-17T12:48:45.818Z",
+          "sha256": "fa3756c677272958892764a24b1024e8e64cc3731ea799ba4bbdd7f8c2af318f",
+          "mime": "application/pdf",
+          "bytes": 76986,
+          "archivpfad": "archiv/fa/fa3756c677272958892764a24b1024e8e64cc3731ea799ba4bbdd7f8c2af318f.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 545 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.celle.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.celle.de/output/download.php?fid=3747.3039.1.PDF",
+      "ergebnis": "Regel: GrSt B 2025: 545"
+    },
+    {
+      "url": "https://www.celle.de/output/download.php?fid=3747.5386.1.PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.celle.de/output/download.php?fid=3747.5398.1.PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.celle.de/output/download.php?fid=3747.5399.1.PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.celle.de/PDF/Wahlbekanntmachung_der_Stadt_Celle_zu_den_Kommunalwahlen_am_13_September_2026.PDF?ObjSvrID=3747&ObjID=5346&ObjLa=1&Ext=PDF&WTR=1&_ts=1788243471",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.celle.de/PDF/Stadt_Celle_Bekanntmachung_der_Gemeindewahlleitung_der_Stadt_Celle_%C3%BCber_die_zugelassenen_Wahlvorschl%C3%A4ge_f%C3%BCr_die_Ortsratswahlen_am_13_09_2026.PDF?ObjSvrID=3747&ObjID=5284&ObjLa=1&Ext=PDF&WTR=1&_ts=1785923831",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.celle.de/PDF/Stadt_Celle_Bekanntmachung_der_Gemeindewahlleitung_der_Stadt_Celle_%C3%BCber_die_zugelassenen_Wahlvorschl%C3%A4ge_f%C3%BCr_die_Direktwahl_am_13_09_2026.PDF?ObjSvrID=3747&ObjID=5283&ObjLa=1&Ext=PDF&WTR=1&_ts=1785923831",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.celle.de/PDF/Stadt_Celle_Bekanntmachung_der_Gemeindewahlleitung_der_Stadt_Celle_%C3%BCber_die_zugelassenen_Wahlvorschl%C3%A4ge_f%C3%BCr_die_Gemeinderatswahl_am_13_09_2026.PDF?ObjSvrID=3747&ObjID=5282&ObjLa=1&Ext=PDF&WTR=1&_ts=1785923831",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.celle.de/PDF/Wahlbekanntmachung_der_Gemeindewahlleitung_der_Stadt_Celle_zu_der_Direktwahl_der_Oberb%C3%BCrgermeisterin_des_Oberb%C3%BCrgermeisters_am_13_September_2026.PDF?ObjSvrID=3747&ObjID=3850&ObjLa=1&Ext=PDF&WTR=1&_ts=1767626462",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.celle.de/PDF/Wahlbekanntmachung_der_Gemeindewahlleitung_der_Stadt_Celle_f%C3%BCr_die_Stadtrats_und_Ortsratswahlen_am_13_September_2026.PDF?ObjSvrID=3747&ObjID=3851&ObjLa=1&Ext=PDF&WTR=1&_ts=1767616095",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.celle.de/output/download.php?fid=3747.5648.1.PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.celle.de/output/download.php?fid=3747.5427.1.PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.celle.de/output/download.php?fid=3747.5498.1.PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.celle.de/output/download.php?fid=3747.5499.1.PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.celle.de/output/download.php?fid=3747.5500.1.PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:48:50.826Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 520
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 520
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 520
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 555
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 545
+    }
+  ]
+}

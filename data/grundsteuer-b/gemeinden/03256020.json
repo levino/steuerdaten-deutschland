@@ -1,0 +1,167 @@
+{
+  "gemeinde": {
+    "ags": "03256020",
+    "name": "Linsburg",
+    "landkreis": "Nienburg (Weser)"
+  },
+  "websites": [
+    "http://www.gemeindelinsburg.de/",
+    "http://www.steimbke.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03256020",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.steimbke.de/downloads/datei/MzE2N2YwZjgzZjM3NTQ0M0N4TnowQWZsSnVqTGU2TmxpUU9IYkRXdU5FMkdkSjlsRTJnbUJxeUt5bDljVkRHcmhPcVhFK3UrSUVJeUl6SkdBOCtNZENUOUcvM0ZzOFk2MFMwNTRSL0QxcHoxRUxIc0lNbDdaKzJNZG44ekFFOStEdTA3QTRJazFvSC9sOENvaTNUNjMwVHJ6SmhJaWlZMUJycm5OZz09",
+          "abgerufen": "2026-12-17T12:46:53.136Z",
+          "sha256": "e42a73180d093849037f5dafda87435ad708734fe3aca740e40ca9ec3bff0854",
+          "mime": "application/pdf",
+          "bytes": 430322,
+          "archivpfad": "archiv/e4/e42a73180d093849037f5dafda87435ad708734fe3aca740e40ca9ec3bff0854.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) auf: 480 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03256020",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.steimbke.de/downloads/datei/MzE2N2YwZjgzZjM3NTQ0M0N4TnowQWZsSnVqTGU2TmxpUU9IYkRXdU5FMkdkSjlsRTJnbUJxeUt5bDljVkRHcmhPcVhFK3UrSUVJeUl6SkdBOCtNZENUOUcvM0ZzOFk2MFMwNTRSL0QxcHoxRUxIc0lNbDdaKzJNZG44ekFFOStEdTA3QTRJazFvSC9sOENvaTNUNjMwVHJ6SmhJaWlZMUJycm5OZz09",
+          "abgerufen": "2026-12-17T12:46:53.136Z",
+          "sha256": "e42a73180d093849037f5dafda87435ad708734fe3aca740e40ca9ec3bff0854",
+          "mime": "application/pdf",
+          "bytes": 430322,
+          "archivpfad": "archiv/e4/e42a73180d093849037f5dafda87435ad708734fe3aca740e40ca9ec3bff0854.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) auf: 370 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.gemeindelinsburg.de/",
+      "ergebnis": "13 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.steimbke.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/MzE2N2YwZjgzZjM3NTQ0M0N4TnowQWZsSnVqTGU2TmxpUU9IYkRXdU5FMkdkSjlsRTJnbUJxeUt5bDljVkRHcmhPcVhFK3UrSUVJeUl6SkdBOCtNZENUOUcvM0ZzOFk2MFMwNTRSL0QxcHoxRUxIc0lNbDdaKzJNZG44ekFFOStEdTA3QTRJazFvSC9sOENvaTNUNjMwVHJ6SmhJaWlZMUJycm5OZz09",
+      "ergebnis": "Regel: GrSt B 2025: 370"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/ZjFlNzEwOGM2NDYwZTFlYURjN3lpd1QvdmxBdVlBZ250ekVWa3NuQUoxS1VSM1JjWUxLdTFmaStuL2tXaDR6QnRjbU5pbVRWK2FVZkxyY096WFFkSUVXT3M5NkMrcW1QcGFKeUxKcFVKNmc2am5yWEoza3BsVHBxbnhNWkpkTHJWLzBSZ3M5YVFFZFZlejdOa0tZOGEwQUh0OFU1TVRqMlVsSk1Mdz09",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/M2IwMmE1ZmVhYjY0ZDQ5OFNEbzFtaG1BbExyMkw0V0VoVUo0Nis1WmVHdHpPRDBWVU5MU2Y1OWNSNGdLZGVXYm5kZHU4VGE5VmROWFQxL2pvY0xtWWx2RDc4SVdqN3NKcHRucjM3Wk8rcmJaejVlOHpsSXAxMElIc3o2M2FqTUNZRFF4b0pvSjZtRG45N0lQWkRQZUVJTWtQalhvVklLTDgxYnNrclVNZ1B2bkRaZjd4VU1DNUU4TkdTRT0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/NjYwNmQzNjY0ZjNhYTNmMENmcmZpMnJ4aGgvYkZ3dFBJN1p6NUNieUFSVkV2U2dDNUxRVnl3ditXNlNkZlBLZUxQZzJZMGk3QXNtV0NaUU5tcGlnVEV3SUZVZFZTcmV0eE5EdnlYU1YzMUFXbmVhVFpMZWRSWGFKTG43LzVzWjhQRTAra09Yckxadi9MYi9SSU1CSi9LdHRqK1ZLVW5kS25GbmNzTksrWTd2SVVLT1NTeU9tRklaM0Nadz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/M2YwNzI3ZjdiMWRlZTE4Y1RZOWh1dEpaaU9xNHF1NERWMjVMSm9yMDRlNFpUQWFqbTJ4TWxUMFYzVGdpQWYrTzEwWDRGQWJPRXJmSElvdXp1OXhnTGJBUEhQa3UyQVlLMTRFVGZ6bHVndTRsMHJ2ejE1ZW1qeFpGaDBjSVlvODdKSm1QbWlnRlNXN05ndWZaWDcrTTgybEhkSGc2MkJSQWJKOTRpdz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/NTY2MjM1Y2Q1ZjFjODg5OGFGWDJHckhNNi9QM2dDcStoWGh3NkplRkhOMTRRVWRHa1VhOEU0MUlqVDliOWl4N1BFL2Q2WmZTNmVrZkQrSGJFelZyazRFUVF5Z01QWTV4Vy9PeWZJNEdWZm90Nk1qVWtVZExrUG5QL3JNbTdVWHlQYlVkKzVCM3B4WFNEeDIrWkhQbm1ucFJZMW82WnlPVFh2bjNpaUx6cTM1YWdkdGFNSWRLQUNOMUxwbz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/NTE3MjljNWJjMzc2YTVhY3VYSGtJNmNqRld1WHBZejhPbU9zSmdxQlVYaVRxdXlxV1RFcmtzSnZraEFBT0VDUTRlZS9LMGpaTWRJVndaWG9kMDZaRlROT3prR3pGZGZFa2FnOHRsdC8xeWZLTEdBRXNMSG1jcXpveEMrZERwWGJQZzhteUs0NThBMjZKTzVvV1VIVWhmNXdRNVJxQXo5K29nQWtkazdLbHVFVmtCZW9xZFNadHo0ZXJaV1A4bFFCVEIzUW05V1Z4dzdUOTBTNw",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.dorfladen-linsburg.de/ressourcen/medien/kommunalinfo-avacon_winter_20-21.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/MGUxN2RiZTIzZmQyZDA3MzF0aDhPUVI0VWFwVWs4SFl5TEtRN1orVDAydmNRdFV4YmlXRWJyS0FXY1lURTk5Y3gxRE9BTWJ0S0R3NWJLcjFnWGI3ZkZmU0k2THZHN1paTlg5ZGVBRXBKU2Y4QUtkaUtCc0pTeFFyN3JVRjN4b00zSFZ3cmdFWXhMMkp2dCtsREQ0TGw3VFduNHJYUTFmWU5mMUxtQmd2RnpFL1NlTllrRklONUIrazJ6cUxkMnloZ1RiRHU3Z2hxYjFOZmxaQw",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/YTg4MTRhZjdmZTJlN2Y0NUdwN1Flb1Fic2J4N2FLVEE3RTBNaEtHWk9PTTU0ZCs5U3JmNFUzZ283NFNGbDcvN2IreVZTZmV5RnBVVzVJa2VFNk12MGxnTFNrbFhNWlU0bVlUaTA5MkVHejViNlI1ZzR2dHk0WEh6MUM1aUVGdGQvTGZKTlhDM2ZrOC93b1ZsV1VLZXdhNlNvbmNSUUJFdWpmLzU0aHc2Zi9zYTRCemNDT01jUEhZMVZaaz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeindelinsburg.de/ressourcen/verwaltung/mitteilungen/2026/Wahlbekanntmachung-der_SGSteimbke_zur-Kommunalwahl-2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeindelinsburg.de/ressourcen/download/Linsburg-App-Flyer.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/ZDQ4NjE3Y2I0MzBlMDJiY21rbGVSK2xOdkE4UnNCU1VkS3U5dmNNbWd1WjBJSkNNTXhOTVorWFlBR1NvZnF1b0hLNUFKdU1TclEyd1JtSGwwaW0yODBER0lPU3N4YkYvdnZtWkFiUklmcURpWkpJYVYyNDd4eGZ1SU56OWl6U0R3UEpMcHQ3SlN1alRXQzlRVDhaaEVVRkRqcTFxZy9GTTVBWEp2NUIxTnBVdEpWd3pDVUdEb2M3T3V1QU9GRHBFbTZhN1VNdlI2T0NaZlZGNg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/NTFjMzEwMTc2MTU4MWExZDZKWnRqQUY3dTAxSFhKazgwSmhsaVBoYVVSSzBsbC9rb1hKOEhmL3hDaG05ekl6TFJpcFVTUlBncHJYa0orVDV5STZJV29WRlpZM25CZW1TY2V5bmRKM05qdzZhdlNBREc0UDRpSGtQU1pMYzdVNkt1YVprZ0paUkYySjhpbTZYb25KM0k0am9EaWdFNWVvbk5sYW5iS3JnUFIrSXljMGl6RzFlK25KSkl6K0orWGJvc2h6V2JYTzhOQzNlNWdORg",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/ZTkzMWRiM2Y5OTBjZGUwN3g4RzRWdTEvSDhjd2dLRnIycEpoaHdxeXdqMGtDbGRIUFN1dUdRbFc3VWlNRkg2VzVrZFI0N01hQ2daOWt6ckQrNDB2MWZBZnoxcU5qdXZza1BsWlova0M5M0lLOFByVnMza2ZYRVhMcXJwOUhQTnNabmQwTGR2Q1gxQW92QmxIZ0pLdDc2dTVFRUdhRTRIU2dlT2hRSzl3cWZoM0JLMmVLNzBMNU5aTGdJc0NCWVJKTlpFeGMxWkRpSFZUWU9oSA",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:47:06.387Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 370
+    }
+  ]
+}

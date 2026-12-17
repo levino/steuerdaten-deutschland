@@ -1,0 +1,119 @@
+{
+  "gemeinde": {
+    "ags": "03155003",
+    "name": "Dassel",
+    "landkreis": "Northeim"
+  },
+  "websites": [
+    "http://www.stadt-dassel.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03155003",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 447,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-dassel.de/downloads/datei/ZmYyOWIyOWZkNjRiZmUzYkowb21WRFYrVEoxNmZLTkorcXIrU2ZheVZ6R2lKL3A5VjFrdE5rV2FOdndqakdsZkpMMFV0RXg4YTRGcmx2Y3Y5RU9hSW9zRHhha0Z2aXZvSFVNSTczeFA0cXNOQnhNcUU5T2NDYitwbFVwaFdxSVZVckQwUFJGZ00vQnpyaVlw",
+          "abgerufen": "2026-12-17T12:35:47.518Z",
+          "sha256": "adffa7aec0cf2b0d3dc9c36376263bec663b5c45a25df704cd75e8a05f32621f",
+          "mime": "application/pdf",
+          "bytes": 137889,
+          "archivpfad": "archiv/ad/adffa7aec0cf2b0d3dc9c36376263bec663b5c45a25df704cd75e8a05f32621f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A = 447 v.H.",
+        "jahresangabe": "ab 01.01.2026"
+      }
+    },
+    {
+      "ags": "03155003",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 244,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadt-dassel.de/downloads/datei/ZmYyOWIyOWZkNjRiZmUzYkowb21WRFYrVEoxNmZLTkorcXIrU2ZheVZ6R2lKL3A5VjFrdE5rV2FOdndqakdsZkpMMFV0RXg4YTRGcmx2Y3Y5RU9hSW9zRHhha0Z2aXZvSFVNSTczeFA0cXNOQnhNcUU5T2NDYitwbFVwaFdxSVZVckQwUFJGZ00vQnpyaVlw",
+          "abgerufen": "2026-12-17T12:35:47.518Z",
+          "sha256": "adffa7aec0cf2b0d3dc9c36376263bec663b5c45a25df704cd75e8a05f32621f",
+          "mime": "application/pdf",
+          "bytes": 137889,
+          "archivpfad": "archiv/ad/adffa7aec0cf2b0d3dc9c36376263bec663b5c45a25df704cd75e8a05f32621f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer B = 244 v.H.",
+        "jahresangabe": "ab 01.01.2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.stadt-dassel.de/",
+      "ergebnis": "3 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.stadt-dassel.de/downloads/datei/ZmYyOWIyOWZkNjRiZmUzYkowb21WRFYrVEoxNmZLTkorcXIrU2ZheVZ6R2lKL3A5VjFrdE5rV2FOdndqakdsZkpMMFV0RXg4YTRGcmx2Y3Y5RU9hSW9zRHhha0Z2aXZvSFVNSTczeFA0cXNOQnhNcUU5T2NDYitwbFVwaFdxSVZVckQwUFJGZ00vQnpyaVlw",
+      "ergebnis": "Regel: GrSt B 2026: 244"
+    },
+    {
+      "url": "https://www.stadt-dassel.de/downloads/datei/ZGU2NTY2ZWI4YTBmZDBlZE1LSG5DaVRBUnRpY0FPQ1dBek9LYldlTnNSK3E0UTFZQTd5N3lrbnY0L2ROeGYrdDNneDRyQ0JkRlFvUjY4YUtOWENtc01VREFLbEtLb0JZalh4UWVObHBKajFacCs1VmdGTjZyS2RCcklqNXZtK0I3Z0tIU2xEQlUxOU1CcllWSk1xYng1SEVjMmxIWVgzaDh0TVhCUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadt-dassel.de/downloads/datei/YzI2MjkyNWQyNzQ2MDMzZURJaWFQdldpVnBDTGh3NHA5NXZZWFhjZUNxTzJ3L0VHL2VoVk96TFltengwNVk0RUxoYTI4RE51d2tkODdvaVVjMCsxTG5ReW80Y2JPZDJ5RnlCQklyK3QxY2JObXhJSGt5SlVqMW44WGdMcThUMmdxcGVSRzREQzMvNUlhdTZ4M05QM3lhR3VqOTA4N1I0RkhwU3IwZz09",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:35:48.762Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 217
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 244
+    }
+  ]
+}

@@ -11,9 +11,10 @@ liegen in `archiv/` (Git LFS).
 
 | Datei | Inhalt |
 |---|---|
-| `data/grundsteuer-b/STAND.md` | Abdeckung, Abgleich mit dem Ausgangsdatensatz, offene Widersprüche |
+| `data/grundsteuer-b/STAND.md` | Abdeckung, Abgleich mit der amtlichen Statistik (LSN), offene Widersprüche |
 | `data/grundsteuer-b/gemeinden/<AGS>.json` | **maßgebliche Daten** je Gemeinde: Belege mit Fundstelle, Abgleich, Protokoll (Schema in `src/lib/schema.ts`, als Astro Content Collection nutzbar) |
-| `data/grundsteuer-b/ausgangsdaten.json` | Ausgangsdatensatz (Erwartungswerte) mit Quelle |
+| `data/grundsteuer-b/vergleichsbasis.json` | Gemeinden und Hebesätze laut LSN-Online (Erwartungswerte) mit Quelle |
+| `data/lsn/` | Abzug von LSN-Online: Katalog und Tabellen je Stichtag |
 | `data/websites.json` | offizielle Websites der Gemeinden (Wikidata) |
 | `data/lsn/` | Abzug von LSN-Online (amtliche Statistik Niedersachsen): Katalog und Tabellen je Stichtag |
 | `archiv/` | belegende Dokumente, benannt nach SHA-256 |
@@ -25,15 +26,16 @@ für `--browser` ein installiertes Chrome (`CHROME_PATH`).
 
 ```sh
 pnpm install
-pnpm seed                         # Ausgangsdatensatz laden und archivieren
-pnpm websites                     # Websites aus Wikidata
+pnpm websites                     # Websites und Namen aus Wikidata
+pnpm lsn abruf --tabelle K9200002 # LSN-Online: Hebesätze je Gemeinde (alle Jahre)
+pnpm seed                         # Vergleichsbasis aus LSN bauen (ohne Netz)
 pnpm sammeln --kreis Hildesheim   # oder --ags 03254026,03254021 oder --limit 50 --offen
 pnpm bericht                      # STAND.md erzeugen
 pnpm validieren                   # Schema und Archiv prüfen
 pnpm db                           # lokale SQLite unter .cache/ für Abfragen
 pnpm aktualisieren                # alles neu: Websites, alle Gemeinden, Bericht, Prüfung
 pnpm text <pdf-url> [begriff]     # Hilfe: Text eines PDFs seitenweise ansehen
-pnpm lsn abruf --tabelle K9200002 # LSN-Online: Hebesätze je Gemeinde (alle Jahre)
+pnpm abgleichen                   # Belege neu mit der Vergleichsbasis abgleichen (ohne Netz)
 pnpm lsn abruf --alle             # LSN-Online komplett (fortsetzbar, rate-limitiert)
 pnpm test
 ```

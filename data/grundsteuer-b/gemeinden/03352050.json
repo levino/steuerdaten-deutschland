@@ -1,0 +1,182 @@
+{
+  "gemeinde": {
+    "ags": "03352050",
+    "name": "Schiffdorf",
+    "landkreis": "Cuxhaven"
+  },
+  "websites": [
+    "https://www.schiffdorf.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03352050",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schiffdorf.de/ortsrechtssammlung/pdf-dokumente/steuerhebesaetze-der-gemeinde-hebesatzsatzung.pdf?cid=lv7",
+          "abgerufen": "2026-12-17T12:50:20.852Z",
+          "sha256": "f1e406c74320c0b2079d98ede5242ac439b42d8777eef9a04c29b57d1c8fa961",
+          "mime": "application/pdf",
+          "bytes": 187528,
+          "archivpfad": "archiv/f1/f1e406c74320c0b2079d98ede5242ac439b42d8777eef9a04c29b57d1c8fa961.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 380 %",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03352050",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schiffdorf.de/ortsrechtssammlung/pdf-dokumente/steuerhebesaetze-der-gemeinde-hebesatzsatzung.pdf?cid=lv7",
+          "abgerufen": "2026-12-17T12:50:20.852Z",
+          "sha256": "f1e406c74320c0b2079d98ede5242ac439b42d8777eef9a04c29b57d1c8fa961",
+          "mime": "application/pdf",
+          "bytes": 187528,
+          "archivpfad": "archiv/f1/f1e406c74320c0b2079d98ede5242ac439b42d8777eef9a04c29b57d1c8fa961.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 500 %",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03352050",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 279,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schiffdorf.de/ortsrechtssammlung/pdf-dokumente/steuerhebesaetze-der-gemeinde-hebesatzsatzung.pdf?cid=lv7",
+          "abgerufen": "2026-12-17T12:50:20.852Z",
+          "sha256": "f1e406c74320c0b2079d98ede5242ac439b42d8777eef9a04c29b57d1c8fa961",
+          "mime": "application/pdf",
+          "bytes": 187528,
+          "archivpfad": "archiv/f1/f1e406c74320c0b2079d98ede5242ac439b42d8777eef9a04c29b57d1c8fa961.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 279 %",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.schiffdorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.schiffdorf.de/ortsrechtssammlung/pdf-dokumente/steuerhebesaetze-der-gemeinde-hebesatzsatzung.pdf?cid=lv7",
+      "ergebnis": "Regel: GrSt B 2025: 279"
+    },
+    {
+      "url": "https://www.schiffdorf.de/rathaus-politik/finanzen/haushaltsplan/haushaltsplan-und-haushaltssatzung-2026.pdf?cid=pip",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.schiffdorf.de/ortsrechtssammlung/pdf-dokumente/abfallbewirtschaftungssatzung-2026.pdf?cid=o17",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schiffdorf.de/ortsrechtssammlung/pdf-dokumente/abfallgebuehrensatzung-2026.pdf?cid=o14",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schiffdorf.de/ortsrechtssammlung/pdf-dokumente/abwasserbeseitigungsabgabensatzung-gemeinde-schiffdorf.pdf?cid=ong",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schiffdorf.de/ortsrechtssammlung/pdf-dokumente/hundesteuersatzung-gemeinde-schiffdorf.pdf?cid=kjj",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schiffdorf.de/ortsrechtssammlung/pdf-dokumente/benutzungs-und-gebuehrenordnung-zum-01.08.2023.pdf?cid=lba",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schiffdorf.de/ortsrechtssammlung/pdf-dokumente/musikschule-zum-01-01-2025.pdf?cid=lem",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schiffdorf.de/ortsrechtssammlung/pdf-dokumente/nutzungsantrag-oldenburger-haus-2025.06.25.pdf?cid=o0s",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.schiffdorf.de/ortsrechtssammlung/pdf-dokumente/vergnuegungssteuersatzung.pdf?cid=6k",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schiffdorf.de/ortsrechtssammlung/pdf-dokumente/benutzungsrichtlinien-rathaus.pdf?cid=5m",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schiffdorf.de/ortsrechtssammlung/pdf-dokumente/verwaltungskostensatzung.pdf?cid=6o",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schiffdorf.de/ortsrechtssammlung/pdf-dokumente/verwaltungskosten-kostentarif.pdf?cid=6n",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schiffdorf.de/rathaus-politik/bekanntmachungen/fachbereich-60/b-plan119-1-bekanntmachung-amtsblatt.pdf?cid=l8a",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.schiffdorf.de/rathaus-politik/wahlen/wahlbekanntmachungen/vo-bestimmung-wahltag-komm.-allg.-neuwahlen-2026.pdf?cid=ona",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:50:28.097Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 279
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "gemeinde": {
+    "ags": "03251038",
+    "name": "Sudwalde",
+    "landkreis": "Diepholz"
+  },
+  "websites": [
+    "https://www.schwafoerden.de/",
+    "https://www.sudwalde.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.schwafoerden.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.sudwalde.de/",
+      "ergebnis": "2 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.sudwalde.de/wp-content/uploads/2025/08/Aufteilungsplan-Baugebiet-Sudwalde.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sudwalde.de/images/radrundweg.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:45:04.922Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 190
+    }
+  ]
+}

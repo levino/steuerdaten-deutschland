@@ -1,0 +1,187 @@
+{
+  "gemeinde": {
+    "ags": "03353027",
+    "name": "Otter",
+    "landkreis": "Harburg"
+  },
+  "websites": [
+    "https://www.otter.de/",
+    "https://www.tostedt.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03353027",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien//publicizing/7/7/3/0/5/Rat_15_-_06.11.2024_Niederschrift.pdf",
+          "abgerufen": "2026-12-17T12:50:59.410Z",
+          "sha256": "ff6c866c5d632c9c9188b656fdb169c6fdb373451e75b1713177fca293ef4eba",
+          "mime": "application/pdf",
+          "bytes": 157514,
+          "archivpfad": "archiv/ff/ff6c866c5d632c9c9188b656fdb169c6fdb373451e75b1713177fca293ef4eba.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "ab 01.01.2025"
+      }
+    },
+    {
+      "ags": "03353027",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien//publicizing/7/7/3/0/5/Rat_15_-_06.11.2024_Niederschrift.pdf",
+          "abgerufen": "2026-12-17T12:50:59.410Z",
+          "sha256": "ff6c866c5d632c9c9188b656fdb169c6fdb373451e75b1713177fca293ef4eba",
+          "mime": "application/pdf",
+          "bytes": 157514,
+          "archivpfad": "archiv/ff/ff6c866c5d632c9c9188b656fdb169c6fdb373451e75b1713177fca293ef4eba.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 480 v. H.",
+        "jahresangabe": "ab 01.01.2025"
+      }
+    },
+    {
+      "ags": "03353027",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 291,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien//publicizing/7/7/3/0/5/Rat_15_-_06.11.2024_Niederschrift.pdf",
+          "abgerufen": "2026-12-17T12:50:59.410Z",
+          "sha256": "ff6c866c5d632c9c9188b656fdb169c6fdb373451e75b1713177fca293ef4eba",
+          "mime": "application/pdf",
+          "bytes": 157514,
+          "archivpfad": "archiv/ff/ff6c866c5d632c9c9188b656fdb169c6fdb373451e75b1713177fca293ef4eba.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 291 v.H.",
+        "jahresangabe": "ab 01.01.2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.otter.de/",
+      "ergebnis": "12 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.tostedt.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/1/0/0/4/8/1/09.11.2026_Niederschrift.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/9/8/9/2/3/Rat_24_-_05.10.2026_Niederschrift.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/9/3/9/9/3/Rat_23_-_27.04.2026_Niederschrift.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/8/8/9/2/5/Rat_21_-_24.11.2025_Niederschrift.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/8/5/8/4/0/Rat_20_-_27.08.2025_Niederschrift.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/8/4/0/0/0/Rat_19_-_25.06.2025_Niederschrift.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/8/2/4/3/6/Rat_18_-_24.03.2025_Niederschrift.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/7/8/9/2/2/Rat_16_-_16.12.2024_Niederschrift.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/7/7/3/0/5/Rat_15_-_06.11.2024_Niederschrift.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 291"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/7/3/8/0/2/Rat_14_-_27.05.2024_Niederschrift.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/7/0/3/0/2/Rat_13_-_06.03.2024_Niederschrift.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/6/8/6/2/0/Rat_11_-_26.10.2023_Niederschrift.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.tostedt.de/downloads/datei/OWEwZmI2OWRhYTMyZGJiNFEyWWZKWFNIUng4a0RMRWdPY3RvU0VPTFp5bWQwTk45Q0x1ZHFmQ3hHMUgyZjNVZkRXWjBJUWd5Q2UwcE5tNXFhTyt4QVlEK3hFVWdBLzdlZTVNYktjUjNqT1Z0Nms2OE1VSVI3YWZHRVR2WDNDT0haNWN1d2VvMWNsL3daVHpHNVlWZFdtVzc1NWdOaW5aRFVBOFBraXpldUE5RStPY2V1bExzdjh0Tk84MkpTOERDeWVmdStnMXd1UFpLRGQzRA",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.tostedt.de/downloads/datei/ZjNlNzJjMjlkNTM1OGIzMGpkS21hNXJLMGZDZlduN0lmdUh6bzdOZjZ5bUN4TzEvVzhMQnN2Z0tac3BjeGlpZUlDRGVLVzE0RXVyNE4yTjQ1ZFZ2dWRMcHI5eHlQY2xVOFlraVdvRXgvWmY1ajdUSjl6NWs1b3IxVHJpNi9WN2RhalNuVU01eUVUMUFNOU8wUjYzeEFaQ2xVamFkV3B6M09tQUZNbWcrMEdGT0hvS1g2WnhEYWVGWEdWND0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.tostedt.de/downloads/datei/MjkzOGU2NTlkMTA4NTg5YnpWUWVRa0ljOWZFSjgyeXJQNDFpODEyazZxU2RueTU0T3Z6SEJ6WEs3NFVqNUxmQXAwQlQxSUZkYjNEMVBJVFM2bWowS0tJRjdmdFp3aU1Fd3Q3RG5TRU0wM0t6VVhkd1d3enBuTjY3blNaUCtwZ3hxOHA4bFIreEhoa2FUNVFKQzArZUo5SDhxVmFCYU5XendwR3Z1WnFkbnZqdVBUY1RhMEFQY3VmbUg5bmc4S1g3MWtCUEtnQmdQamlMK0pEVklMbHpFcU1hdVA3ZUdESk1UYm1jUWc9PQ",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:51:02.162Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 291
+    }
+  ]
+}

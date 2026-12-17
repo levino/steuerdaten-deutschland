@@ -1,0 +1,247 @@
+{
+  "gemeinde": {
+    "ags": "03355028",
+    "name": "Radbruch",
+    "landkreis": "Lüneburg"
+  },
+  "websites": [
+    "http://www.bardowick.de/",
+    "http://www.samtgemeinde-bardowick.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03355028",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 375,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bardowick.de/_Resources/Persistent/7/9/a/d/79adf72e6b090a39d6ac51178178fe4b0da247f3/Haushaltssatzung_Radbruch_2024_2025_zur_Veroeffentlichung.pdf",
+          "abgerufen": "2026-12-17T12:53:56.669Z",
+          "sha256": "43d385139657c6827927540079aef984624ccdab5338ed4a4f375ba2b9a355e3",
+          "mime": "application/pdf",
+          "bytes": 24009,
+          "archivpfad": "archiv/43/43d385139657c6827927540079aef984624ccdab5338ed4a4f375ba2b9a355e3.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 375 v. H.",
+        "jahresangabe": "Haushaltsjahre 2024 und 2025"
+      }
+    },
+    {
+      "ags": "03355028",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 375,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bardowick.de/_Resources/Persistent/7/9/a/d/79adf72e6b090a39d6ac51178178fe4b0da247f3/Haushaltssatzung_Radbruch_2024_2025_zur_Veroeffentlichung.pdf",
+          "abgerufen": "2026-12-17T12:53:56.669Z",
+          "sha256": "43d385139657c6827927540079aef984624ccdab5338ed4a4f375ba2b9a355e3",
+          "mime": "application/pdf",
+          "bytes": 24009,
+          "archivpfad": "archiv/43/43d385139657c6827927540079aef984624ccdab5338ed4a4f375ba2b9a355e3.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 375 v. H.",
+        "jahresangabe": "Haushaltsjahre 2024 und 2025"
+      }
+    },
+    {
+      "ags": "03355028",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bardowick.de/_Resources/Persistent/7/9/a/d/79adf72e6b090a39d6ac51178178fe4b0da247f3/Haushaltssatzung_Radbruch_2024_2025_zur_Veroeffentlichung.pdf",
+          "abgerufen": "2026-12-17T12:53:56.669Z",
+          "sha256": "43d385139657c6827927540079aef984624ccdab5338ed4a4f375ba2b9a355e3",
+          "mime": "application/pdf",
+          "bytes": 24009,
+          "archivpfad": "archiv/43/43d385139657c6827927540079aef984624ccdab5338ed4a4f375ba2b9a355e3.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 350 v. H.",
+        "jahresangabe": "Haushaltsjahre 2024 und 2025"
+      }
+    },
+    {
+      "ags": "03355028",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bardowick.de/_Resources/Persistent/7/9/a/d/79adf72e6b090a39d6ac51178178fe4b0da247f3/Haushaltssatzung_Radbruch_2024_2025_zur_Veroeffentlichung.pdf",
+          "abgerufen": "2026-12-17T12:53:56.669Z",
+          "sha256": "43d385139657c6827927540079aef984624ccdab5338ed4a4f375ba2b9a355e3",
+          "mime": "application/pdf",
+          "bytes": 24009,
+          "archivpfad": "archiv/43/43d385139657c6827927540079aef984624ccdab5338ed4a4f375ba2b9a355e3.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 350 v. H.",
+        "jahresangabe": "Haushaltsjahre 2024 und 2025"
+      }
+    },
+    {
+      "ags": "03355028",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bardowick.de/_Resources/Persistent/7/9/a/d/79adf72e6b090a39d6ac51178178fe4b0da247f3/Haushaltssatzung_Radbruch_2024_2025_zur_Veroeffentlichung.pdf",
+          "abgerufen": "2026-12-17T12:53:56.669Z",
+          "sha256": "43d385139657c6827927540079aef984624ccdab5338ed4a4f375ba2b9a355e3",
+          "mime": "application/pdf",
+          "bytes": 24009,
+          "archivpfad": "archiv/43/43d385139657c6827927540079aef984624ccdab5338ed4a4f375ba2b9a355e3.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 400 v. H.",
+        "jahresangabe": "Haushaltsjahre 2024 und 2025"
+      }
+    },
+    {
+      "ags": "03355028",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bardowick.de/_Resources/Persistent/7/9/a/d/79adf72e6b090a39d6ac51178178fe4b0da247f3/Haushaltssatzung_Radbruch_2024_2025_zur_Veroeffentlichung.pdf",
+          "abgerufen": "2026-12-17T12:53:56.669Z",
+          "sha256": "43d385139657c6827927540079aef984624ccdab5338ed4a4f375ba2b9a355e3",
+          "mime": "application/pdf",
+          "bytes": 24009,
+          "archivpfad": "archiv/43/43d385139657c6827927540079aef984624ccdab5338ed4a4f375ba2b9a355e3.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 400 v. H.",
+        "jahresangabe": "Haushaltsjahre 2024 und 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.bardowick.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.samtgemeinde-bardowick.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/7/9/a/d/79adf72e6b090a39d6ac51178178fe4b0da247f3/Haushaltssatzung_Radbruch_2024_2025_zur_Veroeffentlichung.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 400, 2025: 400"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/b/6/a/3/b6a3a25138f587e1f9e0a2d39e1733512e28f70d/HH%20SG%202026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/4/d/f/d/4dfd52374ff04e532bda9533927e9dd099af2c38/2026_06_15_Nachtragshaushaltssatzung%202026%20zur%20Ver%C3%B6ffentlichung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/c/4/1/2/c412ad715f3fbfe3ec2b920fa82a5c2a2f0abf01/Nachtragshaushaltssatzung_2024_Samtgemeinde_zur_Veroeffentlichung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/d/e/b/5/deb5318c3a683d1b539bb1b1b32034fc58ce8552/Flecken_HH-Satzung_02.03.2024_zur_Veroeffentlichung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/2/2/a/3/22a35a2495896ac3646956f89b61fb96e5e0286d/Haushaltssatzung_Voegelsen_07.03.2024_zur_Veroeffentlichung_%28002%29.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/a/0/e/0/a0e06c6b373f1b5c2434f31134fbec55e638757c/Haushaltssatzung_2024_Handorf_zur_Veroeffentlichung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/7/5/5/f/755f0ac4eb0906b2c4741c5ae868d3ae519314e4/Haushaltssatzung_17_04_2024_zur_Veroeffentlichung_%28003%29.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/e/e/f/8/eef85d5967c6785ee023ec7994db6720b2c2327c/Haushaltssatzung_Barum_2024NEU_zur_Veroeffentlichung%2C_02.04.2024.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/3/a/e/4/3ae406c71816f3936e875ed2eee8013c8af83799/Haushaltssatzung_Mechtersen_2024_zur_Veroeffentlichung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/2/e/8/1/2e8116d069961f7336d5bd5f374d5258e8d0a55c/2026_06_29_FNP_43_Radbruch_Beteiligung_Bekanntmachung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/e/b/f/5/ebf5645d78e27220ccb231423f71991f848e0db1/2025_12_16_BPlan%20Radbruch_27_fr%C3%BChzeitige%20B%C3%BCrgerbeteiligung_Bekanntmachung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/9/a/0/5/9a05f569df185bff788adad427859d0a30b7f212/2025_12_16_BPlan%20Radbruch_9_fr%C3%BChzeitige%20B%C3%BCrgerbeteiligung_Bekanntmachung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/e/8/5/0/e8501b94875c2f954dd901e9da0bafdef13eea6a/2025_12_05_FNP_43_Radbruch_fr%C3%BChzeitige%20Beteiligung_Bekanntmachung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/f/4/5/b/f45bdd45b597e78f79bbfe0a074f9e4290ca9a3a/Bekanntmachung%20Aufstellungsbeschluss%20B-Plan%20Nr.%209%20Peerort%2C%209%202025.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:54:07.498Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 375
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 400
+    }
+  ]
+}

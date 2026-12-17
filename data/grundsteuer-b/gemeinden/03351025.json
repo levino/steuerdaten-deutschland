@@ -1,0 +1,661 @@
+{
+  "gemeinde": {
+    "ags": "03351025",
+    "name": "Eschede",
+    "landkreis": "Celle"
+  },
+  "websites": [
+    "https://www.eschede.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03351025",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2019,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/cfc41a7144e356f25aeebe867049e8f6186831/hhplan.pdf",
+          "abgerufen": "2026-12-17T12:49:07.200Z",
+          "sha256": "87e9a18ed6d4ab688ccf88083d24a0b8e14e56e0faa5c81d7e5768b49478606b",
+          "mime": "application/pdf",
+          "bytes": 2329258,
+          "archivpfad": "archiv/87/87e9a18ed6d4ab688ccf88083d24a0b8e14e56e0faa5c81d7e5768b49478606b.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2020,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2020-01-23_-_beschlussfassung_hh-plan_2020_gemeinde_eschede_-_versandversion.pdf",
+          "abgerufen": "2026-12-17T12:49:08.642Z",
+          "sha256": "505def7ad3b86fad865857bfd278a2365aadc934062f1b67385c910d501cd72d",
+          "mime": "application/pdf",
+          "bytes": 2341357,
+          "archivpfad": "archiv/50/505def7ad3b86fad865857bfd278a2365aadc934062f1b67385c910d501cd72d.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2021-02-11_-_beschlussfassung_hh-plan_2021_gemeinde_eschede_-_versandversion.pdf",
+          "abgerufen": "2026-12-17T12:49:09.516Z",
+          "sha256": "813ddd7a9158be44c3be7fb4de1bf702eaf8473c16b9b5b633f456ed1cfd224b",
+          "mime": "application/pdf",
+          "bytes": 2377452,
+          "archivpfad": "archiv/81/813ddd7a9158be44c3be7fb4de1bf702eaf8473c16b9b5b633f456ed1cfd224b.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2022,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2022-03-24_-_beschlussfassung_hh-plan_2022_gemeinde_eschede_-_versandversion.pdf",
+          "abgerufen": "2026-12-17T12:49:10.817Z",
+          "sha256": "cc7a14159aa4116b171a9483d9fa9dc76fe55728b8114ad1691d49c568c17f8d",
+          "mime": "application/pdf",
+          "bytes": 2279784,
+          "archivpfad": "archiv/cc/cc7a14159aa4116b171a9483d9fa9dc76fe55728b8114ad1691d49c568c17f8d.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2023-02-23_-_beschlussfassung_hh-plan_2023_gemeinde_eschede_-_versandversion.pdf",
+          "abgerufen": "2026-12-17T12:49:00.589Z",
+          "sha256": "d753879a4e4081fd66c714804925947b1e009bd1a8ba16b5de64da171b2aec4f",
+          "mime": "application/pdf",
+          "bytes": 2703782,
+          "archivpfad": "archiv/d7/d753879a4e4081fd66c714804925947b1e009bd1a8ba16b5de64da171b2aec4f.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2024-04-25_-_Erg_nzungsbeschlussfassung_HH-Plan_2024_Gemeinde_Eschede.pdf",
+          "abgerufen": "2026-12-17T12:49:02.584Z",
+          "sha256": "c349be5f6a934f15e1b77e1c4a4fa02c3dc2a3ee12ef20d612bc8be91fb83c1a",
+          "mime": "application/pdf",
+          "bytes": 3233322,
+          "archivpfad": "archiv/1f/1fb621c958c43dc2da552c44d377b943f94a59cb0a6f715b1b662bbabfd53379.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "1fb621c958c43dc2da552c44d377b943f94a59cb0a6f715b1b662bbabfd53379"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2025-03-20_-_Beschlussfassung_HH-Plan_2025_Gemeinde_Eschede_-_Versandversion.pdf",
+          "abgerufen": "2026-12-17T12:49:03.699Z",
+          "sha256": "a7ad2a5f1bfde7d9ba14d6166ca510819ac65f2950f4ea358ed305b681323f82",
+          "mime": "application/pdf",
+          "bytes": 3963826,
+          "archivpfad": "archiv/b0/b02d8a29d2332789ac2e18eceb60a1fb3aaaf2b62beaf9814a72d109aa7bf237.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "b02d8a29d2332789ac2e18eceb60a1fb3aaaf2b62beaf9814a72d109aa7bf237"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2026-06-30_-_Beschlussfassung_HH-Plan_2026_Gemeind.pdf",
+          "abgerufen": "2026-12-17T12:49:05.053Z",
+          "sha256": "5dc48cf56a4f6cdd32d5ced205466bf74cb7c5f98e0f11932c0e4ba1bad44515",
+          "mime": "application/pdf",
+          "bytes": 3738208,
+          "archivpfad": "archiv/69/69400cf151f5afe94983ce8b47d447fe16269a1d386d0ec82e79a3fb14a0c360.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "69400cf151f5afe94983ce8b47d447fe16269a1d386d0ec82e79a3fb14a0c360"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2019,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/cfc41a7144e356f25aeebe867049e8f6186831/hhplan.pdf",
+          "abgerufen": "2026-12-17T12:49:07.200Z",
+          "sha256": "87e9a18ed6d4ab688ccf88083d24a0b8e14e56e0faa5c81d7e5768b49478606b",
+          "mime": "application/pdf",
+          "bytes": 2329258,
+          "archivpfad": "archiv/87/87e9a18ed6d4ab688ccf88083d24a0b8e14e56e0faa5c81d7e5768b49478606b.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2020,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2020-01-23_-_beschlussfassung_hh-plan_2020_gemeinde_eschede_-_versandversion.pdf",
+          "abgerufen": "2026-12-17T12:49:08.642Z",
+          "sha256": "505def7ad3b86fad865857bfd278a2365aadc934062f1b67385c910d501cd72d",
+          "mime": "application/pdf",
+          "bytes": 2341357,
+          "archivpfad": "archiv/50/505def7ad3b86fad865857bfd278a2365aadc934062f1b67385c910d501cd72d.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2021-02-11_-_beschlussfassung_hh-plan_2021_gemeinde_eschede_-_versandversion.pdf",
+          "abgerufen": "2026-12-17T12:49:09.516Z",
+          "sha256": "813ddd7a9158be44c3be7fb4de1bf702eaf8473c16b9b5b633f456ed1cfd224b",
+          "mime": "application/pdf",
+          "bytes": 2377452,
+          "archivpfad": "archiv/81/813ddd7a9158be44c3be7fb4de1bf702eaf8473c16b9b5b633f456ed1cfd224b.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2022,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2022-03-24_-_beschlussfassung_hh-plan_2022_gemeinde_eschede_-_versandversion.pdf",
+          "abgerufen": "2026-12-17T12:49:10.817Z",
+          "sha256": "cc7a14159aa4116b171a9483d9fa9dc76fe55728b8114ad1691d49c568c17f8d",
+          "mime": "application/pdf",
+          "bytes": 2279784,
+          "archivpfad": "archiv/cc/cc7a14159aa4116b171a9483d9fa9dc76fe55728b8114ad1691d49c568c17f8d.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2023-02-23_-_beschlussfassung_hh-plan_2023_gemeinde_eschede_-_versandversion.pdf",
+          "abgerufen": "2026-12-17T12:49:00.589Z",
+          "sha256": "d753879a4e4081fd66c714804925947b1e009bd1a8ba16b5de64da171b2aec4f",
+          "mime": "application/pdf",
+          "bytes": 2703782,
+          "archivpfad": "archiv/d7/d753879a4e4081fd66c714804925947b1e009bd1a8ba16b5de64da171b2aec4f.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2024-04-25_-_Erg_nzungsbeschlussfassung_HH-Plan_2024_Gemeinde_Eschede.pdf",
+          "abgerufen": "2026-12-17T12:49:02.584Z",
+          "sha256": "c349be5f6a934f15e1b77e1c4a4fa02c3dc2a3ee12ef20d612bc8be91fb83c1a",
+          "mime": "application/pdf",
+          "bytes": 3233322,
+          "archivpfad": "archiv/1f/1fb621c958c43dc2da552c44d377b943f94a59cb0a6f715b1b662bbabfd53379.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "1fb621c958c43dc2da552c44d377b943f94a59cb0a6f715b1b662bbabfd53379"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 540,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2025-03-20_-_Beschlussfassung_HH-Plan_2025_Gemeinde_Eschede_-_Versandversion.pdf",
+          "abgerufen": "2026-12-17T12:49:03.699Z",
+          "sha256": "a7ad2a5f1bfde7d9ba14d6166ca510819ac65f2950f4ea358ed305b681323f82",
+          "mime": "application/pdf",
+          "bytes": 3963826,
+          "archivpfad": "archiv/b0/b02d8a29d2332789ac2e18eceb60a1fb3aaaf2b62beaf9814a72d109aa7bf237.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "b02d8a29d2332789ac2e18eceb60a1fb3aaaf2b62beaf9814a72d109aa7bf237"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 540 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 540,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2026-06-30_-_Beschlussfassung_HH-Plan_2026_Gemeind.pdf",
+          "abgerufen": "2026-12-17T12:49:05.053Z",
+          "sha256": "5dc48cf56a4f6cdd32d5ced205466bf74cb7c5f98e0f11932c0e4ba1bad44515",
+          "mime": "application/pdf",
+          "bytes": 3738208,
+          "archivpfad": "archiv/69/69400cf151f5afe94983ce8b47d447fe16269a1d386d0ec82e79a3fb14a0c360.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "69400cf151f5afe94983ce8b47d447fe16269a1d386d0ec82e79a3fb14a0c360"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 540 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2019,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/cfc41a7144e356f25aeebe867049e8f6186831/hhplan.pdf",
+          "abgerufen": "2026-12-17T12:49:07.200Z",
+          "sha256": "87e9a18ed6d4ab688ccf88083d24a0b8e14e56e0faa5c81d7e5768b49478606b",
+          "mime": "application/pdf",
+          "bytes": 2329258,
+          "archivpfad": "archiv/87/87e9a18ed6d4ab688ccf88083d24a0b8e14e56e0faa5c81d7e5768b49478606b.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 430 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2020,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2020-01-23_-_beschlussfassung_hh-plan_2020_gemeinde_eschede_-_versandversion.pdf",
+          "abgerufen": "2026-12-17T12:49:08.642Z",
+          "sha256": "505def7ad3b86fad865857bfd278a2365aadc934062f1b67385c910d501cd72d",
+          "mime": "application/pdf",
+          "bytes": 2341357,
+          "archivpfad": "archiv/50/505def7ad3b86fad865857bfd278a2365aadc934062f1b67385c910d501cd72d.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 430 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2021-02-11_-_beschlussfassung_hh-plan_2021_gemeinde_eschede_-_versandversion.pdf",
+          "abgerufen": "2026-12-17T12:49:09.516Z",
+          "sha256": "813ddd7a9158be44c3be7fb4de1bf702eaf8473c16b9b5b633f456ed1cfd224b",
+          "mime": "application/pdf",
+          "bytes": 2377452,
+          "archivpfad": "archiv/81/813ddd7a9158be44c3be7fb4de1bf702eaf8473c16b9b5b633f456ed1cfd224b.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 430 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2022,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2022-03-24_-_beschlussfassung_hh-plan_2022_gemeinde_eschede_-_versandversion.pdf",
+          "abgerufen": "2026-12-17T12:49:10.817Z",
+          "sha256": "cc7a14159aa4116b171a9483d9fa9dc76fe55728b8114ad1691d49c568c17f8d",
+          "mime": "application/pdf",
+          "bytes": 2279784,
+          "archivpfad": "archiv/cc/cc7a14159aa4116b171a9483d9fa9dc76fe55728b8114ad1691d49c568c17f8d.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 430 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2023-02-23_-_beschlussfassung_hh-plan_2023_gemeinde_eschede_-_versandversion.pdf",
+          "abgerufen": "2026-12-17T12:49:00.589Z",
+          "sha256": "d753879a4e4081fd66c714804925947b1e009bd1a8ba16b5de64da171b2aec4f",
+          "mime": "application/pdf",
+          "bytes": 2703782,
+          "archivpfad": "archiv/d7/d753879a4e4081fd66c714804925947b1e009bd1a8ba16b5de64da171b2aec4f.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 430 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2024-04-25_-_Erg_nzungsbeschlussfassung_HH-Plan_2024_Gemeinde_Eschede.pdf",
+          "abgerufen": "2026-12-17T12:49:02.584Z",
+          "sha256": "c349be5f6a934f15e1b77e1c4a4fa02c3dc2a3ee12ef20d612bc8be91fb83c1a",
+          "mime": "application/pdf",
+          "bytes": 3233322,
+          "archivpfad": "archiv/1f/1fb621c958c43dc2da552c44d377b943f94a59cb0a6f715b1b662bbabfd53379.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "1fb621c958c43dc2da552c44d377b943f94a59cb0a6f715b1b662bbabfd53379"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 430 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2025-03-20_-_Beschlussfassung_HH-Plan_2025_Gemeinde_Eschede_-_Versandversion.pdf",
+          "abgerufen": "2026-12-17T12:49:03.699Z",
+          "sha256": "a7ad2a5f1bfde7d9ba14d6166ca510819ac65f2950f4ea358ed305b681323f82",
+          "mime": "application/pdf",
+          "bytes": 3963826,
+          "archivpfad": "archiv/b0/b02d8a29d2332789ac2e18eceb60a1fb3aaaf2b62beaf9814a72d109aa7bf237.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "b02d8a29d2332789ac2e18eceb60a1fb3aaaf2b62beaf9814a72d109aa7bf237"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 300 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03351025",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2026-06-30_-_Beschlussfassung_HH-Plan_2026_Gemeind.pdf",
+          "abgerufen": "2026-12-17T12:49:05.053Z",
+          "sha256": "5dc48cf56a4f6cdd32d5ced205466bf74cb7c5f98e0f11932c0e4ba1bad44515",
+          "mime": "application/pdf",
+          "bytes": 3738208,
+          "archivpfad": "archiv/69/69400cf151f5afe94983ce8b47d447fe16269a1d386d0ec82e79a3fb14a0c360.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "69400cf151f5afe94983ce8b47d447fe16269a1d386d0ec82e79a3fb14a0c360"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 300 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.eschede.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2023-02-23_-_beschlussfassung_hh-plan_2023_gemeinde_eschede_-_versandversion.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 430"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2024-04-25_-_Erg_nzungsbeschlussfassung_HH-Plan_2024_Gemeinde_Eschede.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 430"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2025-03-20_-_Beschlussfassung_HH-Plan_2025_Gemeinde_Eschede_-_Versandversion.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 300"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2026-06-30_-_Beschlussfassung_HH-Plan_2026_Gemeind.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 300"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2026-10-22_ONIL_ortsu_bliche_Bekanntmachung_Beweis.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2026-09-23_Bekanntmachung_Endergebnisses_Ortsratsw.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2025-03-12_Bekanntmachung_ONiL_Sued_Eschede.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2026-09-23_Bekanntmachung_Endergebnisses_Ortsratsw_1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2021-02-19_inkrafttreten-veroeffentlicht_im_amtsblatt.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/cfc41a7144e356f25aeebe867049e8f6186831/hhplan.pdf",
+      "ergebnis": "Regel: GrSt B 2019: 430"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/cfc41a7144e356f25aeebe867049e8f6186831/hhplannachtrag.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2020-01-23_-_beschlussfassung_hh-plan_2020_gemeinde_eschede_-_versandversion.pdf",
+      "ergebnis": "Regel: GrSt B 2020: 430"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2021-02-11_-_beschlussfassung_hh-plan_2021_gemeinde_eschede_-_versandversion.pdf",
+      "ergebnis": "Regel: GrSt B 2021: 430"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2021-07-01_-_beschlussfassung_1._nachtrag_2021_gemeinde_eschede.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/a0d8d2b04c49adfe25e07725a2af359f186831/2022-03-24_-_beschlussfassung_hh-plan_2022_gemeinde_eschede_-_versandversion.pdf",
+      "ergebnis": "Regel: GrSt B 2022: 430"
+    }
+  ],
+  "lauf": "2026-12-17T12:49:11.672Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2019,
+      "status": "bestaetigt",
+      "gefunden": 430
+    },
+    {
+      "jahr": 2020,
+      "status": "bestaetigt",
+      "gefunden": 430
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 430
+    },
+    {
+      "jahr": 2022,
+      "status": "bestaetigt",
+      "gefunden": 430
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 430
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 430
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 300
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 300
+    }
+  ]
+}

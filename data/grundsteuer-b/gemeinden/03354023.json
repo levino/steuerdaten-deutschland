@@ -1,0 +1,187 @@
+{
+  "gemeinde": {
+    "ags": "03354023",
+    "name": "Trebel",
+    "landkreis": "Lüchow-Dannenberg"
+  },
+  "websites": [
+    "http://www.luechow-wendland.de/",
+    "http://www.trebel.de"
+  ],
+  "belege": [
+    {
+      "ags": "03354023",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.luechow-wendland.de/downloads/datei/MzlmZTdlODdmYjg2N2M0MGFpelRFNEg5eXQ1VUZIQXpzbjN4ckt5M09ic2N2ZXNLMlNwb2RiSGQxVUtwdDR6MU03T2VnMFp3SkVsbVJvQnF6eHBoZ0lxcUZIQ2E4bjYzbnFtU25SWENyaTh5TnBXSldFT1o3MU91cUt4YW9PZXJzR2ttc2dUNUlTdjBHWlVacU1xSFR5aDR1NVFuSlNpaHFXai9oc3B6NEUxR0d1T3ZlRlp1b2xCM2lGMD0",
+          "abgerufen": "2026-12-17T12:53:15.669Z",
+          "sha256": "b7ccf21b3ed5ceaf2cd049d9dae5f25464fc9e7a2f5a168b9a84d476c09e412f",
+          "mime": "application/pdf",
+          "bytes": 1876276,
+          "archivpfad": "archiv/b7/b7ccf21b3ed5ceaf2cd049d9dae5f25464fc9e7a2f5a168b9a84d476c09e412f.pdf"
+        },
+        "seite": 12,
+        "zitat": "Gewerbesteuer blieb weiterhin bei 430 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03354023",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.luechow-wendland.de/downloads/datei/MzlmZTdlODdmYjg2N2M0MGFpelRFNEg5eXQ1VUZIQXpzbjN4ckt5M09ic2N2ZXNLMlNwb2RiSGQxVUtwdDR6MU03T2VnMFp3SkVsbVJvQnF6eHBoZ0lxcUZIQ2E4bjYzbnFtU25SWENyaTh5TnBXSldFT1o3MU91cUt4YW9PZXJzR2ttc2dUNUlTdjBHWlVacU1xSFR5aDR1NVFuSlNpaHFXai9oc3B6NEUxR0d1T3ZlRlp1b2xCM2lGMD0",
+          "abgerufen": "2026-12-17T12:53:15.669Z",
+          "sha256": "b7ccf21b3ed5ceaf2cd049d9dae5f25464fc9e7a2f5a168b9a84d476c09e412f",
+          "mime": "application/pdf",
+          "bytes": 1876276,
+          "archivpfad": "archiv/b7/b7ccf21b3ed5ceaf2cd049d9dae5f25464fc9e7a2f5a168b9a84d476c09e412f.pdf"
+        },
+        "seite": 12,
+        "zitat": "Grundsteuer A auf 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03354023",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 160,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.luechow-wendland.de/downloads/datei/MzlmZTdlODdmYjg2N2M0MGFpelRFNEg5eXQ1VUZIQXpzbjN4ckt5M09ic2N2ZXNLMlNwb2RiSGQxVUtwdDR6MU03T2VnMFp3SkVsbVJvQnF6eHBoZ0lxcUZIQ2E4bjYzbnFtU25SWENyaTh5TnBXSldFT1o3MU91cUt4YW9PZXJzR2ttc2dUNUlTdjBHWlVacU1xSFR5aDR1NVFuSlNpaHFXai9oc3B6NEUxR0d1T3ZlRlp1b2xCM2lGMD0",
+          "abgerufen": "2026-12-17T12:53:15.669Z",
+          "sha256": "b7ccf21b3ed5ceaf2cd049d9dae5f25464fc9e7a2f5a168b9a84d476c09e412f",
+          "mime": "application/pdf",
+          "bytes": 1876276,
+          "archivpfad": "archiv/b7/b7ccf21b3ed5ceaf2cd049d9dae5f25464fc9e7a2f5a168b9a84d476c09e412f.pdf"
+        },
+        "seite": 12,
+        "zitat": "Grundsteuer B auf 160 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.luechow-wendland.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.trebel.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/MzlmZTdlODdmYjg2N2M0MGFpelRFNEg5eXQ1VUZIQXpzbjN4ckt5M09ic2N2ZXNLMlNwb2RiSGQxVUtwdDR6MU03T2VnMFp3SkVsbVJvQnF6eHBoZ0lxcUZIQ2E4bjYzbnFtU25SWENyaTh5TnBXSldFT1o3MU91cUt4YW9PZXJzR2ttc2dUNUlTdjBHWlVacU1xSFR5aDR1NVFuSlNpaHFXai9oc3B6NEUxR0d1T3ZlRlp1b2xCM2lGMD0",
+      "ergebnis": "Regel: GrSt B 2025: 160"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/MDAwYWY2ZTkxM2EzMTczMnR3dVNxdXJNTmZrN2pQcHd6YjZ1d0tjZlEyREVDZG1PSHBkamhTeURHdlNmYXNYMEllSXk2ZUM1QW9jTlJsL2NRRDFhdDR6Z2ZnbERXbUtORUkycitPUG0ySmJWM1drREtPYVhOUThIY1FyYnJaRTY4QVVRb2FxNnlXNG10KzZlUzE5NVh5VlFiVmpZMFF2TkYwaGZSZz09",
+      "ergebnis": "Regel: GrSt B 2025: 160"
+    },
+    {
+      "url": "https://trebel.de/wp-content/uploads/2023/11/Alles-blueht-und-gruent-2023-Gemeinde-Trebel.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://trebel.de/wp-content/uploads/2026/09/Satzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://trebel.de/wp-content/uploads/2026/09/Geschaeftsordnung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://trebel.de/wp-content/uploads/2024/07/Flyer2024.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://trebel.de/wp-content/uploads/2026/10/SitzungsProtokoll22.09.26.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://trebel.de/wp-content/uploads/2026/09/SitzungsProtokoll02.09.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://trebel.de/wp-content/uploads/2026/09/SitzungsProtokoll04.06.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://trebel.de/wp-content/uploads/2026/06/SitzungsProtokoll29.01.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://trebel.de/wp-content/uploads/2026/02/SitzungsProtokoll08.10.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://trebel.de/wp-content/uploads/2025/10/SitzungsProtokoll26.06.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://trebel.de/wp-content/uploads/2025/06/SitzungsProtokoll24.03.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://trebel.de/wp-content/uploads/2025/03/Sitzungsprotokoll30.01.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://trebel.de/wp-content/uploads/2025/02/Sitzungsprotokoll28.11.2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:53:22.508Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 160
+    }
+  ]
+}

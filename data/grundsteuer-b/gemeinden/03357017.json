@@ -1,0 +1,439 @@
+{
+  "gemeinde": {
+    "ags": "03357017",
+    "name": "Groß Meckelsen",
+    "landkreis": "Rotenburg (Wümme)"
+  },
+  "websites": [
+    "http://www.gross-meckelsen.de",
+    "http://www.sittensen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03357017",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2020,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Gross-Meckelsen-2020.pdf",
+          "abgerufen": "2026-12-17T12:58:58.805Z",
+          "sha256": "e422cb4b90c7537c6e12ec4d5b7923ce0b4c1225edec98fd441ce94045bb39d8",
+          "mime": "application/pdf",
+          "bytes": 15713776,
+          "archivpfad": "archiv/22/22ab6d0f24fafe7c708347770bc941396288417d03afc04772c12519abbf3ae2.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "22ab6d0f24fafe7c708347770bc941396288417d03afc04772c12519abbf3ae2"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03357017",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Gross-Meckelsen-2023.pdf",
+          "abgerufen": "2026-12-17T12:58:46.821Z",
+          "sha256": "a9acfac533f194bcaf0f495bf07238b40f3f3cd81c2960866a0c7675ee31235e",
+          "mime": "application/pdf",
+          "bytes": 17028637,
+          "archivpfad": "archiv/9a/9af26fded554503c27bd63a78da87e4a999355fc008dca2df2aa4fdbddaa807c.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "9af26fded554503c27bd63a78da87e4a999355fc008dca2df2aa4fdbddaa807c"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03357017",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-2024-Gemeinde-Gross-Meckelsen.pdf.pdf",
+          "abgerufen": "2026-12-17T12:58:45.188Z",
+          "sha256": "125a33a776a9f751d44fb7bc2c75a7b92111852255ddcc9f1071155ca8ea663e",
+          "mime": "application/pdf",
+          "bytes": 10830969,
+          "archivpfad": "archiv/74/7419ae148f13cfa5a0839182cc8f29e6b95c0aa27004b54a829d426266760ba2.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "7419ae148f13cfa5a0839182cc8f29e6b95c0aa27004b54a829d426266760ba2"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03357017",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2025/09/Haushaltsplan-2025-Gemeinde-Gross-Meckelsen.pdf",
+          "abgerufen": "2026-12-17T12:58:43.565Z",
+          "sha256": "c2dbedcdeba5d458a49294ec854d375c328f43e6c459a877429a34f18144d3f4",
+          "mime": "application/pdf",
+          "bytes": 10454861,
+          "archivpfad": "archiv/7e/7e2569defa76a4127f2596351006155ce90408e3f1a5a8746611774303782a8a.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "7e2569defa76a4127f2596351006155ce90408e3f1a5a8746611774303782a8a"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03357017",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2020,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Gross-Meckelsen-2020.pdf",
+          "abgerufen": "2026-12-17T12:58:58.805Z",
+          "sha256": "e422cb4b90c7537c6e12ec4d5b7923ce0b4c1225edec98fd441ce94045bb39d8",
+          "mime": "application/pdf",
+          "bytes": 15713776,
+          "archivpfad": "archiv/22/22ab6d0f24fafe7c708347770bc941396288417d03afc04772c12519abbf3ae2.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "22ab6d0f24fafe7c708347770bc941396288417d03afc04772c12519abbf3ae2"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03357017",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Gross-Meckelsen-2023.pdf",
+          "abgerufen": "2026-12-17T12:58:46.821Z",
+          "sha256": "a9acfac533f194bcaf0f495bf07238b40f3f3cd81c2960866a0c7675ee31235e",
+          "mime": "application/pdf",
+          "bytes": 17028637,
+          "archivpfad": "archiv/9a/9af26fded554503c27bd63a78da87e4a999355fc008dca2df2aa4fdbddaa807c.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "9af26fded554503c27bd63a78da87e4a999355fc008dca2df2aa4fdbddaa807c"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 500 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03357017",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-2024-Gemeinde-Gross-Meckelsen.pdf.pdf",
+          "abgerufen": "2026-12-17T12:58:45.188Z",
+          "sha256": "125a33a776a9f751d44fb7bc2c75a7b92111852255ddcc9f1071155ca8ea663e",
+          "mime": "application/pdf",
+          "bytes": 10830969,
+          "archivpfad": "archiv/74/7419ae148f13cfa5a0839182cc8f29e6b95c0aa27004b54a829d426266760ba2.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "7419ae148f13cfa5a0839182cc8f29e6b95c0aa27004b54a829d426266760ba2"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 500 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03357017",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2025/09/Haushaltsplan-2025-Gemeinde-Gross-Meckelsen.pdf",
+          "abgerufen": "2026-12-17T12:58:43.565Z",
+          "sha256": "c2dbedcdeba5d458a49294ec854d375c328f43e6c459a877429a34f18144d3f4",
+          "mime": "application/pdf",
+          "bytes": 10454861,
+          "archivpfad": "archiv/7e/7e2569defa76a4127f2596351006155ce90408e3f1a5a8746611774303782a8a.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "7e2569defa76a4127f2596351006155ce90408e3f1a5a8746611774303782a8a"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 500 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03357017",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2020,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Gross-Meckelsen-2020.pdf",
+          "abgerufen": "2026-12-17T12:58:58.805Z",
+          "sha256": "e422cb4b90c7537c6e12ec4d5b7923ce0b4c1225edec98fd441ce94045bb39d8",
+          "mime": "application/pdf",
+          "bytes": 15713776,
+          "archivpfad": "archiv/22/22ab6d0f24fafe7c708347770bc941396288417d03afc04772c12519abbf3ae2.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "22ab6d0f24fafe7c708347770bc941396288417d03afc04772c12519abbf3ae2"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03357017",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Gross-Meckelsen-2023.pdf",
+          "abgerufen": "2026-12-17T12:58:46.821Z",
+          "sha256": "a9acfac533f194bcaf0f495bf07238b40f3f3cd81c2960866a0c7675ee31235e",
+          "mime": "application/pdf",
+          "bytes": 17028637,
+          "archivpfad": "archiv/9a/9af26fded554503c27bd63a78da87e4a999355fc008dca2df2aa4fdbddaa807c.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "9af26fded554503c27bd63a78da87e4a999355fc008dca2df2aa4fdbddaa807c"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 500 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03357017",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-2024-Gemeinde-Gross-Meckelsen.pdf.pdf",
+          "abgerufen": "2026-12-17T12:58:45.188Z",
+          "sha256": "125a33a776a9f751d44fb7bc2c75a7b92111852255ddcc9f1071155ca8ea663e",
+          "mime": "application/pdf",
+          "bytes": 10830969,
+          "archivpfad": "archiv/74/7419ae148f13cfa5a0839182cc8f29e6b95c0aa27004b54a829d426266760ba2.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "7419ae148f13cfa5a0839182cc8f29e6b95c0aa27004b54a829d426266760ba2"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 500 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03357017",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sittensen.de/wp-content/uploads/2025/09/Haushaltsplan-2025-Gemeinde-Gross-Meckelsen.pdf",
+          "abgerufen": "2026-12-17T12:58:43.565Z",
+          "sha256": "c2dbedcdeba5d458a49294ec854d375c328f43e6c459a877429a34f18144d3f4",
+          "mime": "application/pdf",
+          "bytes": 10454861,
+          "archivpfad": "archiv/7e/7e2569defa76a4127f2596351006155ce90408e3f1a5a8746611774303782a8a.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "7e2569defa76a4127f2596351006155ce90408e3f1a5a8746611774303782a8a"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 310 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.gross-meckelsen.de",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.sittensen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2026/07/Gross-Meckelsen_Hebesatzsatzung_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2026/07/Kalbe_Hebesatzsatzung_2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2025/09/Haushaltsplan-2025-Gemeinde-Gross-Meckelsen.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 310"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-2024-Gemeinde-Gross-Meckelsen.pdf.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 500"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Gross-Meckelsen-2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 500"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Gross-Meckelsen-2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Gross-Meckelsen-2021.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2024/03/Haushaltsplan-Gemeinde-Gross-Meckelsen-2020.pdf",
+      "ergebnis": "Regel: GrSt B 2020: 400"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Hamersen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Klein-Meckelsen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Lengenbostel.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Sittensen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzatzung-Tiste.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Vierden-ab1_1_25.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://sittensen.de/wp-content/uploads/2020/08/Hebesatzsatzung-Wohnste.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:59:04.458Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "bestaetigt",
+      "gefunden": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 500
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 500
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 310
+    }
+  ]
+}

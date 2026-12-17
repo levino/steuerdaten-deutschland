@@ -1,0 +1,171 @@
+{
+  "gemeinde": {
+    "ags": "03352025",
+    "name": "Ihlienworth",
+    "landkreis": "Cuxhaven"
+  },
+  "websites": [
+    "http://www.otterndorf.de/",
+    "https://www.ihlienworth.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03352025",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ihlienworth.de/fileadmin/user/satzungen/Ihlienworth_Hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T12:49:42.166Z",
+          "sha256": "690fed903447258d216371a823a4be77200aec053abc688e2beb2c7e047f1372",
+          "mime": "application/pdf",
+          "bytes": 120581,
+          "archivpfad": "archiv/69/690fed903447258d216371a823a4be77200aec053abc688e2beb2c7e047f1372.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 400 v.H.",
+        "jahresangabe": "tritt am 1. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03352025",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ihlienworth.de/fileadmin/user/satzungen/Ihlienworth_Hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T12:49:42.166Z",
+          "sha256": "690fed903447258d216371a823a4be77200aec053abc688e2beb2c7e047f1372",
+          "mime": "application/pdf",
+          "bytes": 120581,
+          "archivpfad": "archiv/69/690fed903447258d216371a823a4be77200aec053abc688e2beb2c7e047f1372.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 310 v.H.",
+        "jahresangabe": "tritt am 1. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03352025",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 210,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ihlienworth.de/fileadmin/user/satzungen/Ihlienworth_Hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T12:49:42.166Z",
+          "sha256": "690fed903447258d216371a823a4be77200aec053abc688e2beb2c7e047f1372",
+          "mime": "application/pdf",
+          "bytes": 120581,
+          "archivpfad": "archiv/69/690fed903447258d216371a823a4be77200aec053abc688e2beb2c7e047f1372.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 210 v.H.",
+        "jahresangabe": "tritt am 1. Januar 2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.otterndorf.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.ihlienworth.de/",
+      "ergebnis": "11 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.ihlienworth.de/fileadmin/user/satzungen/Ihlienworth_Hebesatzsatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 210"
+    },
+    {
+      "url": "https://www.ihlienworth.de/fileadmin/user/satzungen/Ihlienworth_Hundesteuersatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ihlienworth.de/fileadmin/user/satzungen/Ihlienworth_Vergnuegungssteuersatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ihlienworth.de/fileadmin/user/satzungen/Ihlienworth_Aufwandsentschaedigung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ihlienworth.de/fileadmin/user/satzungen/Ihlienworth_Geschaeftsordnung_Rat.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ihlienworth.de/fileadmin/user/satzungen/Ihlienworth_Hauptsatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ihlienworth.de/fileadmin/user/satzungen/Ihlienworth_Nutzungssatzung_Alte_Meierei.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ihlienworth.de/fileadmin/user/satzungen/Ihlienworth_Strassenausbaubeitragssatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ihlienworth.de/fileadmin/user/pdf-dateien/Fahrplanheft_AST_LandHadeln.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ihlienworth.de/fileadmin/user/pdf-dateien/875_Jahre_Ihlienworth.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ihlienworth.de/fileadmin/user/pdf-dateien/2017-Chronik_Kameradschaft_Ihlienworth.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:49:48.983Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 210
+    }
+  ]
+}

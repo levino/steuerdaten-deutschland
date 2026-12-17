@@ -1,0 +1,383 @@
+{
+  "gemeinde": {
+    "ags": "03355007",
+    "name": "Barum",
+    "landkreis": "Lüneburg"
+  },
+  "websites": [
+    "http://www.gemeinde-barum.de",
+    "http://www.samtgemeinde-bardowick.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03355007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-barum.de/wp-content/uploads/2024/10/03_Haushaltssatzung-Barum-2024.pdf",
+          "abgerufen": "2026-12-17T12:53:08.247Z",
+          "sha256": "9719bbc37b8973ed72cd536827c4ce91e9851b2a5ca00473e6960f69939269d3",
+          "mime": "application/pdf",
+          "bytes": 70301,
+          "archivpfad": "archiv/97/9719bbc37b8973ed72cd536827c4ce91e9851b2a5ca00473e6960f69939269d3.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03355007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-barum.de/wp-content/uploads/2025/03/HH-Barum-2025.pdf",
+          "abgerufen": "2026-12-17T12:53:06.655Z",
+          "sha256": "edfd8606303ff5f9b38240b56745fbb7f6e14210baaf0c0174e2ec0555da6326",
+          "mime": "application/pdf",
+          "bytes": 1114721,
+          "archivpfad": "archiv/ed/edfd8606303ff5f9b38240b56745fbb7f6e14210baaf0c0174e2ec0555da6326.pdf"
+        },
+        "seite": 10,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03355007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 425,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-barum.de/wp-content/uploads/2024/10/03_Haushaltssatzung-Barum-2024.pdf",
+          "abgerufen": "2026-12-17T12:53:08.247Z",
+          "sha256": "9719bbc37b8973ed72cd536827c4ce91e9851b2a5ca00473e6960f69939269d3",
+          "mime": "application/pdf",
+          "bytes": 70301,
+          "archivpfad": "archiv/97/9719bbc37b8973ed72cd536827c4ce91e9851b2a5ca00473e6960f69939269d3.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 425 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03355007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 425,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-barum.de/wp-content/uploads/2025/03/HH-Barum-2025.pdf",
+          "abgerufen": "2026-12-17T12:53:06.655Z",
+          "sha256": "edfd8606303ff5f9b38240b56745fbb7f6e14210baaf0c0174e2ec0555da6326",
+          "mime": "application/pdf",
+          "bytes": 1114721,
+          "archivpfad": "archiv/ed/edfd8606303ff5f9b38240b56745fbb7f6e14210baaf0c0174e2ec0555da6326.pdf"
+        },
+        "seite": 10,
+        "zitat": "Grundsteuer A) 425 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03355007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 425,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-barum.de/wp-content/uploads/2026/04/01_HH-Barum-2026-Entwurf-.pdf",
+          "abgerufen": "2026-12-17T12:53:05.610Z",
+          "sha256": "e6dd3848edc6001402b97f6c348e4ad2a6eee9b524b078419ce7b6b163777e8d",
+          "mime": "application/pdf",
+          "bytes": 1129851,
+          "archivpfad": "archiv/e6/e6dd3848edc6001402b97f6c348e4ad2a6eee9b524b078419ce7b6b163777e8d.pdf"
+        },
+        "seite": 10,
+        "zitat": "Grundsteuer A) 425 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03355007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 425,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-barum.de/wp-content/uploads/2024/10/03_Haushaltssatzung-Barum-2024.pdf",
+          "abgerufen": "2026-12-17T12:53:08.247Z",
+          "sha256": "9719bbc37b8973ed72cd536827c4ce91e9851b2a5ca00473e6960f69939269d3",
+          "mime": "application/pdf",
+          "bytes": 70301,
+          "archivpfad": "archiv/97/9719bbc37b8973ed72cd536827c4ce91e9851b2a5ca00473e6960f69939269d3.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 425 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03355007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-barum.de/wp-content/uploads/2026/04/01_HH-Barum-2026-Entwurf-.pdf",
+          "abgerufen": "2026-12-17T12:53:05.610Z",
+          "sha256": "e6dd3848edc6001402b97f6c348e4ad2a6eee9b524b078419ce7b6b163777e8d",
+          "mime": "application/pdf",
+          "bytes": 1129851,
+          "archivpfad": "archiv/e6/e6dd3848edc6001402b97f6c348e4ad2a6eee9b524b078419ce7b6b163777e8d.pdf"
+        },
+        "seite": 10,
+        "zitat": "(Grundsteuer B) 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03355007",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2026,
+        "wert": 340,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.gemeinde-barum.de/wp-content/uploads/2026/04/01_HH-Barum-2026-Entwurf-.pdf",
+            "abgerufen": "2026-12-17T12:53:05.610Z",
+            "sha256": "e6dd3848edc6001402b97f6c348e4ad2a6eee9b524b078419ce7b6b163777e8d",
+            "mime": "application/pdf",
+            "bytes": 1129851,
+            "archivpfad": "archiv/e6/e6dd3848edc6001402b97f6c348e4ad2a6eee9b524b078419ce7b6b163777e8d.pdf"
+          },
+          "seite": 10,
+          "zitat": "Gewerbesteuer 340 v. H.",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      },
+      {
+        "ags": "03355007",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2026,
+        "wert": 360,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.gemeinde-barum.de/wp-content/uploads/2026/04/Haushaltssatzung-Barum-2026-Stand-20260319.pdf",
+            "abgerufen": "2026-12-17T12:53:06.474Z",
+            "sha256": "2a2542a16bbce0c90d29c0d2eef1fcdad96d7e6af3403305603f806afa425d05",
+            "mime": "application/pdf",
+            "bytes": 110307,
+            "archivpfad": "archiv/2a/2a2542a16bbce0c90d29c0d2eef1fcdad96d7e6af3403305603f806afa425d05.pdf"
+          },
+          "seite": 2,
+          "zitat": "Gewerbesteuer 360 v. H.",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03355007",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 425,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.gemeinde-barum.de/wp-content/uploads/2025/03/HH-Barum-2025.pdf",
+            "abgerufen": "2026-12-17T12:53:06.655Z",
+            "sha256": "edfd8606303ff5f9b38240b56745fbb7f6e14210baaf0c0174e2ec0555da6326",
+            "mime": "application/pdf",
+            "bytes": 1114721,
+            "archivpfad": "archiv/ed/edfd8606303ff5f9b38240b56745fbb7f6e14210baaf0c0174e2ec0555da6326.pdf"
+          },
+          "seite": 10,
+          "zitat": "(Grundsteuer B) 425 v. H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03355007",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 390,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.gemeinde-barum.de/wp-content/uploads/2025/04/HH-Barum-2025.pdf",
+            "abgerufen": "2026-12-17T12:53:07.121Z",
+            "sha256": "082b408875f427409310184c462ea1928c671c2a0d7f10ee797724cd7b08e643",
+            "mime": "application/pdf",
+            "bytes": 3164801,
+            "archivpfad": "archiv/7a/7ab87b33b751cf4d076524c0a999ee76f0649a610ad1a4eeab3188b7ed45c32d.pdf",
+            "auszug": {
+              "seiten": [
+                9
+              ],
+              "sha256": "7ab87b33b751cf4d076524c0a999ee76f0649a610ad1a4eeab3188b7ed45c32d"
+            }
+          },
+          "seite": 9,
+          "zitat": "Grundsteuer B bei 390%",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03355007",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 370,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.gemeinde-barum.de/wp-content/uploads/2024/11/VO_02_025_2024_Anlage_Text_Satzung_Festsetzung_Hebesaetze_Realsteuern.pdf",
+            "abgerufen": "2026-12-17T12:53:08.593Z",
+            "sha256": "8cab93de862ee6d0f092083d5f6ce2cfae6d381d59794bf42d0aeacd1ff4f427",
+            "mime": "application/pdf",
+            "bytes": 369255,
+            "archivpfad": "archiv/8c/8cab93de862ee6d0f092083d5f6ce2cfae6d381d59794bf42d0aeacd1ff4f427.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) 370 v.H.",
+          "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "http://www.gemeinde-barum.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.samtgemeinde-bardowick.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.gemeinde-barum.de/wp-content/uploads/2026/04/01_HH-Barum-2026-Entwurf-.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 390"
+    },
+    {
+      "url": "https://www.gemeinde-barum.de/wp-content/uploads/2026/04/Haushaltssatzung-Barum-2026-Stand-20260319.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 390"
+    },
+    {
+      "url": "https://www.gemeinde-barum.de/wp-content/uploads/2025/03/HH-Barum-2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 425"
+    },
+    {
+      "url": "https://www.gemeinde-barum.de/wp-content/uploads/2025/04/HH-Barum-2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 390"
+    },
+    {
+      "url": "https://www.gemeinde-barum.de/wp-content/uploads/2024/10/03_Haushaltssatzung-Barum-2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 425"
+    },
+    {
+      "url": "https://www.gemeinde-barum.de/wp-content/uploads/2024/11/VO_02_025_2024_Satzung__Festsetzung_Hebesaetze_Realsteuern.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-barum.de/wp-content/uploads/2024/11/VO_02_025_2024_Anlage_Text_Satzung_Festsetzung_Hebesaetze_Realsteuern.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 370"
+    },
+    {
+      "url": "https://www.gemeinde-barum.de/wp-content/uploads/2025/03/RatHaushalt-2025-Barum.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-barum.de/wp-content/uploads/2026/03/VO_02_008_2026_Antrag_UWG_BUENDNIS_90_DIE_GRUENEN_Haushalt_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-barum.de/wp-content/uploads/2026/03/Antrag-UWG-BUENDNIS-90-DIE-GRUENEN-Haushalt-2026-v-11_03_2026.pdf",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://www.gemeinde-barum.de/wp-content/uploads/2026/04/Haushalt-2026-Barum-1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-barum.de/wp-content/uploads/2026/04/02_Haushalt-2026-Aenderungen-zum-Entwurf-Stand-20260318-1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-barum.de/wp-content/uploads/2026/03/Haushalt-2026-Barum.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-barum.de/wp-content/uploads/2026/03/20251208-Bericht-Kinder-und-Jugendtreff-Barum-2025-V2-2.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-barum.de/wp-content/uploads/2025/12/VO_02_014_2025_2025_11_28_Haushaltsantrag_JUZ.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:53:10.303Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 425
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 390
+    }
+  ]
+}

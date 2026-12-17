@@ -1,0 +1,153 @@
+{
+  "gemeinde": {
+    "ags": "03353011",
+    "name": "Garlstorf",
+    "landkreis": "Harburg"
+  },
+  "websites": [
+    "http://www.garlstorf.de",
+    "http://www.salzhausen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03353011",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.garlstorf.de/downloads/protokoll-rat-11.-dezember-2023.pdf",
+          "abgerufen": "2026-12-17T12:50:33.242Z",
+          "sha256": "e8edaadded89a8d78aa4c9c7d128cd6da22906c1e067a675c947b363ebe5fd2d",
+          "mime": "application/pdf",
+          "bytes": 3306670,
+          "archivpfad": "archiv/00/000d6c1209475e1839d3190a25587f000e05e4705a228e87986a81af8d8d5b11.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "000d6c1209475e1839d3190a25587f000e05e4705a228e87986a81af8d8d5b11"
+          }
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer B und der (iewerbesteuer auf ieweils 400 v. H.",
+        "jahresangabe": "Haushaltssatzung 2024"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.garlstorf.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.salzhausen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.garlstorf.de/downloads/20250911-oeffentl.-bekanntmachung-ausschuss-f..pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.garlstorf.de/assets/20261215-einladung-ratssitzung.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.garlstorf.de/downloads/20261215-einladung-ratssitzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.garlstorf.de/downloads/protokoll-ratssitzung-20230925.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.garlstorf.de/downloads/protokoll-rat-11.-dezember-2023.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 400"
+    },
+    {
+      "url": "https://www.garlstorf.de/downloads/20240902-protokoll-ratssitzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.salzhausen.de/downloads/datei/NDZmMmMwZWE4ZWZiZTVkZS8wcWxXWkNLeG9LY0M3RHluUEduZEMxckhDOHZGK2VBVUJhbTM5MmJnMW0vVDZoUDVLQ2RCeVRqZ3pEQUVWSzVKdjdBWmhKWGpna2JOdTltaWpQRmtWOExORnNhc3BwRlo3dHo1cGh1ZmU1VFQwR2ZwWHBQRzR5T0FFN3JXNndZanNLUjVwSVoxRjdPR1FGNm9PaSs5UT09",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.garlstorf.de/downloads/b-plan_hainholzweg_auslegungsexemplar.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.garlstorf.de/downloads/laermaktionsplan-gemeinde-garlstorf.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.garlstorf.de/downloads/b--plan-am-wiesengrund.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.garlstorf.de/downloads/b-plan-campingplatz.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.garlstorf.de/downloads/b--plan-campingplatz-1.-aenderung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.garlstorf.de/downloads/b--plan-dorf.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.garlstorf.de/downloads/b--plan-dorf-1.-aenderung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.garlstorf.de/downloads/b--plan-dorf-1.-aenderung-begruendung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:50:38.032Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 365
+    }
+  ]
+}

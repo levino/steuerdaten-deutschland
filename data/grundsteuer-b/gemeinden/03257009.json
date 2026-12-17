@@ -1,0 +1,205 @@
+{
+  "gemeinde": {
+    "ags": "03257009",
+    "name": "Bückeburg",
+    "landkreis": "Schaumburg"
+  },
+  "websites": [
+    "https://www.bueckeburg.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03257009",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 435,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bueckeburg.de/ceasy/resource/?id=9862",
+          "abgerufen": "2026-12-17T12:47:37.291Z",
+          "sha256": "65dea5a2fbf84fea77467eab4f462e1d4fd4a93cf53a8b7f1ec842d74d78352d",
+          "mime": "application/pdf",
+          "bytes": 7361384,
+          "archivpfad": "archiv/e8/e874af6e2d53875890fb175e87afc9245c952a1b0961f05af355914dd8055ee0.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "e874af6e2d53875890fb175e87afc9245c952a1b0961f05af355914dd8055ee0"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 435 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03257009",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 316,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bueckeburg.de/ceasy/resource/?id=9862",
+          "abgerufen": "2026-12-17T12:47:37.291Z",
+          "sha256": "65dea5a2fbf84fea77467eab4f462e1d4fd4a93cf53a8b7f1ec842d74d78352d",
+          "mime": "application/pdf",
+          "bytes": 7361384,
+          "archivpfad": "archiv/e8/e874af6e2d53875890fb175e87afc9245c952a1b0961f05af355914dd8055ee0.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "e874af6e2d53875890fb175e87afc9245c952a1b0961f05af355914dd8055ee0"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 316 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03257009",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 336,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bueckeburg.de/ceasy/resource/?id=9862",
+          "abgerufen": "2026-12-17T12:47:37.291Z",
+          "sha256": "65dea5a2fbf84fea77467eab4f462e1d4fd4a93cf53a8b7f1ec842d74d78352d",
+          "mime": "application/pdf",
+          "bytes": 7361384,
+          "archivpfad": "archiv/e8/e874af6e2d53875890fb175e87afc9245c952a1b0961f05af355914dd8055ee0.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "e874af6e2d53875890fb175e87afc9245c952a1b0961f05af355914dd8055ee0"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 336 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.bueckeburg.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bueckeburg.de/ceasy/serve/usage/main.php?view=publish&item=statute&id=1019",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bueckeburg.de/ceasy/serve/usage/main.php?view=publish&item=statute&id=50",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bueckeburg.de/ceasy/resource/?id=3001",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bueckeburg.de/ceasy/resource/?id=7657",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bueckeburg.de/ceasy/resource/?id=10357&download=1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bueckeburg.de/ceasy/resource/?id=10239&download=1",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bueckeburg.de/ceasy/resource/?id=9088&download=1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bueckeburg.de/ceasy/serve/usage/main.php?view=publish&item=statute&id=1000",
+      "ergebnis": "Regel: GrSt B 2026: 336"
+    },
+    {
+      "url": "https://www.bueckeburg.de/ceasy/serve/usage/main.php?view=publish&item=statute&id=56",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bueckeburg.de/ceasy/serve/usage/main.php?view=publish&item=statute&id=65",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bueckeburg.de/ceasy/serve/usage/main.php?view=publish&item=statute&id=1014",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bueckeburg.de/ceasy/serve/usage/main.php?view=publish&item=statute&id=18",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bueckeburg.de/ceasy/serve/usage/main.php?view=publish&item=statute&id=37",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bueckeburg.de/ceasy/serve/usage/main.php?view=publish&item=statute&id=42",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bueckeburg.de/ceasy/serve/usage/main.php?view=publish&item=statute&id=25",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:47:43.509Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 336
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 336
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "gemeinde": {
+    "ags": "03256029",
+    "name": "Steimbke",
+    "landkreis": "Nienburg (Weser)"
+  },
+  "websites": [
+    "http://www.steimbke.de",
+    "http://www.steimbke.de/"
+  ],
+  "belege": [],
+  "widersprueche": [
+    [
+      {
+        "ags": "03256029",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 370,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.steimbke.de/downloads/datei/MzE2N2YwZjgzZjM3NTQ0M0N4TnowQWZsSnVqTGU2TmxpUU9IYkRXdU5FMkdkSjlsRTJnbUJxeUt5bDljVkRHcmhPcVhFK3UrSUVJeUl6SkdBOCtNZENUOUcvM0ZzOFk2MFMwNTRSL0QxcHoxRUxIc0lNbDdaKzJNZG44ekFFOStEdTA3QTRJazFvSC9sOENvaTNUNjMwVHJ6SmhJaWlZMUJycm5OZz09",
+            "abgerufen": "2026-12-17T12:46:53.696Z",
+            "sha256": "e42a73180d093849037f5dafda87435ad708734fe3aca740e40ca9ec3bff0854",
+            "mime": "application/pdf",
+            "bytes": 430322,
+            "archivpfad": "archiv/e4/e42a73180d093849037f5dafda87435ad708734fe3aca740e40ca9ec3bff0854.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) auf: 370 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03256029",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 300,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.steimbke.de/downloads/datei/ZjFlNzEwOGM2NDYwZTFlYURjN3lpd1QvdmxBdVlBZ250ekVWa3NuQUoxS1VSM1JjWUxLdTFmaStuL2tXaDR6QnRjbU5pbVRWK2FVZkxyY096WFFkSUVXT3M5NkMrcW1QcGFKeUxKcFVKNmc2am5yWEoza3BsVHBxbnhNWkpkTHJWLzBSZ3M5YVFFZFZlejdOa0tZOGEwQUh0OFU1TVRqMlVsSk1Mdz09",
+            "abgerufen": "2026-12-17T12:46:54.264Z",
+            "sha256": "9cfccea455e7975b9720a2121180839f8825a15237fde5aadad47d16a37f904d",
+            "mime": "application/pdf",
+            "bytes": 442970,
+            "archivpfad": "archiv/9c/9cfccea455e7975b9720a2121180839f8825a15237fde5aadad47d16a37f904d.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) auf: 300 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03256029",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 480,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.steimbke.de/downloads/datei/MzE2N2YwZjgzZjM3NTQ0M0N4TnowQWZsSnVqTGU2TmxpUU9IYkRXdU5FMkdkSjlsRTJnbUJxeUt5bDljVkRHcmhPcVhFK3UrSUVJeUl6SkdBOCtNZENUOUcvM0ZzOFk2MFMwNTRSL0QxcHoxRUxIc0lNbDdaKzJNZG44ekFFOStEdTA3QTRJazFvSC9sOENvaTNUNjMwVHJ6SmhJaWlZMUJycm5OZz09",
+            "abgerufen": "2026-12-17T12:46:53.696Z",
+            "sha256": "e42a73180d093849037f5dafda87435ad708734fe3aca740e40ca9ec3bff0854",
+            "mime": "application/pdf",
+            "bytes": 430322,
+            "archivpfad": "archiv/e4/e42a73180d093849037f5dafda87435ad708734fe3aca740e40ca9ec3bff0854.pdf"
+          },
+          "seite": 1,
+          "zitat": "Grundsteuer A) auf: 480 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03256029",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 420,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.steimbke.de/downloads/datei/ZjFlNzEwOGM2NDYwZTFlYURjN3lpd1QvdmxBdVlBZ250ekVWa3NuQUoxS1VSM1JjWUxLdTFmaStuL2tXaDR6QnRjbU5pbVRWK2FVZkxyY096WFFkSUVXT3M5NkMrcW1QcGFKeUxKcFVKNmc2am5yWEoza3BsVHBxbnhNWkpkTHJWLzBSZ3M5YVFFZFZlejdOa0tZOGEwQUh0OFU1TVRqMlVsSk1Mdz09",
+            "abgerufen": "2026-12-17T12:46:54.264Z",
+            "sha256": "9cfccea455e7975b9720a2121180839f8825a15237fde5aadad47d16a37f904d",
+            "mime": "application/pdf",
+            "bytes": 442970,
+            "archivpfad": "archiv/9c/9cfccea455e7975b9720a2121180839f8825a15237fde5aadad47d16a37f904d.pdf"
+          },
+          "seite": 1,
+          "zitat": "Grundsteuer A) auf: 420 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "http://www.steimbke.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.steimbke.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/MzE2N2YwZjgzZjM3NTQ0M0N4TnowQWZsSnVqTGU2TmxpUU9IYkRXdU5FMkdkSjlsRTJnbUJxeUt5bDljVkRHcmhPcVhFK3UrSUVJeUl6SkdBOCtNZENUOUcvM0ZzOFk2MFMwNTRSL0QxcHoxRUxIc0lNbDdaKzJNZG44ekFFOStEdTA3QTRJazFvSC9sOENvaTNUNjMwVHJ6SmhJaWlZMUJycm5OZz09",
+      "ergebnis": "Regel: GrSt B 2025: 370"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/ZjFlNzEwOGM2NDYwZTFlYURjN3lpd1QvdmxBdVlBZ250ekVWa3NuQUoxS1VSM1JjWUxLdTFmaStuL2tXaDR6QnRjbU5pbVRWK2FVZkxyY096WFFkSUVXT3M5NkMrcW1QcGFKeUxKcFVKNmc2am5yWEoza3BsVHBxbnhNWkpkTHJWLzBSZ3M5YVFFZFZlejdOa0tZOGEwQUh0OFU1TVRqMlVsSk1Mdz09",
+      "ergebnis": "Regel: GrSt B 2025: 300"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/M2IwMmE1ZmVhYjY0ZDQ5OFNEbzFtaG1BbExyMkw0V0VoVUo0Nis1WmVHdHpPRDBWVU5MU2Y1OWNSNGdLZGVXYm5kZHU4VGE5VmROWFQxL2pvY0xtWWx2RDc4SVdqN3NKcHRucjM3Wk8rcmJaejVlOHpsSXAxMElIc3o2M2FqTUNZRFF4b0pvSjZtRG45N0lQWkRQZUVJTWtQalhvVklLTDgxYnNrclVNZ1B2bkRaZjd4VU1DNUU4TkdTRT0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/MmUzNTEyOWQ1YWMyOGYxNHkyOVU0S1JBSjdOREdzckpPaHU2eTlJbnU0VUpkMEhhaEt3Q2Jhazljam82Y0l1aVExeXE0d01LZ2dnVlBwR3NkVkw5Sm1UV1RZck9kMzU5SnBpcTgvQVZSaVlHMHA5K2xoOG9HczRTTVNPQk91OXlKNFNMOC9ZSGJNUFFZR2pMaWl3TlIzN0tOd24rQW80VEhVNHdFSnVBZk5vbFhraCtHcGdsaytiSDcwVEhjNFNXa0V5ZzJQeGlBWVNDWVpvd1N4WEZQdnBiVUJsQ0RpUFZienBKSGkranBGenhJZFh4ajgxTmk2aFNTR1U9",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/ZDQ4NjE3Y2I0MzBlMDJiY21rbGVSK2xOdkE4UnNCU1VkS3U5dmNNbWd1WjBJSkNNTXhOTVorWFlBR1NvZnF1b0hLNUFKdU1TclEyd1JtSGwwaW0yODBER0lPU3N4YkYvdnZtWkFiUklmcURpWkpJYVYyNDd4eGZ1SU56OWl6U0R3UEpMcHQ3SlN1alRXQzlRVDhaaEVVRkRqcTFxZy9GTTVBWEp2NUIxTnBVdEpWd3pDVUdEb2M3T3V1QU9GRHBFbTZhN1VNdlI2T0NaZlZGNg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/NTFjMzEwMTc2MTU4MWExZDZKWnRqQUY3dTAxSFhKazgwSmhsaVBoYVVSSzBsbC9rb1hKOEhmL3hDaG05ekl6TFJpcFVTUlBncHJYa0orVDV5STZJV29WRlpZM25CZW1TY2V5bmRKM05qdzZhdlNBREc0UDRpSGtQU1pMYzdVNkt1YVprZ0paUkYySjhpbTZYb25KM0k0am9EaWdFNWVvbk5sYW5iS3JnUFIrSXljMGl6RzFlK25KSkl6K0orWGJvc2h6V2JYTzhOQzNlNWdORg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/ZTkzMWRiM2Y5OTBjZGUwN3g4RzRWdTEvSDhjd2dLRnIycEpoaHdxeXdqMGtDbGRIUFN1dUdRbFc3VWlNRkg2VzVrZFI0N01hQ2daOWt6ckQrNDB2MWZBZnoxcU5qdXZza1BsWlova0M5M0lLOFByVnMza2ZYRVhMcXJwOUhQTnNabmQwTGR2Q1gxQW92QmxIZ0pLdDc2dTVFRUdhRTRIU2dlT2hRSzl3cWZoM0JLMmVLNzBMNU5aTGdJc0NCWVJKTlpFeGMxWkRpSFZUWU9oSA",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/ZDc5MzRiZTE3MjQyZDJiZUFzUmJ6SWxpQXZXTVYvTU5IOE5xaWhXUGxmU2tHTDRpVG45WGtlb0JuS0grU3J4WTdOSU9Za2JRRm1YelJ3RUtVdGUvZWlZMkxrMVNPTzc0ZUNieUFuNkNGZ3IzUElZckZJVVl1Z2RDanRvMFl4ejIzcUxPSmwzWmhJNzFJNUFvc2l0eXZjbnRRaEM2WHhDTmtyRktLNUVwM25NaUtVVTNKRStrSktXQzhuST0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/NjE1ZjRhZWY3MTI5MTZjZHI4L2xOaXM1b3NOYmo4Nlp1ajFTYUt5cW51MW1xVkw4d3ROaHJaNDVGaE5PSVZtdXhnc1FRK1BzMFZWSWZ0RXYyaEZwWlkrTWMwQUNvNy9CWlFBRk5xUm9QTjQwQnlJeDRyZ1YzaVFyOU9HaERCdEZQRTE0N1I3alpUWldqREJRUW0yUlIwbE5VR0VlNnRnN2hZWWwxZ0xKcTA1d2gxZVNLU0VNbkE2NFZKTT0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/NjYwNmQzNjY0ZjNhYTNmMENmcmZpMnJ4aGgvYkZ3dFBJN1p6NUNieUFSVkV2U2dDNUxRVnl3ditXNlNkZlBLZUxQZzJZMGk3QXNtV0NaUU5tcGlnVEV3SUZVZFZTcmV0eE5EdnlYU1YzMUFXbmVhVFpMZWRSWGFKTG43LzVzWjhQRTAra09Yckxadi9MYi9SSU1CSi9LdHRqK1ZLVW5kS25GbmNzTksrWTd2SVVLT1NTeU9tRklaM0Nadz0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/MTlhMDU2YTY4ZTA5ZWFiMUFqdXJLclBZNVh3eGVJL3l6TzFyRzdlN1hDRkl3UEl5WEdkVnJNS1NuL1kvUGdKYk9YVDNRQzgrakh5OHJnV013ZmJBQStsd1Zoc0lxQUZWQk9oRVRiZXRtQTFCTkFzVUt2TTlGK20xcTdJMHhtNEJweW9WeVZ3S0JlRW9VVGV6SzdoYlREdmdxSXpuS1BPYTZ4djgwRGRkMUJiYUZwMldtSVZtbm9Zd0tDYz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/YjA0M2FkOWQ4YmIyYzI1OXdSdmxOc1d2Q21CTDFTdTUxMHZZSGZ1ZW5YdGhpWm5OeFhQSkJXaDgveDZaNnJvSVFENHZnMVFWczkyZGliV041WlAvUjdWTzJJM3BHQzdoZlV1Zi9rcXdPcVBBMlRsZm5BNWk1NmJWM3I5eUJyNENwWjJBRWxKVmN0Uy9YbHZYdUZHeUloMTA2bXJyMVg0M3ZiT21OL2QvVGw5Nmw3azBQVy9EVjV1K1dnST0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/M2YwNzI3ZjdiMWRlZTE4Y1RZOWh1dEpaaU9xNHF1NERWMjVMSm9yMDRlNFpUQWFqbTJ4TWxUMFYzVGdpQWYrTzEwWDRGQWJPRXJmSElvdXp1OXhnTGJBUEhQa3UyQVlLMTRFVGZ6bHVndTRsMHJ2ejE1ZW1qeFpGaDBjSVlvODdKSm1QbWlnRlNXN05ndWZaWDcrTTgybEhkSGc2MkJSQWJKOTRpdz09",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/YzhkZTY3ZDE4MDhhNWQzYjhDMWFUUnRaR25uSFIrc0FyVjNhSnUxVy9NaGhsZzR4NzNlajd6WTV1K2pmTXRQY0U1cER5TXBXUFhNM05GVjVhZVRWcDRaUTFOVUszQ3pYMHZzQkJhRXhOaEkyRWtQdEVlZ0RwRmFaZExjNkVVRXoyL1dySEVvaFpicHo2ckk4aXpLQVJWR2FGQlRYQllldHVxVEJpQT09",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.steimbke.de/downloads/datei/M2NhOWUxMDVmZjI2MDY2MzZTVVc4aDZleEk5dGsybjBzUldJZkI4dnFmaEtaR0U3WWZxTzFOQ0VkK2hWY2F1eFJseWk5S3VnejVMWUpOK1JTM1pKUUQ3K0FleSszazVlckhVc3BTTFUwY1FmcHBWWDNvL2VWcU1nRmo3aTlCNzUzdmZ6bGtRb2pUVVJnTU92dWdySEV2MlNyeUtKUi82NUwxelg0dz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:46:59.870Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 300
+    }
+  ]
+}

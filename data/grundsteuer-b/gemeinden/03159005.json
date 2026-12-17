@@ -1,0 +1,774 @@
+{
+  "gemeinde": {
+    "ags": "03159005",
+    "name": "Bilshausen",
+    "landkreis": "Göttingen"
+  },
+  "websites": [
+    "http://samtgemeinde-gieboldehausen.de/",
+    "https://www.bilshausen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03159005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2012,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.bilshausen.de/sitedata/uploads/2016/02/Bi_2012_Haushaltssatzung_20120423_NEU.pdf",
+          "abgerufen": "2026-12-17T12:39:45.881Z",
+          "sha256": "ffd37d899c16c27d51eac0009ed75f6ea1954347139f5adaf0d8478682a9fa7f",
+          "mime": "application/pdf",
+          "bytes": 50119,
+          "archivpfad": "archiv/ff/ffd37d899c16c27d51eac0009ed75f6ea1954347139f5adaf0d8478682a9fa7f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 320 v. H.",
+        "jahresangabe": "Haushaltsjahr 2012"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2018,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.bilshausen.de/sitedata/uploads/2019/02/01-Haushaltssatzung-2018.pdf",
+          "abgerufen": "2026-12-17T12:39:44.338Z",
+          "sha256": "e2ffc734ec9bbe4a8367a4d021e3bd9912a8087bd446da6438331841c74a6a44",
+          "mime": "application/pdf",
+          "bytes": 47454,
+          "archivpfad": "archiv/e2/e2ffc734ec9bbe4a8367a4d021e3bd9912a8087bd446da6438331841c74a6a44.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2019,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/NDhhNjU4ZDJjZTVjZjQyMkFQemF0ZmNvMXhYRlByUEJMOXZXNWx3SzRUTTQ2M25sUHZLazk3MHF6STdUS1NreVBlU1ZxcUZVdkxUZFhjYzRqMlBGOXBiTU1PQytZNWVpeG44U1dPeTNHaXFNNXh1NGwwc1JyNlh4M3Fmb0ovaCtISmg3TXZFbGhPeis0QTE5cGlsK3NlSlNyWHZTQ3RwYmxqNTVOdz09",
+          "abgerufen": "2026-12-17T12:39:40.164Z",
+          "sha256": "4ead64f2ea45e94b72c36c79c0cda4a891a139aabfb77341f6f70b042cdd06b6",
+          "mime": "application/pdf",
+          "bytes": 480904,
+          "archivpfad": "archiv/4e/4ead64f2ea45e94b72c36c79c0cda4a891a139aabfb77341f6f70b042cdd06b6.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2020,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/YTcyODk1NTgwMDAyYTVhM21vZ1JhRDdMRkxnM1F6MU9DekFEWWErTGE4NG5wNHM4VzJEeGg1Vy83em9YU01XMll0L0p4VytRYlphZTF3dWdHTHQzNU5IQVRNZlJ4UE1RV1lGTTFLU3BIaGplREo4RmtWZXlnaXF4VTRucUhsZVZKN1JITzlkekxlQ3ViT2liN2R0RW5JUFpjeVI0b3pEczFZLzdiZz09",
+          "abgerufen": "2026-12-17T12:39:41.947Z",
+          "sha256": "6b52a662e627ae34d5948e0cb6c8652eb85718ac17b8bdd4523b5905c4cf0c98",
+          "mime": "application/pdf",
+          "bytes": 1146660,
+          "archivpfad": "archiv/6b/6b52a662e627ae34d5948e0cb6c8652eb85718ac17b8bdd4523b5905c4cf0c98.pdf"
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/MWY3NGU5NDYwZWRkM2IzNlV1LzdIMGt5cFNsQkN3Z2xlTE1ZZ2JjdlVkMVhSWHIvamJiZSt0WG10S3FhQ3V1dGptc1lNSk13L2hycHZLbkFlMWFCUzFmMjJPMjlKOXE0bEM1VTcvYlNYY01Vb1dIeVRQVFFEK2JvK29VRXhLUy9FQmxzWjFZQWQ4Z0Q5TUc3MFVybEVuSFd5MnovcEpsNnJ5eXNLZz09",
+          "abgerufen": "2026-12-17T12:39:42.437Z",
+          "sha256": "1dd76078ffdf10f858a41462fcbca09967e8ca9f3004b0c4db1fd9fbb4b0a5d4",
+          "mime": "application/pdf",
+          "bytes": 1056045,
+          "archivpfad": "archiv/1d/1dd76078ffdf10f858a41462fcbca09967e8ca9f3004b0c4db1fd9fbb4b0a5d4.pdf"
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahre 2021/2022"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2022,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/MWY3NGU5NDYwZWRkM2IzNlV1LzdIMGt5cFNsQkN3Z2xlTE1ZZ2JjdlVkMVhSWHIvamJiZSt0WG10S3FhQ3V1dGptc1lNSk13L2hycHZLbkFlMWFCUzFmMjJPMjlKOXE0bEM1VTcvYlNYY01Vb1dIeVRQVFFEK2JvK29VRXhLUy9FQmxzWjFZQWQ4Z0Q5TUc3MFVybEVuSFd5MnovcEpsNnJ5eXNLZz09",
+          "abgerufen": "2026-12-17T12:39:42.437Z",
+          "sha256": "1dd76078ffdf10f858a41462fcbca09967e8ca9f3004b0c4db1fd9fbb4b0a5d4",
+          "mime": "application/pdf",
+          "bytes": 1056045,
+          "archivpfad": "archiv/1d/1dd76078ffdf10f858a41462fcbca09967e8ca9f3004b0c4db1fd9fbb4b0a5d4.pdf"
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahre 2021/2022"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/NjBhODQ5NTVlZmU0ODgyZWx5LzJzNGhWRU45cWthKzNtazY4enFVcEVpdVdpNG95UGpYTWczUnJyeHRWUWZmdG1lY2VacFBJRS8ybGQ0RFRZZFdWTDliaisrT2JPbEFUZFpzUTNBMkFKOTZMcytwRVpDd2VnMUljNm9GM2FSR1ZicnBzaDR0TWlBdS9vdklsNmh1aTEwOWdha0JWT3dpbnYwbUVKUT09",
+          "abgerufen": "2026-12-17T12:39:28.679Z",
+          "sha256": "4679d6e9e54f8aff846375ba34f0dbcab71bee38e0cdd07104867be1dc0e109a",
+          "mime": "application/pdf",
+          "bytes": 2195916,
+          "archivpfad": "archiv/46/4679d6e9e54f8aff846375ba34f0dbcab71bee38e0cdd07104867be1dc0e109a.pdf"
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.bilshausen.de/sitedata/uploads/2024/04/Haushalt-2024-2025.pdf",
+          "abgerufen": "2026-12-17T12:39:37.950Z",
+          "sha256": "ff5088cacda3c4d61166c1d58bf936ff0dadc80d3c0c9c2812743b00b760a405",
+          "mime": "application/pdf",
+          "bytes": 7900466,
+          "archivpfad": "archiv/86/86cbb11dfb0f1553620ba3dcd298c4fdb734dc85abb5ae4609921b0ddc80b11c.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "86cbb11dfb0f1553620ba3dcd298c4fdb734dc85abb5ae4609921b0ddc80b11c"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahre 2024 und 2025"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.bilshausen.de/sitedata/uploads/2024/04/Haushalt-2024-2025.pdf",
+          "abgerufen": "2026-12-17T12:39:37.950Z",
+          "sha256": "ff5088cacda3c4d61166c1d58bf936ff0dadc80d3c0c9c2812743b00b760a405",
+          "mime": "application/pdf",
+          "bytes": 7900466,
+          "archivpfad": "archiv/86/86cbb11dfb0f1553620ba3dcd298c4fdb734dc85abb5ae4609921b0ddc80b11c.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "86cbb11dfb0f1553620ba3dcd298c4fdb734dc85abb5ae4609921b0ddc80b11c"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahre 2024 und 2025"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/OTQxNDY0OWQ1MjY3ODU5NUV3YUFZUFUxZ2pvelF4dzZUenJBUmNhaXc0Y1FxR1VIOW1RdVBZdmFBV0lOZEh0ZkcwdG1IbkJKOFhUL0JrWWc0R0Rmd0JaSVhwNW9OOGhYMXF6dHBrRmQwYmlWZTJ3UHY4cXh3S3dOWm9Lb3R3L3JhWDI2N1FLcXNSR2FMRmtXbExyMkVrcUd4YUpVWGRkWm1DMVRkeUFaUzFqTzFiL0ZiYSthRmUwMUJ6ND0",
+          "abgerufen": "2026-12-17T12:39:34.206Z",
+          "sha256": "021e46bbbda95ee92f86524a4352856850d5fd132ea01f2bb1ff53dd2819845d",
+          "mime": "application/pdf",
+          "bytes": 2625108,
+          "archivpfad": "archiv/02/021e46bbbda95ee92f86524a4352856850d5fd132ea01f2bb1ff53dd2819845d.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2012,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.bilshausen.de/sitedata/uploads/2016/02/Bi_2012_Haushaltssatzung_20120423_NEU.pdf",
+          "abgerufen": "2026-12-17T12:39:45.881Z",
+          "sha256": "ffd37d899c16c27d51eac0009ed75f6ea1954347139f5adaf0d8478682a9fa7f",
+          "mime": "application/pdf",
+          "bytes": 50119,
+          "archivpfad": "archiv/ff/ffd37d899c16c27d51eac0009ed75f6ea1954347139f5adaf0d8478682a9fa7f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2012"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2018,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.bilshausen.de/sitedata/uploads/2019/02/01-Haushaltssatzung-2018.pdf",
+          "abgerufen": "2026-12-17T12:39:44.338Z",
+          "sha256": "e2ffc734ec9bbe4a8367a4d021e3bd9912a8087bd446da6438331841c74a6a44",
+          "mime": "application/pdf",
+          "bytes": 47454,
+          "archivpfad": "archiv/e2/e2ffc734ec9bbe4a8367a4d021e3bd9912a8087bd446da6438331841c74a6a44.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2019,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/NDhhNjU4ZDJjZTVjZjQyMkFQemF0ZmNvMXhYRlByUEJMOXZXNWx3SzRUTTQ2M25sUHZLazk3MHF6STdUS1NreVBlU1ZxcUZVdkxUZFhjYzRqMlBGOXBiTU1PQytZNWVpeG44U1dPeTNHaXFNNXh1NGwwc1JyNlh4M3Fmb0ovaCtISmg3TXZFbGhPeis0QTE5cGlsK3NlSlNyWHZTQ3RwYmxqNTVOdz09",
+          "abgerufen": "2026-12-17T12:39:40.164Z",
+          "sha256": "4ead64f2ea45e94b72c36c79c0cda4a891a139aabfb77341f6f70b042cdd06b6",
+          "mime": "application/pdf",
+          "bytes": 480904,
+          "archivpfad": "archiv/4e/4ead64f2ea45e94b72c36c79c0cda4a891a139aabfb77341f6f70b042cdd06b6.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2020,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/YTcyODk1NTgwMDAyYTVhM21vZ1JhRDdMRkxnM1F6MU9DekFEWWErTGE4NG5wNHM4VzJEeGg1Vy83em9YU01XMll0L0p4VytRYlphZTF3dWdHTHQzNU5IQVRNZlJ4UE1RV1lGTTFLU3BIaGplREo4RmtWZXlnaXF4VTRucUhsZVZKN1JITzlkekxlQ3ViT2liN2R0RW5JUFpjeVI0b3pEczFZLzdiZz09",
+          "abgerufen": "2026-12-17T12:39:41.947Z",
+          "sha256": "6b52a662e627ae34d5948e0cb6c8652eb85718ac17b8bdd4523b5905c4cf0c98",
+          "mime": "application/pdf",
+          "bytes": 1146660,
+          "archivpfad": "archiv/6b/6b52a662e627ae34d5948e0cb6c8652eb85718ac17b8bdd4523b5905c4cf0c98.pdf"
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/MWY3NGU5NDYwZWRkM2IzNlV1LzdIMGt5cFNsQkN3Z2xlTE1ZZ2JjdlVkMVhSWHIvamJiZSt0WG10S3FhQ3V1dGptc1lNSk13L2hycHZLbkFlMWFCUzFmMjJPMjlKOXE0bEM1VTcvYlNYY01Vb1dIeVRQVFFEK2JvK29VRXhLUy9FQmxzWjFZQWQ4Z0Q5TUc3MFVybEVuSFd5MnovcEpsNnJ5eXNLZz09",
+          "abgerufen": "2026-12-17T12:39:42.437Z",
+          "sha256": "1dd76078ffdf10f858a41462fcbca09967e8ca9f3004b0c4db1fd9fbb4b0a5d4",
+          "mime": "application/pdf",
+          "bytes": 1056045,
+          "archivpfad": "archiv/1d/1dd76078ffdf10f858a41462fcbca09967e8ca9f3004b0c4db1fd9fbb4b0a5d4.pdf"
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 340 v. H.",
+        "jahresangabe": "Haushaltsjahre 2021/2022"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2022,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/MWY3NGU5NDYwZWRkM2IzNlV1LzdIMGt5cFNsQkN3Z2xlTE1ZZ2JjdlVkMVhSWHIvamJiZSt0WG10S3FhQ3V1dGptc1lNSk13L2hycHZLbkFlMWFCUzFmMjJPMjlKOXE0bEM1VTcvYlNYY01Vb1dIeVRQVFFEK2JvK29VRXhLUy9FQmxzWjFZQWQ4Z0Q5TUc3MFVybEVuSFd5MnovcEpsNnJ5eXNLZz09",
+          "abgerufen": "2026-12-17T12:39:42.437Z",
+          "sha256": "1dd76078ffdf10f858a41462fcbca09967e8ca9f3004b0c4db1fd9fbb4b0a5d4",
+          "mime": "application/pdf",
+          "bytes": 1056045,
+          "archivpfad": "archiv/1d/1dd76078ffdf10f858a41462fcbca09967e8ca9f3004b0c4db1fd9fbb4b0a5d4.pdf"
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 340 v. H.",
+        "jahresangabe": "Haushaltsjahre 2021/2022"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/NjBhODQ5NTVlZmU0ODgyZWx5LzJzNGhWRU45cWthKzNtazY4enFVcEVpdVdpNG95UGpYTWczUnJyeHRWUWZmdG1lY2VacFBJRS8ybGQ0RFRZZFdWTDliaisrT2JPbEFUZFpzUTNBMkFKOTZMcytwRVpDd2VnMUljNm9GM2FSR1ZicnBzaDR0TWlBdS9vdklsNmh1aTEwOWdha0JWT3dpbnYwbUVKUT09",
+          "abgerufen": "2026-12-17T12:39:28.679Z",
+          "sha256": "4679d6e9e54f8aff846375ba34f0dbcab71bee38e0cdd07104867be1dc0e109a",
+          "mime": "application/pdf",
+          "bytes": 2195916,
+          "archivpfad": "archiv/46/4679d6e9e54f8aff846375ba34f0dbcab71bee38e0cdd07104867be1dc0e109a.pdf"
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.bilshausen.de/sitedata/uploads/2024/04/Haushalt-2024-2025.pdf",
+          "abgerufen": "2026-12-17T12:39:37.950Z",
+          "sha256": "ff5088cacda3c4d61166c1d58bf936ff0dadc80d3c0c9c2812743b00b760a405",
+          "mime": "application/pdf",
+          "bytes": 7900466,
+          "archivpfad": "archiv/86/86cbb11dfb0f1553620ba3dcd298c4fdb734dc85abb5ae4609921b0ddc80b11c.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "86cbb11dfb0f1553620ba3dcd298c4fdb734dc85abb5ae4609921b0ddc80b11c"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 340 v. H.",
+        "jahresangabe": "Haushaltsjahre 2024 und 2025"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.bilshausen.de/sitedata/uploads/2024/04/Haushalt-2024-2025.pdf",
+          "abgerufen": "2026-12-17T12:39:37.950Z",
+          "sha256": "ff5088cacda3c4d61166c1d58bf936ff0dadc80d3c0c9c2812743b00b760a405",
+          "mime": "application/pdf",
+          "bytes": 7900466,
+          "archivpfad": "archiv/86/86cbb11dfb0f1553620ba3dcd298c4fdb734dc85abb5ae4609921b0ddc80b11c.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "86cbb11dfb0f1553620ba3dcd298c4fdb734dc85abb5ae4609921b0ddc80b11c"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 340 v. H.",
+        "jahresangabe": "Haushaltsjahre 2024 und 2025"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/OTQxNDY0OWQ1MjY3ODU5NUV3YUFZUFUxZ2pvelF4dzZUenJBUmNhaXc0Y1FxR1VIOW1RdVBZdmFBV0lOZEh0ZkcwdG1IbkJKOFhUL0JrWWc0R0Rmd0JaSVhwNW9OOGhYMXF6dHBrRmQwYmlWZTJ3UHY4cXh3S3dOWm9Lb3R3L3JhWDI2N1FLcXNSR2FMRmtXbExyMkVrcUd4YUpVWGRkWm1DMVRkeUFaUzFqTzFiL0ZiYSthRmUwMUJ6ND0",
+          "abgerufen": "2026-12-17T12:39:34.206Z",
+          "sha256": "021e46bbbda95ee92f86524a4352856850d5fd132ea01f2bb1ff53dd2819845d",
+          "mime": "application/pdf",
+          "bytes": 2625108,
+          "archivpfad": "archiv/02/021e46bbbda95ee92f86524a4352856850d5fd132ea01f2bb1ff53dd2819845d.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2012,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.bilshausen.de/sitedata/uploads/2016/02/Bi_2012_Haushaltssatzung_20120423_NEU.pdf",
+          "abgerufen": "2026-12-17T12:39:45.881Z",
+          "sha256": "ffd37d899c16c27d51eac0009ed75f6ea1954347139f5adaf0d8478682a9fa7f",
+          "mime": "application/pdf",
+          "bytes": 50119,
+          "archivpfad": "archiv/ff/ffd37d899c16c27d51eac0009ed75f6ea1954347139f5adaf0d8478682a9fa7f.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2012"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2018,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.bilshausen.de/sitedata/uploads/2019/02/01-Haushaltssatzung-2018.pdf",
+          "abgerufen": "2026-12-17T12:39:44.338Z",
+          "sha256": "e2ffc734ec9bbe4a8367a4d021e3bd9912a8087bd446da6438331841c74a6a44",
+          "mime": "application/pdf",
+          "bytes": 47454,
+          "archivpfad": "archiv/e2/e2ffc734ec9bbe4a8367a4d021e3bd9912a8087bd446da6438331841c74a6a44.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2019,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/NDhhNjU4ZDJjZTVjZjQyMkFQemF0ZmNvMXhYRlByUEJMOXZXNWx3SzRUTTQ2M25sUHZLazk3MHF6STdUS1NreVBlU1ZxcUZVdkxUZFhjYzRqMlBGOXBiTU1PQytZNWVpeG44U1dPeTNHaXFNNXh1NGwwc1JyNlh4M3Fmb0ovaCtISmg3TXZFbGhPeis0QTE5cGlsK3NlSlNyWHZTQ3RwYmxqNTVOdz09",
+          "abgerufen": "2026-12-17T12:39:40.164Z",
+          "sha256": "4ead64f2ea45e94b72c36c79c0cda4a891a139aabfb77341f6f70b042cdd06b6",
+          "mime": "application/pdf",
+          "bytes": 480904,
+          "archivpfad": "archiv/4e/4ead64f2ea45e94b72c36c79c0cda4a891a139aabfb77341f6f70b042cdd06b6.pdf"
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2020,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/YTcyODk1NTgwMDAyYTVhM21vZ1JhRDdMRkxnM1F6MU9DekFEWWErTGE4NG5wNHM4VzJEeGg1Vy83em9YU01XMll0L0p4VytRYlphZTF3dWdHTHQzNU5IQVRNZlJ4UE1RV1lGTTFLU3BIaGplREo4RmtWZXlnaXF4VTRucUhsZVZKN1JITzlkekxlQ3ViT2liN2R0RW5JUFpjeVI0b3pEczFZLzdiZz09",
+          "abgerufen": "2026-12-17T12:39:41.947Z",
+          "sha256": "6b52a662e627ae34d5948e0cb6c8652eb85718ac17b8bdd4523b5905c4cf0c98",
+          "mime": "application/pdf",
+          "bytes": 1146660,
+          "archivpfad": "archiv/6b/6b52a662e627ae34d5948e0cb6c8652eb85718ac17b8bdd4523b5905c4cf0c98.pdf"
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/MWY3NGU5NDYwZWRkM2IzNlV1LzdIMGt5cFNsQkN3Z2xlTE1ZZ2JjdlVkMVhSWHIvamJiZSt0WG10S3FhQ3V1dGptc1lNSk13L2hycHZLbkFlMWFCUzFmMjJPMjlKOXE0bEM1VTcvYlNYY01Vb1dIeVRQVFFEK2JvK29VRXhLUy9FQmxzWjFZQWQ4Z0Q5TUc3MFVybEVuSFd5MnovcEpsNnJ5eXNLZz09",
+          "abgerufen": "2026-12-17T12:39:42.437Z",
+          "sha256": "1dd76078ffdf10f858a41462fcbca09967e8ca9f3004b0c4db1fd9fbb4b0a5d4",
+          "mime": "application/pdf",
+          "bytes": 1056045,
+          "archivpfad": "archiv/1d/1dd76078ffdf10f858a41462fcbca09967e8ca9f3004b0c4db1fd9fbb4b0a5d4.pdf"
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 360 v. H.",
+        "jahresangabe": "Haushaltsjahre 2021/2022"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2022,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/MWY3NGU5NDYwZWRkM2IzNlV1LzdIMGt5cFNsQkN3Z2xlTE1ZZ2JjdlVkMVhSWHIvamJiZSt0WG10S3FhQ3V1dGptc1lNSk13L2hycHZLbkFlMWFCUzFmMjJPMjlKOXE0bEM1VTcvYlNYY01Vb1dIeVRQVFFEK2JvK29VRXhLUy9FQmxzWjFZQWQ4Z0Q5TUc3MFVybEVuSFd5MnovcEpsNnJ5eXNLZz09",
+          "abgerufen": "2026-12-17T12:39:42.437Z",
+          "sha256": "1dd76078ffdf10f858a41462fcbca09967e8ca9f3004b0c4db1fd9fbb4b0a5d4",
+          "mime": "application/pdf",
+          "bytes": 1056045,
+          "archivpfad": "archiv/1d/1dd76078ffdf10f858a41462fcbca09967e8ca9f3004b0c4db1fd9fbb4b0a5d4.pdf"
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 360 v. H.",
+        "jahresangabe": "Haushaltsjahre 2021/2022"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/NjBhODQ5NTVlZmU0ODgyZWx5LzJzNGhWRU45cWthKzNtazY4enFVcEVpdVdpNG95UGpYTWczUnJyeHRWUWZmdG1lY2VacFBJRS8ybGQ0RFRZZFdWTDliaisrT2JPbEFUZFpzUTNBMkFKOTZMcytwRVpDd2VnMUljNm9GM2FSR1ZicnBzaDR0TWlBdS9vdklsNmh1aTEwOWdha0JWT3dpbnYwbUVKUT09",
+          "abgerufen": "2026-12-17T12:39:28.679Z",
+          "sha256": "4679d6e9e54f8aff846375ba34f0dbcab71bee38e0cdd07104867be1dc0e109a",
+          "mime": "application/pdf",
+          "bytes": 2195916,
+          "archivpfad": "archiv/46/4679d6e9e54f8aff846375ba34f0dbcab71bee38e0cdd07104867be1dc0e109a.pdf"
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.bilshausen.de/sitedata/uploads/2024/04/Haushalt-2024-2025.pdf",
+          "abgerufen": "2026-12-17T12:39:37.950Z",
+          "sha256": "ff5088cacda3c4d61166c1d58bf936ff0dadc80d3c0c9c2812743b00b760a405",
+          "mime": "application/pdf",
+          "bytes": 7900466,
+          "archivpfad": "archiv/86/86cbb11dfb0f1553620ba3dcd298c4fdb734dc85abb5ae4609921b0ddc80b11c.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "86cbb11dfb0f1553620ba3dcd298c4fdb734dc85abb5ae4609921b0ddc80b11c"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 360 v. H.",
+        "jahresangabe": "Haushaltsjahre 2024 und 2025"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "http://www.bilshausen.de/sitedata/uploads/2024/04/Haushalt-2024-2025.pdf",
+          "abgerufen": "2026-12-17T12:39:37.950Z",
+          "sha256": "ff5088cacda3c4d61166c1d58bf936ff0dadc80d3c0c9c2812743b00b760a405",
+          "mime": "application/pdf",
+          "bytes": 7900466,
+          "archivpfad": "archiv/86/86cbb11dfb0f1553620ba3dcd298c4fdb734dc85abb5ae4609921b0ddc80b11c.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "86cbb11dfb0f1553620ba3dcd298c4fdb734dc85abb5ae4609921b0ddc80b11c"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 360 v. H.",
+        "jahresangabe": "Haushaltsjahre 2024 und 2025"
+      }
+    },
+    {
+      "ags": "03159005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 318,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/OTQxNDY0OWQ1MjY3ODU5NUV3YUFZUFUxZ2pvelF4dzZUenJBUmNhaXc0Y1FxR1VIOW1RdVBZdmFBV0lOZEh0ZkcwdG1IbkJKOFhUL0JrWWc0R0Rmd0JaSVhwNW9OOGhYMXF6dHBrRmQwYmlWZTJ3UHY4cXh3S3dOWm9Lb3R3L3JhWDI2N1FLcXNSR2FMRmtXbExyMkVrcUd4YUpVWGRkWm1DMVRkeUFaUzFqTzFiL0ZiYSthRmUwMUJ6ND0",
+          "abgerufen": "2026-12-17T12:39:34.206Z",
+          "sha256": "021e46bbbda95ee92f86524a4352856850d5fd132ea01f2bb1ff53dd2819845d",
+          "mime": "application/pdf",
+          "bytes": 2625108,
+          "archivpfad": "archiv/02/021e46bbbda95ee92f86524a4352856850d5fd132ea01f2bb1ff53dd2819845d.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 318 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://samtgemeinde-gieboldehausen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bilshausen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/NjBhODQ5NTVlZmU0ODgyZWx5LzJzNGhWRU45cWthKzNtazY4enFVcEVpdVdpNG95UGpYTWczUnJyeHRWUWZmdG1lY2VacFBJRS8ybGQ0RFRZZFdWTDliaisrT2JPbEFUZFpzUTNBMkFKOTZMcytwRVpDd2VnMUljNm9GM2FSR1ZicnBzaDR0TWlBdS9vdklsNmh1aTEwOWdha0JWT3dpbnYwbUVKUT09",
+      "ergebnis": "Regel: GrSt B 2023: 360"
+    },
+    {
+      "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/NDUxMDFlMmVmMjI3YWU2ZjluUHUvaEppODQ1VUd3Wk80SzFYejZVL3RjeEhQSmYxOFlhUXR6OFg1RTJ2RzVBbDBhWXlRVHRWQTNsdmdpUGgxdE1zVG5wQmFyaHZUQWRFRHNRZHlPZWhOK3YvOVlVQ1htSEVQRzZQRllpOTFRZzJ2eXRCUFB5bmZtVnFrcFpvcCtWU0I4TzFZeVozN3lQYnNUYkJNdz09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/OTQxNDY0OWQ1MjY3ODU5NUV3YUFZUFUxZ2pvelF4dzZUenJBUmNhaXc0Y1FxR1VIOW1RdVBZdmFBV0lOZEh0ZkcwdG1IbkJKOFhUL0JrWWc0R0Rmd0JaSVhwNW9OOGhYMXF6dHBrRmQwYmlWZTJ3UHY4cXh3S3dOWm9Lb3R3L3JhWDI2N1FLcXNSR2FMRmtXbExyMkVrcUd4YUpVWGRkWm1DMVRkeUFaUzFqTzFiL0ZiYSthRmUwMUJ6ND0",
+      "ergebnis": "Regel: GrSt B 2026: 318"
+    },
+    {
+      "url": "http://www.bilshausen.de/sitedata/uploads/2017/12/Hebesatzsatzung-Bilshausen_2018_Amtsblatt.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "http://www.bilshausen.de/sitedata/uploads/2016/02/Haushaltsatzung_2013-2014_Amtsblatt_Nr_22_vom_30.05.2014.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "http://www.bilshausen.de/sitedata/uploads/2024/04/Haushalt-2024-2025.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 360, 2025: 360"
+    },
+    {
+      "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/NDhhNjU4ZDJjZTVjZjQyMkFQemF0ZmNvMXhYRlByUEJMOXZXNWx3SzRUTTQ2M25sUHZLazk3MHF6STdUS1NreVBlU1ZxcUZVdkxUZFhjYzRqMlBGOXBiTU1PQytZNWVpeG44U1dPeTNHaXFNNXh1NGwwc1JyNlh4M3Fmb0ovaCtISmg3TXZFbGhPeis0QTE5cGlsK3NlSlNyWHZTQ3RwYmxqNTVOdz09",
+      "ergebnis": "Regel: GrSt B 2019: 360"
+    },
+    {
+      "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/YTcyODk1NTgwMDAyYTVhM21vZ1JhRDdMRkxnM1F6MU9DekFEWWErTGE4NG5wNHM4VzJEeGg1Vy83em9YU01XMll0L0p4VytRYlphZTF3dWdHTHQzNU5IQVRNZlJ4UE1RV1lGTTFLU3BIaGplREo4RmtWZXlnaXF4VTRucUhsZVZKN1JITzlkekxlQ3ViT2liN2R0RW5JUFpjeVI0b3pEczFZLzdiZz09",
+      "ergebnis": "Regel: GrSt B 2020: 360"
+    },
+    {
+      "url": "https://www.samtgemeinde-gieboldehausen.de/downloads/datei/MWY3NGU5NDYwZWRkM2IzNlV1LzdIMGt5cFNsQkN3Z2xlTE1ZZ2JjdlVkMVhSWHIvamJiZSt0WG10S3FhQ3V1dGptc1lNSk13L2hycHZLbkFlMWFCUzFmMjJPMjlKOXE0bEM1VTcvYlNYY01Vb1dIeVRQVFFEK2JvK29VRXhLUy9FQmxzWjFZQWQ4Z0Q5TUc3MFVybEVuSFd5MnovcEpsNnJ5eXNLZz09",
+      "ergebnis": "Regel: GrSt B 2021: 360, 2022: 360"
+    },
+    {
+      "url": "http://www.bilshausen.de/sitedata/uploads/2020/04/Haushaltssatzung_2020.pdf",
+      "ergebnis": "Regel: GrSt B 2020: 360"
+    },
+    {
+      "url": "http://www.bilshausen.de/sitedata/uploads/2019/07/03-Satzung.pdf",
+      "ergebnis": "Regel: GrSt B 2019: 360"
+    },
+    {
+      "url": "http://www.bilshausen.de/sitedata/uploads/2019/02/01-Haushaltssatzung-2018.pdf",
+      "ergebnis": "Regel: GrSt B 2018: 360"
+    },
+    {
+      "url": "http://www.bilshausen.de/sitedata/uploads/2016/02/1-Haushaltssatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "http://www.bilshausen.de/sitedata/uploads/2016/02/1_Haushaltssatzung-2016.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "http://www.bilshausen.de/sitedata/uploads/2016/02/Bi_2012_Haushaltssatzung_20120423_NEU.pdf",
+      "ergebnis": "Regel: GrSt B 2012: 340"
+    }
+  ],
+  "lauf": "2026-12-17T12:39:46.420Z",
+  "abgleich": [
+    {
+      "jahr": 2012,
+      "status": "neu",
+      "gefunden": 340
+    },
+    {
+      "jahr": 2018,
+      "status": "bestaetigt",
+      "gefunden": 360
+    },
+    {
+      "jahr": 2019,
+      "status": "bestaetigt",
+      "gefunden": 360
+    },
+    {
+      "jahr": 2020,
+      "status": "bestaetigt",
+      "gefunden": 360
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 360
+    },
+    {
+      "jahr": 2022,
+      "status": "bestaetigt",
+      "gefunden": 360
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 360
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 360
+    },
+    {
+      "jahr": 2025,
+      "status": "abweichend",
+      "erwartet": 318,
+      "gefunden": 360
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 318
+    }
+  ]
+}

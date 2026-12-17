@@ -1,0 +1,444 @@
+{
+  "gemeinde": {
+    "ags": "03158021",
+    "name": "Kissenbrück",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "http://www.elm-asse.de/",
+    "https://www.elm-asse.de/samtgemeinde/mitgliedsgemeinden/kissenbrueck/"
+  ],
+  "belege": [
+    {
+      "ags": "03158021",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8377/HaushaltGem.Kissenbrck2023.pdf",
+          "abgerufen": "2026-12-17T12:40:01.126Z",
+          "sha256": "ac2d67e54016f50f7e3a732f2e91ca0e80c7e26e6ae030260c41b92b2d829c7d",
+          "mime": "application/pdf",
+          "bytes": 4417682,
+          "archivpfad": "archiv/ae/aebdb037c98a74254f568cf92349255ec05d0ca40dc0ad4b1ade8d532b13ba05.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "aebdb037c98a74254f568cf92349255ec05d0ca40dc0ad4b1ade8d532b13ba05"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158021",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8760/Haushalt2024Gem.Kissenbrck.pdf",
+          "abgerufen": "2026-12-17T12:40:07.533Z",
+          "sha256": "bfb1c629129b13abafbb9e10bc429b00c93a2e6f7038b796e553f7c783b7ea72",
+          "mime": "application/pdf",
+          "bytes": 4492500,
+          "archivpfad": "archiv/ff/ff5a6beae2667a0977a69b65f77fee3fb91aba38bfb00e2d8eed319e0b71194b.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "ff5a6beae2667a0977a69b65f77fee3fb91aba38bfb00e2d8eed319e0b71194b"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158021",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9491/HaushaltGem.Kissenbrck2025.pdf",
+          "abgerufen": "2026-12-17T12:40:09.783Z",
+          "sha256": "347e6700adb77fe7e73c38714f2f6f6df54981e667b9b090eebc6c044b04b88e",
+          "mime": "application/pdf",
+          "bytes": 4397018,
+          "archivpfad": "archiv/4b/4bb543579479261ddb7c9ba5bc566827d6cebb1dd5f84df2f98cfc9786cfe827.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "4bb543579479261ddb7c9ba5bc566827d6cebb1dd5f84df2f98cfc9786cfe827"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158021",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10206/HaushaltKissenbrck2026.pdf",
+          "abgerufen": "2026-12-17T12:40:15.342Z",
+          "sha256": "6aeb31b8e7861e9e0de39a0a95a64b9f6befc1af05dd2ab87a01520fc5cce220",
+          "mime": "application/pdf",
+          "bytes": 3781169,
+          "archivpfad": "archiv/e4/e4b948a5e03cafc833ec24f92e56d162ce5f81d200819e50f12773794b7fd8bc.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "e4b948a5e03cafc833ec24f92e56d162ce5f81d200819e50f12773794b7fd8bc"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158021",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8377/HaushaltGem.Kissenbrck2023.pdf",
+          "abgerufen": "2026-12-17T12:40:01.126Z",
+          "sha256": "ac2d67e54016f50f7e3a732f2e91ca0e80c7e26e6ae030260c41b92b2d829c7d",
+          "mime": "application/pdf",
+          "bytes": 4417682,
+          "archivpfad": "archiv/ae/aebdb037c98a74254f568cf92349255ec05d0ca40dc0ad4b1ade8d532b13ba05.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "aebdb037c98a74254f568cf92349255ec05d0ca40dc0ad4b1ade8d532b13ba05"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158021",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8760/Haushalt2024Gem.Kissenbrck.pdf",
+          "abgerufen": "2026-12-17T12:40:07.533Z",
+          "sha256": "bfb1c629129b13abafbb9e10bc429b00c93a2e6f7038b796e553f7c783b7ea72",
+          "mime": "application/pdf",
+          "bytes": 4492500,
+          "archivpfad": "archiv/ff/ff5a6beae2667a0977a69b65f77fee3fb91aba38bfb00e2d8eed319e0b71194b.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "ff5a6beae2667a0977a69b65f77fee3fb91aba38bfb00e2d8eed319e0b71194b"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158021",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 610,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9491/HaushaltGem.Kissenbrck2025.pdf",
+          "abgerufen": "2026-12-17T12:40:09.783Z",
+          "sha256": "347e6700adb77fe7e73c38714f2f6f6df54981e667b9b090eebc6c044b04b88e",
+          "mime": "application/pdf",
+          "bytes": 4397018,
+          "archivpfad": "archiv/4b/4bb543579479261ddb7c9ba5bc566827d6cebb1dd5f84df2f98cfc9786cfe827.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "4bb543579479261ddb7c9ba5bc566827d6cebb1dd5f84df2f98cfc9786cfe827"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 610 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158021",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 735,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10206/HaushaltKissenbrck2026.pdf",
+          "abgerufen": "2026-12-17T12:40:15.342Z",
+          "sha256": "6aeb31b8e7861e9e0de39a0a95a64b9f6befc1af05dd2ab87a01520fc5cce220",
+          "mime": "application/pdf",
+          "bytes": 3781169,
+          "archivpfad": "archiv/e4/e4b948a5e03cafc833ec24f92e56d162ce5f81d200819e50f12773794b7fd8bc.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "e4b948a5e03cafc833ec24f92e56d162ce5f81d200819e50f12773794b7fd8bc"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 735 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158021",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8377/HaushaltGem.Kissenbrck2023.pdf",
+          "abgerufen": "2026-12-17T12:40:01.126Z",
+          "sha256": "ac2d67e54016f50f7e3a732f2e91ca0e80c7e26e6ae030260c41b92b2d829c7d",
+          "mime": "application/pdf",
+          "bytes": 4417682,
+          "archivpfad": "archiv/ae/aebdb037c98a74254f568cf92349255ec05d0ca40dc0ad4b1ade8d532b13ba05.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "aebdb037c98a74254f568cf92349255ec05d0ca40dc0ad4b1ade8d532b13ba05"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158021",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8760/Haushalt2024Gem.Kissenbrck.pdf",
+          "abgerufen": "2026-12-17T12:40:07.533Z",
+          "sha256": "bfb1c629129b13abafbb9e10bc429b00c93a2e6f7038b796e553f7c783b7ea72",
+          "mime": "application/pdf",
+          "bytes": 4492500,
+          "archivpfad": "archiv/ff/ff5a6beae2667a0977a69b65f77fee3fb91aba38bfb00e2d8eed319e0b71194b.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "ff5a6beae2667a0977a69b65f77fee3fb91aba38bfb00e2d8eed319e0b71194b"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158021",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 415,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9491/HaushaltGem.Kissenbrck2025.pdf",
+          "abgerufen": "2026-12-17T12:40:09.783Z",
+          "sha256": "347e6700adb77fe7e73c38714f2f6f6df54981e667b9b090eebc6c044b04b88e",
+          "mime": "application/pdf",
+          "bytes": 4397018,
+          "archivpfad": "archiv/4b/4bb543579479261ddb7c9ba5bc566827d6cebb1dd5f84df2f98cfc9786cfe827.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "4bb543579479261ddb7c9ba5bc566827d6cebb1dd5f84df2f98cfc9786cfe827"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 415 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158021",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10206/HaushaltKissenbrck2026.pdf",
+          "abgerufen": "2026-12-17T12:40:15.342Z",
+          "sha256": "6aeb31b8e7861e9e0de39a0a95a64b9f6befc1af05dd2ab87a01520fc5cce220",
+          "mime": "application/pdf",
+          "bytes": 3781169,
+          "archivpfad": "archiv/e4/e4b948a5e03cafc833ec24f92e56d162ce5f81d200819e50f12773794b7fd8bc.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "e4b948a5e03cafc833ec24f92e56d162ce5f81d200819e50f12773794b7fd8bc"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 430 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.elm-asse.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/samtgemeinde/mitgliedsgemeinden/kissenbrueck/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e8290/e9175/HebestzeSGElm-AsseStand13.01.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8377/HaushaltGem.Kissenbrck2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 440"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8760/Haushalt2024Gem.Kissenbrck.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 440"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9491/HaushaltGem.Kissenbrck2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 415"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9855/NachtragshaushaltKissenbrck2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10206/HaushaltKissenbrck2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 430"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5091/HundesteuerstzederSamtgemeindeElmab09.01.2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5168/e6197/SatzungderBenutzungs-undGebhrenordnung_2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5168/e8243/GebhrensatzungDGHKissenbrckab012023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5102/e5103/HundesteuersatzungGemeindeKissenbrck.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8408/5.nderungderAbwasserabgabensatzungvom21.03.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8732/6.nderungderAbwasserabgabensatzungvom12.12.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e9369/202412187.nderungderAbwasserabgabensatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e10224/8.nderungderAbwasserabgabensatzungvom17.11.2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5099/e8750/2.nderungHundesteuersatzungGemeindeHedeper.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:40:21.621Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 415
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 430
+    }
+  ]
+}

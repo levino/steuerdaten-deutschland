@@ -1,0 +1,821 @@
+{
+  "gemeinde": {
+    "ags": "03159033",
+    "name": "Seulingen",
+    "landkreis": "Göttingen"
+  },
+  "websites": [
+    "http://www.radolfshausen.de/",
+    "https://www.seulingen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03159033",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2015,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/MDQ4MDZmODU4MTFjOTE2NVhTaTBhck1HaE5CWHBwbkc1UXU4enBBbit3SFlhZFgyQUkwa0RicGM2d3lFQlFYWVlRdWxnYlVaTW5UMWc2WmxZb0hINDQwVnZGR09nNEU1ZzFjL2x2S3NzazNENXFPQWRlbDA1R3VCeC9CcDZZYVE1ZEVCTjlMaTEyNldZZnFXRkREUEFBUHg4K3pBMWw5ck52amE0UT09",
+          "abgerufen": "2026-12-17T12:41:22.760Z",
+          "sha256": "7e24de50545da3d245d23d0136dc754d2e6c505d4ce57ce176235dc1060db216",
+          "mime": "application/pdf",
+          "bytes": 1206780,
+          "archivpfad": "archiv/7e/7e24de50545da3d245d23d0136dc754d2e6c505d4ce57ce176235dc1060db216.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2015"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2017,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/MDYwZGI2NDk4YTRkOTA3NTY3SmY2R0ltdGJpSUtLNmdVZzNTTEk5YTNpalI4a25aU1pHSitvcTBNRlRFM0xtM3BxV1hsUm9RN2kyY3I0VU9EUHdTeGl5TzRZM3BoM1pHZTVWd0FJTWJDTDB0c1RJS0R1VDB4aUY2dmhZcG0wcnZreDRNZnlCMzF4K0JMbVJEcDUyREVZa3RHcHZueWRLdTR0cklZQT09",
+          "abgerufen": "2026-12-17T12:41:19.823Z",
+          "sha256": "939a65e05fc46850d320500fbde1842c3d35af20c0e5a5ab0f288ba01373fb60",
+          "mime": "application/pdf",
+          "bytes": 3702795,
+          "archivpfad": "archiv/ca/cafdfd83bcaa88ff1bcd6ebccaf34e990194b14e2ed76845dc6e7a95a0cebf81.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "cafdfd83bcaa88ff1bcd6ebccaf34e990194b14e2ed76845dc6e7a95a0cebf81"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2017"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2018,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/OTUxZmU1NDg4MzYwN2JhN3ZqbEpTK015NzN2a0pzdGNkTU9uRmZEOThOVzhqV2lMNDRFSmdKL3JwZU9BcldXVkxXcVJMNlhoVTVHTWNCN1Y2K0c4bitBb2tYNngxcmZsNXR3NGJGMjJJcVFyNElVWDV2S3FBclZ6NFVqbEJZZVpick9NQUtYY0NFWlpyajRRTXo5TlJ6elFST284RlY5RVNIUGQ5Zz09",
+          "abgerufen": "2026-12-17T12:41:16.219Z",
+          "sha256": "8f37395588374cf2cf318c7b247a5cf8495265f683acb54f87a0466ef8a90bb1",
+          "mime": "application/pdf",
+          "bytes": 5689550,
+          "archivpfad": "archiv/b7/b7b3a6d5a8e0ab4d653c300ece0ddabaa7cb8ddda2257f0cbac692ecd7244980.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "b7b3a6d5a8e0ab4d653c300ece0ddabaa7cb8ddda2257f0cbac692ecd7244980"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2019,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/MWIzZjgxZDk3ZTVhYmQzYmhKbW5uaXFhY0lsYXVRMkJwRGpMNVFGR01OQXowOWxEWGhhNUVyQm9jL0NWMVlETHpmRlhuTnY1RlQ2Rm81S3doK0pRWlNERzBKeHBjeHphN2dMU29GN0pKckpJd1kzazBQb2o1cE4rU1lqalVlS1htQmZBN1hzbTBoaGZ6RElBdHkvdUIvYnkwYldTTnFtMnVXVDNTUT09",
+          "abgerufen": "2026-12-17T12:41:12.920Z",
+          "sha256": "f6bb732df4e770dbabd3c183b10522682b613b22801351a802eff289917e182d",
+          "mime": "application/pdf",
+          "bytes": 5208116,
+          "archivpfad": "archiv/3a/3a73aa374491af17c0a9af1e6a798e8fb10f8a533924a111a1c004e1ea98cfb4.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "3a73aa374491af17c0a9af1e6a798e8fb10f8a533924a111a1c004e1ea98cfb4"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2020,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/MjMwMjRiMjE3OWYwNmIzOU1UeDYvYXF2NDZUaE1QYkQ1VmR4eWJNUXorWUs0eEhqZmVxeTF3dFNwSVJUQU1lK3ZRK1ZCUlU4QUdjZkNlTU5PWUxRQkcxWVhHSzhTUTl6bkQvVWRsVkUxbDhEMTgya2YvRDQ4d0d1K1p3WjAxamlUUkRVVmRzUDNzWTFycFZyQ0ZHQmFhT0VJZUZvaW1OZHFoWG14c1hjTUN0SUtjaStmWVpQZ1JsTWVQQ3p1akZwTTEybnR0dHVib1BBTnMySQ",
+          "abgerufen": "2026-12-17T12:41:10.206Z",
+          "sha256": "e6aab1a0743c2854b8f93191dae066bab6c55d9954067718780b081c7756cc4d",
+          "mime": "application/pdf",
+          "bytes": 3912542,
+          "archivpfad": "archiv/ed/edd23a927fdd50358c8bf102ccb80bf4613fd3ea4b49af68f27d715e6943cbcd.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "edd23a927fdd50358c8bf102ccb80bf4613fd3ea4b49af68f27d715e6943cbcd"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/MTdiZmI0YWQ1MGUzMjQ3NTU4VGJiQkZ2MFdaOUUzVTRyam5WcUcxaWwxN0VZNGJKcGU2Z2N3cHFySjNyblU5S2RRckhCMXRuUGIvczU4Vzg4YkZIMVN0ZlBiUlREVkIrVmpPNGZJZ043b0FqL29aOWRRRkZ0eU9ya3ZFSkxuWXFMSm1SR0NpK0puZ3dEZWI3VjlBM2U4cUpXMVk5cDlRcndkODA1TjBPNFFPYW1RbmltL3ZVaGIzVDA2bz0",
+          "abgerufen": "2026-12-17T12:41:06.585Z",
+          "sha256": "388ada514b382e63164fb635f15df5e3a702f16a7e6e2595d21aac09ad44c945",
+          "mime": "application/pdf",
+          "bytes": 6235037,
+          "archivpfad": "archiv/20/20956c1a6f95ac9983b510023d61d6e030d3dd947884294a42e9ba58f0494c3c.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "20956c1a6f95ac9983b510023d61d6e030d3dd947884294a42e9ba58f0494c3c"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2022,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/NzExM2MwYWMxNGMwYzFlNU1hUmIrVCt0S3llNk90dzlkRWFrb3ZLbDJ3R2h5Uk10YkdJREVtd1hMalVuZENBbW1UYlN3bzFGUkd5RmlKUjV6L0MxazdXakE5ZkpyTWpvSFluWlBxZHhSbkF4VGY4VkJldXYvQmIrVXNwN3cybng4aGdicXp6UXNEYit3L1BkMDNFSUJ5MkttaDNFM3ZoWjNTejA4RkdrUy9NMXMyNjAyd0RqQXd4WllZckJONDlnOWRIYzlxcVk5dnAxU2RBUQ",
+          "abgerufen": "2026-12-17T12:41:03.233Z",
+          "sha256": "7089ccf8d305de2703313e32bb377d33e5790c781f5f9275e37b421f725292ca",
+          "mime": "application/pdf",
+          "bytes": 8908714,
+          "archivpfad": "archiv/4f/4fd0a8c2a28e5be79d44a949d80bdd08114e9b07f56987fc36309e42ded10c68.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "4fd0a8c2a28e5be79d44a949d80bdd08114e9b07f56987fc36309e42ded10c68"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 370 v.H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/MTQwZGFiM2JmOWQ2ZDczY2ZEZzN6YzJmNEp5KzRtQUhGaDd3ckpxQVFNaXZmWWZGWFZuRWVzaVpHWTVnYThCenIxTytleDNmRGg2OS9LZ2tyejQ5ZHRJN1prbHZmNUphZHFBYitUTkkwYVdMRmZuR2ttcVRTRGRYbkJUQ2JiUTVFbmJtK3NQVEJnSHZpVlhURit5RVorakxBU2JrY002WjFMNWRkdz09",
+          "abgerufen": "2026-12-17T12:41:00.927Z",
+          "sha256": "4e8424f8294d9860f8a03f1f7dbd6d80db17f003af2ec36bc5dd43436b8bda3f",
+          "mime": "application/pdf",
+          "bytes": 7054998,
+          "archivpfad": "archiv/b2/b28bbbbade4acfec25059bb857e3b92b0d996fbe108a0894ead88628d25870ff.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "b28bbbbade4acfec25059bb857e3b92b0d996fbe108a0894ead88628d25870ff"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 370 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/YTMxYjYwMTUxMmNkMmY1YndKUEhJN1ovVlVzWFc0emJzaHdGN3NnNEVsTnZmM0V2OC9nOEhJY3I3dmcwdUZiVlZ2SzZaa1NLYkxyTEg2aXV0eEV4c0lFL0NFdFM3aEh5YTIzZ1NicnFJbCs4NXJKRXlpRzRQNmFIYzE3SGM5dkZzNVp0a1hzTU1DKy9mZkpGZHF3S1JQaGZPZ29MVUJaOTFOazhWZz09",
+          "abgerufen": "2026-12-17T12:40:58.463Z",
+          "sha256": "223739194d03581bc5eda7158748be12c978e7342c4722d4bb6ba874c3c3fe84",
+          "mime": "application/pdf",
+          "bytes": 10658352,
+          "archivpfad": "archiv/ef/effeee8326f846c96b00952e6ae06b4014485e76b48b6e9fe432ace726599744.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "effeee8326f846c96b00952e6ae06b4014485e76b48b6e9fe432ace726599744"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2015,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/MDQ4MDZmODU4MTFjOTE2NVhTaTBhck1HaE5CWHBwbkc1UXU4enBBbit3SFlhZFgyQUkwa0RicGM2d3lFQlFYWVlRdWxnYlVaTW5UMWc2WmxZb0hINDQwVnZGR09nNEU1ZzFjL2x2S3NzazNENXFPQWRlbDA1R3VCeC9CcDZZYVE1ZEVCTjlMaTEyNldZZnFXRkREUEFBUHg4K3pBMWw5ck52amE0UT09",
+          "abgerufen": "2026-12-17T12:41:22.760Z",
+          "sha256": "7e24de50545da3d245d23d0136dc754d2e6c505d4ce57ce176235dc1060db216",
+          "mime": "application/pdf",
+          "bytes": 1206780,
+          "archivpfad": "archiv/7e/7e24de50545da3d245d23d0136dc754d2e6c505d4ce57ce176235dc1060db216.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A] 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2015"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2017,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/MDYwZGI2NDk4YTRkOTA3NTY3SmY2R0ltdGJpSUtLNmdVZzNTTEk5YTNpalI4a25aU1pHSitvcTBNRlRFM0xtM3BxV1hsUm9RN2kyY3I0VU9EUHdTeGl5TzRZM3BoM1pHZTVWd0FJTWJDTDB0c1RJS0R1VDB4aUY2dmhZcG0wcnZreDRNZnlCMzF4K0JMbVJEcDUyREVZa3RHcHZueWRLdTR0cklZQT09",
+          "abgerufen": "2026-12-17T12:41:19.823Z",
+          "sha256": "939a65e05fc46850d320500fbde1842c3d35af20c0e5a5ab0f288ba01373fb60",
+          "mime": "application/pdf",
+          "bytes": 3702795,
+          "archivpfad": "archiv/ca/cafdfd83bcaa88ff1bcd6ebccaf34e990194b14e2ed76845dc6e7a95a0cebf81.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "cafdfd83bcaa88ff1bcd6ebccaf34e990194b14e2ed76845dc6e7a95a0cebf81"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A] 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2017"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2018,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/OTUxZmU1NDg4MzYwN2JhN3ZqbEpTK015NzN2a0pzdGNkTU9uRmZEOThOVzhqV2lMNDRFSmdKL3JwZU9BcldXVkxXcVJMNlhoVTVHTWNCN1Y2K0c4bitBb2tYNngxcmZsNXR3NGJGMjJJcVFyNElVWDV2S3FBclZ6NFVqbEJZZVpick9NQUtYY0NFWlpyajRRTXo5TlJ6elFST284RlY5RVNIUGQ5Zz09",
+          "abgerufen": "2026-12-17T12:41:16.219Z",
+          "sha256": "8f37395588374cf2cf318c7b247a5cf8495265f683acb54f87a0466ef8a90bb1",
+          "mime": "application/pdf",
+          "bytes": 5689550,
+          "archivpfad": "archiv/b7/b7b3a6d5a8e0ab4d653c300ece0ddabaa7cb8ddda2257f0cbac692ecd7244980.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "b7b3a6d5a8e0ab4d653c300ece0ddabaa7cb8ddda2257f0cbac692ecd7244980"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A] 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2019,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/MWIzZjgxZDk3ZTVhYmQzYmhKbW5uaXFhY0lsYXVRMkJwRGpMNVFGR01OQXowOWxEWGhhNUVyQm9jL0NWMVlETHpmRlhuTnY1RlQ2Rm81S3doK0pRWlNERzBKeHBjeHphN2dMU29GN0pKckpJd1kzazBQb2o1cE4rU1lqalVlS1htQmZBN1hzbTBoaGZ6RElBdHkvdUIvYnkwYldTTnFtMnVXVDNTUT09",
+          "abgerufen": "2026-12-17T12:41:12.920Z",
+          "sha256": "f6bb732df4e770dbabd3c183b10522682b613b22801351a802eff289917e182d",
+          "mime": "application/pdf",
+          "bytes": 5208116,
+          "archivpfad": "archiv/3a/3a73aa374491af17c0a9af1e6a798e8fb10f8a533924a111a1c004e1ea98cfb4.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "3a73aa374491af17c0a9af1e6a798e8fb10f8a533924a111a1c004e1ea98cfb4"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A] 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2020,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/MjMwMjRiMjE3OWYwNmIzOU1UeDYvYXF2NDZUaE1QYkQ1VmR4eWJNUXorWUs0eEhqZmVxeTF3dFNwSVJUQU1lK3ZRK1ZCUlU4QUdjZkNlTU5PWUxRQkcxWVhHSzhTUTl6bkQvVWRsVkUxbDhEMTgya2YvRDQ4d0d1K1p3WjAxamlUUkRVVmRzUDNzWTFycFZyQ0ZHQmFhT0VJZUZvaW1OZHFoWG14c1hjTUN0SUtjaStmWVpQZ1JsTWVQQ3p1akZwTTEybnR0dHVib1BBTnMySQ",
+          "abgerufen": "2026-12-17T12:41:10.206Z",
+          "sha256": "e6aab1a0743c2854b8f93191dae066bab6c55d9954067718780b081c7756cc4d",
+          "mime": "application/pdf",
+          "bytes": 3912542,
+          "archivpfad": "archiv/ed/edd23a927fdd50358c8bf102ccb80bf4613fd3ea4b49af68f27d715e6943cbcd.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "edd23a927fdd50358c8bf102ccb80bf4613fd3ea4b49af68f27d715e6943cbcd"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A] 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/MTdiZmI0YWQ1MGUzMjQ3NTU4VGJiQkZ2MFdaOUUzVTRyam5WcUcxaWwxN0VZNGJKcGU2Z2N3cHFySjNyblU5S2RRckhCMXRuUGIvczU4Vzg4YkZIMVN0ZlBiUlREVkIrVmpPNGZJZ043b0FqL29aOWRRRkZ0eU9ya3ZFSkxuWXFMSm1SR0NpK0puZ3dEZWI3VjlBM2U4cUpXMVk5cDlRcndkODA1TjBPNFFPYW1RbmltL3ZVaGIzVDA2bz0",
+          "abgerufen": "2026-12-17T12:41:06.585Z",
+          "sha256": "388ada514b382e63164fb635f15df5e3a702f16a7e6e2595d21aac09ad44c945",
+          "mime": "application/pdf",
+          "bytes": 6235037,
+          "archivpfad": "archiv/20/20956c1a6f95ac9983b510023d61d6e030d3dd947884294a42e9ba58f0494c3c.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "20956c1a6f95ac9983b510023d61d6e030d3dd947884294a42e9ba58f0494c3c"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A] 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2022,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/NzExM2MwYWMxNGMwYzFlNU1hUmIrVCt0S3llNk90dzlkRWFrb3ZLbDJ3R2h5Uk10YkdJREVtd1hMalVuZENBbW1UYlN3bzFGUkd5RmlKUjV6L0MxazdXakE5ZkpyTWpvSFluWlBxZHhSbkF4VGY4VkJldXYvQmIrVXNwN3cybng4aGdicXp6UXNEYit3L1BkMDNFSUJ5MkttaDNFM3ZoWjNTejA4RkdrUy9NMXMyNjAyd0RqQXd4WllZckJONDlnOWRIYzlxcVk5dnAxU2RBUQ",
+          "abgerufen": "2026-12-17T12:41:03.233Z",
+          "sha256": "7089ccf8d305de2703313e32bb377d33e5790c781f5f9275e37b421f725292ca",
+          "mime": "application/pdf",
+          "bytes": 8908714,
+          "archivpfad": "archiv/4f/4fd0a8c2a28e5be79d44a949d80bdd08114e9b07f56987fc36309e42ded10c68.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "4fd0a8c2a28e5be79d44a949d80bdd08114e9b07f56987fc36309e42ded10c68"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A] 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/MTQwZGFiM2JmOWQ2ZDczY2ZEZzN6YzJmNEp5KzRtQUhGaDd3ckpxQVFNaXZmWWZGWFZuRWVzaVpHWTVnYThCenIxTytleDNmRGg2OS9LZ2tyejQ5ZHRJN1prbHZmNUphZHFBYitUTkkwYVdMRmZuR2ttcVRTRGRYbkJUQ2JiUTVFbmJtK3NQVEJnSHZpVlhURit5RVorakxBU2JrY002WjFMNWRkdz09",
+          "abgerufen": "2026-12-17T12:41:00.927Z",
+          "sha256": "4e8424f8294d9860f8a03f1f7dbd6d80db17f003af2ec36bc5dd43436b8bda3f",
+          "mime": "application/pdf",
+          "bytes": 7054998,
+          "archivpfad": "archiv/b2/b28bbbbade4acfec25059bb857e3b92b0d996fbe108a0894ead88628d25870ff.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "b28bbbbade4acfec25059bb857e3b92b0d996fbe108a0894ead88628d25870ff"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A] 350 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/YTMxYjYwMTUxMmNkMmY1YndKUEhJN1ovVlVzWFc0emJzaHdGN3NnNEVsTnZmM0V2OC9nOEhJY3I3dmcwdUZiVlZ2SzZaa1NLYkxyTEg2aXV0eEV4c0lFL0NFdFM3aEh5YTIzZ1NicnFJbCs4NXJKRXlpRzRQNmFIYzE3SGM5dkZzNVp0a1hzTU1DKy9mZkpGZHF3S1JQaGZPZ29MVUJaOTFOazhWZz09",
+          "abgerufen": "2026-12-17T12:40:58.463Z",
+          "sha256": "223739194d03581bc5eda7158748be12c978e7342c4722d4bb6ba874c3c3fe84",
+          "mime": "application/pdf",
+          "bytes": 10658352,
+          "archivpfad": "archiv/ef/effeee8326f846c96b00952e6ae06b4014485e76b48b6e9fe432ace726599744.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "effeee8326f846c96b00952e6ae06b4014485e76b48b6e9fe432ace726599744"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A] 350 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2015,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/MDQ4MDZmODU4MTFjOTE2NVhTaTBhck1HaE5CWHBwbkc1UXU4enBBbit3SFlhZFgyQUkwa0RicGM2d3lFQlFYWVlRdWxnYlVaTW5UMWc2WmxZb0hINDQwVnZGR09nNEU1ZzFjL2x2S3NzazNENXFPQWRlbDA1R3VCeC9CcDZZYVE1ZEVCTjlMaTEyNldZZnFXRkREUEFBUHg4K3pBMWw5ck52amE0UT09",
+          "abgerufen": "2026-12-17T12:41:22.760Z",
+          "sha256": "7e24de50545da3d245d23d0136dc754d2e6c505d4ce57ce176235dc1060db216",
+          "mime": "application/pdf",
+          "bytes": 1206780,
+          "archivpfad": "archiv/7e/7e24de50545da3d245d23d0136dc754d2e6c505d4ce57ce176235dc1060db216.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer B] 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2015"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2017,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/MDYwZGI2NDk4YTRkOTA3NTY3SmY2R0ltdGJpSUtLNmdVZzNTTEk5YTNpalI4a25aU1pHSitvcTBNRlRFM0xtM3BxV1hsUm9RN2kyY3I0VU9EUHdTeGl5TzRZM3BoM1pHZTVWd0FJTWJDTDB0c1RJS0R1VDB4aUY2dmhZcG0wcnZreDRNZnlCMzF4K0JMbVJEcDUyREVZa3RHcHZueWRLdTR0cklZQT09",
+          "abgerufen": "2026-12-17T12:41:19.823Z",
+          "sha256": "939a65e05fc46850d320500fbde1842c3d35af20c0e5a5ab0f288ba01373fb60",
+          "mime": "application/pdf",
+          "bytes": 3702795,
+          "archivpfad": "archiv/ca/cafdfd83bcaa88ff1bcd6ebccaf34e990194b14e2ed76845dc6e7a95a0cebf81.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "cafdfd83bcaa88ff1bcd6ebccaf34e990194b14e2ed76845dc6e7a95a0cebf81"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer B] 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2017"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2018,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/OTUxZmU1NDg4MzYwN2JhN3ZqbEpTK015NzN2a0pzdGNkTU9uRmZEOThOVzhqV2lMNDRFSmdKL3JwZU9BcldXVkxXcVJMNlhoVTVHTWNCN1Y2K0c4bitBb2tYNngxcmZsNXR3NGJGMjJJcVFyNElVWDV2S3FBclZ6NFVqbEJZZVpick9NQUtYY0NFWlpyajRRTXo5TlJ6elFST284RlY5RVNIUGQ5Zz09",
+          "abgerufen": "2026-12-17T12:41:16.219Z",
+          "sha256": "8f37395588374cf2cf318c7b247a5cf8495265f683acb54f87a0466ef8a90bb1",
+          "mime": "application/pdf",
+          "bytes": 5689550,
+          "archivpfad": "archiv/b7/b7b3a6d5a8e0ab4d653c300ece0ddabaa7cb8ddda2257f0cbac692ecd7244980.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "b7b3a6d5a8e0ab4d653c300ece0ddabaa7cb8ddda2257f0cbac692ecd7244980"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer B] 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2019,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/MWIzZjgxZDk3ZTVhYmQzYmhKbW5uaXFhY0lsYXVRMkJwRGpMNVFGR01OQXowOWxEWGhhNUVyQm9jL0NWMVlETHpmRlhuTnY1RlQ2Rm81S3doK0pRWlNERzBKeHBjeHphN2dMU29GN0pKckpJd1kzazBQb2o1cE4rU1lqalVlS1htQmZBN1hzbTBoaGZ6RElBdHkvdUIvYnkwYldTTnFtMnVXVDNTUT09",
+          "abgerufen": "2026-12-17T12:41:12.920Z",
+          "sha256": "f6bb732df4e770dbabd3c183b10522682b613b22801351a802eff289917e182d",
+          "mime": "application/pdf",
+          "bytes": 5208116,
+          "archivpfad": "archiv/3a/3a73aa374491af17c0a9af1e6a798e8fb10f8a533924a111a1c004e1ea98cfb4.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "3a73aa374491af17c0a9af1e6a798e8fb10f8a533924a111a1c004e1ea98cfb4"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer B] 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2020,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/MjMwMjRiMjE3OWYwNmIzOU1UeDYvYXF2NDZUaE1QYkQ1VmR4eWJNUXorWUs0eEhqZmVxeTF3dFNwSVJUQU1lK3ZRK1ZCUlU4QUdjZkNlTU5PWUxRQkcxWVhHSzhTUTl6bkQvVWRsVkUxbDhEMTgya2YvRDQ4d0d1K1p3WjAxamlUUkRVVmRzUDNzWTFycFZyQ0ZHQmFhT0VJZUZvaW1OZHFoWG14c1hjTUN0SUtjaStmWVpQZ1JsTWVQQ3p1akZwTTEybnR0dHVib1BBTnMySQ",
+          "abgerufen": "2026-12-17T12:41:10.206Z",
+          "sha256": "e6aab1a0743c2854b8f93191dae066bab6c55d9954067718780b081c7756cc4d",
+          "mime": "application/pdf",
+          "bytes": 3912542,
+          "archivpfad": "archiv/ed/edd23a927fdd50358c8bf102ccb80bf4613fd3ea4b49af68f27d715e6943cbcd.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "edd23a927fdd50358c8bf102ccb80bf4613fd3ea4b49af68f27d715e6943cbcd"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer B] 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/MTdiZmI0YWQ1MGUzMjQ3NTU4VGJiQkZ2MFdaOUUzVTRyam5WcUcxaWwxN0VZNGJKcGU2Z2N3cHFySjNyblU5S2RRckhCMXRuUGIvczU4Vzg4YkZIMVN0ZlBiUlREVkIrVmpPNGZJZ043b0FqL29aOWRRRkZ0eU9ya3ZFSkxuWXFMSm1SR0NpK0puZ3dEZWI3VjlBM2U4cUpXMVk5cDlRcndkODA1TjBPNFFPYW1RbmltL3ZVaGIzVDA2bz0",
+          "abgerufen": "2026-12-17T12:41:06.585Z",
+          "sha256": "388ada514b382e63164fb635f15df5e3a702f16a7e6e2595d21aac09ad44c945",
+          "mime": "application/pdf",
+          "bytes": 6235037,
+          "archivpfad": "archiv/20/20956c1a6f95ac9983b510023d61d6e030d3dd947884294a42e9ba58f0494c3c.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "20956c1a6f95ac9983b510023d61d6e030d3dd947884294a42e9ba58f0494c3c"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer B] 330 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2022,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/NzExM2MwYWMxNGMwYzFlNU1hUmIrVCt0S3llNk90dzlkRWFrb3ZLbDJ3R2h5Uk10YkdJREVtd1hMalVuZENBbW1UYlN3bzFGUkd5RmlKUjV6L0MxazdXakE5ZkpyTWpvSFluWlBxZHhSbkF4VGY4VkJldXYvQmIrVXNwN3cybng4aGdicXp6UXNEYit3L1BkMDNFSUJ5MkttaDNFM3ZoWjNTejA4RkdrUy9NMXMyNjAyd0RqQXd4WllZckJONDlnOWRIYzlxcVk5dnAxU2RBUQ",
+          "abgerufen": "2026-12-17T12:41:03.233Z",
+          "sha256": "7089ccf8d305de2703313e32bb377d33e5790c781f5f9275e37b421f725292ca",
+          "mime": "application/pdf",
+          "bytes": 8908714,
+          "archivpfad": "archiv/4f/4fd0a8c2a28e5be79d44a949d80bdd08114e9b07f56987fc36309e42ded10c68.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "4fd0a8c2a28e5be79d44a949d80bdd08114e9b07f56987fc36309e42ded10c68"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer B] 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/MTQwZGFiM2JmOWQ2ZDczY2ZEZzN6YzJmNEp5KzRtQUhGaDd3ckpxQVFNaXZmWWZGWFZuRWVzaVpHWTVnYThCenIxTytleDNmRGg2OS9LZ2tyejQ5ZHRJN1prbHZmNUphZHFBYitUTkkwYVdMRmZuR2ttcVRTRGRYbkJUQ2JiUTVFbmJtK3NQVEJnSHZpVlhURit5RVorakxBU2JrY002WjFMNWRkdz09",
+          "abgerufen": "2026-12-17T12:41:00.927Z",
+          "sha256": "4e8424f8294d9860f8a03f1f7dbd6d80db17f003af2ec36bc5dd43436b8bda3f",
+          "mime": "application/pdf",
+          "bytes": 7054998,
+          "archivpfad": "archiv/b2/b28bbbbade4acfec25059bb857e3b92b0d996fbe108a0894ead88628d25870ff.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "b28bbbbade4acfec25059bb857e3b92b0d996fbe108a0894ead88628d25870ff"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer B] 350 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03159033",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seulingen.de/downloads/datei/YTMxYjYwMTUxMmNkMmY1YndKUEhJN1ovVlVzWFc0emJzaHdGN3NnNEVsTnZmM0V2OC9nOEhJY3I3dmcwdUZiVlZ2SzZaa1NLYkxyTEg2aXV0eEV4c0lFL0NFdFM3aEh5YTIzZ1NicnFJbCs4NXJKRXlpRzRQNmFIYzE3SGM5dkZzNVp0a1hzTU1DKy9mZkpGZHF3S1JQaGZPZ29MVUJaOTFOazhWZz09",
+          "abgerufen": "2026-12-17T12:40:58.463Z",
+          "sha256": "223739194d03581bc5eda7158748be12c978e7342c4722d4bb6ba874c3c3fe84",
+          "mime": "application/pdf",
+          "bytes": 10658352,
+          "archivpfad": "archiv/ef/effeee8326f846c96b00952e6ae06b4014485e76b48b6e9fe432ace726599744.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "effeee8326f846c96b00952e6ae06b4014485e76b48b6e9fe432ace726599744"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer B] 350 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.radolfshausen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.seulingen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.seulingen.de/downloads/datei/YTMxYjYwMTUxMmNkMmY1YndKUEhJN1ovVlVzWFc0emJzaHdGN3NnNEVsTnZmM0V2OC9nOEhJY3I3dmcwdUZiVlZ2SzZaa1NLYkxyTEg2aXV0eEV4c0lFL0NFdFM3aEh5YTIzZ1NicnFJbCs4NXJKRXlpRzRQNmFIYzE3SGM5dkZzNVp0a1hzTU1DKy9mZkpGZHF3S1JQaGZPZ29MVUJaOTFOazhWZz09",
+      "ergebnis": "Regel: GrSt B 2024: 350"
+    },
+    {
+      "url": "https://www.seulingen.de/downloads/datei/MTQwZGFiM2JmOWQ2ZDczY2ZEZzN6YzJmNEp5KzRtQUhGaDd3ckpxQVFNaXZmWWZGWFZuRWVzaVpHWTVnYThCenIxTytleDNmRGg2OS9LZ2tyejQ5ZHRJN1prbHZmNUphZHFBYitUTkkwYVdMRmZuR2ttcVRTRGRYbkJUQ2JiUTVFbmJtK3NQVEJnSHZpVlhURit5RVorakxBU2JrY002WjFMNWRkdz09",
+      "ergebnis": "Regel: GrSt B 2023: 350"
+    },
+    {
+      "url": "https://www.seulingen.de/downloads/datei/NzExM2MwYWMxNGMwYzFlNU1hUmIrVCt0S3llNk90dzlkRWFrb3ZLbDJ3R2h5Uk10YkdJREVtd1hMalVuZENBbW1UYlN3bzFGUkd5RmlKUjV6L0MxazdXakE5ZkpyTWpvSFluWlBxZHhSbkF4VGY4VkJldXYvQmIrVXNwN3cybng4aGdicXp6UXNEYit3L1BkMDNFSUJ5MkttaDNFM3ZoWjNTejA4RkdrUy9NMXMyNjAyd0RqQXd4WllZckJONDlnOWRIYzlxcVk5dnAxU2RBUQ",
+      "ergebnis": "Regel: GrSt B 2022: 350"
+    },
+    {
+      "url": "https://www.seulingen.de/downloads/datei/MTdiZmI0YWQ1MGUzMjQ3NTU4VGJiQkZ2MFdaOUUzVTRyam5WcUcxaWwxN0VZNGJKcGU2Z2N3cHFySjNyblU5S2RRckhCMXRuUGIvczU4Vzg4YkZIMVN0ZlBiUlREVkIrVmpPNGZJZ043b0FqL29aOWRRRkZ0eU9ya3ZFSkxuWXFMSm1SR0NpK0puZ3dEZWI3VjlBM2U4cUpXMVk5cDlRcndkODA1TjBPNFFPYW1RbmltL3ZVaGIzVDA2bz0",
+      "ergebnis": "Regel: GrSt B 2021: 330"
+    },
+    {
+      "url": "https://www.seulingen.de/downloads/datei/MjMwMjRiMjE3OWYwNmIzOU1UeDYvYXF2NDZUaE1QYkQ1VmR4eWJNUXorWUs0eEhqZmVxeTF3dFNwSVJUQU1lK3ZRK1ZCUlU4QUdjZkNlTU5PWUxRQkcxWVhHSzhTUTl6bkQvVWRsVkUxbDhEMTgya2YvRDQ4d0d1K1p3WjAxamlUUkRVVmRzUDNzWTFycFZyQ0ZHQmFhT0VJZUZvaW1OZHFoWG14c1hjTUN0SUtjaStmWVpQZ1JsTWVQQ3p1akZwTTEybnR0dHVib1BBTnMySQ",
+      "ergebnis": "Regel: GrSt B 2020: 330"
+    },
+    {
+      "url": "https://www.seulingen.de/downloads/datei/MWIzZjgxZDk3ZTVhYmQzYmhKbW5uaXFhY0lsYXVRMkJwRGpMNVFGR01OQXowOWxEWGhhNUVyQm9jL0NWMVlETHpmRlhuTnY1RlQ2Rm81S3doK0pRWlNERzBKeHBjeHphN2dMU29GN0pKckpJd1kzazBQb2o1cE4rU1lqalVlS1htQmZBN1hzbTBoaGZ6RElBdHkvdUIvYnkwYldTTnFtMnVXVDNTUT09",
+      "ergebnis": "Regel: GrSt B 2019: 330"
+    },
+    {
+      "url": "https://www.seulingen.de/downloads/datei/OTUxZmU1NDg4MzYwN2JhN3ZqbEpTK015NzN2a0pzdGNkTU9uRmZEOThOVzhqV2lMNDRFSmdKL3JwZU9BcldXVkxXcVJMNlhoVTVHTWNCN1Y2K0c4bitBb2tYNngxcmZsNXR3NGJGMjJJcVFyNElVWDV2S3FBclZ6NFVqbEJZZVpick9NQUtYY0NFWlpyajRRTXo5TlJ6elFST284RlY5RVNIUGQ5Zz09",
+      "ergebnis": "Regel: GrSt B 2018: 330"
+    },
+    {
+      "url": "https://www.seulingen.de/downloads/datei/MDYwZGI2NDk4YTRkOTA3NTY3SmY2R0ltdGJpSUtLNmdVZzNTTEk5YTNpalI4a25aU1pHSitvcTBNRlRFM0xtM3BxV1hsUm9RN2kyY3I0VU9EUHdTeGl5TzRZM3BoM1pHZTVWd0FJTWJDTDB0c1RJS0R1VDB4aUY2dmhZcG0wcnZreDRNZnlCMzF4K0JMbVJEcDUyREVZa3RHcHZueWRLdTR0cklZQT09",
+      "ergebnis": "Regel: GrSt B 2017: 330"
+    },
+    {
+      "url": "https://www.seulingen.de/downloads/datei/MDQ4MDZmODU4MTFjOTE2NVhTaTBhck1HaE5CWHBwbkc1UXU4enBBbit3SFlhZFgyQUkwa0RicGM2d3lFQlFYWVlRdWxnYlVaTW5UMWc2WmxZb0hINDQwVnZGR09nNEU1ZzFjL2x2S3NzazNENXFPQWRlbDA1R3VCeC9CcDZZYVE1ZEVCTjlMaTEyNldZZnFXRkREUEFBUHg4K3pBMWw5ck52amE0UT09",
+      "ergebnis": "Regel: GrSt B 2015: 330"
+    },
+    {
+      "url": "https://www.seulingen.de/downloads/datei/YjEyNjhlMDlkODg5Mzc5OUFZTno5eHFsbUJvQzNXWm9GVDErV0F5bHdVVzdLbFZMMk45ZEk2cnNUa2ZiK0Uyb3g3ak5VNkhJQVF3cnlPUTR6S1pmcXM1bjY2TFY1NktKUGtoTkpvaElYOWpPVVdjTUYvRENXY3pCWXZUTUMvNElNOXMwSWZLY1prUDNjcWFLbjhqS2NlM0pieDdobTFQUzhjQlJ3dz09",
+      "ergebnis": "Regel: GrSt B 2015: 330"
+    },
+    {
+      "url": "https://www.seulingen.de/downloads/datei/NmFkMDRkZmVhNmQ2NWM5ZnBjdkEvWkNnU0M3Ny93Z2VXeU9LaGhpSXQ1TmZ4RjI1TzdycmxhSXUvT3ZZaFJjR0UxdjM5MnpiNDl0aFdLTmZJQWhQV0FyanB0ajljTUUwbGYwVmZDWnlpUXUyeTlLeTZEK2QvQWdnYVlUL2tlUHpLcnFLMHh0Q0ErMHNxNUJIeVFWeUdtZ0hxR1JkNEdyZUFTVk9mYStNOE1kY0dQWngwRkk1LzdQR1hHdjhocE8zbHV2UkRJcEUxQUd4eFFsVQ",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.radolfshausen.de/downloads/datei/YTljMDdhODIwYzJlM2ZmN3M2VUkzNDdjYmZERTlCY2VFRno4dXRISzJ0Qmo5NlV2aVdaYWMzcEJLZGNzckFsS1NaVGNhQUIvUUZJVHcrS0V2ckkzMHJRVWxVNU9zR3dPblk4WWJ1UWR1bmQ1ZE1tSW1xSTB5Vkp2UzZmc000Wks3ak05YUkyM0xUM3BPdUFyQ0FUblZuTEVPNjRTSHM5YWc0Ly9xTjErN2I2bWJCVTg5TTZmOUVMVmhDbz0",
+      "ergebnis": "Regel: GrSt B 2026: mehrdeutig"
+    },
+    {
+      "url": "https://www.radolfshausen.de/downloads/datei/YTc0OWU3YmQzNDc5MDU0MGpxaWZxaW1RR2MxVHYrejJhR3NOYzJ0WDFpZjFrYUxQR0R1cVFvNWlvdjBJTmRxb3FPUTJoQ21CUjIzNncrQ241MW42VkRDSGNMVXMrUmZURzNrQjlxTVZBTHJQTlhWQlFaTGkrTWhadE1za1R3NytBeDZLVTVvTkh2emhkaW5aK3pZTmZWQWRMZFdmbEgybG9mMUY0WFVibkVGYWY0YlFzNVRzb1BQZTQ5cz0",
+      "ergebnis": "Regel: GrSt B 2025: mehrdeutig"
+    },
+    {
+      "url": "https://www.seulingen.de/downloads/datei/YWY1ZGY5YmI1NmQ2MTliMEZpSEczNkJ4RTdxNW5IK3FxRjliQVo5R1ozcGJXbWlpR0ZoaTYwd3RTNHlKbUlZNzd3Yzgzd0R2Nlk4MUpQdFEyUzZvSURmZzZ6WkJiNXFwaW5YMForaUVoU3FxbkxHVHVBRE9EdHB5ZUZNN3FaS2hCajE3Qkh1anlaNU9nS3RvbmZNOW9JYWpWNm5tY2p6OTM1VVJUUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.radolfshausen.de/downloads/datei/NmFkMDRkZmVhNmQ2NWM5ZnBjdkEvWkNnU0M3Ny93Z2VXeU9LaGhpSXQ1TmZ4RjI1TzdycmxhSXUvT3ZZaFJjR0UxdjM5MnpiNDl0aFdLTmZJQWhQV0FyanB0ajljTUUwbGYwVmZDWnlpUXUyeTlLeTZEK2QvQWdnYVlUL2tlUHpLcnFLMHh0Q0ErMHNxNUJIeVFWeUdtZ0hxR1JkNEdyZUFTVk9mYStNOE1kY0dQWngwRkk1LzdQR1hHdjhocE8zbHV2UkRJcEUxQUd4eFFsVQ",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:41:29.119Z",
+  "abgleich": [
+    {
+      "jahr": 2015,
+      "status": "neu",
+      "gefunden": 330
+    },
+    {
+      "jahr": 2017,
+      "status": "neu",
+      "gefunden": 330
+    },
+    {
+      "jahr": 2018,
+      "status": "bestaetigt",
+      "gefunden": 330
+    },
+    {
+      "jahr": 2019,
+      "status": "bestaetigt",
+      "gefunden": 330
+    },
+    {
+      "jahr": 2020,
+      "status": "bestaetigt",
+      "gefunden": 330
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 330
+    },
+    {
+      "jahr": 2022,
+      "status": "bestaetigt",
+      "gefunden": 350
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 350
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 350
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 350
+    }
+  ]
+}

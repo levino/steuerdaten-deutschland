@@ -1,0 +1,445 @@
+{
+  "gemeinde": {
+    "ags": "03158036",
+    "name": "Wittmar",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "http://www.elm-asse.de/",
+    "https://www.elm-asse.de/samtgemeinde/mitgliedsgemeinden/wittmar/"
+  ],
+  "belege": [
+    {
+      "ags": "03158036",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8385/HaushaltGem.Wittmar2023.pdf",
+          "abgerufen": "2026-12-17T12:39:37.884Z",
+          "sha256": "f027250c1b0248e5127cd173d3efd26678b829d3cbc1866e88ba3a1476432072",
+          "mime": "application/pdf",
+          "bytes": 4769150,
+          "archivpfad": "archiv/0b/0b72ea05d02508b427f0edd769923983aaf403cf1d3095cb5d0d3b1e7e751c81.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "0b72ea05d02508b427f0edd769923983aaf403cf1d3095cb5d0d3b1e7e751c81"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158036",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8768/Haushalt2024Wittmar.pdf",
+          "abgerufen": "2026-12-17T12:39:51.899Z",
+          "sha256": "1c8ea2c38f0b1a343451f1399162eab65dc969be1298fdba0821d86c39d604e5",
+          "mime": "application/pdf",
+          "bytes": 3963916,
+          "archivpfad": "archiv/0b/0b1640242427a1dd63d643b03a9842977e2c67dbf1442e8cec842028cd2087e7.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "0b1640242427a1dd63d643b03a9842977e2c67dbf1442e8cec842028cd2087e7"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158036",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9499/HaushaltGem.Wittmar2025.pdf",
+          "abgerufen": "2026-12-17T12:40:02.877Z",
+          "sha256": "a68c5f938ab8900f5ccb45570a4b4b7eec0346ced2f8498bf89195951bfe920b",
+          "mime": "application/pdf",
+          "bytes": 3470960,
+          "archivpfad": "archiv/03/0316a04bca33062d7c41b6b0110f1f6ed6f600e1947b89a383fdfbd2c2dd0dbf.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "0316a04bca33062d7c41b6b0110f1f6ed6f600e1947b89a383fdfbd2c2dd0dbf"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158036",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10217/HaushaltGemeindeWittmar2026.pdf",
+          "abgerufen": "2026-12-17T12:40:08.770Z",
+          "sha256": "b4b677d7314068212fccce15475c31feb76e20ae1bdc2694ddcbef7d90c62b10",
+          "mime": "application/pdf",
+          "bytes": 4429354,
+          "archivpfad": "archiv/c0/c022c6c2860b2ef58242850a659f4286e9f3b8773ba4277c05207f0f53395cb3.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "c022c6c2860b2ef58242850a659f4286e9f3b8773ba4277c05207f0f53395cb3"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158036",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8385/HaushaltGem.Wittmar2023.pdf",
+          "abgerufen": "2026-12-17T12:39:37.884Z",
+          "sha256": "f027250c1b0248e5127cd173d3efd26678b829d3cbc1866e88ba3a1476432072",
+          "mime": "application/pdf",
+          "bytes": 4769150,
+          "archivpfad": "archiv/0b/0b72ea05d02508b427f0edd769923983aaf403cf1d3095cb5d0d3b1e7e751c81.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "0b72ea05d02508b427f0edd769923983aaf403cf1d3095cb5d0d3b1e7e751c81"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158036",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8768/Haushalt2024Wittmar.pdf",
+          "abgerufen": "2026-12-17T12:39:51.899Z",
+          "sha256": "1c8ea2c38f0b1a343451f1399162eab65dc969be1298fdba0821d86c39d604e5",
+          "mime": "application/pdf",
+          "bytes": 3963916,
+          "archivpfad": "archiv/0b/0b1640242427a1dd63d643b03a9842977e2c67dbf1442e8cec842028cd2087e7.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "0b1640242427a1dd63d643b03a9842977e2c67dbf1442e8cec842028cd2087e7"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158036",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 605,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9499/HaushaltGem.Wittmar2025.pdf",
+          "abgerufen": "2026-12-17T12:40:02.877Z",
+          "sha256": "a68c5f938ab8900f5ccb45570a4b4b7eec0346ced2f8498bf89195951bfe920b",
+          "mime": "application/pdf",
+          "bytes": 3470960,
+          "archivpfad": "archiv/03/0316a04bca33062d7c41b6b0110f1f6ed6f600e1947b89a383fdfbd2c2dd0dbf.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "0316a04bca33062d7c41b6b0110f1f6ed6f600e1947b89a383fdfbd2c2dd0dbf"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 605 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158036",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 710,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10217/HaushaltGemeindeWittmar2026.pdf",
+          "abgerufen": "2026-12-17T12:40:08.770Z",
+          "sha256": "b4b677d7314068212fccce15475c31feb76e20ae1bdc2694ddcbef7d90c62b10",
+          "mime": "application/pdf",
+          "bytes": 4429354,
+          "archivpfad": "archiv/c0/c022c6c2860b2ef58242850a659f4286e9f3b8773ba4277c05207f0f53395cb3.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "c022c6c2860b2ef58242850a659f4286e9f3b8773ba4277c05207f0f53395cb3"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 710 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158036",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8385/HaushaltGem.Wittmar2023.pdf",
+          "abgerufen": "2026-12-17T12:39:37.884Z",
+          "sha256": "f027250c1b0248e5127cd173d3efd26678b829d3cbc1866e88ba3a1476432072",
+          "mime": "application/pdf",
+          "bytes": 4769150,
+          "archivpfad": "archiv/0b/0b72ea05d02508b427f0edd769923983aaf403cf1d3095cb5d0d3b1e7e751c81.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "0b72ea05d02508b427f0edd769923983aaf403cf1d3095cb5d0d3b1e7e751c81"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158036",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8768/Haushalt2024Wittmar.pdf",
+          "abgerufen": "2026-12-17T12:39:51.899Z",
+          "sha256": "1c8ea2c38f0b1a343451f1399162eab65dc969be1298fdba0821d86c39d604e5",
+          "mime": "application/pdf",
+          "bytes": 3963916,
+          "archivpfad": "archiv/0b/0b1640242427a1dd63d643b03a9842977e2c67dbf1442e8cec842028cd2087e7.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "0b1640242427a1dd63d643b03a9842977e2c67dbf1442e8cec842028cd2087e7"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158036",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 355,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9499/HaushaltGem.Wittmar2025.pdf",
+          "abgerufen": "2026-12-17T12:40:02.877Z",
+          "sha256": "a68c5f938ab8900f5ccb45570a4b4b7eec0346ced2f8498bf89195951bfe920b",
+          "mime": "application/pdf",
+          "bytes": 3470960,
+          "archivpfad": "archiv/03/0316a04bca33062d7c41b6b0110f1f6ed6f600e1947b89a383fdfbd2c2dd0dbf.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "0316a04bca33062d7c41b6b0110f1f6ed6f600e1947b89a383fdfbd2c2dd0dbf"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 355 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158036",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 385,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10217/HaushaltGemeindeWittmar2026.pdf",
+          "abgerufen": "2026-12-17T12:40:08.770Z",
+          "sha256": "b4b677d7314068212fccce15475c31feb76e20ae1bdc2694ddcbef7d90c62b10",
+          "mime": "application/pdf",
+          "bytes": 4429354,
+          "archivpfad": "archiv/c0/c022c6c2860b2ef58242850a659f4286e9f3b8773ba4277c05207f0f53395cb3.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "c022c6c2860b2ef58242850a659f4286e9f3b8773ba4277c05207f0f53395cb3"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 385 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.elm-asse.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/samtgemeinde/mitgliedsgemeinden/wittmar/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e8290/e9175/HebestzeSGElm-AsseStand13.01.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8385/HaushaltGem.Wittmar2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 440"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8768/Haushalt2024Wittmar.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 440"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9499/HaushaltGem.Wittmar2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 355"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10217/HaushaltGemeindeWittmar2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 385"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5091/HundesteuerstzederSamtgemeindeElmab09.01.2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5168/e9814/BenutzungssatzungBrgerschnke01.07.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5168/e9813/BenutzungsgebhrenBrgerschnke01.07.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5125/e5126/HundesteuersatzungWittmarvom08.11.2018.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8408/5.nderungderAbwasserabgabensatzungvom21.03.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8732/6.nderungderAbwasserabgabensatzungvom12.12.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e9369/202412187.nderungderAbwasserabgabensatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e10224/8.nderungderAbwasserabgabensatzungvom17.11.2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5099/e8750/2.nderungHundesteuersatzungGemeindeHedeper.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5127/e5141/e9932/VergngungssteuersatzungStadtSchppenstedt.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:40:19.002Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2025,
+      "status": "abweichend",
+      "erwartet": 385,
+      "gefunden": 355
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 385
+    }
+  ]
+}

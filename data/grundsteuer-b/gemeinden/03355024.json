@@ -1,0 +1,198 @@
+{
+  "gemeinde": {
+    "ags": "03355024",
+    "name": "Melbeck",
+    "landkreis": "Lüneburg"
+  },
+  "websites": [
+    "http://www.samtgemeinde-ilmenau.de",
+    "http://www.samtgemeinde-ilmenau.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03355024",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/mitgliedsgemeinden/bekanntmachungen_aller_gemeinden/barnstedt/2024-04-08_Bekanntmachung_Haushaltssatzung_2024_barnstedt.pdf",
+          "abgerufen": "2026-12-17T12:53:39.909Z",
+          "sha256": "64cd88c1f3b45ecc55573cae87ee72796e40c00c009d5b4fd4e0f451d0c82b9a",
+          "mime": "application/pdf",
+          "bytes": 61439,
+          "archivpfad": "archiv/64/64cd88c1f3b45ecc55573cae87ee72796e40c00c009d5b4fd4e0f451d0c82b9a.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 400%",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03355024",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/mitgliedsgemeinden/bekanntmachungen_aller_gemeinden/barnstedt/2024-04-08_Bekanntmachung_Haushaltssatzung_2024_barnstedt.pdf",
+          "abgerufen": "2026-12-17T12:53:39.909Z",
+          "sha256": "64cd88c1f3b45ecc55573cae87ee72796e40c00c009d5b4fd4e0f451d0c82b9a",
+          "mime": "application/pdf",
+          "bytes": 61439,
+          "archivpfad": "archiv/64/64cd88c1f3b45ecc55573cae87ee72796e40c00c009d5b4fd4e0f451d0c82b9a.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 400%",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03355024",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2024,
+        "wert": 450,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/mitgliedsgemeinden/bekanntmachungen_aller_gemeinden/barnstedt/2024-04-08_Bekanntmachung_Haushaltssatzung_2024_barnstedt.pdf",
+            "abgerufen": "2026-12-17T12:53:39.909Z",
+            "sha256": "64cd88c1f3b45ecc55573cae87ee72796e40c00c009d5b4fd4e0f451d0c82b9a",
+            "mime": "application/pdf",
+            "bytes": 61439,
+            "archivpfad": "archiv/64/64cd88c1f3b45ecc55573cae87ee72796e40c00c009d5b4fd4e0f451d0c82b9a.pdf"
+          },
+          "seite": 2,
+          "zitat": "(Grundsteuer B) 450%",
+          "jahresangabe": "Haushaltsjahr 2024"
+        }
+      },
+      {
+        "ags": "03355024",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2024,
+        "wert": 420,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/mitgliedsgemeinden/bekanntmachungen_aller_gemeinden/deutsch_evern/2024-04-08_Bekanntmachung_Haushaltssatzung_2024_DE.pdf",
+            "abgerufen": "2026-12-17T12:53:40.149Z",
+            "sha256": "801758f5d1e763f0f41a2c96ead421fa49fda660d4e9f18c8d0d2edb54070d06",
+            "mime": "application/pdf",
+            "bytes": 61783,
+            "archivpfad": "archiv/80/801758f5d1e763f0f41a2c96ead421fa49fda660d4e9f18c8d0d2edb54070d06.pdf"
+          },
+          "seite": 2,
+          "zitat": "(Grundsteuer B) 420%",
+          "jahresangabe": "Haushaltsjahr 2024"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "http://www.samtgemeinde-ilmenau.de",
+      "ergebnis": "12 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.samtgemeinde-ilmenau.de/",
+      "ergebnis": "12 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/mitgliedsgemeinden/bekanntmachungen_aller_gemeinden/barnstedt/2024-04-08_Bekanntmachung_Haushaltssatzung_2024_barnstedt.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 450"
+    },
+    {
+      "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/mitgliedsgemeinden/bekanntmachungen_aller_gemeinden/deutsch_evern/2024-04-08_Bekanntmachung_Haushaltssatzung_2024_DE.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 420"
+    },
+    {
+      "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/ortsrecht/neu/gemeinde_melbeck/2025-04-15_Hundesteuersatzung_der_Gemeinde_Melbeck_(Lesefassung).pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/ortsrecht/neu/gemeinde_melbeck/2023-03-27_Geschaeftsordnung_Gemeinde_Melbeck_Lesefassung_mit_Aenderungen.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/ortsrecht/neu/gemeinde_melbeck/2026-06-22_Sondernutzungssatzung_Wahlsichtwerbung_Gemeinde_Melbeck_Final.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/nachschulische_betreuung/dokumente/NSB_Benutzungs-_und_Elterbeitragssatzung_zum_01.01.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/ortsrecht/neu/gemeinde_melbeck/Erschliessungsbeitrag_Melbeck.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/ortsrecht/neu/gemeinde_melbeck/Gremien_-_Aufwandsentschaedigung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/ortsrecht/neu/gemeinde_melbeck/Hauptsatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/ortsrecht/neu/samtgemeinde_ilmenau/2026-11-12_Abwasserbeseitigungsabgabensatzung_Lesefassung_(inkl._1.-7._Aenderung).pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/mitgliedsgemeinden/bekanntmachungen_aller_gemeinden/deutsch_evern/20220330_HauptsatzungDE.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/mitgliedsgemeinden/bekanntmachungen_aller_gemeinden/deutsch_evern/Bezuschussungsrichtline_final_Deutsch_Evern.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:53:50.098Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 590
+    }
+  ]
+}

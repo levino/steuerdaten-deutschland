@@ -1,0 +1,187 @@
+{
+  "gemeinde": {
+    "ags": "03255002",
+    "name": "Bevern",
+    "landkreis": "Holzminden"
+  },
+  "websites": [
+    "http://www.bevern.de/",
+    "https://www.samtgemeinde-bevern.de/de/gemeinde-erleben/orte-und-gemeinden/bevern.php"
+  ],
+  "belege": [
+    {
+      "ags": "03255002",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 411,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/flecken-bevern/Hebesatzsatzung-Bevern-2025-gez.pdf",
+          "abgerufen": "2026-12-17T12:45:26.984Z",
+          "sha256": "9f73a7be83ea72aef6c43b7c0b217c59f4fd8547f31e4720df34a550bdbbc095",
+          "mime": "application/pdf",
+          "bytes": 19475,
+          "archivpfad": "archiv/9f/9f73a7be83ea72aef6c43b7c0b217c59f4fd8547f31e4720df34a550bdbbc095.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer auf 411 v.H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    },
+    {
+      "ags": "03255002",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 705,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/flecken-bevern/Hebesatzsatzung-Bevern-2025-gez.pdf",
+          "abgerufen": "2026-12-17T12:45:26.984Z",
+          "sha256": "9f73a7be83ea72aef6c43b7c0b217c59f4fd8547f31e4720df34a550bdbbc095",
+          "mime": "application/pdf",
+          "bytes": 19475,
+          "archivpfad": "archiv/9f/9f73a7be83ea72aef6c43b7c0b217c59f4fd8547f31e4720df34a550bdbbc095.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) auf 705 v.H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    },
+    {
+      "ags": "03255002",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/flecken-bevern/Hebesatzsatzung-Bevern-2025-gez.pdf",
+          "abgerufen": "2026-12-17T12:45:26.984Z",
+          "sha256": "9f73a7be83ea72aef6c43b7c0b217c59f4fd8547f31e4720df34a550bdbbc095",
+          "mime": "application/pdf",
+          "bytes": 19475,
+          "archivpfad": "archiv/9f/9f73a7be83ea72aef6c43b7c0b217c59f4fd8547f31e4720df34a550bdbbc095.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) auf 340 v.H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.bevern.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de/gemeinde-erleben/orte-und-gemeinden/bevern.php",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/flecken-bevern/Hebesatzsatzung-Bevern-2025-gez.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 340"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-golmbach/Hebesatzsatzung-Golmbach-2025-gez.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-holenberg/Hebesatzsatzung-Holenberg-2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-negenborn/Hebesatzsatzung-Negenborn-2025-gez.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-holenberg/Haushaltssatzung-Holenberg-2024-mit-Unterschriften.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/samtgemeinde-bevern/1.-Aenderung-Abwasserbeseitigungsabgabensatzung-vom-11.12.2025-Amtsblatt.doc.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/samtgemeinde-bevern/Abwasserbeseitigungsabgabensatzung-vom-12.12.2024-gez.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-negenborn/Hundesteuersatzung-der-Gemeinde-Negenborn-1.-Aenderung-vom-12.09.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/samtgemeinde-bevern/Abwasserbeseitigungssatzung-vom-12.12.2024-gez.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/samtgemeinde-bevern/Satzung-Ferienbetreuung-vom-15-10-2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/samtgemeinde-bevern/Friedhofsgebuehrensatzung-vom-11.12.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/samtgemeinde-bevern/1.-Aenderung-Satzung-Aufwandsentschaedigung-Freiwillige-Feueerwehr-vom-12.12.2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/flecken-bevern/Hundesteuersatzung-1.-Aenderung-Flecken-Bevern-vom-06.07.23.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/flecken-bevern/hundesteuersatzung-bevern.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/flecken-bevern/Strassenausbaubeitragssatzung-Flecken-Bevern-vom-29.09.2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:45:31.483Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 393
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 393
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 393
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 393
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 496
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 340
+    }
+  ]
+}

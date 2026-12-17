@@ -1,0 +1,307 @@
+{
+  "gemeinde": {
+    "ags": "03355041",
+    "name": "Westergellersen",
+    "landkreis": "Lüneburg"
+  },
+  "websites": [
+    "http://www.gellersen.de/",
+    "https://www.westergellersen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03355041",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2019,
+      "wert": 365,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.westergellersen.de/app/download/8420651/HH_Bekanntmachung+Satzung+Westerg+2019.pdf",
+          "abgerufen": "2026-12-17T12:55:24.845Z",
+          "sha256": "922e38afaa5a0e726002f45ba0719bc9538128b89c108e1ca758fe7ac613d5c3",
+          "mime": "application/pdf",
+          "bytes": 64913,
+          "archivpfad": "archiv/92/922e38afaa5a0e726002f45ba0719bc9538128b89c108e1ca758fe7ac613d5c3.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 365 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03355041",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2020,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.westergellersen.de/app/download/10452637/Haushalt+Satzung+Westergellersen+2020_Ratssitzung+27.02.2020.pdf",
+          "abgerufen": "2026-12-17T12:55:24.126Z",
+          "sha256": "0403f0e058f8d31da670a5134525175ea317b2bbf61358bc9d99ba62e8f3e0d8",
+          "mime": "application/pdf",
+          "bytes": 191813,
+          "archivpfad": "archiv/04/0403f0e058f8d31da670a5134525175ea317b2bbf61358bc9d99ba62e8f3e0d8.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03355041",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.westergellersen.de/app/download/11046093/Haushalt+2021+Satzung_Bekanntmachung.pdf",
+          "abgerufen": "2026-12-17T12:55:21.665Z",
+          "sha256": "60b1f004ee911ec2123e80ec5e0cff01d0269476d97b51779fbad91cf61bbc6f",
+          "mime": "application/pdf",
+          "bytes": 192547,
+          "archivpfad": "archiv/60/60b1f004ee911ec2123e80ec5e0cff01d0269476d97b51779fbad91cf61bbc6f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03355041",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2019,
+      "wert": 365,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.westergellersen.de/app/download/8420651/HH_Bekanntmachung+Satzung+Westerg+2019.pdf",
+          "abgerufen": "2026-12-17T12:55:24.845Z",
+          "sha256": "922e38afaa5a0e726002f45ba0719bc9538128b89c108e1ca758fe7ac613d5c3",
+          "mime": "application/pdf",
+          "bytes": 64913,
+          "archivpfad": "archiv/92/922e38afaa5a0e726002f45ba0719bc9538128b89c108e1ca758fe7ac613d5c3.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 365 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03355041",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2020,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.westergellersen.de/app/download/10452637/Haushalt+Satzung+Westergellersen+2020_Ratssitzung+27.02.2020.pdf",
+          "abgerufen": "2026-12-17T12:55:24.126Z",
+          "sha256": "0403f0e058f8d31da670a5134525175ea317b2bbf61358bc9d99ba62e8f3e0d8",
+          "mime": "application/pdf",
+          "bytes": 191813,
+          "archivpfad": "archiv/04/0403f0e058f8d31da670a5134525175ea317b2bbf61358bc9d99ba62e8f3e0d8.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03355041",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.westergellersen.de/app/download/11046093/Haushalt+2021+Satzung_Bekanntmachung.pdf",
+          "abgerufen": "2026-12-17T12:55:21.665Z",
+          "sha256": "60b1f004ee911ec2123e80ec5e0cff01d0269476d97b51779fbad91cf61bbc6f",
+          "mime": "application/pdf",
+          "bytes": 192547,
+          "archivpfad": "archiv/60/60b1f004ee911ec2123e80ec5e0cff01d0269476d97b51779fbad91cf61bbc6f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03355041",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2019,
+      "wert": 365,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.westergellersen.de/app/download/8420651/HH_Bekanntmachung+Satzung+Westerg+2019.pdf",
+          "abgerufen": "2026-12-17T12:55:24.845Z",
+          "sha256": "922e38afaa5a0e726002f45ba0719bc9538128b89c108e1ca758fe7ac613d5c3",
+          "mime": "application/pdf",
+          "bytes": 64913,
+          "archivpfad": "archiv/92/922e38afaa5a0e726002f45ba0719bc9538128b89c108e1ca758fe7ac613d5c3.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 365 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03355041",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2020,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.westergellersen.de/app/download/10452637/Haushalt+Satzung+Westergellersen+2020_Ratssitzung+27.02.2020.pdf",
+          "abgerufen": "2026-12-17T12:55:24.126Z",
+          "sha256": "0403f0e058f8d31da670a5134525175ea317b2bbf61358bc9d99ba62e8f3e0d8",
+          "mime": "application/pdf",
+          "bytes": 191813,
+          "archivpfad": "archiv/04/0403f0e058f8d31da670a5134525175ea317b2bbf61358bc9d99ba62e8f3e0d8.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03355041",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.westergellersen.de/app/download/11046093/Haushalt+2021+Satzung_Bekanntmachung.pdf",
+          "abgerufen": "2026-12-17T12:55:21.665Z",
+          "sha256": "60b1f004ee911ec2123e80ec5e0cff01d0269476d97b51779fbad91cf61bbc6f",
+          "mime": "application/pdf",
+          "bytes": 192547,
+          "archivpfad": "archiv/60/60b1f004ee911ec2123e80ec5e0cff01d0269476d97b51779fbad91cf61bbc6f.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.gellersen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.westergellersen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.westergellersen.de/app/download/11706347/Bekanntmachung_HaushaltsSatzung+2026%2CGemeinde+Westergellersen_060126.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.westergellersen.de/app/download/11055606/Gemeinde+Westergellersen_HaushaltsSatzung+2025_sign.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.westergellersen.de/app/download/11055612/Gemeinde+Westergellersen_Haushalt+2023_Bekanntmachung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.westergellersen.de/app/download/11046093/Haushalt+2021+Satzung_Bekanntmachung.pdf",
+      "ergebnis": "Regel: GrSt B 2021: 400"
+    },
+    {
+      "url": "https://www.westergellersen.de/app/download/11759357/Bekanntmachung_WIDMUNG_Zum+Bossel_Ratssitzung21052026.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.westergellersen.de/app/download/11760460/Bekanntmachung_WIDMUNG_Hitzker_21052026_250626.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.westergellersen.de/app/download/11689063/Bekanntmachung_HH+2026%2C+GemeindeWestergellersen_Aushang_060126.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.westergellersen.de/app/download/11525564/HH2024_BekanntmachungHH_SATZUNG_sign271223.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.westergellersen.de/app/download/11290177/Gemeinde+Westergellersen_Haushalt+2023_Haushaltsatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.westergellersen.de/app/download/11834340/2.+Rat_17.12.2026_Bekanntmachung_101226.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.westergellersen.de/app/download/10452637/Haushalt+Satzung+Westergellersen+2020_Ratssitzung+27.02.2020.pdf",
+      "ergebnis": "Regel: GrSt B 2020: 400"
+    },
+    {
+      "url": "https://www.westergellersen.de/app/download/8420651/HH_Bekanntmachung+Satzung+Westerg+2019.pdf",
+      "ergebnis": "Regel: GrSt B 2019: 365"
+    },
+    {
+      "url": "https://www.westergellersen.de/app/download/9361155/Bekanntmachung+HH2018_%C3%B6ffentl.Aushang.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.westergellersen.de/app/download/10699064/Verwaltungskostensatzung_2010.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.westergellersen.de/app/download/11530258/EnergieBericht2025_09032026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:55:26.280Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 365
+    },
+    {
+      "jahr": 2019,
+      "status": "bestaetigt",
+      "gefunden": 365
+    },
+    {
+      "jahr": 2020,
+      "status": "bestaetigt",
+      "gefunden": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 421
+    }
+  ]
+}

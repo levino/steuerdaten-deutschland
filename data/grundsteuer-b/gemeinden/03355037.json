@@ -1,0 +1,247 @@
+{
+  "gemeinde": {
+    "ags": "03355037",
+    "name": "Tosterglope",
+    "landkreis": "Lüneburg"
+  },
+  "websites": [
+    "http://www.dahlenburg.de/",
+    "https://www.tosterglope.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03355037",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.tosterglope.de/wp-content/uploads/2022/04/20220222_Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:54:39.468Z",
+          "sha256": "1bb511888c349f30c5cac475c322785d5aa352743eb18a0f0c5f816890447f4d",
+          "mime": "application/pdf",
+          "bytes": 318526,
+          "archivpfad": "archiv/1b/1bb511888c349f30c5cac475c322785d5aa352743eb18a0f0c5f816890447f4d.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 400 V. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03355037",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.tosterglope.de/wp-content/uploads/2025/05/250416_Bekanntmachung-der-Haushaltssatzung-2025-Tosterglope.pdf",
+          "abgerufen": "2026-12-17T12:54:39.032Z",
+          "sha256": "1b089862c90e778b3c962a9f531232baed7732438c63144837952abd98efbe06",
+          "mime": "application/pdf",
+          "bytes": 198877,
+          "archivpfad": "archiv/1b/1b089862c90e778b3c962a9f531232baed7732438c63144837952abd98efbe06.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03355037",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.tosterglope.de/wp-content/uploads/2022/04/20220222_Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:54:39.468Z",
+          "sha256": "1bb511888c349f30c5cac475c322785d5aa352743eb18a0f0c5f816890447f4d",
+          "mime": "application/pdf",
+          "bytes": 318526,
+          "archivpfad": "archiv/1b/1bb511888c349f30c5cac475c322785d5aa352743eb18a0f0c5f816890447f4d.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03355037",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.tosterglope.de/wp-content/uploads/2025/05/250416_Bekanntmachung-der-Haushaltssatzung-2025-Tosterglope.pdf",
+          "abgerufen": "2026-12-17T12:54:39.032Z",
+          "sha256": "1b089862c90e778b3c962a9f531232baed7732438c63144837952abd98efbe06",
+          "mime": "application/pdf",
+          "bytes": 198877,
+          "archivpfad": "archiv/1b/1b089862c90e778b3c962a9f531232baed7732438c63144837952abd98efbe06.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 310 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03355037",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.tosterglope.de/wp-content/uploads/2022/04/20220222_Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:54:39.468Z",
+          "sha256": "1bb511888c349f30c5cac475c322785d5aa352743eb18a0f0c5f816890447f4d",
+          "mime": "application/pdf",
+          "bytes": 318526,
+          "archivpfad": "archiv/1b/1bb511888c349f30c5cac475c322785d5aa352743eb18a0f0c5f816890447f4d.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 400 V. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03355037",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 200,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.tosterglope.de/wp-content/uploads/2025/05/250416_Bekanntmachung-der-Haushaltssatzung-2025-Tosterglope.pdf",
+          "abgerufen": "2026-12-17T12:54:39.032Z",
+          "sha256": "1b089862c90e778b3c962a9f531232baed7732438c63144837952abd98efbe06",
+          "mime": "application/pdf",
+          "bytes": 198877,
+          "archivpfad": "archiv/1b/1b089862c90e778b3c962a9f531232baed7732438c63144837952abd98efbe06.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 200 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.dahlenburg.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.tosterglope.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.tosterglope.de/wp-content/uploads/2025/05/250416_Bekanntmachung-der-Haushaltssatzung-2025-Tosterglope.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 200"
+    },
+    {
+      "url": "https://www.tosterglope.de/wp-content/uploads/2022/04/20220222_Haushaltssatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2021: 400"
+    },
+    {
+      "url": "https://www.tosterglope.de/wp-content/uploads/2025/05/250409_Haushaltsplan-2025_G-Tosterglope_FINAL_SIEGEL_mU.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.tosterglope.de/wp-content/uploads/2026/01/Bekanntmachung-BPlan-PVFFA-Tosterglope.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.tosterglope.de/wp-content/uploads/2025/05/250415_Genehmigung-LK-LG_HHP-2025-Gemeinde-Tosterglope.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.tosterglope.de/wp-content/uploads/2024/03/06_Hundesteuersatzung-mit-Anlage.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.tosterglope.de/wp-content/uploads/2024/03/ZweitwohnungssteuersatzungTosterglope-2018-mit-Anlage.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.tosterglope.de/wp-content/uploads/2020/09/2020-09-01-Bekanntmachung_Tosterglope.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.tosterglope.de/wp-content/uploads/2020/06/Bekanntmachung-20200630.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.tosterglope.de/wp-content/uploads/2022/03/20220222_BEKANNTMACHUNG_001.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.tosterglope.de/wp-content/uploads/2026/10/Einladung-konstituierende-Sitzung-05.11.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.tosterglope.de/wp-content/uploads/2026/05/Flyer-Gemeinderatswahl-2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.tosterglope.de/wp-content/uploads/2026/05/Einladung-21.-Ratssitzng.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.tosterglope.de/wp-content/uploads/2026/04/Einladung-Gemeinderatssitzung-15.04.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.tosterglope.de/wp-content/uploads/2026/03/Einladung-Gemeinderatssitzung-19.03.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:54:44.585Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 200
+    }
+  ]
+}

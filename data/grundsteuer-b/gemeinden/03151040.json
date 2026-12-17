@@ -1,0 +1,182 @@
+{
+  "gemeinde": {
+    "ags": "03151040",
+    "name": "Wittingen",
+    "landkreis": "Gifhorn"
+  },
+  "websites": [
+    "https://www.wittingen.eu/"
+  ],
+  "belege": [
+    {
+      "ags": "03151040",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/ae6e93ba68e8f49f397e1934cd678fba163644/Satzung_ueber_die_Festsetzung_der_Hebesaetze_Stadt_Wittingen_2025_mit_Bekanntmachungsvermerk.pdf",
+          "abgerufen": "2026-12-17T12:34:46.594Z",
+          "sha256": "5451732974ec74808ca716d1d8a69f843c96b2e5724741cc409137e9147e1a61",
+          "mime": "application/pdf",
+          "bytes": 196686,
+          "archivpfad": "archiv/54/5451732974ec74808ca716d1d8a69f843c96b2e5724741cc409137e9147e1a61.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03151040",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/ae6e93ba68e8f49f397e1934cd678fba163644/Satzung_ueber_die_Festsetzung_der_Hebesaetze_Stadt_Wittingen_2025_mit_Bekanntmachungsvermerk.pdf",
+          "abgerufen": "2026-12-17T12:34:46.594Z",
+          "sha256": "5451732974ec74808ca716d1d8a69f843c96b2e5724741cc409137e9147e1a61",
+          "mime": "application/pdf",
+          "bytes": 196686,
+          "archivpfad": "archiv/54/5451732974ec74808ca716d1d8a69f843c96b2e5724741cc409137e9147e1a61.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 400 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03151040",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 240,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/ae6e93ba68e8f49f397e1934cd678fba163644/Satzung_ueber_die_Festsetzung_der_Hebesaetze_Stadt_Wittingen_2025_mit_Bekanntmachungsvermerk.pdf",
+          "abgerufen": "2026-12-17T12:34:46.594Z",
+          "sha256": "5451732974ec74808ca716d1d8a69f843c96b2e5724741cc409137e9147e1a61",
+          "mime": "application/pdf",
+          "bytes": 196686,
+          "archivpfad": "archiv/54/5451732974ec74808ca716d1d8a69f843c96b2e5724741cc409137e9147e1a61.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 240 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.wittingen.eu/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/ae6e93ba68e8f49f397e1934cd678fba163644/Satzung_ueber_die_Festsetzung_der_Hebesaetze_Stadt_Wittingen_2025_mit_Bekanntmachungsvermerk.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 240"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/8/9/5/9/9/Oeffentliche_Bekanntmachung_Grundsteuer_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/ae6e93ba68e8f49f397e1934cd678fba163644/Vergnuegungssteuersatzung_Stadt_Wittingen_ab_01012024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/ae6e93ba68e8f49f397e1934cd678fba163644/20230508_Stadt_Wittingen_Abschlussbericht.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/ae6e93ba68e8f49f397e1934cd678fba163644/Hauptsatzung_der_Stadt_Wittingen_vom_01.10.2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/ae6e93ba68e8f49f397e1934cd678fba163644/Satzung_A_ber_die_Erhebung_von_GebA_hren_im_Umschlaghafen_Wittingen_Hafentarif.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/ae6e93ba68e8f49f397e1934cd678fba163644/FeuerwehrgebA_hrensatzung_Stadt_Wittingen_28.06.2018.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/ae6e93ba68e8f49f397e1934cd678fba163644/1._A_nderung_FeuerwehrgebA_hrensatzung_vom_25.06.2020_1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/ae6e93ba68e8f49f397e1934cd678fba163644/1._A_nderrungssatzung_vom_02.11.2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/ae6e93ba68e8f49f397e1934cd678fba163644/Satzung_der_Stadt_Wittingen_A_ber_die_Festlegung_von_Schulbezirken_Schulbezirkssatzung-unterschrieben.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/ae6e93ba68e8f49f397e1934cd678fba163644/3.02.1.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/ae6e93ba68e8f49f397e1934cd678fba163644/Sanierungssatzung_ohne_Formfehler_unterzeichnet_1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/ae6e93ba68e8f49f397e1934cd678fba163644/Modernisierungsrichtlinie_nach_Nr._5.3.3_der_Richtlinie_A_ber_die_GewA_hrung_von_Zuwendungen_zur_FA_pp_rderung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/ae6e93ba68e8f49f397e1934cd678fba163644/RL_Einrichtung_Zufahrten_pp.zu_GrundstA_cken.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/ae6e93ba68e8f49f397e1934cd678fba163644/Vorkaufsrechtssatzung_mit_Anlagen.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:34:52.294Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 240
+    }
+  ]
+}

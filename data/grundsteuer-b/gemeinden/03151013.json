@@ -1,0 +1,192 @@
+{
+  "gemeinde": {
+    "ags": "03151013",
+    "name": "Isenbüttel",
+    "landkreis": "Gifhorn"
+  },
+  "websites": [
+    "http://www.isenbuettel.de/",
+    "https://www.gemeinde-isenbuettel.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03151013",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isenbuettel.de/PDF/Haushaltsplan_Isenb%C3%BCttel_2026.PDF?ObjSvrID=4131&ObjID=1039&ObjLa=1&Ext=PDF&WTR=1&_ts=1777405279",
+          "abgerufen": "2026-12-17T12:34:44.935Z",
+          "sha256": "cde407a9ca1b9644379744a7abf3d3e126c4344cc95544f0b657d73ca77bd820",
+          "mime": "application/pdf",
+          "bytes": 2511313,
+          "archivpfad": "archiv/cd/cde407a9ca1b9644379744a7abf3d3e126c4344cc95544f0b657d73ca77bd820.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03151013",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isenbuettel.de/PDF/Haushaltsplan_Isenb%C3%BCttel_2026.PDF?ObjSvrID=4131&ObjID=1039&ObjLa=1&Ext=PDF&WTR=1&_ts=1777405279",
+          "abgerufen": "2026-12-17T12:34:44.935Z",
+          "sha256": "cde407a9ca1b9644379744a7abf3d3e126c4344cc95544f0b657d73ca77bd820",
+          "mime": "application/pdf",
+          "bytes": 2511313,
+          "archivpfad": "archiv/cd/cde407a9ca1b9644379744a7abf3d3e126c4344cc95544f0b657d73ca77bd820.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03151013",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isenbuettel.de/PDF/Haushaltsplan_Isenb%C3%BCttel_2026.PDF?ObjSvrID=4131&ObjID=1039&ObjLa=1&Ext=PDF&WTR=1&_ts=1777405279",
+          "abgerufen": "2026-12-17T12:34:44.935Z",
+          "sha256": "cde407a9ca1b9644379744a7abf3d3e126c4344cc95544f0b657d73ca77bd820",
+          "mime": "application/pdf",
+          "bytes": 2511313,
+          "archivpfad": "archiv/cd/cde407a9ca1b9644379744a7abf3d3e126c4344cc95544f0b657d73ca77bd820.pdf"
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 340 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.isenbuettel.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.gemeinde-isenbuettel.de/",
+      "ergebnis": "3 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Haushaltsplan_Isenb%C3%BCttel_2026.PDF?ObjSvrID=4131&ObjID=1039&ObjLa=1&Ext=PDF&WTR=1&_ts=1777405279",
+      "ergebnis": "Regel: GrSt B 2026: 340"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Hundesteuersatzung_Gemeinde_Isenb%C3%BCttel.PDF?ObjSvrID=4131&ObjID=165&ObjLa=1&Ext=PDF&WTR=1&_ts=1738153867",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Vergn%C3%BCgungssteuersatzung_Gemeinde_Isenb%C3%BCttel.PDF?ObjSvrID=4131&ObjID=169&ObjLa=1&Ext=PDF&WTR=1&_ts=1738153892",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Hauptsatzung_Gemeinde_Isenb%C3%BCttel.PDF?ObjSvrID=4131&ObjID=163&ObjLa=1&Ext=PDF&WTR=1&_ts=1738153753",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Satzung_%C3%BCber_Aufwands_Verdienstausfall_und_Auslagenentsch%C3%A4digung_f%C3%BCr_Ratsmitglieder_Ehrenbeamtinnen_und_Ehrenbeamte_sowie_ehrenamtlich_t%C3%A4tige_Personen_in_der_Gemeinde_Isenb%C3%BCttel.PDF?ObjSvrID=4131&ObjID=161&ObjLa=1&Ext=PDF&WTR=1&_ts=1738153815",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Satzung_der_Gemeinde_Isenb%C3%BCttel_f%C3%BCr_das_Tankumseegebiet_%C3%BCber_den_Schutz_des_Baumbestandes.PDF?ObjSvrID=4131&ObjID=162&ObjLa=1&Ext=PDF&WTR=1&_ts=1738153919",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Richtlinie_der_Gemeinde_Isenb%C3%BCttel_zur_F%C3%B6rderung_von_Vereinen_und_Verb%C3%A4nden.PDF?ObjSvrID=4131&ObjID=168&ObjLa=1&Ext=PDF&WTR=1&_ts=1762343906",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Richtlinie_%C3%BCber_die_F%C3%B6rderung_der_Ansiedlung_von_%C3%84rztinnen_und_%C3%84rzte_in_der_Gemeinde_Isenb%C3%BCttel.PDF?ObjSvrID=4131&ObjID=166&ObjLa=1&Ext=PDF&WTR=1&_ts=1738154012",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Richtlinie_zur_finanzielle_F%C3%B6rderung_f%C3%BCr_die_Durchf%C3%BChrung_von_Pflegema%C3%9Fnahmen_zum_Erhalt_von_ortsbildpr%C3%A4genden_B%C3%A4umen_in_der_Gemeinde_Isenb%C3%BCttel.PDF?ObjSvrID=4131&ObjID=991&ObjLa=1&Ext=PDF&WTR=1&_ts=1772646548",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Sondernutzungsgeb%C3%BChrensatzung_der_Gemeinde_Isenb%C3%BCttel.PDF?ObjSvrID=4131&ObjID=879&ObjLa=1&Ext=PDF&WTR=1&_ts=1785315338",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Sondernutzungssatzung_der_Gemeinde_Isenb%C3%BCttel.PDF?ObjSvrID=4131&ObjID=880&ObjLa=1&Ext=PDF&WTR=1&_ts=1785315303",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Hauptsatzung_der_Samtgemeinde_Isenb%C3%BCttel.PDF?ObjSvrID=4131&ObjID=15&ObjLa=1&Ext=PDF&WTR=1&_ts=1738148859",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Hauptsatzung_der_Samtgemeinde_Isenb%C3%BCttel_1_%C3%84nderung.PDF?ObjSvrID=4131&ObjID=14&ObjLa=1&Ext=PDF&WTR=1&_ts=1738148493",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Hauptsatzung_der_Samtgemeinde_Isenb%C3%BCttel_3_%C3%84nderung.PDF?ObjSvrID=4131&ObjID=12&ObjLa=1&Ext=PDF&WTR=1&_ts=1738148536",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Hauptsatzung_der_Samtgemeinde_Isenb%C3%BCttel_2_%C3%84nderung.PDF?ObjSvrID=4131&ObjID=13&ObjLa=1&Ext=PDF&WTR=1&_ts=1738148451",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:34:50.002Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 340
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 340
+    }
+  ]
+}

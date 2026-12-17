@@ -1,0 +1,183 @@
+{
+  "gemeinde": {
+    "ags": "03460010",
+    "name": "Visbek",
+    "landkreis": "Vechta"
+  },
+  "websites": [
+    "https://www.visbek.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03460010",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 345,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://49b0545f-d41f-49ff-8c61-848cb3345a26.filesusr.com/ugd/8d18ca_6b86f91d10f84e94a9b70fccbb7ff6ca.pdf",
+          "abgerufen": "2026-12-17T12:54:22.429Z",
+          "sha256": "0120fe9b94dff9b9e38e75ec464596e21ba71c978f9a0cd8c1586e8c5b027f89",
+          "mime": "application/pdf",
+          "bytes": 133329,
+          "archivpfad": "archiv/01/0120fe9b94dff9b9e38e75ec464596e21ba71c978f9a0cd8c1586e8c5b027f89.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 345 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03460010",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 220,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://49b0545f-d41f-49ff-8c61-848cb3345a26.filesusr.com/ugd/8d18ca_6b86f91d10f84e94a9b70fccbb7ff6ca.pdf",
+          "abgerufen": "2026-12-17T12:54:22.429Z",
+          "sha256": "0120fe9b94dff9b9e38e75ec464596e21ba71c978f9a0cd8c1586e8c5b027f89",
+          "mime": "application/pdf",
+          "bytes": 133329,
+          "archivpfad": "archiv/01/0120fe9b94dff9b9e38e75ec464596e21ba71c978f9a0cd8c1586e8c5b027f89.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 220 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03460010",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 220,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://49b0545f-d41f-49ff-8c61-848cb3345a26.filesusr.com/ugd/8d18ca_6b86f91d10f84e94a9b70fccbb7ff6ca.pdf",
+          "abgerufen": "2026-12-17T12:54:22.429Z",
+          "sha256": "0120fe9b94dff9b9e38e75ec464596e21ba71c978f9a0cd8c1586e8c5b027f89",
+          "mime": "application/pdf",
+          "bytes": 133329,
+          "archivpfad": "archiv/01/0120fe9b94dff9b9e38e75ec464596e21ba71c978f9a0cd8c1586e8c5b027f89.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 220 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.visbek.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.visbek.de/_files/ugd/8d18ca_6b86f91d10f84e94a9b70fccbb7ff6ca.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 220"
+    },
+    {
+      "url": "https://www.visbek.de/_files/ugd/8d18ca_352ecc7b63b44512a609c0137cb946f5.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.visbek.de/_files/ugd/8d18ca_c920854b499b4fc3a381ac104c116ac2.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kommune365.de/gemeinde-visbek/online-dienst/link/c50cad28-9a63-486b-9541-b4922d235914/korrekturbogen-zur-grundsteuererklaerung?oeId=281",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.visbek.de/_files/ugd/8d18ca_fc05b8ce07b443adb3f403f151c090ff.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.visbek.de/_files/ugd/24228c_68b56301d9aa491e8a0ed96e21aa3d82.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 220"
+    },
+    {
+      "url": "https://www.visbek.de/_files/ugd/8d18ca_5f363461191f4282abd51182c221a9ac.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://www.visbek.de/_files/ugd/8d18ca_b09bc7620e1c4c1db016f0c9afaef1b2.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.visbek.de/_files/ugd/8d18ca_1c7f017aa08c40aaa7e8823a028755ea.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.visbek.de/_files/ugd/8d18ca_fc0dbbd5e5884f4e8d3d9400ea9c0c6d.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.visbek.de/_files/ugd/8d18ca_6c82afb6989a40899c72178bf1bd309e.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.visbek.de/_files/ugd/8d18ca_6f92c30e58a8405d8970ea6bd350ea45.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.visbek.de/_files/ugd/24228c_5e720bb967034df19689d3ee87150b73.pdf",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://www.visbek.de/_files/ugd/8d18ca_a42662ce53f3437280174608b31f4242.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.visbek.de/_files/ugd/8d18ca_de01624a93964bd48530ed58c5a6ae0a.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:54:31.286Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 295
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 295
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 295
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 295
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 295
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 295
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 335
+    },
+    {
+      "jahr": 2025,
+      "status": "abweichend",
+      "erwartet": 335,
+      "gefunden": 220
+    }
+  ]
+}

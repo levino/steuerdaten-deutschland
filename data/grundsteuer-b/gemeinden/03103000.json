@@ -1,0 +1,326 @@
+{
+  "gemeinde": {
+    "ags": "03103000",
+    "name": "Wolfsburg",
+    "landkreis": "kreisfrei"
+  },
+  "websites": [
+    "https://www.wolfsburg.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03103000",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/20_finanzen/2023/haushaltsplan_2023_teil_1_plan_korrigierte_fassung.pdf",
+          "abgerufen": "2026-12-17T12:34:52.589Z",
+          "sha256": "3be724d3f20c85126d7707ae66ad369da1277aff673e1c8fa931b8a37ff0c7fe",
+          "mime": "application/pdf",
+          "bytes": 3848615,
+          "archivpfad": "archiv/02/02d20366acf66e8b604c7f1a52c38fff63014b8b430302478aefb2f60a8ad263.pdf",
+          "auszug": {
+            "seiten": [
+              14
+            ],
+            "sha256": "02d20366acf66e8b604c7f1a52c38fff63014b8b430302478aefb2f60a8ad263"
+          }
+        },
+        "seite": 14,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03103000",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/20_finanzen/2024/final/haushaltsplan2024_teil1_plan_1.pdf",
+          "abgerufen": "2026-12-17T12:34:44.450Z",
+          "sha256": "7bb950b586ebe68df16a45292add1b5f5570f9ec75d4778043695a70b2838c3b",
+          "mime": "application/pdf",
+          "bytes": 2452676,
+          "archivpfad": "archiv/7b/7bb950b586ebe68df16a45292add1b5f5570f9ec75d4778043695a70b2838c3b.pdf"
+        },
+        "seite": 14,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03103000",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/20_finanzen/2025/doppelhaushalt-2025_2026---teil_1_neu.pdf",
+          "abgerufen": "2026-12-17T12:34:13.048Z",
+          "sha256": "4d10c3122a9760d94c979323c22cf4227344732fa0ba380e11a72f703272ad0f",
+          "mime": "application/pdf",
+          "bytes": 5734006,
+          "archivpfad": "archiv/be/be59792232f2eb205df789e45a0dd832811550ecdbe02b631ec399e23b18bc33.pdf",
+          "auszug": {
+            "seiten": [
+              15
+            ],
+            "sha256": "be59792232f2eb205df789e45a0dd832811550ecdbe02b631ec399e23b18bc33"
+          }
+        },
+        "seite": 15,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03103000",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/20_finanzen/2023/haushaltsplan_2023_teil_1_plan_korrigierte_fassung.pdf",
+          "abgerufen": "2026-12-17T12:34:52.589Z",
+          "sha256": "3be724d3f20c85126d7707ae66ad369da1277aff673e1c8fa931b8a37ff0c7fe",
+          "mime": "application/pdf",
+          "bytes": 3848615,
+          "archivpfad": "archiv/02/02d20366acf66e8b604c7f1a52c38fff63014b8b430302478aefb2f60a8ad263.pdf",
+          "auszug": {
+            "seiten": [
+              14
+            ],
+            "sha256": "02d20366acf66e8b604c7f1a52c38fff63014b8b430302478aefb2f60a8ad263"
+          }
+        },
+        "seite": 14,
+        "zitat": "Grundsteuer A) 320 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03103000",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/20_finanzen/2024/final/haushaltsplan2024_teil1_plan_1.pdf",
+          "abgerufen": "2026-12-17T12:34:44.450Z",
+          "sha256": "7bb950b586ebe68df16a45292add1b5f5570f9ec75d4778043695a70b2838c3b",
+          "mime": "application/pdf",
+          "bytes": 2452676,
+          "archivpfad": "archiv/7b/7bb950b586ebe68df16a45292add1b5f5570f9ec75d4778043695a70b2838c3b.pdf"
+        },
+        "seite": 14,
+        "zitat": "Grundsteuer A) 320 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03103000",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/satzungen_verordnungen/grundsteuersatzung_122024.pdf",
+          "abgerufen": "2026-12-17T12:34:12.207Z",
+          "sha256": "523239f63eeaeabe05a35f854a43874594ba747511fce1b0238c1b6ef89e5cc0",
+          "mime": "application/pdf",
+          "bytes": 77762,
+          "archivpfad": "archiv/52/523239f63eeaeabe05a35f854a43874594ba747511fce1b0238c1b6ef89e5cc0.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 320 v. H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03103000",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 495,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/20_finanzen/2023/haushaltsplan_2023_teil_1_plan_korrigierte_fassung.pdf",
+          "abgerufen": "2026-12-17T12:34:52.589Z",
+          "sha256": "3be724d3f20c85126d7707ae66ad369da1277aff673e1c8fa931b8a37ff0c7fe",
+          "mime": "application/pdf",
+          "bytes": 3848615,
+          "archivpfad": "archiv/02/02d20366acf66e8b604c7f1a52c38fff63014b8b430302478aefb2f60a8ad263.pdf",
+          "auszug": {
+            "seiten": [
+              14
+            ],
+            "sha256": "02d20366acf66e8b604c7f1a52c38fff63014b8b430302478aefb2f60a8ad263"
+          }
+        },
+        "seite": 14,
+        "zitat": "(Grundsteuer B) 495 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03103000",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 545,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/20_finanzen/2024/final/haushaltsplan2024_teil1_plan_1.pdf",
+          "abgerufen": "2026-12-17T12:34:44.450Z",
+          "sha256": "7bb950b586ebe68df16a45292add1b5f5570f9ec75d4778043695a70b2838c3b",
+          "mime": "application/pdf",
+          "bytes": 2452676,
+          "archivpfad": "archiv/7b/7bb950b586ebe68df16a45292add1b5f5570f9ec75d4778043695a70b2838c3b.pdf"
+        },
+        "seite": 14,
+        "zitat": "(Grundsteuer B) 545 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03103000",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 586,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/satzungen_verordnungen/grundsteuersatzung_122024.pdf",
+          "abgerufen": "2026-12-17T12:34:12.207Z",
+          "sha256": "523239f63eeaeabe05a35f854a43874594ba747511fce1b0238c1b6ef89e5cc0",
+          "mime": "application/pdf",
+          "bytes": 77762,
+          "archivpfad": "archiv/52/523239f63eeaeabe05a35f854a43874594ba747511fce1b0238c1b6ef89e5cc0.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 586 v. H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.wolfsburg.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/satzungen_verordnungen/grundsteuersatzung_122024.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 586"
+    },
+    {
+      "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/satzungen_verordnungen/14_vergnuegungssteuersatzung_11_aenderungssatzung_20230215.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/20_finanzen/2025/doppelhaushalt-2025_2026---teil_1_neu.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 586"
+    },
+    {
+      "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/20_finanzen/2025/doppelhaushalt_2025_2026_teil_2_tabellenteil.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/20_finanzen/2025/doppelhaushalt_2025_2026_teil_3_beteiligungsbericht.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/20_finanzen/2025/doppelhaushalt_2025_2026_teil-3_beteiligungsbericht_2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/20_finanzen/2025/doppelhaushalt_2025_2026_anlage_kennzahlen.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/20_finanzen/2024/final/haushaltsplan2024_teil1_plan_1.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 545"
+    },
+    {
+      "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/20_finanzen/2024/final/haushaltsplan2024_teil2_tabellenteil_1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/20_finanzen/2024/final/haushaltsplan2024_teil3_beteiligungsbericht_1.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/20_finanzen/2023/haushaltsplan_2023_teil_1_plan_korrigierte_fassung.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 495"
+    },
+    {
+      "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/20_finanzen/2023/haushaltsplan_2023_teil_2_tabellenteil.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/20_finanzen/2023/haushaltsplan_2023_teil_3_beteiligungsbericht_2021_k.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/satzungen_verordnungen/wappenrichtline_stadt_wolfsburg_14042026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wolfsburg.de/-/media/wolfsburg/statistik_daten_fakten/satzungen_verordnungen/gruenflaechen_friedhoefe_naturschutz/ut_2026_spendenrichtlinie_baumspendenprogramm.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:35:03.575Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 495
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 495
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 495
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 545
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 586
+    }
+  ]
+}

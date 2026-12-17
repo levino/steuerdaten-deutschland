@@ -1,0 +1,182 @@
+{
+  "gemeinde": {
+    "ags": "03153018",
+    "name": "Clausthal-Zellerfeld",
+    "landkreis": "Goslar"
+  },
+  "websites": [
+    "https://www.clausthal-zellerfeld.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03153018",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/dokumente/satzungen/berg-und-universitaetsstadt/amt-2-kaemmereiamt/sachgebiet-1-20-22/hebesatzsatzung-v.-04.12.2024.pdf?cid=y5j",
+          "abgerufen": "2026-12-17T12:36:09.647Z",
+          "sha256": "02e13aad5bf9944c8c98d2d0cedc36dcaf21c0c5389a49e2823b5ae67b2e94d5",
+          "mime": "application/pdf",
+          "bytes": 68958,
+          "archivpfad": "archiv/02/02e13aad5bf9944c8c98d2d0cedc36dcaf21c0c5389a49e2823b5ae67b2e94d5.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 400 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03153018",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 325,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/dokumente/satzungen/berg-und-universitaetsstadt/amt-2-kaemmereiamt/sachgebiet-1-20-22/hebesatzsatzung-v.-04.12.2024.pdf?cid=y5j",
+          "abgerufen": "2026-12-17T12:36:09.647Z",
+          "sha256": "02e13aad5bf9944c8c98d2d0cedc36dcaf21c0c5389a49e2823b5ae67b2e94d5",
+          "mime": "application/pdf",
+          "bytes": 68958,
+          "archivpfad": "archiv/02/02e13aad5bf9944c8c98d2d0cedc36dcaf21c0c5389a49e2823b5ae67b2e94d5.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 325 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03153018",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 437,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/dokumente/satzungen/berg-und-universitaetsstadt/amt-2-kaemmereiamt/sachgebiet-1-20-22/hebesatzsatzung-v.-04.12.2024.pdf?cid=y5j",
+          "abgerufen": "2026-12-17T12:36:09.647Z",
+          "sha256": "02e13aad5bf9944c8c98d2d0cedc36dcaf21c0c5389a49e2823b5ae67b2e94d5",
+          "mime": "application/pdf",
+          "bytes": 68958,
+          "archivpfad": "archiv/02/02e13aad5bf9944c8c98d2d0cedc36dcaf21c0c5389a49e2823b5ae67b2e94d5.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 437 v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.clausthal-zellerfeld.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/dokumente/satzungen/berg-und-universitaetsstadt/amt-2-kaemmereiamt/sachgebiet-1-20-22/hebesatzsatzung-v.-04.12.2024.pdf?cid=y5j",
+      "ergebnis": "Regel: GrSt B 2025: 437"
+    },
+    {
+      "url": "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/dokumente/satzungen/berg-und-universitaetsstadt/amt-2-kaemmereiamt/sachgebiet-1-20-22/1.-aenderungssatzung-hst-2027-oeffentl.-bekanntmachung-ortsrechtssammlung.pdf?cid=1a0g",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/dokumente/satzungen/berg-und-universitaetsstadt/amt-2-kaemmereiamt/sachgebiet-1-20-22/2.-aenderungssatzung-spgst-2027-oeffentl.-bekanntmachung-ortsrechtssammlung.pdf?cid=1a0s",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/dokumente/satzungen/berg-und-universitaetsstadt/amt-2-kaemmereiamt/sachgebiet-1-20-22/2.-aenderungssatzung-zwst-2027-oeffentl.-bekanntmachung-ortsrechtssammlung-1.pdf?cid=1a0m",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/dokumente/satzungen/berg-und-universitaetsstadt/amt-2-kaemmereiamt/sachgebiet-1-20-22/zweitwohnungssteuer/zweitwohnungssteuersatzung-zwsts-v.-12.10.2023.pdf?cid=ud4",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/dokumente/satzungen/berg-und-universitaetsstadt/amt-2-kaemmereiamt/sachgebiet-1-20-22/zweitwohnungssteuer/1.-aenderung-zweitwohnungssteuersatzung-zwsts-v.-04.12.2024.pdf?cid=y5d",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/dokumente/satzungen/berg-und-universitaetsstadt/eigenbetriebe/1.-aenderung-abwasserbeseitigungssatzung-2023.pdf?cid=p7g",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/dokumente/satzungen/berg-und-universitaetsstadt/amt-2-kaemmereiamt/sachgebiet-1-20-22/6.-aenderungssatzung-gb-2027-oeffentl.-bekanntmachung-ortsrechtssammlung.pdf?cid=194g",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/dokumente/satzungen/berg-und-universitaetsstadt/amt-1-hauptamt/hauptsatzung-der-berg-und-universitaetsstadt-clz-idf-der-vierten-aenderungssatzung-gueltig-ab-22-06-2023.pdf?cid=13kd",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/dokumente/satzungen/berg-und-universitaetsstadt/amt-1-hauptamt/2023-06-22-4-satzung-zur-aenderung-der-hauptsatzung-buustadt-cl.pdf?cid=tjp",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/dokumente/satzungen/berg-und-universitaetsstadt/amt-1-hauptamt/hauptsatzung-der-berg-und-universitaetsstadt-clz-idf-der-fuenften-aenderungssatzung-gueltig-ab-14-09-2023.pdf?cid=13kd",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/dokumente/satzungen/berg-und-universitaetsstadt/amt-1-hauptamt/geschaeftsordnung-wahlperiode-2021-2026.pdf?cid=nu1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/dokumente/satzungen/berg-und-universitaetsstadt/amt-1-hauptamt/aufwandsentschaedigungssatzung-idf-der-2-aenderungssatzung-vom-14-09-2023.pdf?cid=vay",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/dokumente/satzungen/berg-und-universitaetsstadt/amt-2-kaemmereiamt/sachgebiet-1-20-22/2016-hundesteuersatzung-berg-u.-universitaetsstadt-clz-ab-01.01.2016.pdf?cid=ei7",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.clausthal-zellerfeld.de/clausthal-zellerfeld/startseite/dokumente/satzungen/berg-und-universitaetsstadt/amt-2-kaemmereiamt/sachgebiet-1-20-22/3.-aenderung-gaestebeitragssatzung-gbs-v.-12.10.2023.pdf?cid=ucy",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:36:13.377Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 437
+    }
+  ]
+}

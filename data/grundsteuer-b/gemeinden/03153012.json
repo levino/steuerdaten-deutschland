@@ -1,0 +1,162 @@
+{
+  "gemeinde": {
+    "ags": "03153012",
+    "name": "Seesen",
+    "landkreis": "Goslar"
+  },
+  "websites": [
+    "https://www.stadtverwaltung-seesen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03153012",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadtverwaltung-seesen.de/media/custom/3000_748_1.PDF?1614174154",
+          "abgerufen": "2026-12-17T12:35:04.457Z",
+          "sha256": "e303651c744fb31141b2ab81257e9ce69c27319533b1252d0c098cc8536786c6",
+          "mime": "application/pdf",
+          "bytes": 263074,
+          "archivpfad": "archiv/e3/e303651c744fb31141b2ab81257e9ce69c27319533b1252d0c098cc8536786c6.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 370 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03153012",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadtverwaltung-seesen.de/media/custom/3000_748_1.PDF?1614174154",
+          "abgerufen": "2026-12-17T12:35:04.457Z",
+          "sha256": "e303651c744fb31141b2ab81257e9ce69c27319533b1252d0c098cc8536786c6",
+          "mime": "application/pdf",
+          "bytes": 263074,
+          "archivpfad": "archiv/e3/e303651c744fb31141b2ab81257e9ce69c27319533b1252d0c098cc8536786c6.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.stadtverwaltung-seesen.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.stadtverwaltung-seesen.de/media/custom/2106_449_1.PDF?1704797312",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadtverwaltung-seesen.de/media/custom/3000_2408_1.PDF?1734965961",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadtverwaltung-seesen.de/media/custom/3000_4317_1.PDF?1796918828",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadtverwaltung-seesen.de/media/custom/3000_746_1.PDF?1614173999",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadtverwaltung-seesen.de/media/custom/3000_1217_1.PDF?1663665617",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadtverwaltung-seesen.de/media/custom/3000_4316_1.PDF?1796917791",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadtverwaltung-seesen.de/media/custom/3000_3281_1.PDF?1764324411",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadtverwaltung-seesen.de/media/custom/3000_748_1.PDF?1614174154",
+      "ergebnis": "Regel: GrSt B 2021: 380"
+    },
+    {
+      "url": "https://www.stadtverwaltung-seesen.de/media/custom/3000_1318_1.PDF?1669285199",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadtverwaltung-seesen.de/media/custom/3000_1019_1.PDF?1640586902",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadtverwaltung-seesen.de/media/custom/3000_1008_1.PDF?1639650209",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadtverwaltung-seesen.de/media/custom/3000_922_1.PDF?1631105651",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadtverwaltung-seesen.de/media/custom/3000_873_1.PDF?1627571118",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadtverwaltung-seesen.de/media/custom/3000_844_1.PDF?1625220369",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadtverwaltung-seesen.de/media/custom/3000_763_1.PDF?1616677845",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:35:05.701Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 330
+    }
+  ]
+}

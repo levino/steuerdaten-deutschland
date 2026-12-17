@@ -1,0 +1,270 @@
+{
+  "gemeinde": {
+    "ags": "03158033",
+    "name": "Veltheim (Ohe)",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "https://www.sickte.de/",
+    "https://www.sickte.de/content/veltheim"
+  ],
+  "belege": [
+    {
+      "ags": "03158033",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 375,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Veltheim_Ohe_.PDF?ObjSvrID=4008&ObjID=414&ObjLa=1&Ext=PDF&WTR=1&_ts=1754401289",
+          "abgerufen": "2026-12-17T12:37:22.272Z",
+          "sha256": "1d26275b6ccb621d82f8e243d061d5838ded9072118d4551f38ec175c6551fba",
+          "mime": "application/pdf",
+          "bytes": 47184,
+          "archivpfad": "archiv/1d/1d26275b6ccb621d82f8e243d061d5838ded9072118d4551f38ec175c6551fba.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 375 v.H",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03158033",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 375,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Veltheim_Ohe_2026.PDF?ObjSvrID=4008&ObjID=498&ObjLa=1&Ext=PDF&WTR=1&_ts=1776091323",
+          "abgerufen": "2026-12-17T12:37:20.872Z",
+          "sha256": "ec0fb196a4b2967b375b2c040bf582cbdc7ae651482c42e9dcc95eb723f03952",
+          "mime": "application/pdf",
+          "bytes": 3342563,
+          "archivpfad": "archiv/41/41cd1480d81d6b82c9dac73b1b10c4622d7d9a4bba9cb5828be5382b5b72ebf0.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "41cd1480d81d6b82c9dac73b1b10c4622d7d9a4bba9cb5828be5382b5b72ebf0"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 375 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158033",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Veltheim_Ohe_.PDF?ObjSvrID=4008&ObjID=414&ObjLa=1&Ext=PDF&WTR=1&_ts=1754401289",
+          "abgerufen": "2026-12-17T12:37:22.272Z",
+          "sha256": "1d26275b6ccb621d82f8e243d061d5838ded9072118d4551f38ec175c6551fba",
+          "mime": "application/pdf",
+          "bytes": 47184,
+          "archivpfad": "archiv/1d/1d26275b6ccb621d82f8e243d061d5838ded9072118d4551f38ec175c6551fba.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 340 v. H",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03158033",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 340,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Veltheim_Ohe_2026.PDF?ObjSvrID=4008&ObjID=498&ObjLa=1&Ext=PDF&WTR=1&_ts=1776091323",
+          "abgerufen": "2026-12-17T12:37:20.872Z",
+          "sha256": "ec0fb196a4b2967b375b2c040bf582cbdc7ae651482c42e9dcc95eb723f03952",
+          "mime": "application/pdf",
+          "bytes": 3342563,
+          "archivpfad": "archiv/41/41cd1480d81d6b82c9dac73b1b10c4622d7d9a4bba9cb5828be5382b5b72ebf0.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "41cd1480d81d6b82c9dac73b1b10c4622d7d9a4bba9cb5828be5382b5b72ebf0"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 340 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158033",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 372,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Veltheim_Ohe_.PDF?ObjSvrID=4008&ObjID=414&ObjLa=1&Ext=PDF&WTR=1&_ts=1754401289",
+          "abgerufen": "2026-12-17T12:37:22.272Z",
+          "sha256": "1d26275b6ccb621d82f8e243d061d5838ded9072118d4551f38ec175c6551fba",
+          "mime": "application/pdf",
+          "bytes": 47184,
+          "archivpfad": "archiv/1d/1d26275b6ccb621d82f8e243d061d5838ded9072118d4551f38ec175c6551fba.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 372v.H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03158033",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 372,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Veltheim_Ohe_2026.PDF?ObjSvrID=4008&ObjID=498&ObjLa=1&Ext=PDF&WTR=1&_ts=1776091323",
+          "abgerufen": "2026-12-17T12:37:20.872Z",
+          "sha256": "ec0fb196a4b2967b375b2c040bf582cbdc7ae651482c42e9dcc95eb723f03952",
+          "mime": "application/pdf",
+          "bytes": 3342563,
+          "archivpfad": "archiv/41/41cd1480d81d6b82c9dac73b1b10c4622d7d9a4bba9cb5828be5382b5b72ebf0.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "41cd1480d81d6b82c9dac73b1b10c4622d7d9a4bba9cb5828be5382b5b72ebf0"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer B) 372 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.sickte.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.sickte.de/content/veltheim",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Veltheim_Ohe_2026.PDF?ObjSvrID=4008&ObjID=498&ObjLa=1&Ext=PDF&WTR=1&_ts=1776091323",
+      "ergebnis": "Regel: GrSt B 2026: 372"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Veltheim_Ohe_ab_01_01_25.PDF?ObjSvrID=4008&ObjID=268&ObjLa=1&Ext=PDF&WTR=1&_ts=1734073032",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Veltheim_Ohe_.PDF?ObjSvrID=4008&ObjID=414&ObjLa=1&Ext=PDF&WTR=1&_ts=1754401289",
+      "ergebnis": "Regel: GrSt B 2025: 372"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Samtgemeinde_Sickte_2026.PDF?ObjSvrID=4008&ObjID=417&ObjLa=1&Ext=PDF&WTR=1&_ts=1776249737",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Dettum_2026.PDF?ObjSvrID=4008&ObjID=386&ObjLa=1&Ext=PDF&WTR=1&_ts=1776250044",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Erkerode_2026.PDF?ObjSvrID=4008&ObjID=502&ObjLa=1&Ext=PDF&WTR=1&_ts=1776250354",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Evessen_2026.PDF?ObjSvrID=4008&ObjID=470&ObjLa=1&Ext=PDF&WTR=1&_ts=1776091419",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Sickte_2026.PDF?ObjSvrID=4008&ObjID=503&ObjLa=1&Ext=PDF&WTR=1&_ts=1776250371",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tzze_Gemeinde_Evessen_ab_01_01_2025.PDF?ObjSvrID=4008&ObjID=409&ObjLa=1&Ext=PDF&WTR=1&_ts=1754401037",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Dettum_ab_01_01_25.PDF?ObjSvrID=4008&ObjID=259&ObjLa=1&Ext=PDF&WTR=1&_ts=1732875007",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Erkerode_ab_01_01_25.PDF?ObjSvrID=4008&ObjID=250&ObjLa=1&Ext=PDF&WTR=1&_ts=1731929558",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Evessen_ab_01_01_25.PDF?ObjSvrID=4008&ObjID=266&ObjLa=1&Ext=PDF&WTR=1&_ts=1734073051",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Sickte_ab_01_01_25.PDF?ObjSvrID=4008&ObjID=267&ObjLa=1&Ext=PDF&WTR=1&_ts=1734073010",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Sickte.PDF?ObjSvrID=4008&ObjID=410&ObjLa=1&Ext=PDF&WTR=1&_ts=1754401151",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Festsetzung_der_Grundsteuer_A_und_B_2023.PDF?ObjSvrID=4008&ObjID=44&ObjLa=1&Ext=PDF&WTR=1&_ts=1717404295",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:37:30.365Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 372
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 372
+    }
+  ]
+}

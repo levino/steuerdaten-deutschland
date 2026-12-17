@@ -1,0 +1,146 @@
+{
+  "gemeinde": {
+    "ags": "03355009",
+    "name": "Bleckede",
+    "landkreis": "Lüneburg"
+  },
+  "websites": [
+    "https://www.bleckede.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03355009",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bleckede.de/PortalData/4/Resources/rathaus/buergerservice/ortsrecht/20_70_01_02_Satzung_ueber_Festsetzung_Hebesaetze_fuer_Realsteuern_(Hebesatzsatzung)_der_Stadt_Blecked.pdf",
+          "abgerufen": "2026-12-17T12:53:05.681Z",
+          "sha256": "1296d73444d5c9a0a846075d76bb23c04e7d8613fb6cc1ca5ebb497418516108",
+          "mime": "application/pdf",
+          "bytes": 46652,
+          "archivpfad": "archiv/12/1296d73444d5c9a0a846075d76bb23c04e7d8613fb6cc1ca5ebb497418516108.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 410 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03355009",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 302,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bleckede.de/PortalData/4/Resources/rathaus/buergerservice/ortsrecht/20_70_01_02_Satzung_ueber_Festsetzung_Hebesaetze_fuer_Realsteuern_(Hebesatzsatzung)_der_Stadt_Blecked.pdf",
+          "abgerufen": "2026-12-17T12:53:05.681Z",
+          "sha256": "1296d73444d5c9a0a846075d76bb23c04e7d8613fb6cc1ca5ebb497418516108",
+          "mime": "application/pdf",
+          "bytes": 46652,
+          "archivpfad": "archiv/12/1296d73444d5c9a0a846075d76bb23c04e7d8613fb6cc1ca5ebb497418516108.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 302 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03355009",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 319,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.bleckede.de/PortalData/4/Resources/rathaus/buergerservice/ortsrecht/20_70_01_02_Satzung_ueber_Festsetzung_Hebesaetze_fuer_Realsteuern_(Hebesatzsatzung)_der_Stadt_Blecked.pdf",
+          "abgerufen": "2026-12-17T12:53:05.681Z",
+          "sha256": "1296d73444d5c9a0a846075d76bb23c04e7d8613fb6cc1ca5ebb497418516108",
+          "mime": "application/pdf",
+          "bytes": 46652,
+          "archivpfad": "archiv/12/1296d73444d5c9a0a846075d76bb23c04e7d8613fb6cc1ca5ebb497418516108.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 319 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.bleckede.de/",
+      "ergebnis": "6 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bleckede.de/PortalData/4/Resources/rathaus/buergerservice/ortsrecht/20_70_01_02_Satzung_ueber_Festsetzung_Hebesaetze_fuer_Realsteuern_(Hebesatzsatzung)_der_Stadt_Blecked.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 319"
+    },
+    {
+      "url": "https://www.bleckede.de/PortalData/4/Resources/rathaus/buergerservice/ortsrecht/20_70_05_Hundesteuersatzung_der_Stadt_Bleckede.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bleckede.de/PortalData/4/Resources/rathaus/buergerservice/ortsrecht/20_70_06_Satzung_ueber_die_Erhebung_einer_Vergnuegungssteuer_fuer_den_Betrieb_von_Spielgeraeten.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bleckede.de/PortalData/4/Resources/rathaus/buergerservice/ortsrecht/20_70_07_Satzung_Zweitwohnungssteuer.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bleckede.de/PortalData/4/Resources/rathaus/buergerservice/ortsrecht/20_70_09_Satzung_ueber_die_Erhebung_einer_Steuer_auf_Uebernachtungen_in_Beherberungsbetrieben_-_Beherbungssteuer.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bleckede.de/PortalData/4/Resources/rathaus/aktuell/bekanntmachungen/2026-12-09_Allgemeinverfuegung_zum_Abbrennen_von_Feuerwerkskoerpern_in_der_Bleckder_Innenstadt_vom_31-12-2026_bis_01-01-2027.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:53:07.433Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 319
+    }
+  ]
+}

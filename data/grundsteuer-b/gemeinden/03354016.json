@@ -1,0 +1,167 @@
+{
+  "gemeinde": {
+    "ags": "03354016",
+    "name": "Luckau (Wendland)",
+    "landkreis": "Lüchow-Dannenberg"
+  },
+  "websites": [
+    "http://www.luechow-wendland.de/",
+    "https://www.luckau-wendland.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03354016",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.luechow-wendland.de/downloads/datei/ZjcyYjhiNzNlZmQ1NzA2ZXNNTVZFZHJRbW9GMUJEaERWdVpYZEtkQ0NJSzV0Q1hPMVJDNDkvZXg0VFlpdWJrczNQQ2RpbXNFelZzb01nOVVDS0ViaWFXb1lmaSsxRDl3VXh2SFd1ZmJsS0VQUUkra0o0bTFMeU11eU11TEpOL21QNHd1MFhxd1d3REs5bWY5YkREQzh0Z3d4ajI4WXk2Rmc1aGJlNUpUbGFDL05NMWh2UVVWb2VYb3dCcz0",
+          "abgerufen": "2026-12-17T12:52:06.631Z",
+          "sha256": "50311be9452feb3ec5e75227594bd9db3dced3810817a0c6791e99215d0f97a2",
+          "mime": "application/pdf",
+          "bytes": 2097376,
+          "archivpfad": "archiv/50/50311be9452feb3ec5e75227594bd9db3dced3810817a0c6791e99215d0f97a2.pdf"
+        },
+        "seite": 11,
+        "zitat": "Gewerbesteuer blieben weiterhin bei 410 v H. und 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03354016",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 160,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.luechow-wendland.de/downloads/datei/ZjcyYjhiNzNlZmQ1NzA2ZXNNTVZFZHJRbW9GMUJEaERWdVpYZEtkQ0NJSzV0Q1hPMVJDNDkvZXg0VFlpdWJrczNQQ2RpbXNFelZzb01nOVVDS0ViaWFXb1lmaSsxRDl3VXh2SFd1ZmJsS0VQUUkra0o0bTFMeU11eU11TEpOL21QNHd1MFhxd1d3REs5bWY5YkREQzh0Z3d4ajI4WXk2Rmc1aGJlNUpUbGFDL05NMWh2UVVWb2VYb3dCcz0",
+          "abgerufen": "2026-12-17T12:52:06.631Z",
+          "sha256": "50311be9452feb3ec5e75227594bd9db3dced3810817a0c6791e99215d0f97a2",
+          "mime": "application/pdf",
+          "bytes": 2097376,
+          "archivpfad": "archiv/50/50311be9452feb3ec5e75227594bd9db3dced3810817a0c6791e99215d0f97a2.pdf"
+        },
+        "seite": 11,
+        "zitat": "Grundsteuer B auf 160 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.luechow-wendland.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.luckau-wendland.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.luckau-wendland.de/wp-content/uploads/2025/01/20170420_Inkrafttreten_v2.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.luckau-wendland.de/wp-content/uploads/2024/07/VergnuegungstseuerSatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/ZjcyYjhiNzNlZmQ1NzA2ZXNNTVZFZHJRbW9GMUJEaERWdVpYZEtkQ0NJSzV0Q1hPMVJDNDkvZXg0VFlpdWJrczNQQ2RpbXNFelZzb01nOVVDS0ViaWFXb1lmaSsxRDl3VXh2SFd1ZmJsS0VQUUkra0o0bTFMeU11eU11TEpOL21QNHd1MFhxd1d3REs5bWY5YkREQzh0Z3d4ajI4WXk2Rmc1aGJlNUpUbGFDL05NMWh2UVVWb2VYb3dCcz0",
+      "ergebnis": "Regel: GrSt B 2025: 160"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/YTE1ODVhYTFmNzA3Y2MxODh2RE1sNUlhV1p6ODd1dnl5UjBzVmxtOTVOclZqZ1ZsMExpMDMrWUNWVmRkSEozeGs2aGdtTnpmN0E2c0g2aGtWU3pyZzVvTTRGcmd3UTN1N2FuUGtZOXd6UjgybGRwTnpYTXJpRXZ4OUgyY1pPdklzMUFUZjduY3Q5bnJXVHZUMHRkLzFCdlZRR0Fvb3Z5anBDd3BMN1RJSTI3eEwzTlJkYi9vUDdVQ0xraz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/medien/dokumente/gemeinsame_wahlbekanntmachung_2026.pdf?20261217035927",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.luckau-wendland.de/wp-content/uploads/2024/07/AuslagenersatzUndAufwandsentschaedigung-1.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.luckau-wendland.de/wp-content/uploads/2024/07/ErhebungVonErschliessungsbeitraegen.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://luckau-wendland.de/wp-content/uploads/2022/03/HundesteuerSatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://luckau-wendland.de/wp-content/uploads/2022/03/ZweitwohnsteuerSatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.luckau-wendland.de/wp-content/uploads/2024/07/SatzungBebauungBuelitz.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.luckau-wendland.de/wp-content/uploads/2025/03/Strassenreinigungspflicht.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.luckau-wendland.de/wp-content/uploads/2026/12/Einladung-Rat-10.12.2026-oe.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.luckau-wendland.de/wp-content/uploads/2026/11/Einladung-Rat-12.11.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.luckau-wendland.de/wp-content/uploads/2026/12/Protokoll-oeffentlich-12.11.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.luckau-wendland.de/wp-content/uploads/2026/10/Einladung-Rat-22.10.2026-oe.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:52:16.784Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 160
+    }
+  ]
+}

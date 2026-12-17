@@ -1,0 +1,252 @@
+{
+  "gemeinde": {
+    "ags": "03351024",
+    "name": "Winsen (Aller)",
+    "landkreis": "Celle"
+  },
+  "websites": [
+    "https://winsen-aller.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03351024",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2013,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Haushalt/2013-Haushaltssatzung01.pdf",
+          "abgerufen": "2026-12-17T12:49:46.032Z",
+          "sha256": "f8b00d426b92cf1eb9e50355ced51eee2db5905ce02db54913e7aa38b202f1fc",
+          "mime": "application/pdf",
+          "bytes": 66327,
+          "archivpfad": "archiv/f8/f8b00d426b92cf1eb9e50355ced51eee2db5905ce02db54913e7aa38b202f1fc.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2013"
+      }
+    },
+    {
+      "ags": "03351024",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Ortsrecht/2026-01-20-501-IV-Hebesatzsatzung-2026.pdf",
+          "abgerufen": "2026-12-17T12:49:45.600Z",
+          "sha256": "fcbfc6dd2ad84b357fd782e037f5c7838b4f908b34438a5d30d7798858297241",
+          "mime": "application/pdf",
+          "bytes": 255377,
+          "archivpfad": "archiv/fc/fcbfc6dd2ad84b357fd782e037f5c7838b4f908b34438a5d30d7798858297241.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 440 v.H.",
+        "jahresangabe": "tritt zum 01.01.2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03351024",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2013,
+      "wert": 470,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Haushalt/2013-Haushaltssatzung01.pdf",
+          "abgerufen": "2026-12-17T12:49:46.032Z",
+          "sha256": "f8b00d426b92cf1eb9e50355ced51eee2db5905ce02db54913e7aa38b202f1fc",
+          "mime": "application/pdf",
+          "bytes": 66327,
+          "archivpfad": "archiv/f8/f8b00d426b92cf1eb9e50355ced51eee2db5905ce02db54913e7aa38b202f1fc.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 470 v.H.",
+        "jahresangabe": "Haushaltsjahr 2013"
+      }
+    },
+    {
+      "ags": "03351024",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Ortsrecht/2026-01-20-501-IV-Hebesatzsatzung-2026.pdf",
+          "abgerufen": "2026-12-17T12:49:45.600Z",
+          "sha256": "fcbfc6dd2ad84b357fd782e037f5c7838b4f908b34438a5d30d7798858297241",
+          "mime": "application/pdf",
+          "bytes": 255377,
+          "archivpfad": "archiv/fc/fcbfc6dd2ad84b357fd782e037f5c7838b4f908b34438a5d30d7798858297241.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 430 v.H.",
+        "jahresangabe": "tritt zum 01.01.2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03351024",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2013,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Haushalt/2013-Haushaltssatzung01.pdf",
+          "abgerufen": "2026-12-17T12:49:46.032Z",
+          "sha256": "f8b00d426b92cf1eb9e50355ced51eee2db5905ce02db54913e7aa38b202f1fc",
+          "mime": "application/pdf",
+          "bytes": 66327,
+          "archivpfad": "archiv/f8/f8b00d426b92cf1eb9e50355ced51eee2db5905ce02db54913e7aa38b202f1fc.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2013"
+      }
+    },
+    {
+      "ags": "03351024",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Ortsrecht/2026-01-20-501-IV-Hebesatzsatzung-2026.pdf",
+          "abgerufen": "2026-12-17T12:49:45.600Z",
+          "sha256": "fcbfc6dd2ad84b357fd782e037f5c7838b4f908b34438a5d30d7798858297241",
+          "mime": "application/pdf",
+          "bytes": 255377,
+          "archivpfad": "archiv/fc/fcbfc6dd2ad84b357fd782e037f5c7838b4f908b34438a5d30d7798858297241.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) * 430 v.H.",
+        "jahresangabe": "tritt zum 01.01.2026 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://winsen-aller.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Ortsrecht/2026-01-20-501-IV-Hebesatzsatzung-2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 430"
+    },
+    {
+      "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Haushalt/2013-Haushaltssatzung01.pdf",
+      "ergebnis": "Regel: GrSt B 2013: 380"
+    },
+    {
+      "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Haushalt/2011-2Nachtragshaushaltssatzung-2Nachtragshaushaltsplan.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Haushalt/2010-Haushaltssatzungug-Haushalt.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Ortsrecht/2026-01-20-501-II-Hundesteuersatzung-2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Ortsrecht/2024-01-04-3._AEnderungssatzung_Vergnuegungssteuer.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Ortsrecht/2024-01-04-2._AEnderungssatzung_Vergnuegungssteuer.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Ortsrecht/2025-06-30-2025-07-Verwaltungskostensatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Ortsrecht/2024-12-Buecherei-Benutzungs-Gebuehrensatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Ortsrecht/2026-07-02-101-III-Ratsentschaedigung-Fassung-11-2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Ortsrecht/2026-07-freiwillige-feuerwehr-gebuhrensatzung-2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Ortsrecht/2026-01-20-102-II-Gemeinderichtlinie-Foerderung-Arztniederlassungen.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Ortsrecht/2025-01-24-203-IV-Foerderrichtlinien-Jugend-Kultur-Sport-12-2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Ortsrecht/2024-03-28-206-I-Friedhofssatzung-2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://winsen-aller.de/fileadmin/user_upload/Downloads/Ortsrecht/2024-03-28-206-II-Friedhofgebuehrensatzung-2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:49:51.069Z",
+  "abgleich": [
+    {
+      "jahr": 2013,
+      "status": "neu",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 560
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 560
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 580
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 580
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 580
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 610
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 430
+    }
+  ]
+}

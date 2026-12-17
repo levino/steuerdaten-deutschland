@@ -1,0 +1,187 @@
+{
+  "gemeinde": {
+    "ags": "03154026",
+    "name": "Wolsdorf",
+    "landkreis": "Helmstedt"
+  },
+  "websites": [
+    "http://www.samtgemeinde-nord-elm.de/",
+    "https://www.samtgemeinde-nord-elm.de/gemeinde-wolsdorf"
+  ],
+  "belege": [
+    {
+      "ags": "03154026",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-nord-elm.de/fileadmin/user_upload/02_Rathaus/01_Ortsrecht/Wolsdorf/Hebessatzsatzung_Wolsdorf_2023.pdf",
+          "abgerufen": "2026-12-17T12:35:37.392Z",
+          "sha256": "7b4eeb648391b6c3aabc67678cff6cc1b1bc31255cd1dc1f87fa7fca534aaf9e",
+          "mime": "application/pdf",
+          "bytes": 7396,
+          "archivpfad": "archiv/7b/7b4eeb648391b6c3aabc67678cff6cc1b1bc31255cd1dc1f87fa7fca534aaf9e.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03154026",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 425,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-nord-elm.de/fileadmin/user_upload/02_Rathaus/01_Ortsrecht/Wolsdorf/Hebessatzsatzung_Wolsdorf_2023.pdf",
+          "abgerufen": "2026-12-17T12:35:37.392Z",
+          "sha256": "7b4eeb648391b6c3aabc67678cff6cc1b1bc31255cd1dc1f87fa7fca534aaf9e",
+          "mime": "application/pdf",
+          "bytes": 7396,
+          "archivpfad": "archiv/7b/7b4eeb648391b6c3aabc67678cff6cc1b1bc31255cd1dc1f87fa7fca534aaf9e.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 425 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03154026",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 425,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-nord-elm.de/fileadmin/user_upload/02_Rathaus/01_Ortsrecht/Wolsdorf/Hebessatzsatzung_Wolsdorf_2023.pdf",
+          "abgerufen": "2026-12-17T12:35:37.392Z",
+          "sha256": "7b4eeb648391b6c3aabc67678cff6cc1b1bc31255cd1dc1f87fa7fca534aaf9e",
+          "mime": "application/pdf",
+          "bytes": 7396,
+          "archivpfad": "archiv/7b/7b4eeb648391b6c3aabc67678cff6cc1b1bc31255cd1dc1f87fa7fca534aaf9e.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 425 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.samtgemeinde-nord-elm.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-nord-elm.de/gemeinde-wolsdorf",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-nord-elm.de/fileadmin/user_upload/02_Rathaus/01_Ortsrecht/Wolsdorf/Hebessatzsatzung_Wolsdorf_2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 425"
+    },
+    {
+      "url": "https://www.samtgemeinde-nord-elm.de/fileadmin/user_upload/02_Rathaus/01_Ortsrecht/Wolsdorf/2._AEnderung_Hebesatzaenderung_26.11.2024.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-nord-elm.de/fileadmin/user_upload/02_Rathaus/01_Ortsrecht/Frellstedt/2._AEnderung_Hebesatzsatzung_19.11.2024.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-nord-elm.de/fileadmin/user_upload/02_Rathaus/01_Ortsrecht/Raebke/2._AEnderung_Hebessatzsatzung_Raebke_12.12.2024.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-nord-elm.de/fileadmin/user_upload/02_Rathaus/01_Ortsrecht/Suepplingen/4._AEnderung_26.11.2024.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-nord-elm.de/fileadmin/user_upload/02_Rathaus/01_Ortsrecht/Suepplingenburg/4._AEnderung_03.12.2024.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-nord-elm.de/fileadmin/user_upload/02_Rathaus/01_Ortsrecht/Warberg/5._AEnderung_Hebesatzaenderung_vom_16.12.2024.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-nord-elm.de/fileadmin/user_upload/02_Rathaus/01_Ortsrecht/Frellstedt/Hebesatzsatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-nord-elm.de/fileadmin/user_upload/02_Rathaus/01_Ortsrecht/Suepplingen/Hebesatzsatzung_06.12.2013.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-nord-elm.de/fileadmin/user_upload/02_Rathaus/01_Ortsrecht/Suepplingen/1.AEnderung_Hebesatzsatzung_09.02.2016.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-nord-elm.de/fileadmin/user_upload/02_Rathaus/01_Ortsrecht/Suepplingen/2.AEnderung_Hebesatzsatzung_24.04.2018.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-nord-elm.de/fileadmin/user_upload/02_Rathaus/01_Ortsrecht/Suepplingen/3._AEnderung_03.11.2022_Hebesatzsatzung_Suepplingen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-nord-elm.de/fileadmin/user_upload/02_Rathaus/01_Ortsrecht/Suepplingenburg/Hebesatzsatzung_Suepplingenburg_21.01.2010.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-nord-elm.de/fileadmin/user_upload/02_Rathaus/01_Ortsrecht/Suepplingenburg/1._AEnderung_Hebesatzsatzung_Suepplingenburg_28.02.2013.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-nord-elm.de/fileadmin/user_upload/02_Rathaus/01_Ortsrecht/Suepplingenburg/2._AEnderung_Hebesatzsatzung_Suepplingenburg_19.04.2016.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:35:40.174Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 425
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 176
+    }
+  ]
+}

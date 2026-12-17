@@ -1,0 +1,260 @@
+{
+  "gemeinde": {
+    "ags": "03155012",
+    "name": "Uslar",
+    "landkreis": "Northeim"
+  },
+  "websites": [
+    "https://www.uslar.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03155012",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 425,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.uslar.de/downloads/datei/ZDY5YjE1ZDFjYjg0OWI4OXZjOWV3Q2lPeVIxRHV4U3hJWklPUWNhQjVQbDNBcVRtRjkybmhpK2Nxa3ZqZ0V1RFNUc2JuaUt4b2V6RmNuOVZKUnVIMkhSMDUxQWxhbStTODViZjJQRko0MVhrZDJVNW1MOVByUmI3ajVjb3VtdFlaZEZvM0lnY1JxS1d4Qk03",
+          "abgerufen": "2026-12-17T12:36:16.946Z",
+          "sha256": "4298d1b24d35cd77115f2bea6bbd8b4aa0878900615703d259f4bb5892ae8e92",
+          "mime": "application/pdf",
+          "bytes": 3360956,
+          "archivpfad": "archiv/cb/cbbed0345c348cb044a4dcb2f4321f1cc1f345068af8e7bc27c397a1165b2a95.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "cbbed0345c348cb044a4dcb2f4321f1cc1f345068af8e7bc27c397a1165b2a95"
+          }
+        },
+        "seite": 8,
+        "zitat": "Gewerbesteuer 425 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03155012",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.uslar.de/downloads/datei/MzkwYjRiMzE1YzE2ZWUxYVExMlh4SG5EMUoxOVJoZnprYnpKK29rMGk4UXJsT0h4bXB3TUFZc3NFcC9NUGRQaFFTeG90SWRySnBtQXVSZ01IK2dGMVNBamVITEF2VDd2bDErYVRDdGpGRGN4bXBEOWxBOWc5a3FUaVQrSXhHZGkyaE1YN1psUXFRTTVIdEwzSXkwcTNhWnNlUVBLUFBJY2ZpMlFEZz09",
+          "abgerufen": "2026-12-17T12:35:54.303Z",
+          "sha256": "811a3e0ff3ee01d011004c9d09dd796561565cd838619e6e152667e2e819f1e7",
+          "mime": "application/pdf",
+          "bytes": 12717,
+          "archivpfad": "archiv/81/811a3e0ff3ee01d011004c9d09dd796561565cd838619e6e152667e2e819f1e7.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03155012",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 425,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.uslar.de/downloads/datei/ZDY5YjE1ZDFjYjg0OWI4OXZjOWV3Q2lPeVIxRHV4U3hJWklPUWNhQjVQbDNBcVRtRjkybmhpK2Nxa3ZqZ0V1RFNUc2JuaUt4b2V6RmNuOVZKUnVIMkhSMDUxQWxhbStTODViZjJQRko0MVhrZDJVNW1MOVByUmI3ajVjb3VtdFlaZEZvM0lnY1JxS1d4Qk03",
+          "abgerufen": "2026-12-17T12:36:16.946Z",
+          "sha256": "4298d1b24d35cd77115f2bea6bbd8b4aa0878900615703d259f4bb5892ae8e92",
+          "mime": "application/pdf",
+          "bytes": 3360956,
+          "archivpfad": "archiv/cb/cbbed0345c348cb044a4dcb2f4321f1cc1f345068af8e7bc27c397a1165b2a95.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "cbbed0345c348cb044a4dcb2f4321f1cc1f345068af8e7bc27c397a1165b2a95"
+          }
+        },
+        "seite": 8,
+        "zitat": "Grundsteuer A) 425 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03155012",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 485,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.uslar.de/downloads/datei/MzkwYjRiMzE1YzE2ZWUxYVExMlh4SG5EMUoxOVJoZnprYnpKK29rMGk4UXJsT0h4bXB3TUFZc3NFcC9NUGRQaFFTeG90SWRySnBtQXVSZ01IK2dGMVNBamVITEF2VDd2bDErYVRDdGpGRGN4bXBEOWxBOWc5a3FUaVQrSXhHZGkyaE1YN1psUXFRTTVIdEwzSXkwcTNhWnNlUVBLUFBJY2ZpMlFEZz09",
+          "abgerufen": "2026-12-17T12:35:54.303Z",
+          "sha256": "811a3e0ff3ee01d011004c9d09dd796561565cd838619e6e152667e2e819f1e7",
+          "mime": "application/pdf",
+          "bytes": 12717,
+          "archivpfad": "archiv/81/811a3e0ff3ee01d011004c9d09dd796561565cd838619e6e152667e2e819f1e7.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 485 v. H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03155012",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 425,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.uslar.de/downloads/datei/ZDY5YjE1ZDFjYjg0OWI4OXZjOWV3Q2lPeVIxRHV4U3hJWklPUWNhQjVQbDNBcVRtRjkybmhpK2Nxa3ZqZ0V1RFNUc2JuaUt4b2V6RmNuOVZKUnVIMkhSMDUxQWxhbStTODViZjJQRko0MVhrZDJVNW1MOVByUmI3ajVjb3VtdFlaZEZvM0lnY1JxS1d4Qk03",
+          "abgerufen": "2026-12-17T12:36:16.946Z",
+          "sha256": "4298d1b24d35cd77115f2bea6bbd8b4aa0878900615703d259f4bb5892ae8e92",
+          "mime": "application/pdf",
+          "bytes": 3360956,
+          "archivpfad": "archiv/cb/cbbed0345c348cb044a4dcb2f4321f1cc1f345068af8e7bc27c397a1165b2a95.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "cbbed0345c348cb044a4dcb2f4321f1cc1f345068af8e7bc27c397a1165b2a95"
+          }
+        },
+        "seite": 8,
+        "zitat": "(Grundsteuer B) 425 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03155012",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 275,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.uslar.de/downloads/datei/MzkwYjRiMzE1YzE2ZWUxYVExMlh4SG5EMUoxOVJoZnprYnpKK29rMGk4UXJsT0h4bXB3TUFZc3NFcC9NUGRQaFFTeG90SWRySnBtQXVSZ01IK2dGMVNBamVITEF2VDd2bDErYVRDdGpGRGN4bXBEOWxBOWc5a3FUaVQrSXhHZGkyaE1YN1psUXFRTTVIdEwzSXkwcTNhWnNlUVBLUFBJY2ZpMlFEZz09",
+          "abgerufen": "2026-12-17T12:35:54.303Z",
+          "sha256": "811a3e0ff3ee01d011004c9d09dd796561565cd838619e6e152667e2e819f1e7",
+          "mime": "application/pdf",
+          "bytes": 12717,
+          "archivpfad": "archiv/81/811a3e0ff3ee01d011004c9d09dd796561565cd838619e6e152667e2e819f1e7.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 275 v. H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.uslar.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.uslar.de/downloads/datei/MzkwYjRiMzE1YzE2ZWUxYVExMlh4SG5EMUoxOVJoZnprYnpKK29rMGk4UXJsT0h4bXB3TUFZc3NFcC9NUGRQaFFTeG90SWRySnBtQXVSZ01IK2dGMVNBamVITEF2VDd2bDErYVRDdGpGRGN4bXBEOWxBOWc5a3FUaVQrSXhHZGkyaE1YN1psUXFRTTVIdEwzSXkwcTNhWnNlUVBLUFBJY2ZpMlFEZz09",
+      "ergebnis": "Regel: GrSt B 2025: 275"
+    },
+    {
+      "url": "https://www.uslar.de/downloads/datei/MDE4MjhmODQ3YzM4YzkzOXB3LzVJWVd2RktVWlRUMzJDelV5NXNHTzdqMW9LVmRZaklMODVXOVo4SSsvUWZCb0x0Vmt0eHgyWXFyYW43cTd1RzZGeERXOUZuVTY4WGpqczN6R3lIbHYwQVdoVDV2TjVkYnAvVHI5RTEzdmJzSnh1RTFIdUEybU5DdzFCYTlm",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.uslar.de/downloads/datei/ZWRkYWY1OWRkMjBlMjQwY2NPVWVaTGNUY29MMWtwdUd5enYzeUlDZzNVSDIvRlJNUVp0L05lZjZrdWkvazl5WTlPcU9LZDNmVWRhY3pWTjdVWXlwbjZFWVVmR1N1d011d2dISEpVbDJKbHA3b0J6UmxmS1UxZnNRZzBDcE9PQ0dTU1MvdUZ0bUg3ejZxU29JSEF6TFQ2VWQ1bjVMR3V0WlUxeWlWZz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.uslar.de/downloads/datei/NGFhMmExYjk1MzYyZTViYzVGOFRZZXljemdFL2tJK1NhRmZ0ai9HRXdCOGlCYVVCdTJrWm5tSENFMEJmWHlIYTF1Y2xGdXcvVFh6clIwQzhYTXhwMkQ4a1FqczJWcXB2RGVnejc2bkMwSFdLVTJOenBCYjArNk9uS3FOWXlsV05EeThyaHhxUHBOcnNOSDlr",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.uslar.de/downloads/datei/ZThhZTI1MGVkOTJjMzI1ZU5SdmpXbHNQckh0c1JTYWZ6Z1hrWE9HdkM0dnZCem12Sy9yalliMnB0amNiTTFuZHora3VudElkSUlveFlhd2c2SE9FaTBvSXpTS1NYMmJ0YWZyTGZQdlZIeEJZemFlZXNiOTE5bUhtdldqS1lmcFg0RnlGWDFDYnorWHZhdjBh",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.uslar.de/downloads/datei/ODk3MTFlZTc1YjEzZGFkNTRibk12VmliTUVDeVNSZ0J0NTRCY1Q3Ry9Bc3J1cndwMkthSjFJMDU3T0FadUF5WDhQZm13NXpyMUVWMzNWOVlnQmFybmxrL094dWhyd2tZczA2TVZzR1V3NklqU1VWdnVVaWh6aUZ0ajJMcllJMTVQVUszSW80SUhpd3EzK2gv",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.uslar.de/downloads/datei/ZDQxNzFlYjBmNGE3NTkxNThpcFpIRkRFMmVkZWxGczFaVVdvOUZwdWpYTnJXM0ZubUhCL0hWeW90c0NPUXRxbndXaUZMeFM5VU4yRDNkdS9tSlhMQmhyaVdzYzJ4WUN6aVZDZFliM2xtdkVqemFSNXVNU2JwVjN2RERFTmg4clVzazJ4dmFMa0tQbWtsenQ0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.uslar.de/downloads/datei/ZDY5YjE1ZDFjYjg0OWI4OXZjOWV3Q2lPeVIxRHV4U3hJWklPUWNhQjVQbDNBcVRtRjkybmhpK2Nxa3ZqZ0V1RFNUc2JuaUt4b2V6RmNuOVZKUnVIMkhSMDUxQWxhbStTODViZjJQRko0MVhrZDJVNW1MOVByUmI3ajVjb3VtdFlaZEZvM0lnY1JxS1d4Qk03",
+      "ergebnis": "Regel: GrSt B 2021: 425"
+    },
+    {
+      "url": "https://www.uslar.de/downloads/datei/NjU0ODQ5NGVkY2NiYWIzOTIwZTMvZ2tNd2VkUXFVQXNWK2g0YmF1VW5zMXIvYmVtaUZmQ2gvQXZXYzE5N1Y2b3ZoakhHS3IwUVFsWmwzM0pIUEhuVXJuVUhQODlvQWhVZHQ3T1lFYi83d3NWVWFDelJWNkZhbjlpV3NWOVVraGZ6aUpUV2NCZjBUUExmRG1T",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.uslar.de/downloads/datei/Yjc3YjRlYWY4MDBhN2RjZmtUMS9YUW5VN0xaano3d0RLTWpsTUZyYkFoeGpPUktZNlF4dVBwWW9Vd2JPaUQ5R241Kyt6Q2tNMmhFU1BWM0l1aEZBeTBUZzhQcFRkNnpjYjBXKy9tdXJHL1pNMmtDQyt2dldUUm42YVdycHFXcHpJQmdWK1JXVThyYmc5TURH",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.uslar.de/downloads/datei/YmFjYzIxYzE4OTIzYmFjNXJaQWdHbjFsS1FJWHl6akhJeThSajVOMmF3RXlRU0ZianVYQWFsVEd1OUxvRXpuMjBoUUxVOTJodElrZ3VLTTk0amdaSHRYS1dqT0lkN0crRUxBVkFKOVlqaTJneDVxdFJud1FpbmZGSEN3T0NHWi8vazIyaS9zRFpOM3ZyNlp2bm1veG1CZVpBMC9hQ21QZlpjc2dWZz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.uslar.de/downloads/datei/YWQ5MzYwNzJmZTY5MWU0M2xVOUhNVXQ4YzVSa2VYa3dXd0Y1SjlhcGtZaGZrdW9JUkZxRkZTN01WdWY4NEk4NmZhWjRmL1JkcXAwNm1BZzRrUlNNaWRDZUFFV0M3ZHpqM3EwUmxkMXRrTDdidnFhaE1RV0NGL0srWTloWWMvMXNzN2tJMnliaVBDS2R0R0lEdmtVWkxMVGQ2elRuWVh6NWgzQ242TUE5dm9IT2tVSGdORG1Ia0thb2RLbz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.uslar.de/downloads/datei/NGMwNzdhMWJjYzFjYzMxNVBHOUY0SUZrSExZTjg2T0FHY2tYSlBnaGZhRVBHN1pDdkRyS0tNZnVScXF6dFBiblBJeEJvNzQwUy9mZmk1WmgwNTJYUSt0Vm4xODZvTlpqYVdaMmdKd1ZNWHA4dld5aDZCendGVFdPV2FkLzI5dnQ0UElqelVrT25teWMxM3l1SFdGdUd6N29KMkxYeE1SOWFDbytTQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.uslar.de/downloads/datei/OGU1NzUxZTk5N2VjMzNmZm9aclVGOTBEZWxVd3VCd0pFdGg5bE9nVk1ia1F5UmdCVmhsZUgxOHk4Q21Xc3hNN3R2eVhFendKcGw2ZjR3OTNacUFnZ2NNcFhBc0hFRkhpRVErcUUyNGQwVU1QR1RiYklMOTVjMUlCUkhVQ0NwNWY5clBGYVhzT1QyV1h1MUdJ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.uslar.de/downloads/datei/NjE0ZjFhNzYwMTYwYmNkZG1NWjNYTTh2Z0NwQWRyaS8wOWlES1FqcjNDaFVlY0NHanVTRVFmcGcvV25GSXNhSjdjOHNrcXN1bG1YTXJzM0FOSXRmaG1YZG5Kb2JvN0hxZXVseDlONk11SllsUUwwWDluWURyY3dJWTZlcURFR1ZDVW02Z21ELzRjNUpvRm43",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:36:26.474Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 425
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 275
+    }
+  ]
+}
