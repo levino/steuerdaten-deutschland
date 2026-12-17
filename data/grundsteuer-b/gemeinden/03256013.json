@@ -1,0 +1,78 @@
+{
+  "gemeinde": {
+    "ags": "03256013",
+    "name": "Hilgermissen",
+    "landkreis": "Nienburg (Weser)"
+  },
+  "websites": [
+    "http://www.hilgermissen.de",
+    "http://www.hoya-weser.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.hilgermissen.de",
+      "ergebnis": "2 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.hoya-weser.de/",
+      "ergebnis": "1 PDF-Kandidaten"
+    },
+    {
+      "url": "https://hilgermissen.eu/joomla/images/dokumente/Termine_Doerpsverein_2027.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://hilgermissen.eu/joomla/_custom_php_/pdf-viewer/web/viewer.html?file=%2Fjoomla%2Fimages%2Fdokumente%2FTermine_Doerpsverein_2027.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.grafschaft-hoya.de/medien/dokumente/telefonverzeichnis_samtgemeinde_grafschaft_hoya_stand_01_dezember_2026.pdf?20261207100426",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:46:23.342Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 170
+    }
+  ]
+}

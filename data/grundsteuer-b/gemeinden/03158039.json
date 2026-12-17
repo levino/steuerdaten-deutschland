@@ -1,0 +1,200 @@
+{
+  "gemeinde": {
+    "ags": "03158039",
+    "name": "Schladen-Werla",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "https://www.schladen-werla.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03158039",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schladen-werla.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Schladen_Werla_f%C3%BCr_das_Haushaltsjahr_2026.PDF?ObjSvrID=3806&ObjID=145&ObjLa=1&Ext=PDF&WTR=1&_ts=1776849963",
+          "abgerufen": "2026-12-17T12:37:50.675Z",
+          "sha256": "ca9edc331f368987b6a007ae5e1e0231a76d2cf688d7ac03ea7d44709710de76",
+          "mime": "application/pdf",
+          "bytes": 5532330,
+          "archivpfad": "archiv/ed/ed8fcf0e8fe3ad327c9d681ea21757784dd0dc11fce49c981b8b6d5492ac5009.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "ed8fcf0e8fe3ad327c9d681ea21757784dd0dc11fce49c981b8b6d5492ac5009"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158039",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 470,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schladen-werla.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Schladen_Werla_f%C3%BCr_das_Haushaltsjahr_2026.PDF?ObjSvrID=3806&ObjID=145&ObjLa=1&Ext=PDF&WTR=1&_ts=1776849963",
+          "abgerufen": "2026-12-17T12:37:50.675Z",
+          "sha256": "ca9edc331f368987b6a007ae5e1e0231a76d2cf688d7ac03ea7d44709710de76",
+          "mime": "application/pdf",
+          "bytes": 5532330,
+          "archivpfad": "archiv/ed/ed8fcf0e8fe3ad327c9d681ea21757784dd0dc11fce49c981b8b6d5492ac5009.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "ed8fcf0e8fe3ad327c9d681ea21757784dd0dc11fce49c981b8b6d5492ac5009"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 470 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158039",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 470,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.schladen-werla.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Schladen_Werla_f%C3%BCr_das_Haushaltsjahr_2026.PDF?ObjSvrID=3806&ObjID=145&ObjLa=1&Ext=PDF&WTR=1&_ts=1776849963",
+          "abgerufen": "2026-12-17T12:37:50.675Z",
+          "sha256": "ca9edc331f368987b6a007ae5e1e0231a76d2cf688d7ac03ea7d44709710de76",
+          "mime": "application/pdf",
+          "bytes": 5532330,
+          "archivpfad": "archiv/ed/ed8fcf0e8fe3ad327c9d681ea21757784dd0dc11fce49c981b8b6d5492ac5009.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "ed8fcf0e8fe3ad327c9d681ea21757784dd0dc11fce49c981b8b6d5492ac5009"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 470 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.schladen-werla.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.schladen-werla.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Schladen_Werla_f%C3%BCr_das_Haushaltsjahr_2026.PDF?ObjSvrID=3806&ObjID=145&ObjLa=1&Ext=PDF&WTR=1&_ts=1776849963",
+      "ergebnis": "Regel: GrSt B 2025: 470"
+    },
+    {
+      "url": "https://www.schladen-werla.de/PDF/Bekanntmachung_zur_Kommunalwahl_2026_Wahlergebnis_Rat_der_Gemeinde_Schladen_Werla.PDF?ObjSvrID=3806&ObjID=458&ObjLa=1&Ext=PDF&WTR=1&_ts=1789722756",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schladen-werla.de/PDF/Bekanntmachung_zur_Kommunalwahl_2026_Wahlergebnis_Ortsrat_Schladen_der_Gemeinde_Schladen_Werla.PDF?ObjSvrID=3806&ObjID=459&ObjLa=1&Ext=PDF&WTR=1&_ts=1789722690",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schladen-werla.de/PDF/Bekanntmachung_zur_Kommunalwahl_2026_Wahlergebnis_Ortsrat_Stadt_Hornburg_der_Gemeinde_Schladen_Werla.PDF?ObjSvrID=3806&ObjID=461&ObjLa=1&Ext=PDF&WTR=1&_ts=1789722670",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schladen-werla.de/PDF/Bekanntmachung_zur_Kommunalwahl_2026_Wahlergebnis_Ortsrat_Gielde_der_Gemeinde_Schladen_Werla.PDF?ObjSvrID=3806&ObjID=462&ObjLa=1&Ext=PDF&WTR=1&_ts=1789722659",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schladen-werla.de/PDF/Bekanntmachung_zur_Kommunalwahl_2026_Wahlergebnis_Ortsrat_Werlaburgdorf_der_Gemeinde_Schladen_Werla.PDF?ObjSvrID=3806&ObjID=460&ObjLa=1&Ext=PDF&WTR=1&_ts=1789722680",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schladen-werla.de/PDF/Wahlbekanntmachung_zur_Kommunalwahl_2026.PDF?ObjSvrID=3806&ObjID=451&ObjLa=1&Ext=PDF&WTR=1&_ts=1787640279",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schladen-werla.de/PDF/%C3%96ffentliche_Bekanntmachung_des_Landkreis_Wolfenb%C3%BCttel_Ergebnis_zur_Wahl_der_Landr%C3%A4tin_oder_des_Landrats_im_Landkreis_Wolfenb%C3%BCttel_am13_09_2026.PDF?ObjSvrID=3806&ObjID=455&ObjLa=1&Ext=PDF&WTR=1&_ts=1789722938",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.schladen-werla.de/PDF/Wahlbekanntmachung_zur_Stichwahl_des_der_Landr%C3%A4tin_oder_des_Landrates_am_27_09_2026.PDF?ObjSvrID=3806&ObjID=456&ObjLa=1&Ext=PDF&WTR=1&_ts=1789722929",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schladen-werla.de/PDF/Bekanntmachung_Wahlleitung_f%C3%BCr_die_Gemeinde_Schladen_Werla.PDF?ObjSvrID=3806&ObjID=376&ObjLa=1&Ext=PDF&WTR=1&_ts=1773658618",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schladen-werla.de/PDF/Wahlbekanntmachung_f%C3%BCr_die_Wahl_des_Rates_und_der_Ortsr%C3%A4te_in_der_Gemeinde_Schladen_Werla.PDF?ObjSvrID=3806&ObjID=383&ObjLa=1&Ext=PDF&WTR=1&_ts=1774948693",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schladen-werla.de/PDF/Bekanntmachung_Zusammensetzung_Wahlausschuss.PDF?ObjSvrID=3806&ObjID=439&ObjLa=1&Ext=PDF&WTR=1&_ts=1783576597",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schladen-werla.de/PDF/Wahlbekanntmachung_Sitzung_des_Gemeindewahlausschusses.PDF?ObjSvrID=3806&ObjID=438&ObjLa=1&Ext=PDF&WTR=1&_ts=1783576419",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schladen-werla.de/PDF/Bekanntmachung_Recht_zur_Einsichtnahme_in_die_W%C3%A4hlerverzeichnisse.PDF?ObjSvrID=3806&ObjID=449&ObjLa=1&Ext=PDF&WTR=1&_ts=1787640186",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.schladen-werla.de/PDF/Bekanntmachung_%C3%BCber_die_zugelassenen_Wahlvorschl%C3%A4ge_der_Gemeinde_Schladen_Werla.PDF?ObjSvrID=3806&ObjID=447&ObjLa=1&Ext=PDF&WTR=1&_ts=1787641944",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:37:56.551Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 470
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 470
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 470
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 470
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 470
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "gemeinde": {
+    "ags": "03357021",
+    "name": "Heeslingen",
+    "landkreis": "Rotenburg (Wümme)"
+  },
+  "websites": [
+    "http://www.heeslingen.de",
+    "https://www.zeven.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03357021",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.heeslingen.de/city_info/display/dokument/show.cfm?region_id=9&id=2684",
+          "abgerufen": "2026-12-17T12:59:46.956Z",
+          "sha256": "b3ecfdb2deda110c8ebce8dad273bd7aafbeee98574321e41eade72174b4229a",
+          "mime": "application/pdf",
+          "bytes": 10930,
+          "archivpfad": "archiv/b3/b3ecfdb2deda110c8ebce8dad273bd7aafbeee98574321e41eade72174b4229a.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 410 v.H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03357021",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.heeslingen.de/city_info/display/dokument/show.cfm?region_id=9&id=2684",
+          "abgerufen": "2026-12-17T12:59:46.956Z",
+          "sha256": "b3ecfdb2deda110c8ebce8dad273bd7aafbeee98574321e41eade72174b4229a",
+          "mime": "application/pdf",
+          "bytes": 10930,
+          "archivpfad": "archiv/b3/b3ecfdb2deda110c8ebce8dad273bd7aafbeee98574321e41eade72174b4229a.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 430 v.H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03357021",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.heeslingen.de/city_info/display/dokument/show.cfm?region_id=9&id=2684",
+          "abgerufen": "2026-12-17T12:59:46.956Z",
+          "sha256": "b3ecfdb2deda110c8ebce8dad273bd7aafbeee98574321e41eade72174b4229a",
+          "mime": "application/pdf",
+          "bytes": 10930,
+          "archivpfad": "archiv/b3/b3ecfdb2deda110c8ebce8dad273bd7aafbeee98574321e41eade72174b4229a.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 310 v.H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.heeslingen.de",
+      "ergebnis": "1 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.zeven.de/",
+      "ergebnis": "1 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.heeslingen.de/city_info/display/dokument/show.cfm?region_id=9&id=2684",
+      "ergebnis": "Regel: GrSt B 2025: 310"
+    },
+    {
+      "url": "https://www.zeven.de/city_info/display/dokument/show.cfm?region_id=5&id=2684",
+      "ergebnis": "Regel: GrSt B 2025: 310"
+    }
+  ],
+  "lauf": "2026-12-17T12:59:47.691Z",
+  "abgleich": [
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 310
+    },
+    {
+      "jahr": 2026,
+      "status": "unbelegt",
+      "erwartet": 310
+    }
+  ]
+}

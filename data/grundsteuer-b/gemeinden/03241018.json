@@ -1,0 +1,182 @@
+{
+  "gemeinde": {
+    "ags": "03241018",
+    "name": "Uetze",
+    "landkreis": "Region Hannover"
+  },
+  "websites": [
+    "https://www.uetze.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03241018",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.uetze.de/downloads/datei/MTM1MjUxYjg1MjllNjgyOWhEQmNIWmZ3eU10SGFZWXExK1VjK0hWQVFOc0JNbWhheHVsek9qVlgzaWFiV3dpNnlEcTUyaXN4ajdrT0tka1pOUytIV0JGVXdIS2x0bmhUazlId2FCemZHZ25Rbm9MWlYrbDNuenlWU3NEQWVJcmZrVU0wUWNHZjRVMlBXSHZl",
+          "abgerufen": "2026-12-17T12:42:03.800Z",
+          "sha256": "47fdc03e7f38ad2fc4d7fd5b1397d0eee88b0c5b43a3e1fc299fd02e994fcf9f",
+          "mime": "application/pdf",
+          "bytes": 108006,
+          "archivpfad": "archiv/47/47fdc03e7f38ad2fc4d7fd5b1397d0eee88b0c5b43a3e1fc299fd02e994fcf9f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03241018",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 385,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.uetze.de/downloads/datei/MTM1MjUxYjg1MjllNjgyOWhEQmNIWmZ3eU10SGFZWXExK1VjK0hWQVFOc0JNbWhheHVsek9qVlgzaWFiV3dpNnlEcTUyaXN4ajdrT0tka1pOUytIV0JGVXdIS2x0bmhUazlId2FCemZHZ25Rbm9MWlYrbDNuenlWU3NEQWVJcmZrVU0wUWNHZjRVMlBXSHZl",
+          "abgerufen": "2026-12-17T12:42:03.800Z",
+          "sha256": "47fdc03e7f38ad2fc4d7fd5b1397d0eee88b0c5b43a3e1fc299fd02e994fcf9f",
+          "mime": "application/pdf",
+          "bytes": 108006,
+          "archivpfad": "archiv/47/47fdc03e7f38ad2fc4d7fd5b1397d0eee88b0c5b43a3e1fc299fd02e994fcf9f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 385 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03241018",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 385,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.uetze.de/downloads/datei/MTM1MjUxYjg1MjllNjgyOWhEQmNIWmZ3eU10SGFZWXExK1VjK0hWQVFOc0JNbWhheHVsek9qVlgzaWFiV3dpNnlEcTUyaXN4ajdrT0tka1pOUytIV0JGVXdIS2x0bmhUazlId2FCemZHZ25Rbm9MWlYrbDNuenlWU3NEQWVJcmZrVU0wUWNHZjRVMlBXSHZl",
+          "abgerufen": "2026-12-17T12:42:03.800Z",
+          "sha256": "47fdc03e7f38ad2fc4d7fd5b1397d0eee88b0c5b43a3e1fc299fd02e994fcf9f",
+          "mime": "application/pdf",
+          "bytes": 108006,
+          "archivpfad": "archiv/47/47fdc03e7f38ad2fc4d7fd5b1397d0eee88b0c5b43a3e1fc299fd02e994fcf9f.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 385 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.uetze.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.uetze.de/downloads/datei/MTM1MjUxYjg1MjllNjgyOWhEQmNIWmZ3eU10SGFZWXExK1VjK0hWQVFOc0JNbWhheHVsek9qVlgzaWFiV3dpNnlEcTUyaXN4ajdrT0tka1pOUytIV0JGVXdIS2x0bmhUazlId2FCemZHZ25Rbm9MWlYrbDNuenlWU3NEQWVJcmZrVU0wUWNHZjRVMlBXSHZl",
+      "ergebnis": "Regel: GrSt B 2025: 385"
+    },
+    {
+      "url": "https://www.uetze.de/downloads/datei/MzdkNGY1NmMwN2Y0MjdmYjVNVmhaRE91dkYzYzc1bnlIY1BqWnA3R1Q2OE4vaVJDdUhlMUlkeGJYRElsWHFYWi84dVlscnM0c3hmc1lNMDR5dnZHNlY0MThSUVNVVjI5NWI2SDJrY2dLem1YaXJjUklCTEg4Q29zNFZFTjQ5TkltRWF3cldVTmhxVlhwdWZNQW1jTkRUTmk3MnVkbkdVazBFa3RYUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.uetze.de/downloads/datei/MzhkMDdkNjk2OWQ1Mjc0Y3g2aXRxSzhPNmx3UlF4dDNVT2M3dkdsY3Z4a2hHQUswR0xTS2F3RStiWU10ZHJTRE44NWN5a2k3T2JPbzF6RnhadTAzUUhmSjdCZEFsRFh3NEZtTDJqb3RsRUlXbDRLaCtGbkxGeGRqY0VFPQ",
+      "ergebnis": "Fehler: The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.uetze.de/downloads/datei/MzgxM2FkYjc2NGFlOThkNkNabHFGbnluNS9QRituSHI1ZENPc3YrSnMrWno3VnZRcVd1WG9pMmhxcGd3VER2a3V2M29uQWtXV05NcGdueGNtbVA3a0U2YXdKQ3pYcVBWUkFOcXBCNzRhYmVNYWlOUGVrK2JmbGszM040NkdLNWIwem5PVnRRejA2TFJ0a0VuWUcxekZ3L1lVbndyeVVWdFV3SFRtUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.uetze.de/downloads/datei/YWFiZDcyOGQ4MWY2YzNkY01HeEJ0WnBITDVTNkdOd0hMbmxDaWlCT0dSZ0JyTFdIdy9JUnhjWlBsQWZDSE9vTDB3S2NtaUxxK00yU1NSVjFNUCtUWFlTLzc5Zm9iU0tlWFdFS2JmVDFNV1FjbWh2TW5aeXRZWUE2RXE5ZVJkZHpqNThwNm5kcjBTKzlvSmZB",
+      "ergebnis": "Regel: GrSt B 2009: mehrdeutig"
+    },
+    {
+      "url": "https://www.uetze.de/downloads/datei/N2I4M2ZiMzgzNmZiNTRlNm9nUjdIeWpYVHFSTlRlanlGRERNWEFoNnI1YStmZm5qWi8xUDdNVURLWWFDQ2pSOVphem55bzhTb01odGFWVzZEWHN3ZkxDN0trQ2hjb0pwcG00bXBGVWt4QlhncW5VQnVmdmdDNS9nMHplcEhCTWlLWlVoRmJqdGsvdC83b0NSRlJ2Y3lwUURLOWhiMUgvQm96L21uWFNLR09EekFrYnUxY0wrNllVMUIyTG1ObGZBSUJkWmRQOHIyeE9rZGd6Tg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.uetze.de/medien/dokumente/oeffentliche_bekanntmachung_tennet_onil_380_kv_kruemmel_wahle_kampfmittelsondierung.pdf?20260727080303",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.uetze.de/medien/dokumente/250728_p25213_a380_aushang_kartierung_su_d_dina4.pdf?20250806102342",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.uetze.de/medien/dokumente/oeb_feststellung_der_wertermittlungsergebnisse__1__.pdf?20240208090451",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.uetze.de/downloads/datei/NGYzOGU0ZDIwMTBmZGQzNC94b1UvTnpFUHNBc0FHbkJ0MGM1RmpKQ2ROcE4vUEVOUFowb29WV1Zqb1hmdGdKaXBpS29CZG9xQUJCb3FmZGRnK3djOXBtc0pGdUgza0FKR0VmUnBLNVl1TTN0RzNTdTZlbVRVcHk3RHMxcXI1RGZHdkhLVUQ2S1FMNmRwZzRIQzM2WmxieGtHNXozYmZwY2RuK29ISkZZM2U1Z3JRMTJ5TG9IRHJsYThpQzRvREZKV2YrMlBrelIwYVNtVzZ1dg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.uetze.de/downloads/datei/NTFjMzQ0ZTQ3OTNiYTJiM2I4eENvS0dzd1FLdU9YN0hScjVYTnhBSkFFUjRHUy9NNUxaQWpMdU1iZCtOZXZ4Y1JXNEFONFN5VDhyWWhZc0VHRnE0MWVrNkkrYXZMUUg2Y2UzaVZBT3JNSndlbHNaTmYyVWRIYVJZSTFIVytQUk9LSzV3alQ2QU1TQmdweVM3QlhwL2l1R0N0T2JpOVcrRWNSUmdVOWN4M3hsckdvemx2SXFKbHBDRUQ5ZkRnM01UTFZIRzBqL1pWYTRJdjF4Rg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.uetze.de/downloads/datei/OTJhOGI5OGI4YjRhODQwMG1UcUJMb1RHdVU2N1d3OC9NU2tsTTJ6M0FEbUJKL2NtRzBYa0VaS2c5ZVJlZFNRSUl0MmQ0cHVRMjhtaFRiYnhvRWhmdVlOYXNzT3hsZzdiT3ZpUlJ0cndVUjFWQkVCVFJkZmhZTFM5dlpFPQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.uetze.de/downloads/datei/NWJmMWE1OGYzNTA0ZDdmN0VkbXMwdXY0TDB2R3NpWHBla1FNMVp4NVUrV2lVQjhBaUhsbyttcFcrZ210alc4eHZ5OHVaVHpKd3owWFpvWWFwN096QzhPU0wrMFN2RUxvazl6d1VFVlY1UTVpTnpXSk9ackpndENOeXRqNC9pRXJQTnhvQlhPTEtleEJnd0RiSitKL3h3K3R5aC9BTjVid21zWE51QT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.uetze.de/downloads/datei/NGIxMmIzNTYwZDQ4ZmNiNnFTWG9IWkUzUkdSUVdUM3N6WUQ1bDFlWGxsaHgyMmt5RUcvemR2RW5qZlV2cFN5TTQ0UWgvK25YcmJJeko5THcvV2U4NXArTFpUZHUyREM5Q2FKcXVJK2lGU3dSL1F2NFZoQkUyWGxEbkc1U2RkZEl2b2E4M2ZFUTM4bjlzTmNv",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.uetze.de/downloads/datei/MzcyZjRjZDljYjIyMWFhZVZ4VDV5V2ViejN5SW94QnUzOTNCSkFVNGtocFpQK2g1U1NPMXU4MzVHRDBrSUhMaTRoZlQ3aXRZUDhqMkYvUVNtL2V3WnNZekxnL2hJcllIM0hhbFR2ckVhMTVNNm5CeW55WDFNamNlQ2lBclRna0FUV1RZN1FnZkUxZ3JWSGhhQlpQbWFlc3MrbGtBY08wamc1cGFnSG41ZTZyd0Jtc3NNTDh2bUhxbWFuaTEwaFVxRXlCNkE2OGppWEg3RXFkQQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:43:17.790Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 505
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 505
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 505
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 505
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 515
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 515
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 515
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 385
+    }
+  ]
+}

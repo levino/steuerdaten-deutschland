@@ -1,0 +1,182 @@
+{
+  "gemeinde": {
+    "ags": "03241015",
+    "name": "Seelze",
+    "landkreis": "Region Hannover"
+  },
+  "websites": [
+    "https://www.seelze.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03241015",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seelze.de/downloads/datei/YzI3MmRlY2Q2OTljZTI2OW9ZaHBFNjgzbWtKeE5XbTBQTnA1Mm52R2R5Y3RuOFoyWlQ5bEJ2ekFuYzRSY0JuSUEwTWt5eVNHSDcvbERXUW94VmpMb3pabktoQlpBbEhiNGFGbzhBVGpPK3lqYjl5V1lFckNzVFpzcmdHTHYwdmhuU1hCeCtOSEtYbTgyaWM3Z241ZG80eFo0MkpvT3N4VWlqR0ZHdz09",
+          "abgerufen": "2026-12-17T12:41:49.528Z",
+          "sha256": "c027f48c3d86000cece6bfe2c6086ec8243000787002a75b55f1bc33d899dc2a",
+          "mime": "application/pdf",
+          "bytes": 271313,
+          "archivpfad": "archiv/c0/c027f48c3d86000cece6bfe2c6086ec8243000787002a75b55f1bc33d899dc2a.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 500 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03241015",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 900,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seelze.de/downloads/datei/YzI3MmRlY2Q2OTljZTI2OW9ZaHBFNjgzbWtKeE5XbTBQTnA1Mm52R2R5Y3RuOFoyWlQ5bEJ2ekFuYzRSY0JuSUEwTWt5eVNHSDcvbERXUW94VmpMb3pabktoQlpBbEhiNGFGbzhBVGpPK3lqYjl5V1lFckNzVFpzcmdHTHYwdmhuU1hCeCtOSEtYbTgyaWM3Z241ZG80eFo0MkpvT3N4VWlqR0ZHdz09",
+          "abgerufen": "2026-12-17T12:41:49.528Z",
+          "sha256": "c027f48c3d86000cece6bfe2c6086ec8243000787002a75b55f1bc33d899dc2a",
+          "mime": "application/pdf",
+          "bytes": 271313,
+          "archivpfad": "archiv/c0/c027f48c3d86000cece6bfe2c6086ec8243000787002a75b55f1bc33d899dc2a.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 900 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03241015",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 900,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.seelze.de/downloads/datei/YzI3MmRlY2Q2OTljZTI2OW9ZaHBFNjgzbWtKeE5XbTBQTnA1Mm52R2R5Y3RuOFoyWlQ5bEJ2ekFuYzRSY0JuSUEwTWt5eVNHSDcvbERXUW94VmpMb3pabktoQlpBbEhiNGFGbzhBVGpPK3lqYjl5V1lFckNzVFpzcmdHTHYwdmhuU1hCeCtOSEtYbTgyaWM3Z241ZG80eFo0MkpvT3N4VWlqR0ZHdz09",
+          "abgerufen": "2026-12-17T12:41:49.528Z",
+          "sha256": "c027f48c3d86000cece6bfe2c6086ec8243000787002a75b55f1bc33d899dc2a",
+          "mime": "application/pdf",
+          "bytes": 271313,
+          "archivpfad": "archiv/c0/c027f48c3d86000cece6bfe2c6086ec8243000787002a75b55f1bc33d899dc2a.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 900 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.seelze.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.seelze.de/downloads/datei/OWE3MmY2Njk5YmI5ZjBiNDFvYjlpYTVNc2hiYldpSjFheS80ZzlIZmxPcmVnRzRod2U5MkRuY2F4UXpta3lQNi9WTUtmeVhDYndteXF0RTNQeVcxRHp1RVZFMEJrVWhPeTB5cnVDOGN2WEtNdVUrVjNaU0c2NGNLenBwOGJCaXBUL1JyZ3BvV3daOER0aVd6aDBSYWRTVXZTVkRlUVlBQktJUUppaXpQbGp3QW00blg2TzhIMFNaTnFuMXdvTVY3RG5za1JNZkNIbXVBWXdCdU5pY0hId0ZZTWRWdk04VHBPMmFVVzFyYy9YSEorK0ozVDBKVXZyc3NqdUhmUFZZeHFyVDlTdmNJc2FQTEgxanc",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.seelze.de/downloads/datei/YzI3MmRlY2Q2OTljZTI2OW9ZaHBFNjgzbWtKeE5XbTBQTnA1Mm52R2R5Y3RuOFoyWlQ5bEJ2ekFuYzRSY0JuSUEwTWt5eVNHSDcvbERXUW94VmpMb3pabktoQlpBbEhiNGFGbzhBVGpPK3lqYjl5V1lFckNzVFpzcmdHTHYwdmhuU1hCeCtOSEtYbTgyaWM3Z241ZG80eFo0MkpvT3N4VWlqR0ZHdz09",
+      "ergebnis": "Regel: GrSt B 2025: 900"
+    },
+    {
+      "url": "https://www.seelze.de/downloads/datei/Nzg3MDQ4N2JiMDJkODAxMUFBZTVBNGhoWmtXOFBnTzhJaGt6akNoUlE4MUViOUw2b0tQZW5Lb0c1T0RSTUpUcC9vcllkRFl4NzlVcUUrWUtjKzdSZkIrYVlBeHdZVWpOakR3MWJmWC81d1NTMDhFTk15aVZ0ZFdYcUlFPQ",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.seelze.de/downloads/datei/ZGI0MGQ1YzIwYzhiYTY0ZmpiVHNJMVRmay9mbUtWajlGb2xSUHRlUlc4ZjRhZmxCK296TG1MYXBndURMZHFVRkNxOXlYQStoSjUrVWtIbVpDYkIwZ1ozeHJXUTRRSmNyUFZlc3lEOUNydVVxTzZKVUNkZzgwemg4MFlqdURuR1NnTWZDSHBxZ2MrdCtJaEE3",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.seelze.de/downloads/datei/OGQyOTkwY2NhNTVhNjM5ZVlscWhaRTJJSURscVRDTWVldGs5Z3RRalI2M2w1UjliaFNoUDNCdThFWjNKcWhaTVFZclhBSnRib2FuYUdLUmlNRE9xVGVhUUxrem9yN0FYMEs1T2ZJWUJFbVgzWUlVMXRZaU84T05VZTBIVmtFV2Zka01YUHdYWldBejJQSFJt",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.seelze.de/downloads/datei/Y2JhMjg0MTc4ZWJlNDM1ZUZsM0cxQk5MSXNHdmY0MzI3TElmaFRPTWtjYSsrN3ZBZTVXenJvQXh4d2gzOG9nLzZzNUM5SENRQ0VnaGJNQjMxZUN1QVJDVzVCaDgzZnF0Uy9ON3J0eUVUUnJxQlBwUW1NdTVSdG4yaDhaN2pMS0IwR3JQcno4ZXJBSDI3Uldy",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.seelze.de/downloads/datei/MDlmYzlmNWVjYWI0NjBiYmVSYnRLU0w5alN1ZGQzQ1phRUFnN0VJQWpPbktNTkJHdmNQMGtTWjBqYTdpdzZMMEh0aHFkTUZ5VUt4OGs1ci9rVXl3YlFNM2ZxRHNiSlkxTTBuVkVLLzVraHpNRGoxNDFKSCtsUlY5NmMyV2hBWVhwSDVickQ2ZTM2RWEvSi9i",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.seelze.de/downloads/datei/YmVhYzc5NzA2MTdjYjU4MDhnTWlkczhsUFUvSlk0cWpTMXc2MXZtVWJKemg1VXYxcEdJTnhjNHVBdGthQndWYUE3QU1RNU40NjNTTG5objBkMm5BdisyMStOb3g5ZnozQkRpL2w5T1BVWlVYL0NWK3JhaFRJbFN6S1pkV20zdmU5ZjdRZ0RMcVRIYStvRVdHWVJSL3BTOUxKSzYrdXQ4YmVkWm1yQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.seelze.de/downloads/datei/ZmI1ODFmNjAyZjZhMDQzYlhmZUMwREZnbFJXY2xYQnNCeHBFNmNaVmxmaHQ3YlhTV3IwQmJYNCtSemdlUzBvNEFFYWlPN2dQVWU3LzFMc2lwKzR3bWZyS085a0loZXdIcHJOdXVoUXJrTEEza3J0aVhjcXJJbWJtVDh1YTRXZGlDVy9MM2wwOXByaFpzcDMzRXI4cEtYa3pxa2dwYm51NE94RGRUMkJuK0ZYOUczZGZaTUR5K3VvaWY1ST0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.seelze.de/downloads/datei/NjZlODUzOTgyYTE2ZmQ4ZmNKTDRrR1A4dThDeTlVb0k0aVF3eTBDbkNUY21uMXJhTkR5eXo4VC9xaVJhMjJZVWJObTZ3WEF1QXlSeitwcDNHclVTU2lpV0dKclBTYS9EdTR0Rm9TRXRNMjJkOUtwa21SWnRrRVMzTWd4VVZxRWIwNjNNeVl6eHBYWldERG42dVpkUlEybURwV213YkszMW1BeTVVdz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.seelze.de/medien/dokumente/21.21.sepa_lastschriftmandat.pdf?20230802090531",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.seelze.de/medien/dokumente/stundungsantrag.pdf?20230920113610",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.seelze.de/downloads/datei/ODNkNGI4ZWE1NTIzYmU5MnZHZnJ5VHV0K1dwL0RacUFXTUo1WnlxR2hDcFM4TEdITmhudjBZc3V6NFZQR2h6K0xKaUJjbHVnS1hGMyt2dTFLaThCYjJOQ0tFRDRrN0dnMHdJV3J6aE5td3Z3SHZ2SVNPV01uSXBSc09SejdrVXhBQXBkQ1I3UytUYjJmZ2ZU",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.seelze.de/downloads/datei/ZGZkODBkN2JiZmQ0ZmIwOXZiUGdsSmh2UVlHSVNrNWxndVcvdHdKV1YySzNiNWZsRGYwcG9GZnp2SEd5cmIrdFhDdkY5eXNUQkxoUWFpVnBsY0w4RW56dlVZZDRma2E1RjJ1TVg5QTJQdGVFdlVhY3IvTUtiMHpIalZLeUdITnFJQmsvNUt3RExEODFKSmxH",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.seelze.de/downloads/datei/MWIwNmI3MTkxZDk4NGMxZnM0M1J0VUs4TkFKaXEvQmhxWWtjZGpER24vTnQvb0c2TFVQVWpQd2xWVjlaR0grM2FEaTcvZS9NbVF1NDRPTGtrWXJ1SE1pSFZNTlJEUHBYN1dyMEk2Y3RVZGZOWDlPbERBYVdodHVxWDhTWkJUNENJMWRxTmdVZWs1VWFnNURKdFJYSVVPRXEzakp1UjBUV3psRm5PQ3hnTXRGbHY3WldLU1hyamUxTGlXbmkveHNHZTU2NUlCNHd0S2VrRHVJZw",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:43:13.839Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 700
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 900
+    }
+  ]
+}

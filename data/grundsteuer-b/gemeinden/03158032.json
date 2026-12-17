@@ -1,0 +1,426 @@
+{
+  "gemeinde": {
+    "ags": "03158032",
+    "name": "Vahlberg",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "http://www.elm-asse.de/",
+    "https://www.elm-asse.de/samtgemeinde/mitgliedsgemeinden/vahlberg/"
+  ],
+  "belege": [
+    {
+      "ags": "03158032",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8383/HaushaltGem.Vahlberg2023.pdf",
+          "abgerufen": "2026-12-17T12:39:38.682Z",
+          "sha256": "a7bd7eef9203cbf96eb12519eb14707cd80bf54309c3628179a20437cbd54713",
+          "mime": "application/pdf",
+          "bytes": 4865358,
+          "archivpfad": "archiv/41/41fbd9ecddfc102b68b0f291669bc54f745d2696626da63eec58df2853842e1d.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "41fbd9ecddfc102b68b0f291669bc54f745d2696626da63eec58df2853842e1d"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158032",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8766/Haushalt2024Vahlberg.pdf",
+          "abgerufen": "2026-12-17T12:39:51.837Z",
+          "sha256": "3d67559d796098bb32d31f9f40541bfae135b2036e132c1bb9ac1b9ff2b3888e",
+          "mime": "application/pdf",
+          "bytes": 4598967,
+          "archivpfad": "archiv/94/947630ff8f9f16633b3f3b8d476fd871fc6c657caf181624d967d2f97b0b88bd.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "947630ff8f9f16633b3f3b8d476fd871fc6c657caf181624d967d2f97b0b88bd"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158032",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9497/HaushaltGem.Vahlberg2025.pdf",
+          "abgerufen": "2026-12-17T12:40:02.731Z",
+          "sha256": "2a25cdedac6768bbc23cd54d38d89ff77fc78b6606ecfe4f1cc2e11c9d6b0d4a",
+          "mime": "application/pdf",
+          "bytes": 2844727,
+          "archivpfad": "archiv/2a/2a25cdedac6768bbc23cd54d38d89ff77fc78b6606ecfe4f1cc2e11c9d6b0d4a.pdf"
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158032",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10214/HaushaltVahlberg2026.pdf",
+          "abgerufen": "2026-12-17T12:40:08.892Z",
+          "sha256": "0a20e29b81b6790ece068936159b4e3ec904f94810da8ff12e8808f4c109c631",
+          "mime": "application/pdf",
+          "bytes": 3559296,
+          "archivpfad": "archiv/75/759f3e308f899d3c3b3d262f0b79d57d09b58ef1283b9ab49d3c4bf603fe6364.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "759f3e308f899d3c3b3d262f0b79d57d09b58ef1283b9ab49d3c4bf603fe6364"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158032",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8383/HaushaltGem.Vahlberg2023.pdf",
+          "abgerufen": "2026-12-17T12:39:38.682Z",
+          "sha256": "a7bd7eef9203cbf96eb12519eb14707cd80bf54309c3628179a20437cbd54713",
+          "mime": "application/pdf",
+          "bytes": 4865358,
+          "archivpfad": "archiv/41/41fbd9ecddfc102b68b0f291669bc54f745d2696626da63eec58df2853842e1d.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "41fbd9ecddfc102b68b0f291669bc54f745d2696626da63eec58df2853842e1d"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158032",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8766/Haushalt2024Vahlberg.pdf",
+          "abgerufen": "2026-12-17T12:39:51.837Z",
+          "sha256": "3d67559d796098bb32d31f9f40541bfae135b2036e132c1bb9ac1b9ff2b3888e",
+          "mime": "application/pdf",
+          "bytes": 4598967,
+          "archivpfad": "archiv/94/947630ff8f9f16633b3f3b8d476fd871fc6c657caf181624d967d2f97b0b88bd.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "947630ff8f9f16633b3f3b8d476fd871fc6c657caf181624d967d2f97b0b88bd"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158032",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 630,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9497/HaushaltGem.Vahlberg2025.pdf",
+          "abgerufen": "2026-12-17T12:40:02.731Z",
+          "sha256": "2a25cdedac6768bbc23cd54d38d89ff77fc78b6606ecfe4f1cc2e11c9d6b0d4a",
+          "mime": "application/pdf",
+          "bytes": 2844727,
+          "archivpfad": "archiv/2a/2a25cdedac6768bbc23cd54d38d89ff77fc78b6606ecfe4f1cc2e11c9d6b0d4a.pdf"
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 630 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158032",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 630,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10214/HaushaltVahlberg2026.pdf",
+          "abgerufen": "2026-12-17T12:40:08.892Z",
+          "sha256": "0a20e29b81b6790ece068936159b4e3ec904f94810da8ff12e8808f4c109c631",
+          "mime": "application/pdf",
+          "bytes": 3559296,
+          "archivpfad": "archiv/75/759f3e308f899d3c3b3d262f0b79d57d09b58ef1283b9ab49d3c4bf603fe6364.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "759f3e308f899d3c3b3d262f0b79d57d09b58ef1283b9ab49d3c4bf603fe6364"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 630 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158032",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8383/HaushaltGem.Vahlberg2023.pdf",
+          "abgerufen": "2026-12-17T12:39:38.682Z",
+          "sha256": "a7bd7eef9203cbf96eb12519eb14707cd80bf54309c3628179a20437cbd54713",
+          "mime": "application/pdf",
+          "bytes": 4865358,
+          "archivpfad": "archiv/41/41fbd9ecddfc102b68b0f291669bc54f745d2696626da63eec58df2853842e1d.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "41fbd9ecddfc102b68b0f291669bc54f745d2696626da63eec58df2853842e1d"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158032",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8766/Haushalt2024Vahlberg.pdf",
+          "abgerufen": "2026-12-17T12:39:51.837Z",
+          "sha256": "3d67559d796098bb32d31f9f40541bfae135b2036e132c1bb9ac1b9ff2b3888e",
+          "mime": "application/pdf",
+          "bytes": 4598967,
+          "archivpfad": "archiv/94/947630ff8f9f16633b3f3b8d476fd871fc6c657caf181624d967d2f97b0b88bd.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "947630ff8f9f16633b3f3b8d476fd871fc6c657caf181624d967d2f97b0b88bd"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158032",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 290,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9497/HaushaltGem.Vahlberg2025.pdf",
+          "abgerufen": "2026-12-17T12:40:02.731Z",
+          "sha256": "2a25cdedac6768bbc23cd54d38d89ff77fc78b6606ecfe4f1cc2e11c9d6b0d4a",
+          "mime": "application/pdf",
+          "bytes": 2844727,
+          "archivpfad": "archiv/2a/2a25cdedac6768bbc23cd54d38d89ff77fc78b6606ecfe4f1cc2e11c9d6b0d4a.pdf"
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 290 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158032",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 290,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10214/HaushaltVahlberg2026.pdf",
+          "abgerufen": "2026-12-17T12:40:08.892Z",
+          "sha256": "0a20e29b81b6790ece068936159b4e3ec904f94810da8ff12e8808f4c109c631",
+          "mime": "application/pdf",
+          "bytes": 3559296,
+          "archivpfad": "archiv/75/759f3e308f899d3c3b3d262f0b79d57d09b58ef1283b9ab49d3c4bf603fe6364.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "759f3e308f899d3c3b3d262f0b79d57d09b58ef1283b9ab49d3c4bf603fe6364"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 290 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.elm-asse.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/samtgemeinde/mitgliedsgemeinden/vahlberg/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e8290/e9175/HebestzeSGElm-AsseStand13.01.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8383/HaushaltGem.Vahlberg2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 440"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8766/Haushalt2024Vahlberg.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 440"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9497/HaushaltGem.Vahlberg2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 290"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9843/NachtragVahlberg2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10214/HaushaltVahlberg2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 290"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5091/HundesteuerstzederSamtgemeindeElmab09.01.2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5168/e8365/Gebhrensatzungu.BenutzungsordnungderDorfgemeinschaftsrumederGemeindeVahlberg.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5120/e5121/Hundesteuersatzungvom08.10.2003.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5127/e5148/e5149/Vergngungssteuersatzungvom28.11.1985.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8408/5.nderungderAbwasserabgabensatzungvom21.03.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8732/6.nderungderAbwasserabgabensatzungvom12.12.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e9369/202412187.nderungderAbwasserabgabensatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e10224/8.nderungderAbwasserabgabensatzungvom17.11.2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5099/e8750/2.nderungHundesteuersatzungGemeindeHedeper.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:40:19.714Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 290
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 290
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "gemeinde": {
+    "ags": "03355004",
+    "name": "Bardowick",
+    "landkreis": "Lüneburg"
+  },
+  "websites": [
+    "http://www.bardowick.de/",
+    "http://www.samtgemeinde-bardowick.de/"
+  ],
+  "belege": [],
+  "widersprueche": [
+    [
+      {
+        "ags": "03355004",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2024,
+        "wert": 400,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.bardowick.de/_Resources/Persistent/d/e/b/5/deb5318c3a683d1b539bb1b1b32034fc58ce8552/Flecken_HH-Satzung_02.03.2024_zur_Veroeffentlichung.pdf",
+            "abgerufen": "2026-12-17T12:52:43.131Z",
+            "sha256": "444ff77d02182f778c7ab44e6a6c5a0c62ad252b31f733bdab3cb9284ad92cbf",
+            "mime": "application/pdf",
+            "bytes": 21954,
+            "archivpfad": "archiv/44/444ff77d02182f778c7ab44e6a6c5a0c62ad252b31f733bdab3cb9284ad92cbf.pdf"
+          },
+          "seite": 2,
+          "zitat": "(Grundsteuer B) 400 v. H.",
+          "jahresangabe": "Haushaltsjahr 2024"
+        }
+      },
+      {
+        "ags": "03355004",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2024,
+        "wert": 390,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.bardowick.de/_Resources/Persistent/3/a/e/4/3ae406c71816f3936e875ed2eee8013c8af83799/Haushaltssatzung_Mechtersen_2024_zur_Veroeffentlichung.pdf",
+            "abgerufen": "2026-12-17T12:52:44.175Z",
+            "sha256": "a7751388480c187284ce3f03d0af893806bb6ee4d55cbe270d80a77105f02687",
+            "mime": "application/pdf",
+            "bytes": 21202,
+            "archivpfad": "archiv/a7/a7751388480c187284ce3f03d0af893806bb6ee4d55cbe270d80a77105f02687.pdf"
+          },
+          "seite": 2,
+          "zitat": "(Grundsteuer B) 390 v. H.",
+          "jahresangabe": "Haushaltsjahr 2024"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03355004",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2024,
+        "wert": 400,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.bardowick.de/_Resources/Persistent/d/e/b/5/deb5318c3a683d1b539bb1b1b32034fc58ce8552/Flecken_HH-Satzung_02.03.2024_zur_Veroeffentlichung.pdf",
+            "abgerufen": "2026-12-17T12:52:43.131Z",
+            "sha256": "444ff77d02182f778c7ab44e6a6c5a0c62ad252b31f733bdab3cb9284ad92cbf",
+            "mime": "application/pdf",
+            "bytes": 21954,
+            "archivpfad": "archiv/44/444ff77d02182f778c7ab44e6a6c5a0c62ad252b31f733bdab3cb9284ad92cbf.pdf"
+          },
+          "seite": 2,
+          "zitat": "Grundsteuer A) 400 v. H.",
+          "jahresangabe": "Haushaltsjahr 2024"
+        }
+      },
+      {
+        "ags": "03355004",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2024,
+        "wert": 350,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.bardowick.de/_Resources/Persistent/3/a/e/4/3ae406c71816f3936e875ed2eee8013c8af83799/Haushaltssatzung_Mechtersen_2024_zur_Veroeffentlichung.pdf",
+            "abgerufen": "2026-12-17T12:52:44.175Z",
+            "sha256": "a7751388480c187284ce3f03d0af893806bb6ee4d55cbe270d80a77105f02687",
+            "mime": "application/pdf",
+            "bytes": 21202,
+            "archivpfad": "archiv/a7/a7751388480c187284ce3f03d0af893806bb6ee4d55cbe270d80a77105f02687.pdf"
+          },
+          "seite": 2,
+          "zitat": "Grundsteuer A) 350 v. H.",
+          "jahresangabe": "Haushaltsjahr 2024"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03355004",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2024,
+        "wert": 380,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.bardowick.de/_Resources/Persistent/d/e/b/5/deb5318c3a683d1b539bb1b1b32034fc58ce8552/Flecken_HH-Satzung_02.03.2024_zur_Veroeffentlichung.pdf",
+            "abgerufen": "2026-12-17T12:52:43.131Z",
+            "sha256": "444ff77d02182f778c7ab44e6a6c5a0c62ad252b31f733bdab3cb9284ad92cbf",
+            "mime": "application/pdf",
+            "bytes": 21954,
+            "archivpfad": "archiv/44/444ff77d02182f778c7ab44e6a6c5a0c62ad252b31f733bdab3cb9284ad92cbf.pdf"
+          },
+          "seite": 2,
+          "zitat": "Gewerbesteuer 380 v. H.",
+          "jahresangabe": "Haushaltsjahr 2024"
+        }
+      },
+      {
+        "ags": "03355004",
+        "steuerart": "gewerbesteuer",
+        "jahr": 2024,
+        "wert": 350,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.bardowick.de/_Resources/Persistent/3/a/e/4/3ae406c71816f3936e875ed2eee8013c8af83799/Haushaltssatzung_Mechtersen_2024_zur_Veroeffentlichung.pdf",
+            "abgerufen": "2026-12-17T12:52:44.175Z",
+            "sha256": "a7751388480c187284ce3f03d0af893806bb6ee4d55cbe270d80a77105f02687",
+            "mime": "application/pdf",
+            "bytes": 21202,
+            "archivpfad": "archiv/a7/a7751388480c187284ce3f03d0af893806bb6ee4d55cbe270d80a77105f02687.pdf"
+          },
+          "seite": 2,
+          "zitat": "Gewerbesteuer 350 v. H.",
+          "jahresangabe": "Haushaltsjahr 2024"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "http://www.bardowick.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.samtgemeinde-bardowick.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/b/6/a/3/b6a3a25138f587e1f9e0a2d39e1733512e28f70d/HH%20SG%202026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/4/d/f/d/4dfd52374ff04e532bda9533927e9dd099af2c38/2026_06_15_Nachtragshaushaltssatzung%202026%20zur%20Ver%C3%B6ffentlichung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/c/4/1/2/c412ad715f3fbfe3ec2b920fa82a5c2a2f0abf01/Nachtragshaushaltssatzung_2024_Samtgemeinde_zur_Veroeffentlichung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/7/9/a/d/79adf72e6b090a39d6ac51178178fe4b0da247f3/Haushaltssatzung_Radbruch_2024_2025_zur_Veroeffentlichung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/d/e/b/5/deb5318c3a683d1b539bb1b1b32034fc58ce8552/Flecken_HH-Satzung_02.03.2024_zur_Veroeffentlichung.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 400"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/2/2/a/3/22a35a2495896ac3646956f89b61fb96e5e0286d/Haushaltssatzung_Voegelsen_07.03.2024_zur_Veroeffentlichung_%28002%29.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/a/0/e/0/a0e06c6b373f1b5c2434f31134fbec55e638757c/Haushaltssatzung_2024_Handorf_zur_Veroeffentlichung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/7/5/5/f/755f0ac4eb0906b2c4741c5ae868d3ae519314e4/Haushaltssatzung_17_04_2024_zur_Veroeffentlichung_%28003%29.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/e/e/f/8/eef85d5967c6785ee023ec7994db6720b2c2327c/Haushaltssatzung_Barum_2024NEU_zur_Veroeffentlichung%2C_02.04.2024.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/3/a/e/4/3ae406c71816f3936e875ed2eee8013c8af83799/Haushaltssatzung_Mechtersen_2024_zur_Veroeffentlichung.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 390"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/3/8/c/3/38c3e062ba3114db3bb609836ac0064cc99ebda9/20261028%20Bekanntmachung%20Tennet.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/f/9/9/9/f999f0f0ce6f35bd521949ac2b34f8d3668c56ac/Bekanntmachung%20LK%20L%C3%BCneburg_PFB%20Landwehrkreisel_Amtsblatt%2022.10.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/a/c/0/a/ac0ae0f4937741b527de4ec668dceed865478a4f/Bekanntmachung%20Hofkoppeln-Ost%20unterschrieben%208%202026.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/d/1/2/e/d12ef434249376a5915323ee98dfab1a4fa28ec0/2026_07_31_BPlan%20Handorf_13_Satzungsbeschluss_Bekanntmachung_Aushang.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.bardowick.de/_Resources/Persistent/d/4/9/3/d49335a762aee6f8f0423a5dd75d7c81cb2ec529/2026_06_30_FNP_45_V%C3%B6gelsen_Bekanntmachung_Aushang.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:52:46.275Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 410
+    }
+  ]
+}

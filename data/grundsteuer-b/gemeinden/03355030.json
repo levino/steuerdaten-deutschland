@@ -1,0 +1,182 @@
+{
+  "gemeinde": {
+    "ags": "03355030",
+    "name": "Reinstorf",
+    "landkreis": "Lüneburg"
+  },
+  "websites": [
+    "http://www.ostheide.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03355030",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ostheide.de/_Resources/Persistent/f/4/e/d/f4ed08df199a7b25ba988d709c089485db5fe6a3/04_Reinstorf_Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_die_Realsteuern_mit_Siegel_und_Unterschrift.pdf",
+          "abgerufen": "2026-12-17T12:53:38.056Z",
+          "sha256": "15f5783b4b3fde94f50c04bf7d310cb144a7eb51c06161ecba51fe9ab36dc6b8",
+          "mime": "application/pdf",
+          "bytes": 81300,
+          "archivpfad": "archiv/15/15f5783b4b3fde94f50c04bf7d310cb144a7eb51c06161ecba51fe9ab36dc6b8.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 350 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03355030",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ostheide.de/_Resources/Persistent/f/4/e/d/f4ed08df199a7b25ba988d709c089485db5fe6a3/04_Reinstorf_Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_die_Realsteuern_mit_Siegel_und_Unterschrift.pdf",
+          "abgerufen": "2026-12-17T12:53:38.056Z",
+          "sha256": "15f5783b4b3fde94f50c04bf7d310cb144a7eb51c06161ecba51fe9ab36dc6b8",
+          "mime": "application/pdf",
+          "bytes": 81300,
+          "archivpfad": "archiv/15/15f5783b4b3fde94f50c04bf7d310cb144a7eb51c06161ecba51fe9ab36dc6b8.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 380 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03355030",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 225,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.ostheide.de/_Resources/Persistent/f/4/e/d/f4ed08df199a7b25ba988d709c089485db5fe6a3/04_Reinstorf_Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_die_Realsteuern_mit_Siegel_und_Unterschrift.pdf",
+          "abgerufen": "2026-12-17T12:53:38.056Z",
+          "sha256": "15f5783b4b3fde94f50c04bf7d310cb144a7eb51c06161ecba51fe9ab36dc6b8",
+          "mime": "application/pdf",
+          "bytes": 81300,
+          "archivpfad": "archiv/15/15f5783b4b3fde94f50c04bf7d310cb144a7eb51c06161ecba51fe9ab36dc6b8.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 225 v.H.",
+        "jahresangabe": "tritt am 01. Januar 2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.ostheide.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.ostheide.de/_Resources/Persistent/f/4/e/d/f4ed08df199a7b25ba988d709c089485db5fe6a3/04_Reinstorf_Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_die_Realsteuern_mit_Siegel_und_Unterschrift.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 225"
+    },
+    {
+      "url": "https://www.ostheide.de/_Resources/Persistent/0/e/8/1/0e811a75848cad2a20f1c9bd685434cafd287aee/03_Haushaltssatzung_Reinstorf_2025_mit_Bekanntmachung_und_Wappen.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 225"
+    },
+    {
+      "url": "https://www.ostheide.de/_Resources/Persistent/0/2/7/2/0272542d18a9fae6c0191aae62b0e77ddac3fa98/04%20Haushaltssatzung%20Reinstorf%202026%20mit%20Bekanntmachung%20und%20Wappen.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 225"
+    },
+    {
+      "url": "https://www.ostheide.de/_Resources/Persistent/7/b/a/c/7bac2bf3945522c7e47b2302145b6ccca486fbbc/03_Neetze_Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_die_Realsteuern_mit_Siegel_und_Unterschrift.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ostheide.de/_Resources/Persistent/f/f/e/5/ffe5f6b997668a92e98a80816c1ea3f32684fad0/02_Barendorf_Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_die_Realsteuern_mit_Siegel_und_Unterschrift.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ostheide.de/_Resources/Persistent/1/2/6/9/1269dfbe131e81685e7bba2711bfbc3bc3ffb897/05_Thomasburg_Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_die_Realsteuern_mit_Siegel_und_Unterschrift.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ostheide.de/_Resources/Persistent/b/c/d/d/bcddfcdd3c6a3debfc205b8037f7a1dea2eb1c29/06_Vastorf_Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_die_Realsteuern_mit_Siegel_und_Unterschrift.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ostheide.de/_Resources/Persistent/4/c/9/1/4c91b798a2b671a522c5f158be203359f73f06b2/07_Wendisch_Evern_Satzung_ueber_die_Festsetzung_der_Hebesaetze_fuer_die_Realsteuern_mit_Siegel_und_Unterschrift.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ostheide.de/_Resources/Persistent/5/6/1/c/561cc14c24c9064675dd740a01998d87285a9ef8/03_Haushaltssatzung_SG_Ostheide_2025_mit_Bekanntmachung_mit_Wappen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ostheide.de/_Resources/Persistent/f/a/a/f/faaf4da5fbffc2d2d2edbe88127f804f1f04cfaa/03_Haushaltssatzung_Neetze_2025_mit_Bekanntmachung_und_Wappen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ostheide.de/_Resources/Persistent/4/c/2/7/4c273148a05b414a29dd1218515ae453ca44df43/Haushaltssatzung%202025%20Thomasburg%20mit%20Bekanntmachung%20und%20Wappen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ostheide.de/_Resources/Persistent/d/a/2/7/da27b219b887f1b5c01a31d9bf7ada2770a4935e/03_Haushaltssatzung_Vastorf_2025_mit_Bekanntmachung_und_Wappen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ostheide.de/_Resources/Persistent/6/3/7/d/637d4c2057f98d4efe1c42774c6da0d651ba4a13/03_Haushaltssatzung_2025_Wendisch_Evern_mit_Bekanntmachung_mit_Wappen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ostheide.de/_Resources/Persistent/2/8/1/7/2817ef1fc1b1f6518ed20af029e12e2ee206bb93/01%20Haushaltssatzung%20SG%20Ostheide%202026%20mit%20Bekanntmachung%20mit%20Wappen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ostheide.de/_Resources/Persistent/1/a/3/1/1a315bff9db25f5e6ae55c06c2620702545dd98d/Bekanntmachung%20Haushaltssatzung%202026%20-%20Gemeinde%20Barendorf.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:53:42.366Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 225
+    }
+  ]
+}

@@ -1006,22 +1006,27 @@
     },
     {
       "jahr": 2018,
-      "status": "neu",
+      "status": "bestaetigt",
       "gefunden": 350
     },
     {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
       "jahr": 2020,
-      "status": "neu",
+      "status": "bestaetigt",
       "gefunden": 350
     },
     {
       "jahr": 2021,
-      "status": "neu",
+      "status": "bestaetigt",
       "gefunden": 350
     },
     {
       "jahr": 2022,
-      "status": "neu",
+      "status": "bestaetigt",
       "gefunden": 350
     },
     {
@@ -1041,7 +1046,7 @@
     },
     {
       "jahr": 2026,
-      "status": "bestaetigt",
+      "status": "neu",
       "gefunden": 300
     }
   ]

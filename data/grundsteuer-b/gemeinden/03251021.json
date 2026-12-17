@@ -1,0 +1,270 @@
+{
+  "gemeinde": {
+    "ags": "03251021",
+    "name": "Kirchdorf",
+    "landkreis": "Diepholz"
+  },
+  "websites": [
+    "http://www.kirchdorf.de/",
+    "https://www.kirchdorf.de/portal/seiten/gemeinde-kirchdorf-900000077-21900.html"
+  ],
+  "belege": [
+    {
+      "ags": "03251021",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.kirchdorf.de/downloads/datei/M2JkMWUwZTEwNmI1ZDUzOGwyV2pSZFZncHRjRitwKzdLZjdIS3ZOSHBpVkVqZDErRzVWZFdsOFpVNy9yT3lDVmJpRllkNGhpbW1QcVpVcTlVeFl3d1JUdCt5Q0ZFc0twNGJPZXlLekZwbU5tWVE1enZjWHRma0MwTC84TXh4M1grVVZIV2JZZVpiUjgyeDVNV2d0bkkwR2JzeTg0L1BmWWFhUmloaTA3bVkzN2Z1ZUZmV1RNZFBqSnQ2emVLTnlVNTZ1NDR2cnFhTjUxd0R4VA",
+          "abgerufen": "2026-12-17T12:42:44.633Z",
+          "sha256": "4b91ef0c5d6497210bf7082be9ed5f4d09e2dc943612a2aa6749658ed7b233d7",
+          "mime": "application/pdf",
+          "bytes": 6793,
+          "archivpfad": "archiv/4b/4b91ef0c5d6497210bf7082be9ed5f4d09e2dc943612a2aa6749658ed7b233d7.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) auf 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03251021",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 216,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.kirchdorf.de/downloads/datei/M2JkMWUwZTEwNmI1ZDUzOGwyV2pSZFZncHRjRitwKzdLZjdIS3ZOSHBpVkVqZDErRzVWZFdsOFpVNy9yT3lDVmJpRllkNGhpbW1QcVpVcTlVeFl3d1JUdCt5Q0ZFc0twNGJPZXlLekZwbU5tWVE1enZjWHRma0MwTC84TXh4M1grVVZIV2JZZVpiUjgyeDVNV2d0bkkwR2JzeTg0L1BmWWFhUmloaTA3bVkzN2Z1ZUZmV1RNZFBqSnQ2emVLTnlVNTZ1NDR2cnFhTjUxd0R4VA",
+            "abgerufen": "2026-12-17T12:42:44.633Z",
+            "sha256": "4b91ef0c5d6497210bf7082be9ed5f4d09e2dc943612a2aa6749658ed7b233d7",
+            "mime": "application/pdf",
+            "bytes": 6793,
+            "archivpfad": "archiv/4b/4b91ef0c5d6497210bf7082be9ed5f4d09e2dc943612a2aa6749658ed7b233d7.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) auf 216 v. H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03251021",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 229,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.kirchdorf.de/downloads/datei/OTM3Y2Q5NjU3YjM4MzU4Y3M1NTgza0l4eW5iSTAvS0Q2WFZlTnBDVXZpOG5sOTFRSVZyU0FPSnMwVFNGc1dGTlJQWjFTdmlTWmprTU1FeEpyckkzT2J6Y2o5L2JIOU9adXBBeFU0YlR3UnhPbXdveTlLZFk4RFJONUI0N1FmemRZdzM2aE5lQVVNUjB6ZU1sVGhUWmZ4ZDBiREpURWxaUGdVeFRGaHNkaXBUUTNmd0pROTlycFhMTVI0RT0",
+            "abgerufen": "2026-12-17T12:42:44.825Z",
+            "sha256": "ff9601149d2a2579c6e1dbd6e20bde7e89d1d4ed38d7fae39e499a0b1e59b702",
+            "mime": "application/pdf",
+            "bytes": 6776,
+            "archivpfad": "archiv/ff/ff9601149d2a2579c6e1dbd6e20bde7e89d1d4ed38d7fae39e499a0b1e59b702.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) auf 229 v. H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03251021",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 209,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.kirchdorf.de/downloads/datei/MTc5N2Q3YTBkYjcxMGIzMEo0UENjSzhtb2U4dW1yMlhIbUFUN255OUtUMzlCQklLT3d4Vy9NNm1OdCtobXNTdE1NUExZdzAwTlFJZEhMSkhkYk1uZjNZZVRDbjJYVUJTSmFNbUk4V2p6eVloRjJ2UlFoNnRnOEp3aFBldjN2RDBJc05BSlBFQkF0djhqTGdveTVUMHRXaGRWZVhhL3VYblVXTDdMK0d3MjJqWXR0eFVyc2ZoaVVxS0d1ST0",
+            "abgerufen": "2026-12-17T12:42:45.045Z",
+            "sha256": "8eab97fb141b20cff98c2ce93b79704eb24ccb62a1a0edc4c0abf5e02af88a02",
+            "mime": "application/pdf",
+            "bytes": 6751,
+            "archivpfad": "archiv/8e/8eab97fb141b20cff98c2ce93b79704eb24ccb62a1a0edc4c0abf5e02af88a02.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) auf 209 v. H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03251021",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 216,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.kirchdorf.de/downloads/datei/N2U4NGNmYjEwNGNjYTAzNUQrci9ZTXY5MXdUQ2Vzd3dUOERJK0VLdS9lSFdLaVFSUy9pK01LWUFDWXhLa0pmb0d1OSt4aDVmbFJ4ekYweGt0SlNYU1RtMkNqSFUwaE5IalJuU1NJcUdCdjJUZ0pKVVh4WkNYRFhUVHZ3VDlVYjRXeWxrOXgvL0pLZklzWWZuNVpobXBaSkEvV3hQK2NHd1hzSW9GSHZ1RStBeEJGcUE5OHhNSjZlazMrST0",
+            "abgerufen": "2026-12-17T12:42:45.265Z",
+            "sha256": "05a2b4970e895f3d9048557bc40e366fb50409f8ed161387669e777fb083187f",
+            "mime": "application/pdf",
+            "bytes": 6759,
+            "archivpfad": "archiv/05/05a2b4970e895f3d9048557bc40e366fb50409f8ed161387669e777fb083187f.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) auf 216 v. H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03251021",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 174,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.kirchdorf.de/downloads/datei/MDQ1YWZkODFiYjAwMzNkYnJkVUpYaloycFlkSjBORlphUGw3RkNPeS94RFJrL1hTYXRvbnpOQk5tOWJNMnh0YkUyVUUyZ1ZwU1ArZjNQZkVwa1drSzZCcnNjMWUyVXZuc3oyWkFJcGQvM3d3eW5FVDFaR2w4RzZxWCthaGE4QkttMGtLa3JuZjBqTkpIQ2hLMUFIRVdLRkU4QXNqMVYxMkltbTE1dUZCM1JOcWk3MkNvLzlncDNhbWdKVT0",
+            "abgerufen": "2026-12-17T12:42:45.449Z",
+            "sha256": "9f682ab9c99915a40410533b853ac2e5dfa5211a521dc2789548cbab7e8c91a7",
+            "mime": "application/pdf",
+            "bytes": 6717,
+            "archivpfad": "archiv/9f/9f682ab9c99915a40410533b853ac2e5dfa5211a521dc2789548cbab7e8c91a7.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) auf 174 v. H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      },
+      {
+        "ags": "03251021",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2025,
+        "wert": 163,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.kirchdorf.de/downloads/datei/MWRlMzAzOWVlYmQ0NzY4ZHJRbHRiQmdocjRSSElxdERlSjdpZklUOGNIc3psdjU0OCtWYmhPOStSZ3RNVHpqc0h4NjJqYzVScFRFU3VIc0dqME12Y2hzR0c2elpZd0U2bW9Hd3Zsci9CRFI5Sk8vdThvbG9IYk95MTNWa1ZiMlB1L0VROE44UHNQUWkxNEhQaUZrSE9aOHV4SWQ3TkFDV29XSU0vcnJhMGxjZVRJNU96cGE3NUxTNmJtVT0",
+            "abgerufen": "2026-12-17T12:42:45.628Z",
+            "sha256": "81f5b0e79a12ddbddd2f3de03358d2baca551bf7b0cd2df28a85cc2c2dc2fe94",
+            "mime": "application/pdf",
+            "bytes": 6791,
+            "archivpfad": "archiv/81/81f5b0e79a12ddbddd2f3de03358d2baca551bf7b0cd2df28a85cc2c2dc2fe94.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) auf 163 v. H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "http://www.kirchdorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.kirchdorf.de/portal/seiten/gemeinde-kirchdorf-900000077-21900.html",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/M2JkMWUwZTEwNmI1ZDUzOGwyV2pSZFZncHRjRitwKzdLZjdIS3ZOSHBpVkVqZDErRzVWZFdsOFpVNy9yT3lDVmJpRllkNGhpbW1QcVpVcTlVeFl3d1JUdCt5Q0ZFc0twNGJPZXlLekZwbU5tWVE1enZjWHRma0MwTC84TXh4M1grVVZIV2JZZVpiUjgyeDVNV2d0bkkwR2JzeTg0L1BmWWFhUmloaTA3bVkzN2Z1ZUZmV1RNZFBqSnQ2emVLTnlVNTZ1NDR2cnFhTjUxd0R4VA",
+      "ergebnis": "Regel: GrSt B 2025: 216"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/OTM3Y2Q5NjU3YjM4MzU4Y3M1NTgza0l4eW5iSTAvS0Q2WFZlTnBDVXZpOG5sOTFRSVZyU0FPSnMwVFNGc1dGTlJQWjFTdmlTWmprTU1FeEpyckkzT2J6Y2o5L2JIOU9adXBBeFU0YlR3UnhPbXdveTlLZFk4RFJONUI0N1FmemRZdzM2aE5lQVVNUjB6ZU1sVGhUWmZ4ZDBiREpURWxaUGdVeFRGaHNkaXBUUTNmd0pROTlycFhMTVI0RT0",
+      "ergebnis": "Regel: GrSt B 2025: 229"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/MTc5N2Q3YTBkYjcxMGIzMEo0UENjSzhtb2U4dW1yMlhIbUFUN255OUtUMzlCQklLT3d4Vy9NNm1OdCtobXNTdE1NUExZdzAwTlFJZEhMSkhkYk1uZjNZZVRDbjJYVUJTSmFNbUk4V2p6eVloRjJ2UlFoNnRnOEp3aFBldjN2RDBJc05BSlBFQkF0djhqTGdveTVUMHRXaGRWZVhhL3VYblVXTDdMK0d3MjJqWXR0eFVyc2ZoaVVxS0d1ST0",
+      "ergebnis": "Regel: GrSt B 2025: 209"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/N2U4NGNmYjEwNGNjYTAzNUQrci9ZTXY5MXdUQ2Vzd3dUOERJK0VLdS9lSFdLaVFSUy9pK01LWUFDWXhLa0pmb0d1OSt4aDVmbFJ4ekYweGt0SlNYU1RtMkNqSFUwaE5IalJuU1NJcUdCdjJUZ0pKVVh4WkNYRFhUVHZ3VDlVYjRXeWxrOXgvL0pLZklzWWZuNVpobXBaSkEvV3hQK2NHd1hzSW9GSHZ1RStBeEJGcUE5OHhNSjZlazMrST0",
+      "ergebnis": "Regel: GrSt B 2025: 216"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/MDQ1YWZkODFiYjAwMzNkYnJkVUpYaloycFlkSjBORlphUGw3RkNPeS94RFJrL1hTYXRvbnpOQk5tOWJNMnh0YkUyVUUyZ1ZwU1ArZjNQZkVwa1drSzZCcnNjMWUyVXZuc3oyWkFJcGQvM3d3eW5FVDFaR2w4RzZxWCthaGE4QkttMGtLa3JuZjBqTkpIQ2hLMUFIRVdLRkU4QXNqMVYxMkltbTE1dUZCM1JOcWk3MkNvLzlncDNhbWdKVT0",
+      "ergebnis": "Regel: GrSt B 2025: 174"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/MWRlMzAzOWVlYmQ0NzY4ZHJRbHRiQmdocjRSSElxdERlSjdpZklUOGNIc3psdjU0OCtWYmhPOStSZ3RNVHpqc0h4NjJqYzVScFRFU3VIc0dqME12Y2hzR0c2elpZd0U2bW9Hd3Zsci9CRFI5Sk8vdThvbG9IYk95MTNWa1ZiMlB1L0VROE44UHNQUWkxNEhQaUZrSE9aOHV4SWQ3TkFDV29XSU0vcnJhMGxjZVRJNU96cGE3NUxTNmJtVT0",
+      "ergebnis": "Regel: GrSt B 2025: 163"
+    },
+    {
+      "url": "https://www.kirchdorf.de/medien/dokumente/20260817_anordnung_2697_be_2026_unterschrift_u._siegel.pdf?20260819095710",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/MWVkNjE2ZDdmZjgxZTUyYzJ4RGZmRGtlU3QxRnkxdEZHUlVYWUZlbDJHWnpIcHNkOEJJQUFUY0Q0bm9hTENBY3NxaGxJQThrUWh4b0tENThGZitMWFpaQlN5ckZwaVFodi9EOWJBSE1TaHd4MG5laHdkT01zL3NwMUhqZTB6RThFWDY5SHlydVArQ0Z6TU5FbzdjSnZXRDRtMHNIa3ltN2t1WjNudz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/OTZlNzk4M2JhNjQyMDk1MDVKTFRQRDVrMk9ZbmFrU3U4RCtVRWxUZUZDMldoZXdTWktIS29Mc1pHYzRPQmxKWUZsQWZJR0Vuazc1NTdFMjRmZGhhU0ZYb1BmRkthd1ZDdHJQdW9mVDNYQ09xdEVQeWxSMWE2N2cwZk04dGh2YTN1eGVhRllSQVVrcXlEQVFPS3ZiVGNKSm5jRzJUN2V5eGdqeVpTdz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/NzhiOGRkNWZlODAwZTI4OWFsa0lrZTNWa0N5eXpwVHFjNWlHRGxnWDVrb3RLclpxanZaaFVDWnBrNmdsUWRMMVpTUHdnNnRJU1l3OFhVclFUNTdVc05OZUphZGVIR1NRc3NWSTcybFpmeW5yRXBxRXpjRTV1VjU0S2d0OUNNYjZWYmhVYjNoUTYzUHRGNUI1TldRRWNEN2plQlhkbEhudldjTmZFQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/ZGZhODQ0YTJiM2IzYjA0MzByTWpvaWVCZEYyK1Bta3FlL0kyb01QTXhySjVyRTFWdlk4T2duNHd2dm42Qm92bUNpNkVrbmpGNW8xY0llMWtPQjVmcXhhdDZSc0szc1QrTmQvajNWdGxjSWpuOHhMYjRUNWZVdGFvbDhNQVBFb3NZWnJHU0oyUm9hNGNINUNrNEFFMmhtZVVnMTlOM0Frb21IOGZZVDdJZmhhby9USFdTNFlnUWJ2OVNQcmNLRXBhT1ZDKzlxcyszK0xQOGo1THAzL2YrZFA1eUhuK1hTRkhJSllYQmc9PQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/NmU4OWVjOGIzMmJiOGZmZS91S0hEWnR0UnlyejNNU3F1aVlVZnFJNmp4UFNvWTBucytDL2Jyc3lXNjlFRlVMWU50Zlo0QWE0VkpvOE9CWXcwR3lZRkk3VnJTMy82Mms1VlczWnBZOWMyRzVUdUo0L0U4M2FXT0NjM1Bvc21vTmpnTWRveG5taEJOaVpvU3Z0WjNjTU4wWUJUNGFmUk5jVHVBZjJRQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/OWE3NTY4Y2I1NzVmNTJjN3FYdEV1RnlVM2JEMkl1YVczaEgxa3N3T2piT0d6bkN4K1lSb3NLTG9Lby9BQ25hZTlxcGRCSVFtMHpUSG5BSDRDb2VncUxqNUVHOVMyU0dpNFFlK3ZTUTRmdC9FQVU3RkNrWXVZMjdFcC9vK1RyTGhoM01VTTNCdGZLSVVJWjdLL2JiemRXOGpFSGpqSXVWUjVUc1dydz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/ZDg3NDdlMTYxY2NjNzYxZXg0c0RuVDE0RlR4OC93NWpoYnJVOE5Ic04reDR4Uk9HOWJHL1Uzdkw0WXBuWEl3Z1YzQUFrY1VCeEwwTVZoSnptL1B6RTZ0T3dJRElnSmR4dG1aVDVBM3RqMHUvOHZqSE5VKzd4Vk9ieHY1TEZvM08zR2lRZkdpeGVYUjc3Y1RaWnpsRjY2MWtoV3RtQzVoa3VxY2IyNUZwVzNCYmRoNm1tYmFmbHZGdkdlST0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/OTkxYzcxMTk2Y2Q4ZDdmN25qaHpBVnJzeHZ0OVJxOHhQeUR2eG9PbVloeTlvbVBNc0JSMEc3YS9FaGRNZlU0N1J1cWh2Njkvc3gvVkp1N3VmazdxelEyTUR4WEFDSWt5eVhwM291RjVGemw4a29PMWhnNnFJS1lDOWMxWlNsZmZUTHBVS1ZLWnNUUmlIOHNYd2pYVEg1WTNOT0Rsc2RzYUUwTjEwUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:43:07.225Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 216
+    }
+  ]
+}

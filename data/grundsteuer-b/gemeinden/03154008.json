@@ -1,0 +1,467 @@
+{
+  "gemeinde": {
+    "ags": "03154008",
+    "name": "Grasleben",
+    "landkreis": "Helmstedt"
+  },
+  "websites": [
+    "http://www.samtgemeinde-grasleben.de/",
+    "https://www.samtgemeinde-grasleben.de/verzeichnis/objekt.php?mandat=105689"
+  ],
+  "belege": [
+    {
+      "ags": "03154008",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/5/Hebesatzsatzung_Gem._Grasleben.pdf",
+          "abgerufen": "2026-12-17T12:35:14.109Z",
+          "sha256": "1102a13794484e88730a6e00037ca646bbae83a172c9fb2a5491acc621be5456",
+          "mime": "application/pdf",
+          "bytes": 55162,
+          "archivpfad": "archiv/11/1102a13794484e88730a6e00037ca646bbae83a172c9fb2a5491acc621be5456.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03154008",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien//publicizing/9/0/4/5/3/BKV_Haushalt_2026_Grasleben.pdf",
+          "abgerufen": "2026-12-17T12:35:15.052Z",
+          "sha256": "335edd003b569e5936b4367cf3d6e14c1e806b72c52b16b33af60aa1fa3e2aec",
+          "mime": "application/pdf",
+          "bytes": 115895,
+          "archivpfad": "archiv/33/335edd003b569e5936b4367cf3d6e14c1e806b72c52b16b33af60aa1fa3e2aec.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03154008",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2027,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/10b58992b0517ba9627fb45a74b100c9105688/2026-10-15_Entwurf_HHPlan_2027_Gem._Grasleben.pdf",
+          "abgerufen": "2026-12-17T12:35:18.709Z",
+          "sha256": "968f57ceb3bb94331dac103e7fb21dcde68ea8f4f85d2105781cc803a31d16b5",
+          "mime": "application/pdf",
+          "bytes": 3721119,
+          "archivpfad": "archiv/8b/8b49edb6e7a10bf04d5a856a07d526c4633290bdc85f74203b8178a71e560a89.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "8b49edb6e7a10bf04d5a856a07d526c4633290bdc85f74203b8178a71e560a89"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2027"
+      }
+    },
+    {
+      "ags": "03154008",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 465,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/5/Hebesatzsatzung_Gem._Grasleben.pdf",
+          "abgerufen": "2026-12-17T12:35:14.109Z",
+          "sha256": "1102a13794484e88730a6e00037ca646bbae83a172c9fb2a5491acc621be5456",
+          "mime": "application/pdf",
+          "bytes": 55162,
+          "archivpfad": "archiv/11/1102a13794484e88730a6e00037ca646bbae83a172c9fb2a5491acc621be5456.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 465 v. H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03154008",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2027,
+      "wert": 465,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/10b58992b0517ba9627fb45a74b100c9105688/2026-10-15_Entwurf_HHPlan_2027_Gem._Grasleben.pdf",
+          "abgerufen": "2026-12-17T12:35:18.709Z",
+          "sha256": "968f57ceb3bb94331dac103e7fb21dcde68ea8f4f85d2105781cc803a31d16b5",
+          "mime": "application/pdf",
+          "bytes": 3721119,
+          "archivpfad": "archiv/8b/8b49edb6e7a10bf04d5a856a07d526c4633290bdc85f74203b8178a71e560a89.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "8b49edb6e7a10bf04d5a856a07d526c4633290bdc85f74203b8178a71e560a89"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 465 v. H.",
+        "jahresangabe": "Haushaltsjahr 2027"
+      }
+    },
+    {
+      "ags": "03154008",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 210,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/5/Hebesatzsatzung_Gem._Grasleben.pdf",
+          "abgerufen": "2026-12-17T12:35:14.109Z",
+          "sha256": "1102a13794484e88730a6e00037ca646bbae83a172c9fb2a5491acc621be5456",
+          "mime": "application/pdf",
+          "bytes": 55162,
+          "archivpfad": "archiv/11/1102a13794484e88730a6e00037ca646bbae83a172c9fb2a5491acc621be5456.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 210 v. H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03154008",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2027,
+      "wert": 210,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/10b58992b0517ba9627fb45a74b100c9105688/2026-10-15_Entwurf_HHPlan_2027_Gem._Grasleben.pdf",
+          "abgerufen": "2026-12-17T12:35:18.709Z",
+          "sha256": "968f57ceb3bb94331dac103e7fb21dcde68ea8f4f85d2105781cc803a31d16b5",
+          "mime": "application/pdf",
+          "bytes": 3721119,
+          "archivpfad": "archiv/8b/8b49edb6e7a10bf04d5a856a07d526c4633290bdc85f74203b8178a71e560a89.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "8b49edb6e7a10bf04d5a856a07d526c4633290bdc85f74203b8178a71e560a89"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 210 v. H.",
+        "jahresangabe": "Haushaltsjahr 2027"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03154008",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2026,
+        "wert": 210,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://daten.verwaltungsportal.de/dateien//publicizing/9/0/4/5/3/BKV_Haushalt_2026_Grasleben.pdf",
+            "abgerufen": "2026-12-17T12:35:15.052Z",
+            "sha256": "335edd003b569e5936b4367cf3d6e14c1e806b72c52b16b33af60aa1fa3e2aec",
+            "mime": "application/pdf",
+            "bytes": 115895,
+            "archivpfad": "archiv/33/335edd003b569e5936b4367cf3d6e14c1e806b72c52b16b33af60aa1fa3e2aec.pdf"
+          },
+          "seite": 2,
+          "zitat": "(Grundsteuer B) 210 v. H.",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      },
+      {
+        "ags": "03154008",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2026,
+        "wert": 210,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://daten.verwaltungsportal.de/dateien//publicizing/9/0/4/5/2/BKV_Haushalt_2026_Grasleben.pdf",
+            "abgerufen": "2026-12-17T12:35:15.393Z",
+            "sha256": "335edd003b569e5936b4367cf3d6e14c1e806b72c52b16b33af60aa1fa3e2aec",
+            "mime": "application/pdf",
+            "bytes": 115895,
+            "archivpfad": "archiv/33/335edd003b569e5936b4367cf3d6e14c1e806b72c52b16b33af60aa1fa3e2aec.pdf"
+          },
+          "seite": 2,
+          "zitat": "(Grundsteuer B) 210 v. H.",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      },
+      {
+        "ags": "03154008",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2026,
+        "wert": 175,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://daten.verwaltungsportal.de/dateien//publicizing/9/0/4/5/1/BKV_Haushaltssatzung_2026_Querenhorst.pdf",
+            "abgerufen": "2026-12-17T12:35:16.265Z",
+            "sha256": "8eda31f6b6c9f5048a20ec6289f2482461ed197d89ccfef7075e50fed60fd478",
+            "mime": "application/pdf",
+            "bytes": 116039,
+            "archivpfad": "archiv/8e/8eda31f6b6c9f5048a20ec6289f2482461ed197d89ccfef7075e50fed60fd478.pdf"
+          },
+          "seite": 2,
+          "zitat": "(Grundsteuer B) 175 v. H.",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      },
+      {
+        "ags": "03154008",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2026,
+        "wert": 210,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/10b58992b0517ba9627fb45a74b100c9105688/2025-12-08_Haushaltsplan_2026_Gemeinde_Grasleben.pdf",
+            "abgerufen": "2026-12-17T12:35:21.033Z",
+            "sha256": "be09e7de18cd7c3dc25e372b33cb9cbc9561dae473997ec38de8a2da3239a1fd",
+            "mime": "application/pdf",
+            "bytes": 4525878,
+            "archivpfad": "archiv/84/84be2918da7668795703e506268ff580fe7f35f5c2e21498d6b4a5b53ea3e9c8.pdf",
+            "auszug": {
+              "seiten": [
+                6
+              ],
+              "sha256": "84be2918da7668795703e506268ff580fe7f35f5c2e21498d6b4a5b53ea3e9c8"
+            }
+          },
+          "seite": 6,
+          "zitat": "(Grundsteuer B) 210 v. H.",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03154008",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2026,
+        "wert": 465,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://daten.verwaltungsportal.de/dateien//publicizing/9/0/4/5/3/BKV_Haushalt_2026_Grasleben.pdf",
+            "abgerufen": "2026-12-17T12:35:15.052Z",
+            "sha256": "335edd003b569e5936b4367cf3d6e14c1e806b72c52b16b33af60aa1fa3e2aec",
+            "mime": "application/pdf",
+            "bytes": 115895,
+            "archivpfad": "archiv/33/335edd003b569e5936b4367cf3d6e14c1e806b72c52b16b33af60aa1fa3e2aec.pdf"
+          },
+          "seite": 2,
+          "zitat": "Grundsteuer A) 465 v. H.",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      },
+      {
+        "ags": "03154008",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2026,
+        "wert": 465,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://daten.verwaltungsportal.de/dateien//publicizing/9/0/4/5/2/BKV_Haushalt_2026_Grasleben.pdf",
+            "abgerufen": "2026-12-17T12:35:15.393Z",
+            "sha256": "335edd003b569e5936b4367cf3d6e14c1e806b72c52b16b33af60aa1fa3e2aec",
+            "mime": "application/pdf",
+            "bytes": 115895,
+            "archivpfad": "archiv/33/335edd003b569e5936b4367cf3d6e14c1e806b72c52b16b33af60aa1fa3e2aec.pdf"
+          },
+          "seite": 2,
+          "zitat": "Grundsteuer A) 465 v. H.",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      },
+      {
+        "ags": "03154008",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2026,
+        "wert": 410,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://daten.verwaltungsportal.de/dateien//publicizing/9/0/4/5/1/BKV_Haushaltssatzung_2026_Querenhorst.pdf",
+            "abgerufen": "2026-12-17T12:35:16.265Z",
+            "sha256": "8eda31f6b6c9f5048a20ec6289f2482461ed197d89ccfef7075e50fed60fd478",
+            "mime": "application/pdf",
+            "bytes": 116039,
+            "archivpfad": "archiv/8e/8eda31f6b6c9f5048a20ec6289f2482461ed197d89ccfef7075e50fed60fd478.pdf"
+          },
+          "seite": 2,
+          "zitat": "Grundsteuer A) 410 v. H.",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      },
+      {
+        "ags": "03154008",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2026,
+        "wert": 465,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/10b58992b0517ba9627fb45a74b100c9105688/2025-12-08_Haushaltsplan_2026_Gemeinde_Grasleben.pdf",
+            "abgerufen": "2026-12-17T12:35:21.033Z",
+            "sha256": "be09e7de18cd7c3dc25e372b33cb9cbc9561dae473997ec38de8a2da3239a1fd",
+            "mime": "application/pdf",
+            "bytes": 4525878,
+            "archivpfad": "archiv/84/84be2918da7668795703e506268ff580fe7f35f5c2e21498d6b4a5b53ea3e9c8.pdf",
+            "auszug": {
+              "seiten": [
+                6
+              ],
+              "sha256": "84be2918da7668795703e506268ff580fe7f35f5c2e21498d6b4a5b53ea3e9c8"
+            }
+          },
+          "seite": 6,
+          "zitat": "Grundsteuer A) 465 v. H.",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "http://www.samtgemeinde-grasleben.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-grasleben.de/verzeichnis/objekt.php?mandat=105689",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/5/Hebesatzsatzung_Gem._Grasleben.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 210"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/1/7/9/1.Aenderung_der_Satzung_ueber_die_Festsetzung_der_Hebesaetze_der_Realsteuern_in_der_Gemeinde_Mariental_1.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/9/0/4/5/3/BKV_Haushalt_2026_Grasleben.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 210"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/9/0/4/5/2/BKV_Haushaltssatzung_2026_SG_Grasleben.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/9/0/4/5/2/BKV_Haushalt_2026_Grasleben.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 210"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/7/Satzung_ueber_die_Festsetzung_der_Hebesaetze_der_Realsteuern_in_der_Gemeinde_Mariental.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/4/Satzung_ueber_die_Festsetzung_der_Hebesaetze_der_Realsteuern_in_der_Gemeinde_Querenhorst.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/6/Hebesatzsatzung_Rennau.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/8/2/9/7/6/1.Aenderung_der_Satzung_ueber_die_Festsetzung_der_Hebesaetze_der_Realsteuern_in_der_Gemeinde_Mariental.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien//publicizing/9/0/4/5/1/BKV_Haushaltssatzung_2026_Querenhorst.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 175"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/10b58992b0517ba9627fb45a74b100c9105688/2026-10-12_Entwurf_HHPlan_SG_Grasleben_2027.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/10b58992b0517ba9627fb45a74b100c9105688/2026-10-15_Entwurf_HHPlan_2027_Gem._Grasleben.pdf",
+      "ergebnis": "Regel: GrSt B 2027: 210"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/10b58992b0517ba9627fb45a74b100c9105688/2025-12-01_Haushaltsplan_2026_SG_Grasleben.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/10b58992b0517ba9627fb45a74b100c9105688/2025-12-08_Haushaltsplan_2026_Gemeinde_Grasleben.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 210"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/10b58992b0517ba9627fb45a74b100c9105688/2024-12-02_Haushaltsplan_2025_SG_Grasleben_extern_1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:35:23.600Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 210
+    },
+    {
+      "jahr": 2027,
+      "status": "neu",
+      "gefunden": 210
+    }
+  ]
+}

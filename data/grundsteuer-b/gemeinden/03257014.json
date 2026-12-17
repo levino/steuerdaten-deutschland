@@ -1,0 +1,70 @@
+{
+  "gemeinde": {
+    "ags": "03257014",
+    "name": "Hespe",
+    "landkreis": "Schaumburg"
+  },
+  "websites": [
+    "http://www.gemeinde-hespe.de/",
+    "http://www.sg-nienstaedt.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.gemeinde-hespe.de/",
+      "ergebnis": "1 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.sg-nienstaedt.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.gemeinde-hespe.de/downloads/datei/MjU0ZTUwNWE0ZWRhZDY1NHZBcHBlY2txYUFtK3F5b1pHay9VQS9MQ3p3OW9mV2xFRldJNVJpWnNOOWJjaXhmSC9SUUE4SC9ya0JFcGpPVVJoMVp6VmxBcVlKQmdKblphRmRtN2VvMTJGTUFCU0xyWjdENHlka0NwKzFqOE1jK3ZQWUdsUVJ4N294cHZWNDJ1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:47:40.299Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 395
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 230
+    }
+  ]
+}

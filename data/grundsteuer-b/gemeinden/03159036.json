@@ -1,0 +1,325 @@
+{
+  "gemeinde": {
+    "ags": "03159036",
+    "name": "Walkenried",
+    "landkreis": "Göttingen"
+  },
+  "websites": [
+    "https://rathaus.walkenried.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03159036",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/1HHSatzung.pdf",
+          "abgerufen": "2026-12-17T12:41:03.630Z",
+          "sha256": "93718ecae5f965aa63f3b0045aa59d6dae854955d22c863913445492299ff430",
+          "mime": "application/pdf",
+          "bytes": 480412,
+          "archivpfad": "archiv/93/93718ecae5f965aa63f3b0045aa59d6dae854955d22c863913445492299ff430.pdf"
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 450 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03159036",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/Satzung_zusammengefasst.pdf",
+          "abgerufen": "2026-12-17T12:41:02.846Z",
+          "sha256": "78a4bc83c28d6855bdf29ce020af2a6d8d50f975e806076007015ba6d3174536",
+          "mime": "application/pdf",
+          "bytes": 429832,
+          "archivpfad": "archiv/78/78a4bc83c28d6855bdf29ce020af2a6d8d50f975e806076007015ba6d3174536.pdf"
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 450 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025 und 2026"
+      }
+    },
+    {
+      "ags": "03159036",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/Satzung_zusammengefasst.pdf",
+          "abgerufen": "2026-12-17T12:41:02.846Z",
+          "sha256": "78a4bc83c28d6855bdf29ce020af2a6d8d50f975e806076007015ba6d3174536",
+          "mime": "application/pdf",
+          "bytes": 429832,
+          "archivpfad": "archiv/78/78a4bc83c28d6855bdf29ce020af2a6d8d50f975e806076007015ba6d3174536.pdf"
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 450 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025 und 2026"
+      }
+    },
+    {
+      "ags": "03159036",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/1HHSatzung.pdf",
+          "abgerufen": "2026-12-17T12:41:03.630Z",
+          "sha256": "93718ecae5f965aa63f3b0045aa59d6dae854955d22c863913445492299ff430",
+          "mime": "application/pdf",
+          "bytes": 480412,
+          "archivpfad": "archiv/93/93718ecae5f965aa63f3b0045aa59d6dae854955d22c863913445492299ff430.pdf"
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 500 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03159036",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 248,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/Hebesatzsatzung_ab_01.01.2025.pdf",
+          "abgerufen": "2026-12-17T12:41:04.111Z",
+          "sha256": "08d7dcb2c6c286948a3412134bdf3ff73b7acfa4967e50f0105f4a3ca0678906",
+          "mime": "application/pdf",
+          "bytes": 69534,
+          "archivpfad": "archiv/08/08d7dcb2c6c286948a3412134bdf3ff73b7acfa4967e50f0105f4a3ca0678906.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 248 v. H.",
+        "jahresangabe": "Wirkung zum 01.01.2025"
+      }
+    },
+    {
+      "ags": "03159036",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 285,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/Hebesatzsatzung_ab_2026.pdf",
+          "abgerufen": "2026-12-17T12:41:04.359Z",
+          "sha256": "1d592f33113909d6d13e39fd116aa3607463d227166049151c28152cc8596147",
+          "mime": "application/pdf",
+          "bytes": 89760,
+          "archivpfad": "archiv/1d/1d592f33113909d6d13e39fd116aa3607463d227166049151c28152cc8596147.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 285 v. H.",
+        "jahresangabe": "Wirkung zum 01.01.2026"
+      }
+    },
+    {
+      "ags": "03159036",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/1HHSatzung.pdf",
+          "abgerufen": "2026-12-17T12:41:03.630Z",
+          "sha256": "93718ecae5f965aa63f3b0045aa59d6dae854955d22c863913445492299ff430",
+          "mime": "application/pdf",
+          "bytes": 480412,
+          "archivpfad": "archiv/93/93718ecae5f965aa63f3b0045aa59d6dae854955d22c863913445492299ff430.pdf"
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 500 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03159036",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 248,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/Satzung_zusammengefasst.pdf",
+          "abgerufen": "2026-12-17T12:41:02.846Z",
+          "sha256": "78a4bc83c28d6855bdf29ce020af2a6d8d50f975e806076007015ba6d3174536",
+          "mime": "application/pdf",
+          "bytes": 429832,
+          "archivpfad": "archiv/78/78a4bc83c28d6855bdf29ce020af2a6d8d50f975e806076007015ba6d3174536.pdf"
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 248 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025 und 2026"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03159036",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2026,
+        "wert": 248,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/Satzung_zusammengefasst.pdf",
+            "abgerufen": "2026-12-17T12:41:02.846Z",
+            "sha256": "78a4bc83c28d6855bdf29ce020af2a6d8d50f975e806076007015ba6d3174536",
+            "mime": "application/pdf",
+            "bytes": 429832,
+            "archivpfad": "archiv/78/78a4bc83c28d6855bdf29ce020af2a6d8d50f975e806076007015ba6d3174536.pdf"
+          },
+          "seite": 5,
+          "zitat": "(Grundsteuer B) 248 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025 und 2026"
+        }
+      },
+      {
+        "ags": "03159036",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2026,
+        "wert": 285,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/Hebesatzsatzung_ab_2026.pdf",
+            "abgerufen": "2026-12-17T12:41:04.359Z",
+            "sha256": "1d592f33113909d6d13e39fd116aa3607463d227166049151c28152cc8596147",
+            "mime": "application/pdf",
+            "bytes": 89760,
+            "archivpfad": "archiv/1d/1d592f33113909d6d13e39fd116aa3607463d227166049151c28152cc8596147.pdf"
+          },
+          "seite": 1,
+          "zitat": "(Grundsteuer B) 285 v. H.",
+          "jahresangabe": "Wirkung zum 01.01.2026"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "https://rathaus.walkenried.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/Satzung_zusammengefasst.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 248, 2026: 248"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/1HHSatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 500"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/Hebesatzsatzung_ab_01.01.2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 248"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/Hebesatzsatzung_ab_2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 285"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/2025_12_19_7._Aenderung_Strassenreinigungsgebuehr.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/abd.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/8501d714f3a54865a128f8baf1306bc7118701/1._aenderung_zur_satzung_der_gemeinde_walkenried_ueber_die_strassenreinigung_092019.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/8501d714f3a54865a128f8baf1306bc7118701/2._aenderung_zur_satzung_der_gemeinde_walkenried_ueber_die_strassenreinigungsgebuehren_092019.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/4._aenderung_strassenreinigungssatzung_fuer_2021_.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/5._nderung_der_Satzung_Stra_enreinigungsgeb_hren.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/6._Aenderung_Strassenreinigungsgebuehrensatzung_fuer_Veroeffentlichung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/8._Aenderung_Strassenreinigungsgebuehrensatzung_fu.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/Gebuehrenverordnung_fuer_das_Parken_am_Parkscheinautomaten_in_der_Gemeinde_Walkenried.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/abwasserbeseitigungssatzung_walkenried.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/05734b3c2d0d1552d72bacf72507ba8e118701/organsation_kinder_u._jf_walkenried_09_18_2.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:41:07.646Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 500
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 248
+    }
+  ]
+}

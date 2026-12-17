@@ -1,0 +1,171 @@
+{
+  "gemeinde": {
+    "ags": "03154013",
+    "name": "Königslutter am Elm",
+    "landkreis": "Helmstedt"
+  },
+  "websites": [
+    "https://www.koenigslutter.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03154013",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.koenigslutter.de/PDF/Haushaltsplan_2026_Stadt_K%C3%B6nigslutter_am_Elm.PDF?ObjSvrID=4073&ObjID=1851&ObjLa=1&Ext=PDF&WTR=1&_ts=1777560349",
+          "abgerufen": "2026-12-17T12:35:31.833Z",
+          "sha256": "dbb69a89dd7bbac68298954eb4de00c240804fed5d7ff5dcf3225c1ff33c33d1",
+          "mime": "application/pdf",
+          "bytes": 5127471,
+          "archivpfad": "archiv/71/71186a7807421d8567b58d2ac314ee450bb2747ebae84b96ae513db90b2ca47d.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "71186a7807421d8567b58d2ac314ee450bb2747ebae84b96ae513db90b2ca47d"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03154013",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 345,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.koenigslutter.de/PDF/Haushaltsplan_2026_Stadt_K%C3%B6nigslutter_am_Elm.PDF?ObjSvrID=4073&ObjID=1851&ObjLa=1&Ext=PDF&WTR=1&_ts=1777560349",
+          "abgerufen": "2026-12-17T12:35:31.833Z",
+          "sha256": "dbb69a89dd7bbac68298954eb4de00c240804fed5d7ff5dcf3225c1ff33c33d1",
+          "mime": "application/pdf",
+          "bytes": 5127471,
+          "archivpfad": "archiv/71/71186a7807421d8567b58d2ac314ee450bb2747ebae84b96ae513db90b2ca47d.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "71186a7807421d8567b58d2ac314ee450bb2747ebae84b96ae513db90b2ca47d"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 345 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.koenigslutter.de/",
+      "ergebnis": "13 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.koenigslutter.de/PDF/Hebesatzsatzung_2025.PDF?ObjSvrID=4073&ObjID=1824&ObjLa=1&Ext=PDF&WTR=1&_ts=1781793578",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.koenigslutter.de/PDF/Nachtragssatzung_Hebesatzsatzung_ab_01_01_2027.PDF?ObjSvrID=4073&ObjID=2256&ObjLa=1&Ext=PDF&WTR=1&_ts=1796978250",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.koenigslutter.de/PDF/Haushaltsplan_2026_Stadt_K%C3%B6nigslutter_am_Elm.PDF?ObjSvrID=4073&ObjID=1851&ObjLa=1&Ext=PDF&WTR=1&_ts=1777560349",
+      "ergebnis": "Regel: GrSt B 2026: 345"
+    },
+    {
+      "url": "https://www.koenigslutter.de/output/download.php?fid=4073.1824.1.PDF",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.koenigslutter.de/PDF/Zweitwohnungssteuersatzung_ab_dem_01_01_2027.PDF?ObjSvrID=4073&ObjID=2245&ObjLa=1&Ext=PDF&WTR=1&_ts=1795507939",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.koenigslutter.de/PDF/Stadt_K%C3%B6nigslutter_am_Elm_Organigramm.PDF?ObjSvrID=4073&ObjID=1803&ObjLa=1&Ext=PDF&WTR=1&_ts=1742829990",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.koenigslutter.de/PDF/%C3%84nderungssatz_%C3%BCber_die_Erhebung_von_Benutzungsgeb%C3%BChren_f%C3%BCr_die_Obdachlosenunterk%C3%BCnfte_in_der_Stadt_K%C3%B6nigslutter_am_Elm.PDF?ObjSvrID=4073&ObjID=733&ObjLa=1&Ext=PDF&WTR=1&_ts=1742476054",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.koenigslutter.de/PDF/Satzung_%C3%BCber_die_Stra%C3%9Fenreinigung_der_Stadt_K%C3%B6nigslutter_am_Elm_Lesefassung_21_12_2017.PDF?ObjSvrID=4073&ObjID=1819&ObjLa=1&Ext=PDF&WTR=1&_ts=1742823651",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.koenigslutter.de/PDF/WEB_Abwasserbeseitigungssatzung_K%C3%B6nigslutter_am_Elm_16_12_2016.PDF?ObjSvrID=4073&ObjID=1823&ObjLa=1&Ext=PDF&WTR=1&_ts=1742548672",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.koenigslutter.de/output/download.php?fid=4073.1931.1.PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.koenigslutter.de/output/download.php?fid=4073.2256.1.PDF",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.koenigslutter.de/output/download.php?fid=4073.468.1.PDF",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.koenigslutter.de/output/download.php?fid=4073.1654.1.PDF",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:35:34.769Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 540
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 540
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 345
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 345
+    }
+  ]
+}

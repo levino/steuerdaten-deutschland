@@ -1,0 +1,167 @@
+{
+  "gemeinde": {
+    "ags": "03251045",
+    "name": "Wehrbleck",
+    "landkreis": "Diepholz"
+  },
+  "websites": [
+    "http://www.kirchdorf.de/",
+    "https://www.wehrbleck.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03251045",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.kirchdorf.de/downloads/datei/MWRlMzAzOWVlYmQ0NzY4ZHJRbHRiQmdocjRSSElxdERlSjdpZklUOGNIc3psdjU0OCtWYmhPOStSZ3RNVHpqc0h4NjJqYzVScFRFU3VIc0dqME12Y2hzR0c2elpZd0U2bW9Hd3Zsci9CRFI5Sk8vdThvbG9IYk95MTNWa1ZiMlB1L0VROE44UHNQUWkxNEhQaUZrSE9aOHV4SWQ3TkFDV29XSU0vcnJhMGxjZVRJNU96cGE3NUxTNmJtVT0",
+          "abgerufen": "2026-12-17T12:44:12.217Z",
+          "sha256": "81f5b0e79a12ddbddd2f3de03358d2baca551bf7b0cd2df28a85cc2c2dc2fe94",
+          "mime": "application/pdf",
+          "bytes": 6791,
+          "archivpfad": "archiv/81/81f5b0e79a12ddbddd2f3de03358d2baca551bf7b0cd2df28a85cc2c2dc2fe94.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) auf 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03251045",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 163,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.kirchdorf.de/downloads/datei/MWRlMzAzOWVlYmQ0NzY4ZHJRbHRiQmdocjRSSElxdERlSjdpZklUOGNIc3psdjU0OCtWYmhPOStSZ3RNVHpqc0h4NjJqYzVScFRFU3VIc0dqME12Y2hzR0c2elpZd0U2bW9Hd3Zsci9CRFI5Sk8vdThvbG9IYk95MTNWa1ZiMlB1L0VROE44UHNQUWkxNEhQaUZrSE9aOHV4SWQ3TkFDV29XSU0vcnJhMGxjZVRJNU96cGE3NUxTNmJtVT0",
+          "abgerufen": "2026-12-17T12:44:12.217Z",
+          "sha256": "81f5b0e79a12ddbddd2f3de03358d2baca551bf7b0cd2df28a85cc2c2dc2fe94",
+          "mime": "application/pdf",
+          "bytes": 6791,
+          "archivpfad": "archiv/81/81f5b0e79a12ddbddd2f3de03358d2baca551bf7b0cd2df28a85cc2c2dc2fe94.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) auf 163 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.kirchdorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.wehrbleck.de/",
+      "ergebnis": "2 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/MWRlMzAzOWVlYmQ0NzY4ZHJRbHRiQmdocjRSSElxdERlSjdpZklUOGNIc3psdjU0OCtWYmhPOStSZ3RNVHpqc0h4NjJqYzVScFRFU3VIc0dqME12Y2hzR0c2elpZd0U2bW9Hd3Zsci9CRFI5Sk8vdThvbG9IYk95MTNWa1ZiMlB1L0VROE44UHNQUWkxNEhQaUZrSE9aOHV4SWQ3TkFDV29XSU0vcnJhMGxjZVRJNU96cGE3NUxTNmJtVT0",
+      "ergebnis": "Regel: GrSt B 2025: 163"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/ZGZhODQ0YTJiM2IzYjA0MzByTWpvaWVCZEYyK1Bta3FlL0kyb01QTXhySjVyRTFWdlk4T2duNHd2dm42Qm92bUNpNkVrbmpGNW8xY0llMWtPQjVmcXhhdDZSc0szc1QrTmQvajNWdGxjSWpuOHhMYjRUNWZVdGFvbDhNQVBFb3NZWnJHU0oyUm9hNGNINUNrNEFFMmhtZVVnMTlOM0Frb21IOGZZVDdJZmhhby9USFdTNFlnUWJ2OVNQcmNLRXBhT1ZDKzlxcyszK0xQOGo1THAzL2YrZFA1eUhuK1hTRkhJSllYQmc9PQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/M2JkMWUwZTEwNmI1ZDUzOGwyV2pSZFZncHRjRitwKzdLZjdIS3ZOSHBpVkVqZDErRzVWZFdsOFpVNy9yT3lDVmJpRllkNGhpbW1QcVpVcTlVeFl3d1JUdCt5Q0ZFc0twNGJPZXlLekZwbU5tWVE1enZjWHRma0MwTC84TXh4M1grVVZIV2JZZVpiUjgyeDVNV2d0bkkwR2JzeTg0L1BmWWFhUmloaTA3bVkzN2Z1ZUZmV1RNZFBqSnQ2emVLTnlVNTZ1NDR2cnFhTjUxd0R4VA",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/OTM3Y2Q5NjU3YjM4MzU4Y3M1NTgza0l4eW5iSTAvS0Q2WFZlTnBDVXZpOG5sOTFRSVZyU0FPSnMwVFNGc1dGTlJQWjFTdmlTWmprTU1FeEpyckkzT2J6Y2o5L2JIOU9adXBBeFU0YlR3UnhPbXdveTlLZFk4RFJONUI0N1FmemRZdzM2aE5lQVVNUjB6ZU1sVGhUWmZ4ZDBiREpURWxaUGdVeFRGaHNkaXBUUTNmd0pROTlycFhMTVI0RT0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/MTc5N2Q3YTBkYjcxMGIzMEo0UENjSzhtb2U4dW1yMlhIbUFUN255OUtUMzlCQklLT3d4Vy9NNm1OdCtobXNTdE1NUExZdzAwTlFJZEhMSkhkYk1uZjNZZVRDbjJYVUJTSmFNbUk4V2p6eVloRjJ2UlFoNnRnOEp3aFBldjN2RDBJc05BSlBFQkF0djhqTGdveTVUMHRXaGRWZVhhL3VYblVXTDdMK0d3MjJqWXR0eFVyc2ZoaVVxS0d1ST0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/N2U4NGNmYjEwNGNjYTAzNUQrci9ZTXY5MXdUQ2Vzd3dUOERJK0VLdS9lSFdLaVFSUy9pK01LWUFDWXhLa0pmb0d1OSt4aDVmbFJ4ekYweGt0SlNYU1RtMkNqSFUwaE5IalJuU1NJcUdCdjJUZ0pKVVh4WkNYRFhUVHZ3VDlVYjRXeWxrOXgvL0pLZklzWWZuNVpobXBaSkEvV3hQK2NHd1hzSW9GSHZ1RStBeEJGcUE5OHhNSjZlazMrST0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/MDQ1YWZkODFiYjAwMzNkYnJkVUpYaloycFlkSjBORlphUGw3RkNPeS94RFJrL1hTYXRvbnpOQk5tOWJNMnh0YkUyVUUyZ1ZwU1ArZjNQZkVwa1drSzZCcnNjMWUyVXZuc3oyWkFJcGQvM3d3eW5FVDFaR2w4RzZxWCthaGE4QkttMGtLa3JuZjBqTkpIQ2hLMUFIRVdLRkU4QXNqMVYxMkltbTE1dUZCM1JOcWk3MkNvLzlncDNhbWdKVT0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/MDNhMjdhNWRlNjU1YTgxN2NPNzJxZHZiQXJtVENNOU9FM055bHY5Y3hjOUYreGFUSVJsQTlyaTVrblUyRWtVdXNIbzQ5S0RmS1k5N0pYQmJSV0tBNnFNTTZOdmJsT2ZhZm9TZHB5Wm4yUmUzNzE4TXg1MjRoMHhkSTBjcmNVeUlBL21nRDRoaTJZYnRXWjJ5aFkzWnVzQW1LRnF1OS9XMjVxQXErQTZYb29pNU9PRnpDdUxqelFua21UVVI4Zm1hTm03YkZFbzJlQXZxOEowTg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/NTIwMGVjNjZkMzc5MjIxMVYwWHBxM3FnZzMwblpoMEtKRVFSUWUzNW5aa2JiUytRUXZHakZHRmZEbkZNT2g5TUppd21CVHJKZENPcURFZkhLZzhJdVczdy9YeG8xMlVYQlc4ZTdYNlRGU2VEU2JLQXhRdFBxTFdrSkpMQ0Noc2hsSy9qbzRRcW5XSXN4eTV4VEVyVnVSWDFUNW8wS3Flc0ZZQVB5UT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/YTJjMzFkZjZjY2FmNTlhMnRvLzBLc1NNbGNwdTJTUFBwcjBUeWUxVkh1emJpaW9UaHRTV2l0c2NObDhsV3RPRTM5RitFM05ZRk1UdUtScDdFRWJNNUFvaGMwZVVtWFVuTzhabVZncTlGWmdGdXpDQXZCeXcrRCtWbVlTMThaMkZPd09lZitBVEZsaDM0V21YR0xUSXZ5ZDBPOTRGSGgwNWJickxvWHBJbXl3TXY2Qk4vblZwQTZpRXlFMHd2S2Y2T2tKV3Z3eWpHa0VPOG1lbA",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/medien/dokumente/korrekturbogen_zur_grundsteuererklaerung.pdf?20260218105727",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.kirchdorf.de/medien/dokumente/merkblatt_aenderungsanzeige.pdf?20260616083434",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.wehrbleck.de/uploads/medien/dokumente/20230418entwurf_gewaehrung_von_zuschuessen_fuer_die_anpflanzung_von_hecken_und_laubbaeumen.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/MjNmZDg0Nzg3MmRlZjNlOGQ4Rm1nV3h0cmZCSWhPZHVBUmhsMmUyc2JudlBZWml2WnZ5Q00wNzA0NUtyNy9hS0hHRGhqbm40Yit5TVFEa2FCNlZxWGZPaGNwUTBzY0pSdm1BRWxMdXFjNENVTklJbDlkR3BlZkFXK2MxOHpEMFJZWCtTbG4wdzZoZWR3K0NqMlNldHowNnc1dmdxaWhPejhvczFzQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/ZDgxOGQ2Zjg0ZThkMjJmN1dhaENTU3UweEdoTHFKcUlNVWoxaHVGSUFBdnNRUzhjdGIvQ2hNWEZvMTc2NkVwWVROaFdSZVFtK0dGbFhsem9iSXQxRkVyRUJhSHhZcGR2S0xJYVV5cVNLbWl3WnR4RVlkZmw5SFVNUVd4UmxPcDR4WUUwVktBRDFtRllDYm96UExvZkdjd0tWYkpueDc5S0twVEc2QT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:44:20.271Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 163
+    }
+  ]
+}

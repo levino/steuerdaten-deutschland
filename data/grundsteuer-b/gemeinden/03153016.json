@@ -1,0 +1,205 @@
+{
+  "gemeinde": {
+    "ags": "03153016",
+    "name": "Braunlage",
+    "landkreis": "Goslar"
+  },
+  "websites": [
+    "https://www.braunlage.city/"
+  ],
+  "belege": [
+    {
+      "ags": "03153016",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.braunlage.city/dokumente/amtsblatt/2026/2026-05.pdf?cid=9qg",
+          "abgerufen": "2026-12-17T12:36:39.872Z",
+          "sha256": "ac399ad8e2cea08b8dd70b0b8b1f7931be581358f65a6e4dfcc08ea4c2bff872",
+          "mime": "application/pdf",
+          "bytes": 4645558,
+          "archivpfad": "archiv/ac/ac51debde50695c855c6c95be5c85074c704f04f82231bedc15007a0e13f39cf.pdf",
+          "auszug": {
+            "seiten": [
+              42
+            ],
+            "sha256": "ac51debde50695c855c6c95be5c85074c704f04f82231bedc15007a0e13f39cf"
+          }
+        },
+        "seite": 42,
+        "zitat": "Gewerbesteuer auf 390 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03153016",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2027,
+      "wert": 580,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.braunlage.city/dokumente/amtsblatt/2026/2026-05.pdf?cid=9qg",
+          "abgerufen": "2026-12-17T12:36:39.872Z",
+          "sha256": "ac399ad8e2cea08b8dd70b0b8b1f7931be581358f65a6e4dfcc08ea4c2bff872",
+          "mime": "application/pdf",
+          "bytes": 4645558,
+          "archivpfad": "archiv/ac/ac51debde50695c855c6c95be5c85074c704f04f82231bedc15007a0e13f39cf.pdf",
+          "auszug": {
+            "seiten": [
+              42
+            ],
+            "sha256": "ac51debde50695c855c6c95be5c85074c704f04f82231bedc15007a0e13f39cf"
+          }
+        },
+        "seite": 42,
+        "zitat": "Grundsteuer A) auf 580 v.H",
+        "jahresangabe": "Haushaltsjahr 2027"
+      }
+    },
+    {
+      "ags": "03153016",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 336,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.braunlage.city/dokumente/amtsblatt/2026/2026-05.pdf?cid=9qg",
+          "abgerufen": "2026-12-17T12:36:39.872Z",
+          "sha256": "ac399ad8e2cea08b8dd70b0b8b1f7931be581358f65a6e4dfcc08ea4c2bff872",
+          "mime": "application/pdf",
+          "bytes": 4645558,
+          "archivpfad": "archiv/ac/ac51debde50695c855c6c95be5c85074c704f04f82231bedc15007a0e13f39cf.pdf",
+          "auszug": {
+            "seiten": [
+              42
+            ],
+            "sha256": "ac51debde50695c855c6c95be5c85074c704f04f82231bedc15007a0e13f39cf"
+          }
+        },
+        "seite": 42,
+        "zitat": "(Grundsteuer B) auf 336 v.H",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.braunlage.city/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.braunlage.city/dokumente/amtsblatt/2026/2026-10.pdf?cid=ae4",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunlage.city/dokumente/amtsblatt/2026/2026-09.pdf?cid=a8v",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunlage.city/bekanntmachungen/endgueltiges-wahlergebnis-der-wahl-zum-rat-der-stadt-braunlage/2026-09-18-bekanntmachung-ergebnis-rat.pdf?cid=a6y",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunlage.city/dokumente/amtsblatt/2026/2026-08.pdf?cid=a34",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunlage.city/dokumente/amtsblatt/2026/2026-07.pdf?cid=9xs",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunlage.city/dokumente/amtsblatt/2026/2026-06.pdf?cid=9qm",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunlage.city/dokumente/amtsblatt/2026/2026-05.pdf?cid=9qg",
+      "ergebnis": "Regel: GrSt B 2026: 336"
+    },
+    {
+      "url": "https://www.braunlage.city/dokumente/amtsblatt/2026/2026-04.pdf?cid=9lm",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunlage.city/dokumente/amtsblatt/2026/2026-03.pdf?cid=9hp",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunlage.city/dokumente/amtsblatt/2026/2026-02.pdf?cid=9bj",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunlage.city/dokumente/amtsblatt/2026/2026-01.pdf?cid=984",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunlage.city/dokumente/satzungsrecht/steuern-gebuehren-beitraege/zwst2024.pdf?cid=771",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.braunlage.city/bekanntmachungen/bekanntmachung-von-sitzuebergaengen/7-bekanntmachung-uebergang.pdf?cid=a8a",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunlage.city/bekanntmachungen/bekanntmachung-von-sitzuebergaengen/7-bekanntmachung-uebergang-guenther.pdf?cid=a8g",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.braunlage.city/verwaltung-politik/informationen-zur-zweitwohnungssteuer/berechnungsbeispiele-und-erlaeuterungen.pdf?cid=84b",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:36:47.457Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 336
+    }
+  ]
+}

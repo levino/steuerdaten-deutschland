@@ -1,0 +1,444 @@
+{
+  "gemeinde": {
+    "ags": "03158025",
+    "name": "Roklum",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "http://www.elm-asse.de/",
+    "https://www.elm-asse.de/samtgemeinde/mitgliedsgemeinden/roklum/"
+  ],
+  "belege": [
+    {
+      "ags": "03158025",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8380/HaushaltGem.Roklum2023.pdf",
+          "abgerufen": "2026-12-17T12:40:01.358Z",
+          "sha256": "c26f5343159ae32792986aa2f2a670a9d7fa0fe0225a0fd119b6d8a2e7410e3c",
+          "mime": "application/pdf",
+          "bytes": 4091231,
+          "archivpfad": "archiv/b5/b5e7f8f1b192f88633ec4aa23c0852c81305a16d3724be85dd2157591a175d01.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "b5e7f8f1b192f88633ec4aa23c0852c81305a16d3724be85dd2157591a175d01"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158025",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8763/HaushaltGem.Roklum2024.pdf",
+          "abgerufen": "2026-12-17T12:40:05.289Z",
+          "sha256": "63d324c7c5e51b07d5a3b6d6f88ea88855be4bbe792e41f060d65ee2924a52db",
+          "mime": "application/pdf",
+          "bytes": 3970790,
+          "archivpfad": "archiv/1e/1e6b7a357a7f0154a1f61e7844a986c9f90a706f2c9753217abe66ccd0e1c541.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "1e6b7a357a7f0154a1f61e7844a986c9f90a706f2c9753217abe66ccd0e1c541"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158025",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9494/Haushalt2025Roklum.pdf",
+          "abgerufen": "2026-12-17T12:40:08.864Z",
+          "sha256": "15daa05987b191b6f0daa3b1cacfe0692c8f74dc1981f31a860ea00065fb7131",
+          "mime": "application/pdf",
+          "bytes": 3562980,
+          "archivpfad": "archiv/cd/cdabe29999ba2b9b8a82af767ebc8418407e3cfef446522b1939c3cb91b5ab9e.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "cdabe29999ba2b9b8a82af767ebc8418407e3cfef446522b1939c3cb91b5ab9e"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158025",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10210/HaushaltRoklum2026.pdf",
+          "abgerufen": "2026-12-17T12:40:12.394Z",
+          "sha256": "bf478e46eebc2c704023b4b36dfddfbac3c4b88be05ebd53df03539fbd26b8f6",
+          "mime": "application/pdf",
+          "bytes": 3172921,
+          "archivpfad": "archiv/4e/4e7aecd4bb8ea028b6118f07e097ad6f4f12f09d1db91323fc016337755f3b53.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "4e7aecd4bb8ea028b6118f07e097ad6f4f12f09d1db91323fc016337755f3b53"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158025",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8380/HaushaltGem.Roklum2023.pdf",
+          "abgerufen": "2026-12-17T12:40:01.358Z",
+          "sha256": "c26f5343159ae32792986aa2f2a670a9d7fa0fe0225a0fd119b6d8a2e7410e3c",
+          "mime": "application/pdf",
+          "bytes": 4091231,
+          "archivpfad": "archiv/b5/b5e7f8f1b192f88633ec4aa23c0852c81305a16d3724be85dd2157591a175d01.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "b5e7f8f1b192f88633ec4aa23c0852c81305a16d3724be85dd2157591a175d01"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158025",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8763/HaushaltGem.Roklum2024.pdf",
+          "abgerufen": "2026-12-17T12:40:05.289Z",
+          "sha256": "63d324c7c5e51b07d5a3b6d6f88ea88855be4bbe792e41f060d65ee2924a52db",
+          "mime": "application/pdf",
+          "bytes": 3970790,
+          "archivpfad": "archiv/1e/1e6b7a357a7f0154a1f61e7844a986c9f90a706f2c9753217abe66ccd0e1c541.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "1e6b7a357a7f0154a1f61e7844a986c9f90a706f2c9753217abe66ccd0e1c541"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158025",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 750,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9494/Haushalt2025Roklum.pdf",
+          "abgerufen": "2026-12-17T12:40:08.864Z",
+          "sha256": "15daa05987b191b6f0daa3b1cacfe0692c8f74dc1981f31a860ea00065fb7131",
+          "mime": "application/pdf",
+          "bytes": 3562980,
+          "archivpfad": "archiv/cd/cdabe29999ba2b9b8a82af767ebc8418407e3cfef446522b1939c3cb91b5ab9e.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "cdabe29999ba2b9b8a82af767ebc8418407e3cfef446522b1939c3cb91b5ab9e"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 750 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158025",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 750,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10210/HaushaltRoklum2026.pdf",
+          "abgerufen": "2026-12-17T12:40:12.394Z",
+          "sha256": "bf478e46eebc2c704023b4b36dfddfbac3c4b88be05ebd53df03539fbd26b8f6",
+          "mime": "application/pdf",
+          "bytes": 3172921,
+          "archivpfad": "archiv/4e/4e7aecd4bb8ea028b6118f07e097ad6f4f12f09d1db91323fc016337755f3b53.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "4e7aecd4bb8ea028b6118f07e097ad6f4f12f09d1db91323fc016337755f3b53"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 750 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158025",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8380/HaushaltGem.Roklum2023.pdf",
+          "abgerufen": "2026-12-17T12:40:01.358Z",
+          "sha256": "c26f5343159ae32792986aa2f2a670a9d7fa0fe0225a0fd119b6d8a2e7410e3c",
+          "mime": "application/pdf",
+          "bytes": 4091231,
+          "archivpfad": "archiv/b5/b5e7f8f1b192f88633ec4aa23c0852c81305a16d3724be85dd2157591a175d01.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "b5e7f8f1b192f88633ec4aa23c0852c81305a16d3724be85dd2157591a175d01"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158025",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8763/HaushaltGem.Roklum2024.pdf",
+          "abgerufen": "2026-12-17T12:40:05.289Z",
+          "sha256": "63d324c7c5e51b07d5a3b6d6f88ea88855be4bbe792e41f060d65ee2924a52db",
+          "mime": "application/pdf",
+          "bytes": 3970790,
+          "archivpfad": "archiv/1e/1e6b7a357a7f0154a1f61e7844a986c9f90a706f2c9753217abe66ccd0e1c541.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "1e6b7a357a7f0154a1f61e7844a986c9f90a706f2c9753217abe66ccd0e1c541"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158025",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 290,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9494/Haushalt2025Roklum.pdf",
+          "abgerufen": "2026-12-17T12:40:08.864Z",
+          "sha256": "15daa05987b191b6f0daa3b1cacfe0692c8f74dc1981f31a860ea00065fb7131",
+          "mime": "application/pdf",
+          "bytes": 3562980,
+          "archivpfad": "archiv/cd/cdabe29999ba2b9b8a82af767ebc8418407e3cfef446522b1939c3cb91b5ab9e.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "cdabe29999ba2b9b8a82af767ebc8418407e3cfef446522b1939c3cb91b5ab9e"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 290 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158025",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10210/HaushaltRoklum2026.pdf",
+          "abgerufen": "2026-12-17T12:40:12.394Z",
+          "sha256": "bf478e46eebc2c704023b4b36dfddfbac3c4b88be05ebd53df03539fbd26b8f6",
+          "mime": "application/pdf",
+          "bytes": 3172921,
+          "archivpfad": "archiv/4e/4e7aecd4bb8ea028b6118f07e097ad6f4f12f09d1db91323fc016337755f3b53.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "4e7aecd4bb8ea028b6118f07e097ad6f4f12f09d1db91323fc016337755f3b53"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.elm-asse.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/samtgemeinde/mitgliedsgemeinden/roklum/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e8290/e9175/HebestzeSGElm-AsseStand13.01.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8380/HaushaltGem.Roklum2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 440"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8763/HaushaltGem.Roklum2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 440"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9494/Haushalt2025Roklum.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 290"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9765/Nachtragshaushalt2025GemeindeRoklum.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10210/HaushaltRoklum2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 350"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5091/HundesteuerstzederSamtgemeindeElmab09.01.2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5111/e5112/HundesteuersatzungRoklumvom06.11.2018.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8408/5.nderungderAbwasserabgabensatzungvom21.03.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8732/6.nderungderAbwasserabgabensatzungvom12.12.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e9369/202412187.nderungderAbwasserabgabensatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e10224/8.nderungderAbwasserabgabensatzungvom17.11.2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5099/e8750/2.nderungHundesteuersatzungGemeindeHedeper.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5127/e5141/e9932/VergngungssteuersatzungStadtSchppenstedt.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8373/Haushalt2023SamtgemeindeElm-AsseStand21.11.2022.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:40:27.001Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 290
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 350
+    }
+  ]
+}

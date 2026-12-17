@@ -1,0 +1,662 @@
+{
+  "gemeinde": {
+    "ags": "03151029",
+    "name": "Steinhorst",
+    "landkreis": "Gifhorn"
+  },
+  "websites": [
+    "https://steinhorster.de/",
+    "https://www.sg-hankensbuettel.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03151029",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2016,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/ZjFiNTkzZDE0MzM2NzdlZkxxcU5xRkFBUTV4ZTRHc1hKdTQxY1l5RDFPOGlVd0J0UzVObEtzRFM2bkdPZWMzdGxZTjRsdDVBNDhDMWEydFV3dkFnRHcvYWdNSkRocHJlQmxSbTViam1kVitseXkrTGdYQklyOGxKWmdVV3FtVUVVUWlFSkxNcXhWZG5BNVpJTVJHUlhFSFNDaDBPY3JiWEthWVdHTlZsbFZpRXJrUFRZYWtYNjN1YW53OD0",
+          "abgerufen": "2026-12-17T12:35:25.437Z",
+          "sha256": "50042983745fd94b0e1f4318e128f451c2ed37f4bc007a87d501b1cf503d9639",
+          "mime": "application/pdf",
+          "bytes": 1128753,
+          "archivpfad": "archiv/50/50042983745fd94b0e1f4318e128f451c2ed37f4bc007a87d501b1cf503d9639.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2016"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2017,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/ZmFmOTA1ZDdhYjVjNzBlMC8vTmJWTHpuam1aMUMwMFpDR0J5ZW1CUWt5elc0K3ZiLzZ3Q2FLTm5GUzBpeDg0QUFqdG04N3dyU1ZaMS9pQzdPRFlyVytrYnhES0dxV3dRYSt6bWNoWGJPdVVrOEo2UGMrOGFUbWZFMVIxTDVMZmdkMVV5WUJ1emJIYUxJRGNtdW5tb1JHaVByaE80eFJBZWllZlFFaDlzY0poalpkSDNvOGVoMVgzK0tNNHNwYmgrNHNCLzkwa0p3dHU3ZDcvbA",
+          "abgerufen": "2026-12-17T12:35:24.019Z",
+          "sha256": "07e5a8f6b1233bb619e4fd664b967a85e50a843d8da7e56616884561f57ed414",
+          "mime": "application/pdf",
+          "bytes": 993855,
+          "archivpfad": "archiv/07/07e5a8f6b1233bb619e4fd664b967a85e50a843d8da7e56616884561f57ed414.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2017"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2018,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/ZGJmMTllODQxODJiYWM5NUdNd2xLQXJ1NkNHdFNxZXFmdjZlVGdXUm9OTWQ0M09DSGROZ1VaUld0Uk0rWTVhSUVYb25VdWZCbjlZSE9NN1pMT0J5cWNaYUIzYngrNDdlNFc1d1hlbHJFeWRLMGU5aGEvZ3dKVTB0cnBDMjJRMmV2T0UvN3p0Q2UvNnZBTVRCb2p0UUpUVUFHay94MWtmU2ZmdkNuUEMyb1BRd3VGbWxWaGtPMkVnVUZCY1lqYVdBaUpMdTlhaXhhL1dQYkk0Ng",
+          "abgerufen": "2026-12-17T12:34:38.641Z",
+          "sha256": "c977d99d024051db63208f7379772ae9c1e121033c0dcb709bc507ddcf47a0ac",
+          "mime": "application/pdf",
+          "bytes": 1023651,
+          "archivpfad": "archiv/c9/c977d99d024051db63208f7379772ae9c1e121033c0dcb709bc507ddcf47a0ac.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2019,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/ODFjNzRiNGE1Njg0NmQ3YTdlRzE1TS9vV3hDV09aR1VNQUFxVXVCSEl2S2VWajFIK2VHNnVvRzZ6Mk1kUVlDNnVnR1FiMlZmK1d6ekN2Q2ZtWHBXYjVmSzNlblZ3Qlg3b0pBNGthZ0F2WkpsQ0RwUkxqdVMyYWw5TkpPbk4zSkJyeVpJYmk1QnpSQ2RMVSs1d3RUZGdYQzRsVVFPamtUMndlaDJYcVpzSW0vbnBMbXRBOXR3d29xNTluND0",
+          "abgerufen": "2026-12-17T12:35:22.315Z",
+          "sha256": "15ccf8465b7abb9c294f2f7d135e35abb03374b7a678f3ba64e93e981fad9fff",
+          "mime": "application/pdf",
+          "bytes": 1050364,
+          "archivpfad": "archiv/15/15ccf8465b7abb9c294f2f7d135e35abb03374b7a678f3ba64e93e981fad9fff.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2022,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/Yjc4MjRiZjllZjczNmI4N2VCUzB0cCt3ZGFVV0ZWM3p4RTYzd2ZPYVlvRHRoV3FkamJJN0FRSkY5c1RLT0ZvRlgxOERhTG9pYkUrZjdYVFBzbXBzTmtIbkdpNkRueDRFcWVDRkxQOVJQNktQVlFzWnVvRUl1YXRNVzRtdjdXWjRwV3pHWWpRMytiRFFBNHBDbjlORG84T0FLQWo2Q2lVTWNGSXhCSU1YaXVKOStIVkp5dm1PTnpVK3hlSktuTW5ESlc3bzNjUGRXekQwTDMzTExZOUExdEdSa0FtVWY0V2NqdWpQQnc9PQ",
+          "abgerufen": "2026-12-17T12:35:11.058Z",
+          "sha256": "84280c24305fde5566c8fe3da044dec6617d72fcec96c28afbc991b67ec661ad",
+          "mime": "application/pdf",
+          "bytes": 2434440,
+          "archivpfad": "archiv/84/84280c24305fde5566c8fe3da044dec6617d72fcec96c28afbc991b67ec661ad.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/OWVhMzljMTExY2ZkNWRmZVNBRjNKNERvc3VON0ZJUm9iSmw1RUhWZ1N0Tk9ra3V4OFhiVzlQZFVuZktENG1yenZRaVRzYlB4aE1RRjhsdzZnOE1STkk4NzF0Sm9Udis2eDNWNHNPMlArVjQ0QXBPMkoyZkp3dXlVdVl0aHgvUWErU2dXbm5ua3ZHWElIbGoyTVoyT2txTU1YWlM2V1ZKNm0zODAzK3VFbHRKcHZYalg2UTl0TmFCVDMzbWtNL09VYTJxNmpUc1FGbmk3ekhKMg",
+          "abgerufen": "2026-12-17T12:34:49.552Z",
+          "sha256": "6b8a3c6dd3be49fabac1f67f86db3640aa249a657ca1ba13e8534bff970b424f",
+          "mime": "application/pdf",
+          "bytes": 2430794,
+          "archivpfad": "archiv/6b/6b8a3c6dd3be49fabac1f67f86db3640aa249a657ca1ba13e8534bff970b424f.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/ZjQ0MWU4MmY0YTc3MWJjMEU4ajdacmhMMVJuYzZBYlQvOEV6SUw2WVd0L3RyWXFrcTJsV0tad0Mxd0xQcC9YNExTZzkyTHo5c0U0QUh2eStxd3hOZ3R2SE9BS08xK1kyb2FDMkMvYXhqbTdQRXVvU2crVDR0OFlPTXFmUnpOcGlmY0dGK2RuM29zNFBhajI2REFiSHNrNlo0VUUyWUtrWU5WbU91aDNrcGFmRzI3ekllT1kzYVM2VjNqbi9JU2M5UVZLSUlGNFRxYmdCK0ExMg",
+          "abgerufen": "2026-12-17T12:34:46.227Z",
+          "sha256": "92a11b2821b073e4094727e6e7a47601cb983ba744839d27dbb778cdf966ec1e",
+          "mime": "application/pdf",
+          "bytes": 2023458,
+          "archivpfad": "archiv/92/92a11b2821b073e4094727e6e7a47601cb983ba744839d27dbb778cdf966ec1e.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/NDAzMjJmYmFjNzg0NjRjYXh0Uk1HVDI5eVQ1aVBVWXVacFFncHZ3VFJ4VUN4QU5USDk0ZTl4KzdhUHBNclI5aW9DM2xQSUNTVHVKcW9Qb1Rvcm9CS3JUa3Z2QTJUMDRlc3JwYVJQT05MWENTU0V5S08zQTBlNkxTRlc4ZmVHRnIzdTI4djNoUTIxbXR3YjY1WEhqSXJsZ0dyOTVIN1N1b29NNkZTc2ZOWVZBUFhva3g3aHZqM0dXUjlIM3lLU3E2RkV0OVJrVElKN2dKdUF1Vg",
+          "abgerufen": "2026-12-17T12:34:40.296Z",
+          "sha256": "401bcf9db7428ccd2eb2bf241eede3381525c32d13d0df76ab6926cc2ce34e0e",
+          "mime": "application/pdf",
+          "bytes": 2746556,
+          "archivpfad": "archiv/40/401bcf9db7428ccd2eb2bf241eede3381525c32d13d0df76ab6926cc2ce34e0e.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2016,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/ZjFiNTkzZDE0MzM2NzdlZkxxcU5xRkFBUTV4ZTRHc1hKdTQxY1l5RDFPOGlVd0J0UzVObEtzRFM2bkdPZWMzdGxZTjRsdDVBNDhDMWEydFV3dkFnRHcvYWdNSkRocHJlQmxSbTViam1kVitseXkrTGdYQklyOGxKWmdVV3FtVUVVUWlFSkxNcXhWZG5BNVpJTVJHUlhFSFNDaDBPY3JiWEthWVdHTlZsbFZpRXJrUFRZYWtYNjN1YW53OD0",
+          "abgerufen": "2026-12-17T12:35:25.437Z",
+          "sha256": "50042983745fd94b0e1f4318e128f451c2ed37f4bc007a87d501b1cf503d9639",
+          "mime": "application/pdf",
+          "bytes": 1128753,
+          "archivpfad": "archiv/50/50042983745fd94b0e1f4318e128f451c2ed37f4bc007a87d501b1cf503d9639.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2016"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2017,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/ZmFmOTA1ZDdhYjVjNzBlMC8vTmJWTHpuam1aMUMwMFpDR0J5ZW1CUWt5elc0K3ZiLzZ3Q2FLTm5GUzBpeDg0QUFqdG04N3dyU1ZaMS9pQzdPRFlyVytrYnhES0dxV3dRYSt6bWNoWGJPdVVrOEo2UGMrOGFUbWZFMVIxTDVMZmdkMVV5WUJ1emJIYUxJRGNtdW5tb1JHaVByaE80eFJBZWllZlFFaDlzY0poalpkSDNvOGVoMVgzK0tNNHNwYmgrNHNCLzkwa0p3dHU3ZDcvbA",
+          "abgerufen": "2026-12-17T12:35:24.019Z",
+          "sha256": "07e5a8f6b1233bb619e4fd664b967a85e50a843d8da7e56616884561f57ed414",
+          "mime": "application/pdf",
+          "bytes": 993855,
+          "archivpfad": "archiv/07/07e5a8f6b1233bb619e4fd664b967a85e50a843d8da7e56616884561f57ed414.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2017"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2018,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/ZGJmMTllODQxODJiYWM5NUdNd2xLQXJ1NkNHdFNxZXFmdjZlVGdXUm9OTWQ0M09DSGROZ1VaUld0Uk0rWTVhSUVYb25VdWZCbjlZSE9NN1pMT0J5cWNaYUIzYngrNDdlNFc1d1hlbHJFeWRLMGU5aGEvZ3dKVTB0cnBDMjJRMmV2T0UvN3p0Q2UvNnZBTVRCb2p0UUpUVUFHay94MWtmU2ZmdkNuUEMyb1BRd3VGbWxWaGtPMkVnVUZCY1lqYVdBaUpMdTlhaXhhL1dQYkk0Ng",
+          "abgerufen": "2026-12-17T12:34:38.641Z",
+          "sha256": "c977d99d024051db63208f7379772ae9c1e121033c0dcb709bc507ddcf47a0ac",
+          "mime": "application/pdf",
+          "bytes": 1023651,
+          "archivpfad": "archiv/c9/c977d99d024051db63208f7379772ae9c1e121033c0dcb709bc507ddcf47a0ac.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2019,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/ODFjNzRiNGE1Njg0NmQ3YTdlRzE1TS9vV3hDV09aR1VNQUFxVXVCSEl2S2VWajFIK2VHNnVvRzZ6Mk1kUVlDNnVnR1FiMlZmK1d6ekN2Q2ZtWHBXYjVmSzNlblZ3Qlg3b0pBNGthZ0F2WkpsQ0RwUkxqdVMyYWw5TkpPbk4zSkJyeVpJYmk1QnpSQ2RMVSs1d3RUZGdYQzRsVVFPamtUMndlaDJYcVpzSW0vbnBMbXRBOXR3d29xNTluND0",
+          "abgerufen": "2026-12-17T12:35:22.315Z",
+          "sha256": "15ccf8465b7abb9c294f2f7d135e35abb03374b7a678f3ba64e93e981fad9fff",
+          "mime": "application/pdf",
+          "bytes": 1050364,
+          "archivpfad": "archiv/15/15ccf8465b7abb9c294f2f7d135e35abb03374b7a678f3ba64e93e981fad9fff.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2022,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/Yjc4MjRiZjllZjczNmI4N2VCUzB0cCt3ZGFVV0ZWM3p4RTYzd2ZPYVlvRHRoV3FkamJJN0FRSkY5c1RLT0ZvRlgxOERhTG9pYkUrZjdYVFBzbXBzTmtIbkdpNkRueDRFcWVDRkxQOVJQNktQVlFzWnVvRUl1YXRNVzRtdjdXWjRwV3pHWWpRMytiRFFBNHBDbjlORG84T0FLQWo2Q2lVTWNGSXhCSU1YaXVKOStIVkp5dm1PTnpVK3hlSktuTW5ESlc3bzNjUGRXekQwTDMzTExZOUExdEdSa0FtVWY0V2NqdWpQQnc9PQ",
+          "abgerufen": "2026-12-17T12:35:11.058Z",
+          "sha256": "84280c24305fde5566c8fe3da044dec6617d72fcec96c28afbc991b67ec661ad",
+          "mime": "application/pdf",
+          "bytes": 2434440,
+          "archivpfad": "archiv/84/84280c24305fde5566c8fe3da044dec6617d72fcec96c28afbc991b67ec661ad.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/OWVhMzljMTExY2ZkNWRmZVNBRjNKNERvc3VON0ZJUm9iSmw1RUhWZ1N0Tk9ra3V4OFhiVzlQZFVuZktENG1yenZRaVRzYlB4aE1RRjhsdzZnOE1STkk4NzF0Sm9Udis2eDNWNHNPMlArVjQ0QXBPMkoyZkp3dXlVdVl0aHgvUWErU2dXbm5ua3ZHWElIbGoyTVoyT2txTU1YWlM2V1ZKNm0zODAzK3VFbHRKcHZYalg2UTl0TmFCVDMzbWtNL09VYTJxNmpUc1FGbmk3ekhKMg",
+          "abgerufen": "2026-12-17T12:34:49.552Z",
+          "sha256": "6b8a3c6dd3be49fabac1f67f86db3640aa249a657ca1ba13e8534bff970b424f",
+          "mime": "application/pdf",
+          "bytes": 2430794,
+          "archivpfad": "archiv/6b/6b8a3c6dd3be49fabac1f67f86db3640aa249a657ca1ba13e8534bff970b424f.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/ZjQ0MWU4MmY0YTc3MWJjMEU4ajdacmhMMVJuYzZBYlQvOEV6SUw2WVd0L3RyWXFrcTJsV0tad0Mxd0xQcC9YNExTZzkyTHo5c0U0QUh2eStxd3hOZ3R2SE9BS08xK1kyb2FDMkMvYXhqbTdQRXVvU2crVDR0OFlPTXFmUnpOcGlmY0dGK2RuM29zNFBhajI2REFiSHNrNlo0VUUyWUtrWU5WbU91aDNrcGFmRzI3ekllT1kzYVM2VjNqbi9JU2M5UVZLSUlGNFRxYmdCK0ExMg",
+          "abgerufen": "2026-12-17T12:34:46.227Z",
+          "sha256": "92a11b2821b073e4094727e6e7a47601cb983ba744839d27dbb778cdf966ec1e",
+          "mime": "application/pdf",
+          "bytes": 2023458,
+          "archivpfad": "archiv/92/92a11b2821b073e4094727e6e7a47601cb983ba744839d27dbb778cdf966ec1e.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/NjI3OWExZWYxYzJmMDI0NTI2RnRjdmRQYklCRHdSN2EwQThOSDVYeUl3emVaZ3IyeUZuRDhHblZyNU1hdFhjdTJoS244WGdDbkxoM3lBOUo3Z1F0OCt1ZVAvNXBTQ05kcEE4b04rT1lsNE9WZUxmdVF4ZmxPVGdaZS8yTzBQOFdQRUZ3NjRNS2pyUjc4Tjc5S291YStFTmJNeXdCaWdvREV0VWZDVUc3ckRvRkoybXptVWY5MjBFNDByVlFrUkwxRGV1R09JT0hDazQyQUZMcw",
+          "abgerufen": "2026-12-17T12:34:43.433Z",
+          "sha256": "a7cc9dbffdfb90ac13ee35c5a2e7b661227ab51d55980d6cf78aa0603321e1c7",
+          "mime": "application/pdf",
+          "bytes": 2770115,
+          "archivpfad": "archiv/a7/a7cc9dbffdfb90ac13ee35c5a2e7b661227ab51d55980d6cf78aa0603321e1c7.pdf"
+        },
+        "seite": 10,
+        "zitat": "Grundsteuer A wurde der Hebesatz von 460 auf 420 v. H.",
+        "jahresangabe": "Haushaltssatzung Haushaltsplan 2025"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/NDAzMjJmYmFjNzg0NjRjYXh0Uk1HVDI5eVQ1aVBVWXVacFFncHZ3VFJ4VUN4QU5USDk0ZTl4KzdhUHBNclI5aW9DM2xQSUNTVHVKcW9Qb1Rvcm9CS3JUa3Z2QTJUMDRlc3JwYVJQT05MWENTU0V5S08zQTBlNkxTRlc4ZmVHRnIzdTI4djNoUTIxbXR3YjY1WEhqSXJsZ0dyOTVIN1N1b29NNkZTc2ZOWVZBUFhva3g3aHZqM0dXUjlIM3lLU3E2RkV0OVJrVElKN2dKdUF1Vg",
+          "abgerufen": "2026-12-17T12:34:40.296Z",
+          "sha256": "401bcf9db7428ccd2eb2bf241eede3381525c32d13d0df76ab6926cc2ce34e0e",
+          "mime": "application/pdf",
+          "bytes": 2746556,
+          "archivpfad": "archiv/40/401bcf9db7428ccd2eb2bf241eede3381525c32d13d0df76ab6926cc2ce34e0e.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2016,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/ZjFiNTkzZDE0MzM2NzdlZkxxcU5xRkFBUTV4ZTRHc1hKdTQxY1l5RDFPOGlVd0J0UzVObEtzRFM2bkdPZWMzdGxZTjRsdDVBNDhDMWEydFV3dkFnRHcvYWdNSkRocHJlQmxSbTViam1kVitseXkrTGdYQklyOGxKWmdVV3FtVUVVUWlFSkxNcXhWZG5BNVpJTVJHUlhFSFNDaDBPY3JiWEthWVdHTlZsbFZpRXJrUFRZYWtYNjN1YW53OD0",
+          "abgerufen": "2026-12-17T12:35:25.437Z",
+          "sha256": "50042983745fd94b0e1f4318e128f451c2ed37f4bc007a87d501b1cf503d9639",
+          "mime": "application/pdf",
+          "bytes": 1128753,
+          "archivpfad": "archiv/50/50042983745fd94b0e1f4318e128f451c2ed37f4bc007a87d501b1cf503d9639.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2016"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2017,
+      "wert": 370,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/ZmFmOTA1ZDdhYjVjNzBlMC8vTmJWTHpuam1aMUMwMFpDR0J5ZW1CUWt5elc0K3ZiLzZ3Q2FLTm5GUzBpeDg0QUFqdG04N3dyU1ZaMS9pQzdPRFlyVytrYnhES0dxV3dRYSt6bWNoWGJPdVVrOEo2UGMrOGFUbWZFMVIxTDVMZmdkMVV5WUJ1emJIYUxJRGNtdW5tb1JHaVByaE80eFJBZWllZlFFaDlzY0poalpkSDNvOGVoMVgzK0tNNHNwYmgrNHNCLzkwa0p3dHU3ZDcvbA",
+          "abgerufen": "2026-12-17T12:35:24.019Z",
+          "sha256": "07e5a8f6b1233bb619e4fd664b967a85e50a843d8da7e56616884561f57ed414",
+          "mime": "application/pdf",
+          "bytes": 993855,
+          "archivpfad": "archiv/07/07e5a8f6b1233bb619e4fd664b967a85e50a843d8da7e56616884561f57ed414.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 370 v. H.",
+        "jahresangabe": "Haushaltsjahr 2017"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2018,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/ZGJmMTllODQxODJiYWM5NUdNd2xLQXJ1NkNHdFNxZXFmdjZlVGdXUm9OTWQ0M09DSGROZ1VaUld0Uk0rWTVhSUVYb25VdWZCbjlZSE9NN1pMT0J5cWNaYUIzYngrNDdlNFc1d1hlbHJFeWRLMGU5aGEvZ3dKVTB0cnBDMjJRMmV2T0UvN3p0Q2UvNnZBTVRCb2p0UUpUVUFHay94MWtmU2ZmdkNuUEMyb1BRd3VGbWxWaGtPMkVnVUZCY1lqYVdBaUpMdTlhaXhhL1dQYkk0Ng",
+          "abgerufen": "2026-12-17T12:34:38.641Z",
+          "sha256": "c977d99d024051db63208f7379772ae9c1e121033c0dcb709bc507ddcf47a0ac",
+          "mime": "application/pdf",
+          "bytes": 1023651,
+          "archivpfad": "archiv/c9/c977d99d024051db63208f7379772ae9c1e121033c0dcb709bc507ddcf47a0ac.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2018"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2019,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/ODFjNzRiNGE1Njg0NmQ3YTdlRzE1TS9vV3hDV09aR1VNQUFxVXVCSEl2S2VWajFIK2VHNnVvRzZ6Mk1kUVlDNnVnR1FiMlZmK1d6ekN2Q2ZtWHBXYjVmSzNlblZ3Qlg3b0pBNGthZ0F2WkpsQ0RwUkxqdVMyYWw5TkpPbk4zSkJyeVpJYmk1QnpSQ2RMVSs1d3RUZGdYQzRsVVFPamtUMndlaDJYcVpzSW0vbnBMbXRBOXR3d29xNTluND0",
+          "abgerufen": "2026-12-17T12:35:22.315Z",
+          "sha256": "15ccf8465b7abb9c294f2f7d135e35abb03374b7a678f3ba64e93e981fad9fff",
+          "mime": "application/pdf",
+          "bytes": 1050364,
+          "archivpfad": "archiv/15/15ccf8465b7abb9c294f2f7d135e35abb03374b7a678f3ba64e93e981fad9fff.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2019"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2022,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/Yjc4MjRiZjllZjczNmI4N2VCUzB0cCt3ZGFVV0ZWM3p4RTYzd2ZPYVlvRHRoV3FkamJJN0FRSkY5c1RLT0ZvRlgxOERhTG9pYkUrZjdYVFBzbXBzTmtIbkdpNkRueDRFcWVDRkxQOVJQNktQVlFzWnVvRUl1YXRNVzRtdjdXWjRwV3pHWWpRMytiRFFBNHBDbjlORG84T0FLQWo2Q2lVTWNGSXhCSU1YaXVKOStIVkp5dm1PTnpVK3hlSktuTW5ESlc3bzNjUGRXekQwTDMzTExZOUExdEdSa0FtVWY0V2NqdWpQQnc9PQ",
+          "abgerufen": "2026-12-17T12:35:11.058Z",
+          "sha256": "84280c24305fde5566c8fe3da044dec6617d72fcec96c28afbc991b67ec661ad",
+          "mime": "application/pdf",
+          "bytes": 2434440,
+          "archivpfad": "archiv/84/84280c24305fde5566c8fe3da044dec6617d72fcec96c28afbc991b67ec661ad.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/OWVhMzljMTExY2ZkNWRmZVNBRjNKNERvc3VON0ZJUm9iSmw1RUhWZ1N0Tk9ra3V4OFhiVzlQZFVuZktENG1yenZRaVRzYlB4aE1RRjhsdzZnOE1STkk4NzF0Sm9Udis2eDNWNHNPMlArVjQ0QXBPMkoyZkp3dXlVdVl0aHgvUWErU2dXbm5ua3ZHWElIbGoyTVoyT2txTU1YWlM2V1ZKNm0zODAzK3VFbHRKcHZYalg2UTl0TmFCVDMzbWtNL09VYTJxNmpUc1FGbmk3ekhKMg",
+          "abgerufen": "2026-12-17T12:34:49.552Z",
+          "sha256": "6b8a3c6dd3be49fabac1f67f86db3640aa249a657ca1ba13e8534bff970b424f",
+          "mime": "application/pdf",
+          "bytes": 2430794,
+          "archivpfad": "archiv/6b/6b8a3c6dd3be49fabac1f67f86db3640aa249a657ca1ba13e8534bff970b424f.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/ZjQ0MWU4MmY0YTc3MWJjMEU4ajdacmhMMVJuYzZBYlQvOEV6SUw2WVd0L3RyWXFrcTJsV0tad0Mxd0xQcC9YNExTZzkyTHo5c0U0QUh2eStxd3hOZ3R2SE9BS08xK1kyb2FDMkMvYXhqbTdQRXVvU2crVDR0OFlPTXFmUnpOcGlmY0dGK2RuM29zNFBhajI2REFiSHNrNlo0VUUyWUtrWU5WbU91aDNrcGFmRzI3ekllT1kzYVM2VjNqbi9JU2M5UVZLSUlGNFRxYmdCK0ExMg",
+          "abgerufen": "2026-12-17T12:34:46.227Z",
+          "sha256": "92a11b2821b073e4094727e6e7a47601cb983ba744839d27dbb778cdf966ec1e",
+          "mime": "application/pdf",
+          "bytes": 2023458,
+          "archivpfad": "archiv/92/92a11b2821b073e4094727e6e7a47601cb983ba744839d27dbb778cdf966ec1e.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 295,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/NjI3OWExZWYxYzJmMDI0NTI2RnRjdmRQYklCRHdSN2EwQThOSDVYeUl3emVaZ3IyeUZuRDhHblZyNU1hdFhjdTJoS244WGdDbkxoM3lBOUo3Z1F0OCt1ZVAvNXBTQ05kcEE4b04rT1lsNE9WZUxmdVF4ZmxPVGdaZS8yTzBQOFdQRUZ3NjRNS2pyUjc4Tjc5S291YStFTmJNeXdCaWdvREV0VWZDVUc3ckRvRkoybXptVWY5MjBFNDByVlFrUkwxRGV1R09JT0hDazQyQUZMcw",
+          "abgerufen": "2026-12-17T12:34:43.433Z",
+          "sha256": "a7cc9dbffdfb90ac13ee35c5a2e7b661227ab51d55980d6cf78aa0603321e1c7",
+          "mime": "application/pdf",
+          "bytes": 2770115,
+          "archivpfad": "archiv/a7/a7cc9dbffdfb90ac13ee35c5a2e7b661227ab51d55980d6cf78aa0603321e1c7.pdf"
+        },
+        "seite": 10,
+        "zitat": "Grundsteuer B von 460 auf 295 v. H.",
+        "jahresangabe": "Haushaltssatzung Haushaltsplan 2025"
+      }
+    },
+    {
+      "ags": "03151029",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 295,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sg-hankensbuettel.de/downloads/datei/NDAzMjJmYmFjNzg0NjRjYXh0Uk1HVDI5eVQ1aVBVWXVacFFncHZ3VFJ4VUN4QU5USDk0ZTl4KzdhUHBNclI5aW9DM2xQSUNTVHVKcW9Qb1Rvcm9CS3JUa3Z2QTJUMDRlc3JwYVJQT05MWENTU0V5S08zQTBlNkxTRlc4ZmVHRnIzdTI4djNoUTIxbXR3YjY1WEhqSXJsZ0dyOTVIN1N1b29NNkZTc2ZOWVZBUFhva3g3aHZqM0dXUjlIM3lLU3E2RkV0OVJrVElKN2dKdUF1Vg",
+          "abgerufen": "2026-12-17T12:34:40.296Z",
+          "sha256": "401bcf9db7428ccd2eb2bf241eede3381525c32d13d0df76ab6926cc2ce34e0e",
+          "mime": "application/pdf",
+          "bytes": 2746556,
+          "archivpfad": "archiv/40/401bcf9db7428ccd2eb2bf241eede3381525c32d13d0df76ab6926cc2ce34e0e.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 295 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://steinhorster.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.sg-hankensbuettel.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.sg-hankensbuettel.de/downloads/datei/ZGJmMTllODQxODJiYWM5NUdNd2xLQXJ1NkNHdFNxZXFmdjZlVGdXUm9OTWQ0M09DSGROZ1VaUld0Uk0rWTVhSUVYb25VdWZCbjlZSE9NN1pMT0J5cWNaYUIzYngrNDdlNFc1d1hlbHJFeWRLMGU5aGEvZ3dKVTB0cnBDMjJRMmV2T0UvN3p0Q2UvNnZBTVRCb2p0UUpUVUFHay94MWtmU2ZmdkNuUEMyb1BRd3VGbWxWaGtPMkVnVUZCY1lqYVdBaUpMdTlhaXhhL1dQYkk0Ng",
+      "ergebnis": "Regel: GrSt B 2018: 390"
+    },
+    {
+      "url": "https://www.sg-hankensbuettel.de/downloads/datei/NDAzMjJmYmFjNzg0NjRjYXh0Uk1HVDI5eVQ1aVBVWXVacFFncHZ3VFJ4VUN4QU5USDk0ZTl4KzdhUHBNclI5aW9DM2xQSUNTVHVKcW9Qb1Rvcm9CS3JUa3Z2QTJUMDRlc3JwYVJQT05MWENTU0V5S08zQTBlNkxTRlc4ZmVHRnIzdTI4djNoUTIxbXR3YjY1WEhqSXJsZ0dyOTVIN1N1b29NNkZTc2ZOWVZBUFhva3g3aHZqM0dXUjlIM3lLU3E2RkV0OVJrVElKN2dKdUF1Vg",
+      "ergebnis": "Regel: GrSt B 2026: 295"
+    },
+    {
+      "url": "https://www.sg-hankensbuettel.de/downloads/datei/NjI3OWExZWYxYzJmMDI0NTI2RnRjdmRQYklCRHdSN2EwQThOSDVYeUl3emVaZ3IyeUZuRDhHblZyNU1hdFhjdTJoS244WGdDbkxoM3lBOUo3Z1F0OCt1ZVAvNXBTQ05kcEE4b04rT1lsNE9WZUxmdVF4ZmxPVGdaZS8yTzBQOFdQRUZ3NjRNS2pyUjc4Tjc5S291YStFTmJNeXdCaWdvREV0VWZDVUc3ckRvRkoybXptVWY5MjBFNDByVlFrUkwxRGV1R09JT0hDazQyQUZMcw",
+      "ergebnis": "Regel: GrSt B 2025: 295"
+    },
+    {
+      "url": "https://www.sg-hankensbuettel.de/downloads/datei/ZjQ0MWU4MmY0YTc3MWJjMEU4ajdacmhMMVJuYzZBYlQvOEV6SUw2WVd0L3RyWXFrcTJsV0tad0Mxd0xQcC9YNExTZzkyTHo5c0U0QUh2eStxd3hOZ3R2SE9BS08xK1kyb2FDMkMvYXhqbTdQRXVvU2crVDR0OFlPTXFmUnpOcGlmY0dGK2RuM29zNFBhajI2REFiSHNrNlo0VUUyWUtrWU5WbU91aDNrcGFmRzI3ekllT1kzYVM2VjNqbi9JU2M5UVZLSUlGNFRxYmdCK0ExMg",
+      "ergebnis": "Regel: GrSt B 2024: 460"
+    },
+    {
+      "url": "https://www.sg-hankensbuettel.de/downloads/datei/OWVhMzljMTExY2ZkNWRmZVNBRjNKNERvc3VON0ZJUm9iSmw1RUhWZ1N0Tk9ra3V4OFhiVzlQZFVuZktENG1yenZRaVRzYlB4aE1RRjhsdzZnOE1STkk4NzF0Sm9Udis2eDNWNHNPMlArVjQ0QXBPMkoyZkp3dXlVdVl0aHgvUWErU2dXbm5ua3ZHWElIbGoyTVoyT2txTU1YWlM2V1ZKNm0zODAzK3VFbHRKcHZYalg2UTl0TmFCVDMzbWtNL09VYTJxNmpUc1FGbmk3ekhKMg",
+      "ergebnis": "Regel: GrSt B 2023: 460"
+    },
+    {
+      "url": "https://www.sg-hankensbuettel.de/downloads/datei/MjQ2NTZkODQ0ZjFhNTRkY2dSSXloa1pWak4wK09qeG45cG5mdEVzQUtvR0VxTTAxbU1IdVMvK25ZYjJNY2dTYmFlcjlweFJncXFDOE44YXQ0akVZcnNDdjZqSU1RcFFmVFR6d2FuemxTaE11REtWZ1d5b2RpOFVUWUcvVkl5aXhyOUxNcnR0MzlKN1NDKzYwbEZ0SjJWeENLRUFPTmNzL3FXRklSbDkwSzk5NjFERngvNGllK3FsM2RFdVlQVFI0STM2SG9obUpxUTh5QlJ4MA",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-hankensbuettel.de/downloads/datei/YzRkMWUyZTc3MDdlOWFkOWRjNGFONlp0VnF2RFY2endacW9PQm1hWjJEOXEzby8wVmdZTk9iaUlKR3ZXTWRmb0dkVUYvc0tKODEvWFRqdGdPaHFxYWhPMm0yeURQamhkcGgrYWN3UWU3NzVWK2JmOFlHT003bzZta1FhRlN4RzJKeDdwVEZWUnJwd3Z6N2E3emkvSTZsanBKaTlqc2lXaUFtM2w2OGJXYmVpM3E1K0xwQ09ta0tDWWxLa282bnltQ3JpaVR3eFBFRzBvREZEWTRQNzR1WUxINXduaTdIcTd6cHBkSWc9PQ",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-hankensbuettel.de/downloads/datei/NDkwN2YwYWVjZTBlYmZiYUlTMC91dnljU1J6RjJlU1FUeG9paXFCN3AyQWtGSWZIc3ZXY3MzRzB4TUdrL01vM1B6Sk5DeG5Nb3o0a0NzWUVaTjJ6SFYvS200aUZxOXd5SjNhZ0VPZzdvK2E5ZmRzdTR1bmFDNDUrS0RnMUJ5dnJaQjBBV2x0UmkvaEFVajlxNGpad0s1R2txTmR0dE1QS2lldUllT2xDMWtFR2M3aVJvQWdIdUtNNDB4N3cxM3ZyeU1IWlRIeS9qYTBTN2s1Sg",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-hankensbuettel.de/downloads/datei/YzIzNTQxYzQwZmI2ZDUzYjJIa3A1QmNaUXRUb2RyaXNjeTFpdXRSS3JsVFZNdWovNkRvdlY3L0QyQkthbllndHZpdkV5ZXlEd1h2dzdGbmNheVhzUnEvQjh3QzFOWEZMNTdoU2RKNDB1SFVsU3FDWTE5bmJrcEYya0tSQ3F5Nk1aTUZ4TG5zN1FWTW1HWWtXcHNoTEh1dFlQZExaVDZmWDIvdWVpRVhuWFI1eWFsOHoxQTRuTGNDc1dIbmpKYzFRYmpVMk4xWjhQbkZ5Zy9ITw",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sg-hankensbuettel.de/downloads/datei/Yjc4MjRiZjllZjczNmI4N2VCUzB0cCt3ZGFVV0ZWM3p4RTYzd2ZPYVlvRHRoV3FkamJJN0FRSkY5c1RLT0ZvRlgxOERhTG9pYkUrZjdYVFBzbXBzTmtIbkdpNkRueDRFcWVDRkxQOVJQNktQVlFzWnVvRUl1YXRNVzRtdjdXWjRwV3pHWWpRMytiRFFBNHBDbjlORG84T0FLQWo2Q2lVTWNGSXhCSU1YaXVKOStIVkp5dm1PTnpVK3hlSktuTW5ESlc3bzNjUGRXekQwTDMzTExZOUExdEdSa0FtVWY0V2NqdWpQQnc9PQ",
+      "ergebnis": "Regel: GrSt B 2022: 460"
+    },
+    {
+      "url": "https://www.sg-hankensbuettel.de/downloads/datei/ZDJlOGVlYmIxZTNlNjI5NHhWbENtUFNDRFM1UUR3bnZjeGluSmpsY3g0ci9qY1pjZ3NrQzR2YlNCZDNGdldCT1Q3MWNkUDVYcWRxME1UTFd6R0RmbDA0VExVaUh4aDFHNU1nYTdjVXUrYXd1K2ZNR3Y0UUQzQSsxSk1GeUhFdFB2MUVod2VyQUJkUGFHd2JJc2lIOWdtdHRTVUx3dTRncVhubVNkY05tQ01yMVFQTzJwd1ZlT2N4NVNMbz0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.sg-hankensbuettel.de/downloads/datei/ZjNkNmRkMWJiOTQ0NjkzOHZ6bHRFL0F1Um5JdkpybTJUOWkyMGVYMjJDVnI5MlczdlJUQW00ZHlibTM5dXdnaHphUjVCdS9VNTVkaHdwWmlXWEdRZFdoZFJkb2Z5SStPcmVUUHFrVHdFck9GcFFRWmZsMDlyTzg1MEdlaGdwR1dPakFWWkRMWENrdzViV0ZTQk0vN2s4aFZFaVdsNkQzSXVXMzF5Y0MyU1N3Y1dFcXJBSXB6SEMybG50MXF2TTdzcDR3S3E1Nlo5QmRVRnVRNQ",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://www.sg-hankensbuettel.de/downloads/datei/ODFjNzRiNGE1Njg0NmQ3YTdlRzE1TS9vV3hDV09aR1VNQUFxVXVCSEl2S2VWajFIK2VHNnVvRzZ6Mk1kUVlDNnVnR1FiMlZmK1d6ekN2Q2ZtWHBXYjVmSzNlblZ3Qlg3b0pBNGthZ0F2WkpsQ0RwUkxqdVMyYWw5TkpPbk4zSkJyeVpJYmk1QnpSQ2RMVSs1d3RUZGdYQzRsVVFPamtUMndlaDJYcVpzSW0vbnBMbXRBOXR3d29xNTluND0",
+      "ergebnis": "Regel: GrSt B 2019: 390"
+    },
+    {
+      "url": "https://www.sg-hankensbuettel.de/downloads/datei/ZmFmOTA1ZDdhYjVjNzBlMC8vTmJWTHpuam1aMUMwMFpDR0J5ZW1CUWt5elc0K3ZiLzZ3Q2FLTm5GUzBpeDg0QUFqdG04N3dyU1ZaMS9pQzdPRFlyVytrYnhES0dxV3dRYSt6bWNoWGJPdVVrOEo2UGMrOGFUbWZFMVIxTDVMZmdkMVV5WUJ1emJIYUxJRGNtdW5tb1JHaVByaE80eFJBZWllZlFFaDlzY0poalpkSDNvOGVoMVgzK0tNNHNwYmgrNHNCLzkwa0p3dHU3ZDcvbA",
+      "ergebnis": "Regel: GrSt B 2017: 370"
+    },
+    {
+      "url": "https://www.sg-hankensbuettel.de/downloads/datei/ZjFiNTkzZDE0MzM2NzdlZkxxcU5xRkFBUTV4ZTRHc1hKdTQxY1l5RDFPOGlVd0J0UzVObEtzRFM2bkdPZWMzdGxZTjRsdDVBNDhDMWEydFV3dkFnRHcvYWdNSkRocHJlQmxSbTViam1kVitseXkrTGdYQklyOGxKWmdVV3FtVUVVUWlFSkxNcXhWZG5BNVpJTVJHUlhFSFNDaDBPY3JiWEthWVdHTlZsbFZpRXJrUFRZYWtYNjN1YW53OD0",
+      "ergebnis": "Regel: GrSt B 2016: 370"
+    }
+  ],
+  "lauf": "2026-12-17T12:35:27.125Z",
+  "abgleich": [
+    {
+      "jahr": 2016,
+      "status": "neu",
+      "gefunden": 370
+    },
+    {
+      "jahr": 2017,
+      "status": "neu",
+      "gefunden": 370
+    },
+    {
+      "jahr": 2018,
+      "status": "bestaetigt",
+      "gefunden": 390
+    },
+    {
+      "jahr": 2019,
+      "status": "bestaetigt",
+      "gefunden": 390
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2022,
+      "status": "bestaetigt",
+      "gefunden": 460
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 460
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 460
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 295
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 295
+    }
+  ]
+}

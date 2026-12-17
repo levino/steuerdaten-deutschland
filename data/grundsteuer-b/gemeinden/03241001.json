@@ -1,0 +1,642 @@
+{
+  "gemeinde": {
+    "ags": "03241001",
+    "name": "Hannover",
+    "landkreis": "Region Hannover"
+  },
+  "websites": [
+    "https://www.hannover.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03241001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/842246/file/1.0%20Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:43:55.078Z",
+          "sha256": "8f2ba56f4e45107d17b43cb8d3a52c8e989a9ac0ad85f310871e4b3d7b51b382",
+          "mime": "application/pdf",
+          "bytes": 106289,
+          "archivpfad": "archiv/8f/8f2ba56f4e45107d17b43cb8d3a52c8e989a9ac0ad85f310871e4b3d7b51b382.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 480 v.H.",
+        "jahresangabe": "Haushaltsjahre 2021 und 2022"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2022,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/842246/file/1.0%20Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:43:55.078Z",
+          "sha256": "8f2ba56f4e45107d17b43cb8d3a52c8e989a9ac0ad85f310871e4b3d7b51b382",
+          "mime": "application/pdf",
+          "bytes": 106289,
+          "archivpfad": "archiv/8f/8f2ba56f4e45107d17b43cb8d3a52c8e989a9ac0ad85f310871e4b3d7b51b382.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 480 v.H.",
+        "jahresangabe": "Haushaltsjahre 2021 und 2022"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/934253/file/1.0%20Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:43:53.122Z",
+          "sha256": "80c1ff3d9db6b5ced627423b9729823844fb4dc346638468f4ce2f6a0479db3e",
+          "mime": "application/pdf",
+          "bytes": 232657,
+          "archivpfad": "archiv/80/80c1ff3d9db6b5ced627423b9729823844fb4dc346638468f4ce2f6a0479db3e.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 480 v.H.",
+        "jahresangabe": "Haushaltsjahre 2023 und 2024"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/934253/file/1.0%20Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:43:53.122Z",
+          "sha256": "80c1ff3d9db6b5ced627423b9729823844fb4dc346638468f4ce2f6a0479db3e",
+          "mime": "application/pdf",
+          "bytes": 232657,
+          "archivpfad": "archiv/80/80c1ff3d9db6b5ced627423b9729823844fb4dc346638468f4ce2f6a0479db3e.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 480 v.H.",
+        "jahresangabe": "Haushaltsjahre 2023 und 2024"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/1004724/file/1.0%20Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:43:52.457Z",
+          "sha256": "a35a36c4336cac718ac2346bf527f1c0c688b570c8d32e784d021458f976d7fc",
+          "mime": "application/pdf",
+          "bytes": 69926,
+          "archivpfad": "archiv/a3/a35a36c4336cac718ac2346bf527f1c0c688b570c8d32e784d021458f976d7fc.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 480 v.H.",
+        "jahresangabe": "Haushaltsjahre 2025 und 2026"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/1004724/file/1.0%20Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:43:52.457Z",
+          "sha256": "a35a36c4336cac718ac2346bf527f1c0c688b570c8d32e784d021458f976d7fc",
+          "mime": "application/pdf",
+          "bytes": 69926,
+          "archivpfad": "archiv/a3/a35a36c4336cac718ac2346bf527f1c0c688b570c8d32e784d021458f976d7fc.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 480 v.H.",
+        "jahresangabe": "Haushaltsjahre 2025 und 2026"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2027,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/1077993/file/1.0%20Haushaltssatzung-1.pdf",
+          "abgerufen": "2026-12-17T12:43:54.550Z",
+          "sha256": "3012c4a9887927c6016f635c080c8dd12fed89d415bbf6784d14a7681c25b614",
+          "mime": "application/pdf",
+          "bytes": 19773,
+          "archivpfad": "archiv/30/3012c4a9887927c6016f635c080c8dd12fed89d415bbf6784d14a7681c25b614.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 480 v.H.",
+        "jahresangabe": "Haushaltsjahre 2027 und 2028"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2028,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/1077993/file/1.0%20Haushaltssatzung-1.pdf",
+          "abgerufen": "2026-12-17T12:43:54.550Z",
+          "sha256": "3012c4a9887927c6016f635c080c8dd12fed89d415bbf6784d14a7681c25b614",
+          "mime": "application/pdf",
+          "bytes": 19773,
+          "archivpfad": "archiv/30/3012c4a9887927c6016f635c080c8dd12fed89d415bbf6784d14a7681c25b614.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 480 v.H.",
+        "jahresangabe": "Haushaltsjahre 2027 und 2028"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 530,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/842246/file/1.0%20Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:43:55.078Z",
+          "sha256": "8f2ba56f4e45107d17b43cb8d3a52c8e989a9ac0ad85f310871e4b3d7b51b382",
+          "mime": "application/pdf",
+          "bytes": 106289,
+          "archivpfad": "archiv/8f/8f2ba56f4e45107d17b43cb8d3a52c8e989a9ac0ad85f310871e4b3d7b51b382.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 530 v.H.",
+        "jahresangabe": "Haushaltsjahre 2021 und 2022"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2022,
+      "wert": 530,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/842246/file/1.0%20Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:43:55.078Z",
+          "sha256": "8f2ba56f4e45107d17b43cb8d3a52c8e989a9ac0ad85f310871e4b3d7b51b382",
+          "mime": "application/pdf",
+          "bytes": 106289,
+          "archivpfad": "archiv/8f/8f2ba56f4e45107d17b43cb8d3a52c8e989a9ac0ad85f310871e4b3d7b51b382.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 530 v.H.",
+        "jahresangabe": "Haushaltsjahre 2021 und 2022"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 530,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/934253/file/1.0%20Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:43:53.122Z",
+          "sha256": "80c1ff3d9db6b5ced627423b9729823844fb4dc346638468f4ce2f6a0479db3e",
+          "mime": "application/pdf",
+          "bytes": 232657,
+          "archivpfad": "archiv/80/80c1ff3d9db6b5ced627423b9729823844fb4dc346638468f4ce2f6a0479db3e.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 530 v.H.",
+        "jahresangabe": "Haushaltsjahre 2023 und 2024"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 530,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/934253/file/1.0%20Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:43:53.122Z",
+          "sha256": "80c1ff3d9db6b5ced627423b9729823844fb4dc346638468f4ce2f6a0479db3e",
+          "mime": "application/pdf",
+          "bytes": 232657,
+          "archivpfad": "archiv/80/80c1ff3d9db6b5ced627423b9729823844fb4dc346638468f4ce2f6a0479db3e.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 530 v.H.",
+        "jahresangabe": "Haushaltsjahre 2023 und 2024"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 600,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/1004724/file/1.0%20Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:43:52.457Z",
+          "sha256": "a35a36c4336cac718ac2346bf527f1c0c688b570c8d32e784d021458f976d7fc",
+          "mime": "application/pdf",
+          "bytes": 69926,
+          "archivpfad": "archiv/a3/a35a36c4336cac718ac2346bf527f1c0c688b570c8d32e784d021458f976d7fc.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 600 v.H.",
+        "jahresangabe": "Haushaltsjahre 2025 und 2026"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 600,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/1004724/file/1.0%20Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:43:52.457Z",
+          "sha256": "a35a36c4336cac718ac2346bf527f1c0c688b570c8d32e784d021458f976d7fc",
+          "mime": "application/pdf",
+          "bytes": 69926,
+          "archivpfad": "archiv/a3/a35a36c4336cac718ac2346bf527f1c0c688b570c8d32e784d021458f976d7fc.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 600 v.H.",
+        "jahresangabe": "Haushaltsjahre 2025 und 2026"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2027,
+      "wert": 600,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/1077993/file/1.0%20Haushaltssatzung-1.pdf",
+          "abgerufen": "2026-12-17T12:43:54.550Z",
+          "sha256": "3012c4a9887927c6016f635c080c8dd12fed89d415bbf6784d14a7681c25b614",
+          "mime": "application/pdf",
+          "bytes": 19773,
+          "archivpfad": "archiv/30/3012c4a9887927c6016f635c080c8dd12fed89d415bbf6784d14a7681c25b614.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 600 v.H.",
+        "jahresangabe": "Haushaltsjahre 2027 und 2028"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2028,
+      "wert": 600,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/1077993/file/1.0%20Haushaltssatzung-1.pdf",
+          "abgerufen": "2026-12-17T12:43:54.550Z",
+          "sha256": "3012c4a9887927c6016f635c080c8dd12fed89d415bbf6784d14a7681c25b614",
+          "mime": "application/pdf",
+          "bytes": 19773,
+          "archivpfad": "archiv/30/3012c4a9887927c6016f635c080c8dd12fed89d415bbf6784d14a7681c25b614.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 600 v.H.",
+        "jahresangabe": "Haushaltsjahre 2027 und 2028"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 600,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/842246/file/1.0%20Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:43:55.078Z",
+          "sha256": "8f2ba56f4e45107d17b43cb8d3a52c8e989a9ac0ad85f310871e4b3d7b51b382",
+          "mime": "application/pdf",
+          "bytes": 106289,
+          "archivpfad": "archiv/8f/8f2ba56f4e45107d17b43cb8d3a52c8e989a9ac0ad85f310871e4b3d7b51b382.pdf"
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 600 v.H.",
+        "jahresangabe": "Haushaltsjahre 2021 und 2022"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2022,
+      "wert": 600,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/842246/file/1.0%20Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:43:55.078Z",
+          "sha256": "8f2ba56f4e45107d17b43cb8d3a52c8e989a9ac0ad85f310871e4b3d7b51b382",
+          "mime": "application/pdf",
+          "bytes": 106289,
+          "archivpfad": "archiv/8f/8f2ba56f4e45107d17b43cb8d3a52c8e989a9ac0ad85f310871e4b3d7b51b382.pdf"
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 600 v.H.",
+        "jahresangabe": "Haushaltsjahre 2021 und 2022"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 600,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/934253/file/1.0%20Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:43:53.122Z",
+          "sha256": "80c1ff3d9db6b5ced627423b9729823844fb4dc346638468f4ce2f6a0479db3e",
+          "mime": "application/pdf",
+          "bytes": 232657,
+          "archivpfad": "archiv/80/80c1ff3d9db6b5ced627423b9729823844fb4dc346638468f4ce2f6a0479db3e.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 600 v.H.",
+        "jahresangabe": "Haushaltsjahre 2023 und 2024"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 600,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/934253/file/1.0%20Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:43:53.122Z",
+          "sha256": "80c1ff3d9db6b5ced627423b9729823844fb4dc346638468f4ce2f6a0479db3e",
+          "mime": "application/pdf",
+          "bytes": 232657,
+          "archivpfad": "archiv/80/80c1ff3d9db6b5ced627423b9729823844fb4dc346638468f4ce2f6a0479db3e.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 600 v.H.",
+        "jahresangabe": "Haushaltsjahre 2023 und 2024"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 900,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/1004724/file/1.0%20Haushaltssatzung.pdf",
+          "abgerufen": "2026-12-17T12:43:52.457Z",
+          "sha256": "a35a36c4336cac718ac2346bf527f1c0c688b570c8d32e784d021458f976d7fc",
+          "mime": "application/pdf",
+          "bytes": 69926,
+          "archivpfad": "archiv/a3/a35a36c4336cac718ac2346bf527f1c0c688b570c8d32e784d021458f976d7fc.pdf"
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 900 v.H.",
+        "jahresangabe": "Haushaltsjahre 2025 und 2026"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2027,
+      "wert": 900,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/1077993/file/1.0%20Haushaltssatzung-1.pdf",
+          "abgerufen": "2026-12-17T12:43:54.550Z",
+          "sha256": "3012c4a9887927c6016f635c080c8dd12fed89d415bbf6784d14a7681c25b614",
+          "mime": "application/pdf",
+          "bytes": 19773,
+          "archivpfad": "archiv/30/3012c4a9887927c6016f635c080c8dd12fed89d415bbf6784d14a7681c25b614.pdf"
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 900 v.H.",
+        "jahresangabe": "Haushaltsjahre 2027 und 2028"
+      }
+    },
+    {
+      "ags": "03241001",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2028,
+      "wert": 900,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hannover.de/content/download/1077993/file/1.0%20Haushaltssatzung-1.pdf",
+          "abgerufen": "2026-12-17T12:43:54.550Z",
+          "sha256": "3012c4a9887927c6016f635c080c8dd12fed89d415bbf6784d14a7681c25b614",
+          "mime": "application/pdf",
+          "bytes": 19773,
+          "archivpfad": "archiv/30/3012c4a9887927c6016f635c080c8dd12fed89d415bbf6784d14a7681c25b614.pdf"
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 900 v.H.",
+        "jahresangabe": "Haushaltsjahre 2027 und 2028"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03241001",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2026,
+        "wert": 900,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.hannover.de/content/download/1004724/file/1.0%20Haushaltssatzung.pdf",
+            "abgerufen": "2026-12-17T12:43:52.457Z",
+            "sha256": "a35a36c4336cac718ac2346bf527f1c0c688b570c8d32e784d021458f976d7fc",
+            "mime": "application/pdf",
+            "bytes": 69926,
+            "archivpfad": "archiv/a3/a35a36c4336cac718ac2346bf527f1c0c688b570c8d32e784d021458f976d7fc.pdf"
+          },
+          "seite": 3,
+          "zitat": "(Grundsteuer B) 900 v.H.",
+          "jahresangabe": "Haushaltsjahre 2025 und 2026"
+        }
+      },
+      {
+        "ags": "03241001",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2026,
+        "wert": 50.9,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.hannover.de/content/download/1065597/file/Haushaltsplan%202026_Region%20Hannover.pdf",
+            "abgerufen": "2026-12-17T12:44:08.476Z",
+            "sha256": "474a7bc88e4e67626afd2b2de4d8ce91919aaf645bf86dd364c3b032c7ae2ca0",
+            "mime": "application/pdf",
+            "bytes": 10149721,
+            "archivpfad": "archiv/a0/a04d49004047f3480968c9c17adf12b4768629b3e649fb89a66d8b823ddce15a.pdf",
+            "auszug": {
+              "seiten": [
+                56
+              ],
+              "sha256": "a04d49004047f3480968c9c17adf12b4768629b3e649fb89a66d8b823ddce15a"
+            }
+          },
+          "seite": 56,
+          "zitat": "Grundsteuer B die Steuerkraftzahlen aus dem KFA 2025 verwendet. 2. Aufgrund einer Neuberechnung steigt der Anteil der Schlüsselzuweisungen für Gemeindeaufgaben von 50,9 %",
+          "jahresangabe": "Haushaltsjahr 2026"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "https://www.hannover.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.hannover.de/content/download/1004724/file/1.0%20Haushaltssatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 900, 2026: 900"
+    },
+    {
+      "url": "https://www.hannover.de/content/download/934253/file/1.0%20Haushaltssatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 600, 2024: 600"
+    },
+    {
+      "url": "https://www.hannover.de/content/download/1077993/file/1.0%20Haushaltssatzung-1.pdf",
+      "ergebnis": "Regel: GrSt B 2027: 900, 2028: 900"
+    },
+    {
+      "url": "https://www.hannover.de/content/download/842246/file/1.0%20Haushaltssatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2021: 600, 2022: 600"
+    },
+    {
+      "url": "https://www.hannover.de/content/download/904819/file/3.0%20Nachtragshaushaltssatzung%202022.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.hannover.de/content/download/1026782/file/FAQ%20Grundsteuer%202025.13.12.2024.pdf",
+      "ergebnis": "Regel: GrSt B 2025: mehrdeutig"
+    },
+    {
+      "url": "https://www.hannover.de/content/download/1028601/file/Prfschema_Grundsteuerbescheid.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.hannover.de/content/download/1006557/file/Haushaltsplan_2024_Verwaltung_Region_Hannover.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hannover.de/content/download/1065597/file/Haushaltsplan%202026_Region%20Hannover.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 50.9"
+    },
+    {
+      "url": "https://www.hannover.de/content/download/1048552/file/1.%20Nachtrags-Haushalt%202025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hannover.de/content/download/1018092/file/Haushaltsplan%202025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hannover.de/content/download/922491/file/20230612_Haushaltsplan%202023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hannover.de/content/download/1087628/file/2026_0406%20VOB_BEKANNTMACHUNG_EU.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.hannover.de/content/download/1087701/file/2026_0423%20Bekanntmachung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hannover.de/content/download/1086983/file/2026_0307_VgV_BEKANNTMACHUNG_EU.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:44:22.800Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 600
+    },
+    {
+      "jahr": 2022,
+      "status": "bestaetigt",
+      "gefunden": 600
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 600
+    },
+    {
+      "jahr": 2024,
+      "status": "abweichend",
+      "erwartet": 700,
+      "gefunden": 600
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 900
+    },
+    {
+      "jahr": 2027,
+      "status": "neu",
+      "gefunden": 900
+    },
+    {
+      "jahr": 2028,
+      "status": "neu",
+      "gefunden": 900
+    }
+  ]
+}

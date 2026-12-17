@@ -1,0 +1,187 @@
+{
+  "gemeinde": {
+    "ags": "03355006",
+    "name": "Barnstedt",
+    "landkreis": "Lüneburg"
+  },
+  "websites": [
+    "http://www.ilmenau.de/",
+    "http://www.samtgemeinde-ilmenau.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03355006",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/mitgliedsgemeinden/bekanntmachungen_aller_gemeinden/barnstedt/2024-04-08_Bekanntmachung_Haushaltssatzung_2024_barnstedt.pdf",
+          "abgerufen": "2026-12-17T12:53:15.649Z",
+          "sha256": "64cd88c1f3b45ecc55573cae87ee72796e40c00c009d5b4fd4e0f451d0c82b9a",
+          "mime": "application/pdf",
+          "bytes": 61439,
+          "archivpfad": "archiv/64/64cd88c1f3b45ecc55573cae87ee72796e40c00c009d5b4fd4e0f451d0c82b9a.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 400%",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03355006",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/mitgliedsgemeinden/bekanntmachungen_aller_gemeinden/barnstedt/2024-04-08_Bekanntmachung_Haushaltssatzung_2024_barnstedt.pdf",
+          "abgerufen": "2026-12-17T12:53:15.649Z",
+          "sha256": "64cd88c1f3b45ecc55573cae87ee72796e40c00c009d5b4fd4e0f451d0c82b9a",
+          "mime": "application/pdf",
+          "bytes": 61439,
+          "archivpfad": "archiv/64/64cd88c1f3b45ecc55573cae87ee72796e40c00c009d5b4fd4e0f451d0c82b9a.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 400%",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03355006",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/mitgliedsgemeinden/bekanntmachungen_aller_gemeinden/barnstedt/2024-04-08_Bekanntmachung_Haushaltssatzung_2024_barnstedt.pdf",
+          "abgerufen": "2026-12-17T12:53:15.649Z",
+          "sha256": "64cd88c1f3b45ecc55573cae87ee72796e40c00c009d5b4fd4e0f451d0c82b9a",
+          "mime": "application/pdf",
+          "bytes": 61439,
+          "archivpfad": "archiv/64/64cd88c1f3b45ecc55573cae87ee72796e40c00c009d5b4fd4e0f451d0c82b9a.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 450%",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.ilmenau.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.samtgemeinde-ilmenau.de/",
+      "ergebnis": "11 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/mitgliedsgemeinden/bekanntmachungen_aller_gemeinden/barnstedt/2024-04-08_Bekanntmachung_Haushaltssatzung_2024_barnstedt.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 450"
+    },
+    {
+      "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/mitgliedsgemeinden/bekanntmachungen_aller_gemeinden/deutsch_evern/2024-04-08_Bekanntmachung_Haushaltssatzung_2024_DE.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.ilmenau.de/de/unsere-stadt/buergerbeteiligung/haushaltsplan/media/haushaltssatzung_und_haushaltsplan_2026.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.ilmenau.de/de/unsere-stadt/buergerbeteiligung/haushaltsplan/media/haushaltssatzung_und_haushaltsplan_2025.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.ilmenau.de/de/unsere-stadt/buergerbeteiligung/haushaltsplan/media/haushaltssatzung_und_haushaltsplan_2024.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.ilmenau.de/de/unsere-stadt/buergerbeteiligung/haushaltsplan/media/haushaltsplan_2023.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.ilmenau.de/de/unsere-stadt/buergerbeteiligung/haushaltsplan/media/entwurf_haushaltssatzung_und_haushaltsplan_2027.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.ilmenau.de/de/unsere-stadt/buergerbeteiligung/haushaltsplan/media/haushaltssatzung_und_haushaltsplan_2022_beschlossen.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.ilmenau.de/de/unsere-stadt/buergerbeteiligung/haushaltsplan/media/hh_plan_2021_genehmigt.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.ilmenau.de/de/buergerservice/aktuelles/veroeffentlichungen/amtsblatt/jahrgang-2025/media/amtsblatt_nr202501.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/ortsrecht/neu/gemeinde_barnstedt/Erschliessungsbeitrag_Barnstedt.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/ortsrecht/neu/gemeinde_barnstedt/Gremien_-_Aufwandsentschaedigung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/ortsrecht/neu/gemeinde_barnstedt/Gremien_-_Geschaeftsordnung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-ilmenau.de/PortalData/10/Resources/ortsrecht/neu/gemeinde_barnstedt/Hauptsatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ilmenau.de/de/unsere-stadt/ortsrecht/media/geschaeftsordnung_2024.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    }
+  ],
+  "lauf": "2026-12-17T12:53:23.192Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 330
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 365
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 365
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 365
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 345
+    }
+  ]
+}

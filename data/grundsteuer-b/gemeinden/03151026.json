@@ -1,0 +1,70 @@
+{
+  "gemeinde": {
+    "ags": "03151026",
+    "name": "Schönewörde",
+    "landkreis": "Gifhorn"
+  },
+  "websites": [
+    "http://www.wesendorf.de/",
+    "https://www.wesendorf.de/rathaus/gemeinden/gemeinde-schoenewoerde"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.wesendorf.de/",
+      "ergebnis": "1 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.wesendorf.de/rathaus/gemeinden/gemeinde-schoenewoerde",
+      "ergebnis": "1 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.wesendorf.de/PDF/Hundesteuersatzung_Sch%C3%B6new%C3%B6rde.PDF?ObjSvrID=4096&ObjID=1094&ObjLa=1&Ext=PDF&WTR=1&_ts=1773225348",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:34:29.215Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 225
+    }
+  ]
+}

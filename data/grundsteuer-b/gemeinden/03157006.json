@@ -1,0 +1,182 @@
+{
+  "gemeinde": {
+    "ags": "03157006",
+    "name": "Peine",
+    "landkreis": "Peine"
+  },
+  "websites": [
+    "https://www.peine.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03157006",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/101/ortsrecht/20_09/Erste-Satzung-zur-Aenderung-der-Satzung-ueber-die-Festsetzung-der-Hebesaetze-der-Realsteuern-der-Stadt-Peine-Hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T12:37:10.614Z",
+          "sha256": "873fd908118acc80efe25837b251eb51b69c3d166b632b9a32b520e815a046c1",
+          "mime": "application/pdf",
+          "bytes": 163563,
+          "archivpfad": "archiv/87/873fd908118acc80efe25837b251eb51b69c3d166b632b9a32b520e815a046c1.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer auf 440 v.H.",
+        "jahresangabe": "Wirkung zum 1. Januar 2025"
+      }
+    },
+    {
+      "ags": "03157006",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 720,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/101/ortsrecht/20_09/Erste-Satzung-zur-Aenderung-der-Satzung-ueber-die-Festsetzung-der-Hebesaetze-der-Realsteuern-der-Stadt-Peine-Hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T12:37:10.614Z",
+          "sha256": "873fd908118acc80efe25837b251eb51b69c3d166b632b9a32b520e815a046c1",
+          "mime": "application/pdf",
+          "bytes": 163563,
+          "archivpfad": "archiv/87/873fd908118acc80efe25837b251eb51b69c3d166b632b9a32b520e815a046c1.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) auf 720 v.H.",
+        "jahresangabe": "Wirkung zum 1. Januar 2025"
+      }
+    },
+    {
+      "ags": "03157006",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 455,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/101/ortsrecht/20_09/Erste-Satzung-zur-Aenderung-der-Satzung-ueber-die-Festsetzung-der-Hebesaetze-der-Realsteuern-der-Stadt-Peine-Hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T12:37:10.614Z",
+          "sha256": "873fd908118acc80efe25837b251eb51b69c3d166b632b9a32b520e815a046c1",
+          "mime": "application/pdf",
+          "bytes": 163563,
+          "archivpfad": "archiv/87/873fd908118acc80efe25837b251eb51b69c3d166b632b9a32b520e815a046c1.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) auf 455 v.H.",
+        "jahresangabe": "Wirkung zum 1. Januar 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.peine.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/101/ortsrecht/20_09/Erste-Satzung-zur-Aenderung-der-Satzung-ueber-die-Festsetzung-der-Hebesaetze-der-Realsteuern-der-Stadt-Peine-Hebesatzsatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 455"
+    },
+    {
+      "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/101/ortsrecht/Abgabensatzung20250101.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/101/ortsrecht/Abgabensatzung20250101-Chronologie.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/101/ortsrecht/65_01/abgrenzungssatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/101/ortsrecht/69_01/abloesungssatzung-kraftfahrzeug-einstellplaetze.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/101/ortsrecht/SEP_02/abwasserbeseitigungssatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/101/ortsrecht/16_09/allgemeine-bedingungen-der-stadtwerke-peine-gmbh-fuer-die-versorgung-mit-strom-gas-wasser-und-fernwaerme.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/101/ortsrecht/101_01/amtliche-strassenliste.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/101/ortsrecht/40_01/benutzungs-und-entgeltordnung-fuer-die-ueberlassung-von-schulraeumen-schulnebenraeumen-und-von-schulhoefen-der-stadt-peine-fuer-schulfremde-zwecke.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/101/ortsrecht/40_03/benutzungsordnung-fuer-das-archiv-der-stadt-peine.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/101/ortsrecht/30_01/benutzungsordnung-fuer-die-obdachlosenunterkuenfte.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/101/ortsrecht/benutzungsordnung-fuer-die-staedtischen-turn-und-sporthallen-sowie-sportplaetze-in-der-stadt-peine.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/101/ortsrecht/40_04/benutzungssatzung-fuer-die-stadtbuecherei-peine.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/101/ortsrecht/40_10/benutzungssatzung-kindertagesstaetten.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.peine.de/de-wAssets/docs/mediadaten_stadt/eigene_daten/101/ortsrecht/SEP_04/betriebssatzung-fuer-den-eigenbetrieb-stadtentwaesserung-peine-der-stadt-peine.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:37:16.965Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 405
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 405
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 405
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 405
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 435
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 455
+    }
+  ]
+}

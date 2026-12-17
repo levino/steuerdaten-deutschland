@@ -1,0 +1,426 @@
+{
+  "gemeinde": {
+    "ags": "03158007",
+    "name": "Dahlum",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "http://www.elm-asse.de/",
+    "https://www.elm-asse.de/samtgemeinde/mitgliedsgemeinden/dahlum/"
+  ],
+  "belege": [
+    {
+      "ags": "03158007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8374/HaushaltGem.Dahlum2023.pdf",
+          "abgerufen": "2026-12-17T12:40:01.499Z",
+          "sha256": "dfe1b6ad85fe9fda8b415d7f2f0613f9c5145cf503dfa28ebfe91f4fa08451e8",
+          "mime": "application/pdf",
+          "bytes": 3985174,
+          "archivpfad": "archiv/a1/a1fc5cee0389c49b7ab14fd846e6b86c9b194b6f20f3c47ec9f03a52bbc62e68.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "a1fc5cee0389c49b7ab14fd846e6b86c9b194b6f20f3c47ec9f03a52bbc62e68"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8757/HauhaltGem.Dahlum2024.pdf",
+          "abgerufen": "2026-12-17T12:40:06.646Z",
+          "sha256": "e80c04180ebd075166994d89ff5827e84e1940b585bd1be89ce77efd97b931b6",
+          "mime": "application/pdf",
+          "bytes": 5788325,
+          "archivpfad": "archiv/c0/c0c11557aeca2f08875fd26f1a76e7c4ff9beea3ceae0abe71a7177c6f6cbfd0.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "c0c11557aeca2f08875fd26f1a76e7c4ff9beea3ceae0abe71a7177c6f6cbfd0"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9488/HaushaltGemeindeDahlum2025.pdf",
+          "abgerufen": "2026-12-17T12:40:09.625Z",
+          "sha256": "b81e81ee20fb82307fb06672dd224824c3481774919372414dbf2dff75ba157c",
+          "mime": "application/pdf",
+          "bytes": 3075953,
+          "archivpfad": "archiv/b8/b81e81ee20fb82307fb06672dd224824c3481774919372414dbf2dff75ba157c.pdf"
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10203/HaushaltGemeindeDahlum2026.pdf",
+          "abgerufen": "2026-12-17T12:40:12.671Z",
+          "sha256": "336b599bd0c5a747237608f32382975c681d148386131fd7e42bb3bf42f1a4c6",
+          "mime": "application/pdf",
+          "bytes": 3685230,
+          "archivpfad": "archiv/1d/1d0cb18fb26bae05ff8e31b00669f35306cdb9ef7d88e7b4e719b3fbc5b622ce.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "1d0cb18fb26bae05ff8e31b00669f35306cdb9ef7d88e7b4e719b3fbc5b622ce"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8374/HaushaltGem.Dahlum2023.pdf",
+          "abgerufen": "2026-12-17T12:40:01.499Z",
+          "sha256": "dfe1b6ad85fe9fda8b415d7f2f0613f9c5145cf503dfa28ebfe91f4fa08451e8",
+          "mime": "application/pdf",
+          "bytes": 3985174,
+          "archivpfad": "archiv/a1/a1fc5cee0389c49b7ab14fd846e6b86c9b194b6f20f3c47ec9f03a52bbc62e68.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "a1fc5cee0389c49b7ab14fd846e6b86c9b194b6f20f3c47ec9f03a52bbc62e68"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8757/HauhaltGem.Dahlum2024.pdf",
+          "abgerufen": "2026-12-17T12:40:06.646Z",
+          "sha256": "e80c04180ebd075166994d89ff5827e84e1940b585bd1be89ce77efd97b931b6",
+          "mime": "application/pdf",
+          "bytes": 5788325,
+          "archivpfad": "archiv/c0/c0c11557aeca2f08875fd26f1a76e7c4ff9beea3ceae0abe71a7177c6f6cbfd0.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "c0c11557aeca2f08875fd26f1a76e7c4ff9beea3ceae0abe71a7177c6f6cbfd0"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9488/HaushaltGemeindeDahlum2025.pdf",
+          "abgerufen": "2026-12-17T12:40:09.625Z",
+          "sha256": "b81e81ee20fb82307fb06672dd224824c3481774919372414dbf2dff75ba157c",
+          "mime": "application/pdf",
+          "bytes": 3075953,
+          "archivpfad": "archiv/b8/b81e81ee20fb82307fb06672dd224824c3481774919372414dbf2dff75ba157c.pdf"
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10203/HaushaltGemeindeDahlum2026.pdf",
+          "abgerufen": "2026-12-17T12:40:12.671Z",
+          "sha256": "336b599bd0c5a747237608f32382975c681d148386131fd7e42bb3bf42f1a4c6",
+          "mime": "application/pdf",
+          "bytes": 3685230,
+          "archivpfad": "archiv/1d/1d0cb18fb26bae05ff8e31b00669f35306cdb9ef7d88e7b4e719b3fbc5b622ce.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "1d0cb18fb26bae05ff8e31b00669f35306cdb9ef7d88e7b4e719b3fbc5b622ce"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8374/HaushaltGem.Dahlum2023.pdf",
+          "abgerufen": "2026-12-17T12:40:01.499Z",
+          "sha256": "dfe1b6ad85fe9fda8b415d7f2f0613f9c5145cf503dfa28ebfe91f4fa08451e8",
+          "mime": "application/pdf",
+          "bytes": 3985174,
+          "archivpfad": "archiv/a1/a1fc5cee0389c49b7ab14fd846e6b86c9b194b6f20f3c47ec9f03a52bbc62e68.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "a1fc5cee0389c49b7ab14fd846e6b86c9b194b6f20f3c47ec9f03a52bbc62e68"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8757/HauhaltGem.Dahlum2024.pdf",
+          "abgerufen": "2026-12-17T12:40:06.646Z",
+          "sha256": "e80c04180ebd075166994d89ff5827e84e1940b585bd1be89ce77efd97b931b6",
+          "mime": "application/pdf",
+          "bytes": 5788325,
+          "archivpfad": "archiv/c0/c0c11557aeca2f08875fd26f1a76e7c4ff9beea3ceae0abe71a7177c6f6cbfd0.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "c0c11557aeca2f08875fd26f1a76e7c4ff9beea3ceae0abe71a7177c6f6cbfd0"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 230,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9488/HaushaltGemeindeDahlum2025.pdf",
+          "abgerufen": "2026-12-17T12:40:09.625Z",
+          "sha256": "b81e81ee20fb82307fb06672dd224824c3481774919372414dbf2dff75ba157c",
+          "mime": "application/pdf",
+          "bytes": 3075953,
+          "archivpfad": "archiv/b8/b81e81ee20fb82307fb06672dd224824c3481774919372414dbf2dff75ba157c.pdf"
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 230 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 230,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10203/HaushaltGemeindeDahlum2026.pdf",
+          "abgerufen": "2026-12-17T12:40:12.671Z",
+          "sha256": "336b599bd0c5a747237608f32382975c681d148386131fd7e42bb3bf42f1a4c6",
+          "mime": "application/pdf",
+          "bytes": 3685230,
+          "archivpfad": "archiv/1d/1d0cb18fb26bae05ff8e31b00669f35306cdb9ef7d88e7b4e719b3fbc5b622ce.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "1d0cb18fb26bae05ff8e31b00669f35306cdb9ef7d88e7b4e719b3fbc5b622ce"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 230 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.elm-asse.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/samtgemeinde/mitgliedsgemeinden/dahlum/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e8290/e9175/HebestzeSGElm-AsseStand13.01.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8374/HaushaltGem.Dahlum2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 420"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8757/HauhaltGem.Dahlum2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 420"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9488/HaushaltGemeindeDahlum2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 230"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10203/HaushaltGemeindeDahlum2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 230"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5091/HundesteuerstzederSamtgemeindeElmab09.01.2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5168/e8364/Gebhrenu.BenutzungssatzungDahlum2023.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5092/e5093/Hundesteuersatzungvom07.10.2003.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5127/e5128/e5129/Vergngungssteuersatzungvom21.11.1985.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8408/5.nderungderAbwasserabgabensatzungvom21.03.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8732/6.nderungderAbwasserabgabensatzungvom12.12.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e9369/202412187.nderungderAbwasserabgabensatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e10224/8.nderungderAbwasserabgabensatzungvom17.11.2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5099/e8750/2.nderungHundesteuersatzungGemeindeHedeper.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5127/e5141/e9932/VergngungssteuersatzungStadtSchppenstedt.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:40:24.559Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 420
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 420
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 230
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 230
+    }
+  ]
+}

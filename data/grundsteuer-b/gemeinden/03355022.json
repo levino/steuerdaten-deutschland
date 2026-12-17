@@ -1,0 +1,182 @@
+{
+  "gemeinde": {
+    "ags": "03355022",
+    "name": "Lüneburg",
+    "landkreis": "Lüneburg"
+  },
+  "websites": [
+    "https://www.hansestadtlueneburg.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03355022",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/5/f/2/9/5f29a6dab303a7db35a0cf42b7067b42f703a696/22_09%20Hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T12:53:24.759Z",
+          "sha256": "0ded48d37f6e05d72794925d403bf818d7302cc995fb1b02537c715b84f10f5f",
+          "mime": "application/pdf",
+          "bytes": 287132,
+          "archivpfad": "archiv/0d/0ded48d37f6e05d72794925d403bf818d7302cc995fb1b02537c715b84f10f5f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer auf ........................................................................... 420 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03355022",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/5/f/2/9/5f29a6dab303a7db35a0cf42b7067b42f703a696/22_09%20Hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T12:53:24.759Z",
+          "sha256": "0ded48d37f6e05d72794925d403bf818d7302cc995fb1b02537c715b84f10f5f",
+          "mime": "application/pdf",
+          "bytes": 287132,
+          "archivpfad": "archiv/0d/0ded48d37f6e05d72794925d403bf818d7302cc995fb1b02537c715b84f10f5f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) auf ....... 310 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03355022",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 560,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/5/f/2/9/5f29a6dab303a7db35a0cf42b7067b42f703a696/22_09%20Hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T12:53:24.759Z",
+          "sha256": "0ded48d37f6e05d72794925d403bf818d7302cc995fb1b02537c715b84f10f5f",
+          "mime": "application/pdf",
+          "bytes": 287132,
+          "archivpfad": "archiv/0d/0ded48d37f6e05d72794925d403bf818d7302cc995fb1b02537c715b84f10f5f.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) auf ................................................ 560 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.hansestadtlueneburg.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/5/f/2/9/5f29a6dab303a7db35a0cf42b7067b42f703a696/22_09%20Hebesatzsatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 560"
+    },
+    {
+      "url": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/8/0/0/7/8007c8f97f203c6e00c1edf7d5f553b92e3a325f/FAQ%20L%C3%BCneburg%20Beherbergungssteuersatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/b/2/f/2/b2f2619a354ad1ab7d1cd911bbb393d6afc81b0e/22_01_abgabensatzung_abwasserbeseitigungssatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/5/e/a/5/5ea5f59a4118634730badfdb8a918fab1adba4d7/22_04_hundesteuer.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/4/1/a/b/41ab24165f0b5767df82dfb10dafb89ec9a450de/22-05-Vergn%C3%BCgungssteuersatzung%20i.d.F.%20der%2012.%20%C3%84nderungssatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/d/6/f/9/d6f95dec5b218eedd5d1392ec05f4e794ba39615/2024-07-01%20ZwWStS%20i.d.F.%20der%202.%20%C3%84nderungssatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/d/6/9/b/d69b20b5c9fdd45eab2eafa419d74a8deef0796b/22_10_beherbergungssteuer240101.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/0/2/a/b/02abc853b913d223ab21512c9b1e925c1f036d51/32_03%20Taxenverordnung%2001%2004%202026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/1/1/d/8/11d88a85dee4e55250caeceb712843b5b7aae98b/32_08%20Taxenverordnung%20Landkreis%2001%2004%202026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/5/e/d/b/5edb2b27be853f34813cd65711fc54735d75c0f8/32_10%20Feuerwehrgeb%C3%BChrensatzung_01.01.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/7/d/e/8/7de8a067b9c339934fe6c7c67886caa281e22222/68-01%20Geh%C3%B6lzschutzsatzung%2028%2011%202024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/a/8/b/b/a8bb4318f6bf09b160f130ff6812a69a84ea259c/70_01%20Stra%C3%9Fenreinigungsverordnung%20Stand%2018%2005%202026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/6/9/6/b/696b3d57975b37cf6fdce3513f649c90d59f708f/2024_Richtlinie_Verf%C3%BCgungsfonds_Am_Wei%C3%9Fen_Turm_mit_Anlagen.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/7/f/5/9/7f595a86bbeb6ec5001279a46972637fa0cd921e/2024_Richtlinie_Verf%C3%BCgungsfonds_Kaltenmoor_mit_Anlagen.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.hansestadt-lueneburg.de/_Resources/Persistent/7/b/3/0/7b30e6f7d5918d75b0f7df8554240da3b2b2193e/10_01a%20Gesch%C3%A4fte%20der%20laufenden%20Verwaltung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:53:35.597Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 560
+    }
+  ]
+}

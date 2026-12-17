@@ -1,0 +1,247 @@
+{
+  "gemeinde": {
+    "ags": "03353005",
+    "name": "Buchholz in der Nordheide",
+    "landkreis": "Harburg"
+  },
+  "websites": [
+    "https://www.buchholz.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03353005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buchholz.de/medien/satzungen/900000462_hebesatzung_vom_10.12.2024.pdf",
+          "abgerufen": "2026-12-17T12:50:15.743Z",
+          "sha256": "bb71b9a5096a63325b3d8b2ba5a3fc1d8b85ea3d89c028074cbef53d3e1d39da",
+          "mime": "application/pdf",
+          "bytes": 46971,
+          "archivpfad": "archiv/bb/bb71b9a5096a63325b3d8b2ba5a3fc1d8b85ea3d89c028074cbef53d3e1d39da.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer auf 400 v.H.",
+        "jahresangabe": "ab dem 01.01.2025"
+      }
+    },
+    {
+      "ags": "03353005",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buchholz.de/downloads/datei/NDNlOWExZGI2NGIzN2FlOC9NZ2NnSTVTYTN1UUpmWjdMWUk2M3VrbzErYjZCbGRJbTNHZHgwQ2tTN1pueXJqanRVbXhxTHFCZHI1WHcrNUxqMHVpU012MWlGK0QzMzZxS3hDZ21VS0hZVlNEOWhmcUxCWkozWS85Uis0NDRaU0M2QzRIS1VYOHk4Tkh1TDVVZ040a1hXcWVFQ0htQkhHNG1jTzdNdWg2QVk4ZDF5SEVuUzh3WjdFOGFYVUcrWjg2Q1pGakh5d1QwWnZJVTM3NQ",
+          "abgerufen": "2026-12-17T12:50:21.516Z",
+          "sha256": "0250a276e33d54445ddf173b89ccbef36653182b18099b3b41f0f2d4d02fdf09",
+          "mime": "application/pdf",
+          "bytes": 2400168,
+          "archivpfad": "archiv/02/0250a276e33d54445ddf173b89ccbef36653182b18099b3b41f0f2d4d02fdf09.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 410 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03353005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 415,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buchholz.de/medien/satzungen/900000462_hebesatzung_vom_10.12.2024.pdf",
+          "abgerufen": "2026-12-17T12:50:15.743Z",
+          "sha256": "bb71b9a5096a63325b3d8b2ba5a3fc1d8b85ea3d89c028074cbef53d3e1d39da",
+          "mime": "application/pdf",
+          "bytes": 46971,
+          "archivpfad": "archiv/bb/bb71b9a5096a63325b3d8b2ba5a3fc1d8b85ea3d89c028074cbef53d3e1d39da.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) auf 415 v.H.",
+        "jahresangabe": "ab dem 01.01.2025"
+      }
+    },
+    {
+      "ags": "03353005",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 425,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buchholz.de/downloads/datei/NDNlOWExZGI2NGIzN2FlOC9NZ2NnSTVTYTN1UUpmWjdMWUk2M3VrbzErYjZCbGRJbTNHZHgwQ2tTN1pueXJqanRVbXhxTHFCZHI1WHcrNUxqMHVpU012MWlGK0QzMzZxS3hDZ21VS0hZVlNEOWhmcUxCWkozWS85Uis0NDRaU0M2QzRIS1VYOHk4Tkh1TDVVZ040a1hXcWVFQ0htQkhHNG1jTzdNdWg2QVk4ZDF5SEVuUzh3WjdFOGFYVUcrWjg2Q1pGakh5d1QwWnZJVTM3NQ",
+          "abgerufen": "2026-12-17T12:50:21.516Z",
+          "sha256": "0250a276e33d54445ddf173b89ccbef36653182b18099b3b41f0f2d4d02fdf09",
+          "mime": "application/pdf",
+          "bytes": 2400168,
+          "archivpfad": "archiv/02/0250a276e33d54445ddf173b89ccbef36653182b18099b3b41f0f2d4d02fdf09.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 425 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03353005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 415,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buchholz.de/medien/satzungen/900000462_hebesatzung_vom_10.12.2024.pdf",
+          "abgerufen": "2026-12-17T12:50:15.743Z",
+          "sha256": "bb71b9a5096a63325b3d8b2ba5a3fc1d8b85ea3d89c028074cbef53d3e1d39da",
+          "mime": "application/pdf",
+          "bytes": 46971,
+          "archivpfad": "archiv/bb/bb71b9a5096a63325b3d8b2ba5a3fc1d8b85ea3d89c028074cbef53d3e1d39da.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) auf 415 v.H.",
+        "jahresangabe": "ab dem 01.01.2025"
+      }
+    },
+    {
+      "ags": "03353005",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 425,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buchholz.de/downloads/datei/NDNlOWExZGI2NGIzN2FlOC9NZ2NnSTVTYTN1UUpmWjdMWUk2M3VrbzErYjZCbGRJbTNHZHgwQ2tTN1pueXJqanRVbXhxTHFCZHI1WHcrNUxqMHVpU012MWlGK0QzMzZxS3hDZ21VS0hZVlNEOWhmcUxCWkozWS85Uis0NDRaU0M2QzRIS1VYOHk4Tkh1TDVVZ040a1hXcWVFQ0htQkhHNG1jTzdNdWg2QVk4ZDF5SEVuUzh3WjdFOGFYVUcrWjg2Q1pGakh5d1QwWnZJVTM3NQ",
+          "abgerufen": "2026-12-17T12:50:21.516Z",
+          "sha256": "0250a276e33d54445ddf173b89ccbef36653182b18099b3b41f0f2d4d02fdf09",
+          "mime": "application/pdf",
+          "bytes": 2400168,
+          "archivpfad": "archiv/02/0250a276e33d54445ddf173b89ccbef36653182b18099b3b41f0f2d4d02fdf09.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 425 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.buchholz.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.buchholz.de/medien/satzungen/900000462_hebesatzung_vom_10.12.2024.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 415"
+    },
+    {
+      "url": "https://www.buchholz.de/medien/satzungen/900000463_1._aendererungssatzung_der_hebesatzsatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.buchholz.de/medien/dokumente/grundsteuerbescheide_und_das_recht.pdf?20151208082228",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.buchholz.de/medien/satzungen/900000456_abwasserbeseitigungsabgabensatzung_dezentral_2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.buchholz.de/medien/satzungen/900000455_abwasserbeseitigungsabgabensatzung_dezentral_2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.buchholz.de/medien/satzungen/900000458_abwasserbeseitigungsabgabensatzung_zentral_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.buchholz.de/medien/satzungen/900000464_1._aenderungssatzung_ueber_die_erhebung_der_hundesteuer_hundesteuersatzung_.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.buchholz.de/medien/satzungen/900000133_erhebung_von_hundesteuer.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.buchholz.de/medien/satzungen/900000470_4._aenderungssatzung_der_vergnuegungssteuersatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.buchholz.de/medien/satzungen/900000141_erhebung_von_vergnuegungssteuer_fuer_die_entgeltliche_benutzung_von_spielgeraeten.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.buchholz.de/medien/satzungen/900000467_26.03.2026_satzung_satzung_der_grundstuecksverwaltungs_und_entwicklungsgesellschaft_buchholz_kaoe.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.buchholz.de/medien/satzungen/900000239_verwaltungskostensatzung_2026.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.buchholz.de/downloads/datei/YmRlNWMwYmRhOWFkZTlkMVh4dEl1cDJ3NXYrWTlpdllBUGRSYW9DY3NIVlh2RStPYWJENmsvV1lMNW5VSWpwM0l0cjk1dUM5SUNNOTdyVk5iVklVSVZhNlFyeCt6OTZQVTFFa1poTE5NVkxuQVRoaGQrY0pQQnZXN1JaZTMvWlR3TWxreVF6N0dlYWVJK2FwMm1oSkEwNnRwTWpOVVdocy95MEp1VWJJUkY5OUwzM3ovZ0x0NXRVRWdhWT0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.buchholz.de/downloads/datei/NDNlOWExZGI2NGIzN2FlOC9NZ2NnSTVTYTN1UUpmWjdMWUk2M3VrbzErYjZCbGRJbTNHZHgwQ2tTN1pueXJqanRVbXhxTHFCZHI1WHcrNUxqMHVpU012MWlGK0QzMzZxS3hDZ21VS0hZVlNEOWhmcUxCWkozWS85Uis0NDRaU0M2QzRIS1VYOHk4Tkh1TDVVZ040a1hXcWVFQ0htQkhHNG1jTzdNdWg2QVk4ZDF5SEVuUzh3WjdFOGFYVUcrWjg2Q1pGakh5d1QwWnZJVTM3NQ",
+      "ergebnis": "Regel: GrSt B 2026: 425"
+    },
+    {
+      "url": "https://www.buchholz.de/medien/satzungen/900000179_gewaehrung_von_aufwandsentschaedigungen_und_sitzungsgeld_fuer_vorstands_und_verwaltungsratsmitglieder_der_grundstuecksverwaltungs_und_entwicklungsgesellschaft_buchholz_kommunale_anstalt_d_.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:50:23.620Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 415
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 425
+    }
+  ]
+}

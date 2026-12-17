@@ -1,0 +1,182 @@
+{
+  "gemeinde": {
+    "ags": "03159003",
+    "name": "Bad Lauterberg im Harz",
+    "landkreis": "Göttingen"
+  },
+  "websites": [
+    "https://www.badlauterberg.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03159003",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.badlauterberg.de/downloads/datei/OTYyMWNhZTM4ZmM3MWFmMDhkaHRQUXVSaVQ2MTllaW16NHlHbVVFMEovRW1iY3pjcjJWWXgvMEJlcTBObkNRZnBTU2lleVpNVGlGcUJIZFFJdS93NXBOdE9RUlY4VDJOTDUyN1ZGa0ZNeFA0OSsySlRtTmwzQXp2S1Nhd2E1NitBNjNLWmNpZE9hVHc4N24ydldjZDd0UUhDb2cvMFdQb3FnUWJpZz09",
+          "abgerufen": "2026-12-17T12:38:24.866Z",
+          "sha256": "a4818237355a4703698b956233770707ae2ed91a59f625dae73284b1fe8082b3",
+          "mime": "application/pdf",
+          "bytes": 606916,
+          "archivpfad": "archiv/a4/a4818237355a4703698b956233770707ae2ed91a59f625dae73284b1fe8082b3.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer ab 01.01.2025: 410 v.H.",
+        "jahresangabe": "ab 01.01.2025"
+      }
+    },
+    {
+      "ags": "03159003",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.badlauterberg.de/downloads/datei/OTYyMWNhZTM4ZmM3MWFmMDhkaHRQUXVSaVQ2MTllaW16NHlHbVVFMEovRW1iY3pjcjJWWXgvMEJlcTBObkNRZnBTU2lleVpNVGlGcUJIZFFJdS93NXBOdE9RUlY4VDJOTDUyN1ZGa0ZNeFA0OSsySlRtTmwzQXp2S1Nhd2E1NitBNjNLWmNpZE9hVHc4N24ydldjZDd0UUhDb2cvMFdQb3FnUWJpZz09",
+          "abgerufen": "2026-12-17T12:38:24.866Z",
+          "sha256": "a4818237355a4703698b956233770707ae2ed91a59f625dae73284b1fe8082b3",
+          "mime": "application/pdf",
+          "bytes": 606916,
+          "archivpfad": "archiv/a4/a4818237355a4703698b956233770707ae2ed91a59f625dae73284b1fe8082b3.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) ab 01.01.2025: 450 v.H.",
+        "jahresangabe": "ab 01.01.2025"
+      }
+    },
+    {
+      "ags": "03159003",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.badlauterberg.de/downloads/datei/OTYyMWNhZTM4ZmM3MWFmMDhkaHRQUXVSaVQ2MTllaW16NHlHbVVFMEovRW1iY3pjcjJWWXgvMEJlcTBObkNRZnBTU2lleVpNVGlGcUJIZFFJdS93NXBOdE9RUlY4VDJOTDUyN1ZGa0ZNeFA0OSsySlRtTmwzQXp2S1Nhd2E1NitBNjNLWmNpZE9hVHc4N24ydldjZDd0UUhDb2cvMFdQb3FnUWJpZz09",
+          "abgerufen": "2026-12-17T12:38:24.866Z",
+          "sha256": "a4818237355a4703698b956233770707ae2ed91a59f625dae73284b1fe8082b3",
+          "mime": "application/pdf",
+          "bytes": 606916,
+          "archivpfad": "archiv/a4/a4818237355a4703698b956233770707ae2ed91a59f625dae73284b1fe8082b3.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) ab 01.01.2025: 320 v.H.",
+        "jahresangabe": "ab 01.01.2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.badlauterberg.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.badlauterberg.de/downloads/datei/OTYyMWNhZTM4ZmM3MWFmMDhkaHRQUXVSaVQ2MTllaW16NHlHbVVFMEovRW1iY3pjcjJWWXgvMEJlcTBObkNRZnBTU2lleVpNVGlGcUJIZFFJdS93NXBOdE9RUlY4VDJOTDUyN1ZGa0ZNeFA0OSsySlRtTmwzQXp2S1Nhd2E1NitBNjNLWmNpZE9hVHc4N24ydldjZDd0UUhDb2cvMFdQb3FnUWJpZz09",
+      "ergebnis": "Regel: GrSt B 2025: 320"
+    },
+    {
+      "url": "https://www.badlauterberg.de/downloads/datei/Y2YyNDNjZDZlNDBjOGZkN1FxN253SnVLdEp3UmFJeUVzREh4M0k3eXZON0FMWVljdy9Tc3o2c0VTcHhKUUZ4ampVREl3UCswRmpoQUlwY1Bqd1hOay9oUWNTNUVvR1hPQUs3dVphT2ZYTWZNSytHVUkxMFJ5TjRFeUpHOFVmK2w4ZnlPWmJNQ2IxOGNWbVdYU2hOSmNsZjFsTFNRbFArMEZEbktCajQzTWNtdEk4SzdsK3RmYkNEWWgrSWxFYUJ3Smp2Qm5ZdXVCTWptdXUxZzZIdXFqR2xDV0xqQ1c3M08yU2k0anc9PQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.badlauterberg.de/downloads/datei/MWQ5MTI0MzAxMWViMjVhZnNXSU5HYXlGRUJXUkl4WnNPdVY4aHoyY1NDdE81OW0rd3F0aDJLd3dxdkVuUG8yK2Z5REd1Um1QQXZrVUx6QUMzekpIbERTUzg5WW9BbStzRTBrWDM0MFkvMzhUbnZpbW1FdWVPcW9HSTZUeVZXVVluNWpBSndPK25vYzZwUjd3S3JWaWhtL1owYU8yZ2hPSnVnU3ZkQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.badlauterberg.de/downloads/datei/OWZkYmVkM2UyYzViOTg2MU10emFuOGZxc0tFMzdNOUVDZ1QrclcrVm1MaVZKQ1NDb0xBL1ZMcHlmQ0kzMEJqWnVTdi9Fa2tTamhkNzk0UXF6S3VTWWJsOXJaMkFPdmwzZDcyeG9zZEgvUE1KTndRMmxKSEJhSjNBMUIyUW9BR3ZRNUp0YS9mUXZYWnRreFZtVDJkWkF4cDNCNTJ5SzhPVVpUYWNKN1Z0NU10aEpLM2NKcU1TME5LdXhNUT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.badlauterberg.de/downloads/datei/MjRlNTQ5NzU2ZDMxN2RjZmJhODNIVUJJUkMzSUhZZEJPVW82elBmM2JmcWVjN1FvUTRTVTBiUGpYSjhRRytTS3BreUlMMG9QSXlJblFVUVVwaUk5eFllK25IbzNDSEltYzJBY1JjMkdidE5DTE5mWW5xUktYbDZSU0ZRUDhEcVFEVG9uTWxxcHordWlTTkc5TkJmRldvVTlFdEpjZ2FqWDJwS05hcDJvUkxpYXFmdmxyUGx3SlNUdUtORUEyQkp0TXFwUU8yb3MxSk8xK2Urcw",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.badlauterberg.de/downloads/datei/YzI2Mzg5NDA0MzMxM2UxNE1oRExMQ2lCVG5iR3dSdHkxbGtnN1VRR25qcWNGcGxiUnNENlhtMHd2SmNJUmtFRHhyMEt0QzNzdE12dUROUHBLTzVJaEg0MXJQL1BPcXkxL3RlTEdLakpiOE4ydXhTSlF5UEt4RlcwK3FPdEhZa281Sm05T0xUUnR4ekpJcVloNkw1U2JnUFJyNnJxbWpnWGZUNHRJQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.badlauterberg.de/downloads/datei/MDkyY2QyNTM4Mjc4NTA5YVp0SVBER0cyQ0djOGdtMFl2Z0JqYUZ2ZXlFRkN2SkZxbk5TS2pMc05MUTlUa3N6TVl0cVpkSWFGaXhaMXdWdFNONDE0dnhNSWhjdGhZYnluL2hoRzdkcEdhVi9ycEFMMXh2R211R0lyUDg5K1NhdXk4Si9TSEM0QjV3cFVZMmpQS1I1aC9xNGhLMjJIZ21iaFFOMkdqdz09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.badlauterberg.de/downloads/datei/OWRiODMzZDUyZmI3Y2QzMmxkUWxxODlVb1pCYjBVRlhndDhpVmlNWWtuRk9QNjROZ2RwTVRkUDRGUHQ2VWV0eHpYdGJxaHpFN2w5S3oxZUVoam9VWGtkZ1ZKbE9Fc1pFM2t6TEtrUVZyUUJ6VDFGNEpJM1BnTXA4M0grWFl6eXdiaXVNTmZVM01XdStWT2NFSmRkMUpxejFiWThxY2lRK1ZkNzVGUT09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.badlauterberg.de/downloads/datei/MTY4MTYzOGFkMTk2ODNhOEhYcTlRbURwQ01oVnFyRmxCbWozaWpmb2tHS3V1T1NYWXh6VHJlaFQzalU2SmlkdCt1TFhDZWRSWW9kNmtsMlN3cUs2cjhVaUNXam9qcXpyQUVIRGVnczI3NTlZcUo5Zjk3dldvMFE4K0EvZVBuUXlPOGUvMitDemwvMFlFUTNHVjR6WEt0OGg1SURkajZnMm9GbmVrZz09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.badlauterberg.de/downloads/datei/OTgzODFlOTQ5Y2E5ZGM5N1NRTm5JS2pjc1NYTlZKRW1mQ1dPbVRFWDV1REhSblhlSmdqanQyeCsvNlVhUGpSTlJqS1dDWTVMS2VRTXVVVXROckxRa1UyODhYbVozZi9EMlhlL2dZS1F6VmoxRHFVa2Y2b1RHd2hQRTVmeVFUeGozaS9wNUhSZ0hWZTlhZGR1anZjdE5mbDZkQTd4MUplcmlsWFpDWk0wa2l2KzA2TzlwVGp4TkNYbTRsdz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.badlauterberg.de/downloads/datei/MzQ1NWFlMjBjZDNkYTlkZFIvcktxYXp1azE2SC9Vd01HSjhza0JaNG5kSjBwbmNBZnNvOEl0TEIvRGVHNDgyN244T3Q1em5MRmtFOHFzaUpzczFsZGVzRmRNa3oxUW1yYU45VmtvcWRibnpEck5aVjlSaVhIL0ZIMVpvRUc1WVZkVEplY3J4Tlk0Z1ZCdFA1RjRPR2pneTRLazNqSmtPY05RNEdRQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.badlauterberg.de/downloads/datei/OTI5ODFkMWQxNjg2ZDE1Nk1Famw2andTYXBId1d5TG52RWs5YTRwekxXNmJwZkRVbjdLc2FsNHFRSDk0SW5rL3l2ZG1rOGZYQnNtcFNvNHNQMnY2SFJQZVN3ZFczbU01V3A4V2lEUEtxZ2pwZ1R4WGRGNUh4ZFZVbE9uNDgrUU5hTHp1Sjd6NEZDdUJRTFhmclRFVTJFR1c1M3h4Q2dmVHg1STlLdz09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.badlauterberg.de/downloads/datei/N2YyNGMwZWM2ODJjZjA1OHo4bkg0N2prQ2pucUpMMjVZY1BQUVlqTHU4NDd5SXhCc1hRaWdlUk5HUWZGTlljMFh1eFNuSTJJaWZqVGJvZURWdTB6TTlES3lWQVdEVkZ4di9mNS9XeG05cDVSQlF4V2pCMUNEUkVuYlgzZEdtL3hhTkVabzRvWTlvUnBYSEtCU2c3aVB3TS96ZGxSaHNVaUxtb0RxcWRmc1N4dGZHS1czTXBYSVhIbG5ucz0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.badlauterberg.de/downloads/datei/NTNmZmNhMWY1MjE5MDlhOERjeHlva3E4M1dab29qZ3VNTXNFZ08zWmptSWppS2cxZ0lhcFFvZjdQYmMwYWZxQ2QyRDYxY3ZMQU56UUFSSXltSk1tNDVkUE8zMkc2aG1ESitlcGNIT0FMU3FWQkZnZjJlblBvQUxuTTJTNWZCdUpPUnUxMFlESlNHQm55eS9SRFdEdjJkOTdvVHNjWmdQU09XVHBXcGtXWEFyMVhYY0k0U1VhaHBKaHlQST0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.badlauterberg.de/downloads/datei/Y2JjMmRhYzk2ZDUzNjhhN0JMT1NPYW5ubEtiMFZlYkUzZGZNR2JXdnlEdXFJdDZXQVNESWdTa01uQ3hiQkxxdFU0bEJGSlRscWJXQVNEUDFRa1ZtWHNXa09kcy9JaEJJbFAvZ05jczZtaW9qdk5aUk9ocUVoMWZpdURFTFV5TmJhZndyak1wYkExSUpiS1V0RStmbE5lYVlJK0tVblcxeW9ZVjFod29ZREdwZDlyV2tVZGVFcHFJMVM3VT0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:38:32.632Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 320
+    }
+  ]
+}

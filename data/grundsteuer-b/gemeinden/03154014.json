@@ -1,0 +1,461 @@
+{
+  "gemeinde": {
+    "ags": "03154014",
+    "name": "Lehre",
+    "landkreis": "Helmstedt"
+  },
+  "websites": [
+    "http://www.lehre.de"
+  ],
+  "belege": [
+    {
+      "ags": "03154014",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2012,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lehre.de/PDF/Hebesatzung.PDF?ObjSvrID=4069&ObjID=1841&ObjLa=1&Ext=PDF&WTR=1&_ts=1723548472",
+          "abgerufen": "2026-12-17T12:35:41.368Z",
+          "sha256": "667197f34929188b92d06aa0212335ddf04d3faf8e0ee69fa521487a9958bc03",
+          "mime": "application/pdf",
+          "bytes": 43655,
+          "archivpfad": "archiv/66/667197f34929188b92d06aa0212335ddf04d3faf8e0ee69fa521487a9958bc03.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2012"
+      }
+    },
+    {
+      "ags": "03154014",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lehre.de/PDF/Haushaltsplan_2023.PDF?ObjSvrID=4069&ObjID=2145&ObjLa=1&Ext=PDF&WTR=1&_ts=1736246481",
+          "abgerufen": "2026-12-17T12:35:47.264Z",
+          "sha256": "7896bc41925bad128be656d86d40ac522b32b907f35fbe5d22fbd9c09549d3f1",
+          "mime": "application/pdf",
+          "bytes": 8414462,
+          "archivpfad": "archiv/c0/c0fd7203ef1496cea4815f2ce0660874a7eb177fb4c5370029af8a15ada501ff.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "c0fd7203ef1496cea4815f2ce0660874a7eb177fb4c5370029af8a15ada501ff"
+          }
+        },
+        "seite": 8,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03154014",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lehre.de/PDF/Haushaltsplan_2024.PDF?ObjSvrID=4069&ObjID=2245&ObjLa=1&Ext=PDF&WTR=1&_ts=1736255729",
+          "abgerufen": "2026-12-17T12:35:45.532Z",
+          "sha256": "f5b022690f3e1aa07fc8e7ae6cd28b891fc4e2cc30f1fbd09f887e4c0932d925",
+          "mime": "application/pdf",
+          "bytes": 8105812,
+          "archivpfad": "archiv/73/7337e73f6366cc021e1a7fe8df160e3f9225b9f212e016de3f29c1efb424ffc9.pdf",
+          "auszug": {
+            "seiten": [
+              13
+            ],
+            "sha256": "7337e73f6366cc021e1a7fe8df160e3f9225b9f212e016de3f29c1efb424ffc9"
+          }
+        },
+        "seite": 13,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03154014",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lehre.de/PDF/Haushaltsplan_2026.PDF?ObjSvrID=4069&ObjID=3439&ObjLa=1&Ext=PDF&WTR=1&_ts=1775547184",
+          "abgerufen": "2026-12-17T12:35:42.091Z",
+          "sha256": "d4bfd2f9f1d51bc24486769a1e6c37aa8517899b1cc35c723964480e872a8856",
+          "mime": "application/pdf",
+          "bytes": 9354086,
+          "archivpfad": "archiv/15/1587e6caba030b3de0cd5232ba4339992caffa35b5729e10fed58fe00ba8bd42.pdf",
+          "auszug": {
+            "seiten": [
+              16
+            ],
+            "sha256": "1587e6caba030b3de0cd5232ba4339992caffa35b5729e10fed58fe00ba8bd42"
+          }
+        },
+        "seite": 16,
+        "zitat": "Gewerbesteuer 380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03154014",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2012,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lehre.de/PDF/Hebesatzung.PDF?ObjSvrID=4069&ObjID=1841&ObjLa=1&Ext=PDF&WTR=1&_ts=1723548472",
+          "abgerufen": "2026-12-17T12:35:41.368Z",
+          "sha256": "667197f34929188b92d06aa0212335ddf04d3faf8e0ee69fa521487a9958bc03",
+          "mime": "application/pdf",
+          "bytes": 43655,
+          "archivpfad": "archiv/66/667197f34929188b92d06aa0212335ddf04d3faf8e0ee69fa521487a9958bc03.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2012"
+      }
+    },
+    {
+      "ags": "03154014",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2020,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lehre.de/PDF/Bekanntmachung_Haushalt_2020.PDF?ObjSvrID=4069&ObjID=1441&ObjLa=1&Ext=PDF&WTR=1&_ts=1744119333",
+          "abgerufen": "2026-12-17T12:35:41.608Z",
+          "sha256": "53da2b29395ef872e6e8684c408bb1aab16957b413ed9f513b822df4adf2e610",
+          "mime": "application/pdf",
+          "bytes": 105912,
+          "archivpfad": "archiv/53/53da2b29395ef872e6e8684c408bb1aab16957b413ed9f513b822df4adf2e610.pdf"
+        },
+        "seite": 2,
+        "zitat": "GrundsteuerA 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03154014",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lehre.de/PDF/Haushaltsplan_2023.PDF?ObjSvrID=4069&ObjID=2145&ObjLa=1&Ext=PDF&WTR=1&_ts=1736246481",
+          "abgerufen": "2026-12-17T12:35:47.264Z",
+          "sha256": "7896bc41925bad128be656d86d40ac522b32b907f35fbe5d22fbd9c09549d3f1",
+          "mime": "application/pdf",
+          "bytes": 8414462,
+          "archivpfad": "archiv/c0/c0fd7203ef1496cea4815f2ce0660874a7eb177fb4c5370029af8a15ada501ff.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "c0fd7203ef1496cea4815f2ce0660874a7eb177fb4c5370029af8a15ada501ff"
+          }
+        },
+        "seite": 8,
+        "zitat": "Grundsteuer A 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03154014",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lehre.de/PDF/Haushaltsplan_2024.PDF?ObjSvrID=4069&ObjID=2245&ObjLa=1&Ext=PDF&WTR=1&_ts=1736255729",
+          "abgerufen": "2026-12-17T12:35:45.532Z",
+          "sha256": "f5b022690f3e1aa07fc8e7ae6cd28b891fc4e2cc30f1fbd09f887e4c0932d925",
+          "mime": "application/pdf",
+          "bytes": 8105812,
+          "archivpfad": "archiv/73/7337e73f6366cc021e1a7fe8df160e3f9225b9f212e016de3f29c1efb424ffc9.pdf",
+          "auszug": {
+            "seiten": [
+              13
+            ],
+            "sha256": "7337e73f6366cc021e1a7fe8df160e3f9225b9f212e016de3f29c1efb424ffc9"
+          }
+        },
+        "seite": 13,
+        "zitat": "Grundsteuer A 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03154014",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lehre.de/PDF/Haushaltsplan_2026.PDF?ObjSvrID=4069&ObjID=3439&ObjLa=1&Ext=PDF&WTR=1&_ts=1775547184",
+          "abgerufen": "2026-12-17T12:35:42.091Z",
+          "sha256": "d4bfd2f9f1d51bc24486769a1e6c37aa8517899b1cc35c723964480e872a8856",
+          "mime": "application/pdf",
+          "bytes": 9354086,
+          "archivpfad": "archiv/15/1587e6caba030b3de0cd5232ba4339992caffa35b5729e10fed58fe00ba8bd42.pdf",
+          "auszug": {
+            "seiten": [
+              16
+            ],
+            "sha256": "1587e6caba030b3de0cd5232ba4339992caffa35b5729e10fed58fe00ba8bd42"
+          }
+        },
+        "seite": 16,
+        "zitat": "Grundsteuer A) 450 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03154014",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2012,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lehre.de/PDF/Hebesatzung.PDF?ObjSvrID=4069&ObjID=1841&ObjLa=1&Ext=PDF&WTR=1&_ts=1723548472",
+          "abgerufen": "2026-12-17T12:35:41.368Z",
+          "sha256": "667197f34929188b92d06aa0212335ddf04d3faf8e0ee69fa521487a9958bc03",
+          "mime": "application/pdf",
+          "bytes": 43655,
+          "archivpfad": "archiv/66/667197f34929188b92d06aa0212335ddf04d3faf8e0ee69fa521487a9958bc03.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2012"
+      }
+    },
+    {
+      "ags": "03154014",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2020,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lehre.de/PDF/Bekanntmachung_Haushalt_2020.PDF?ObjSvrID=4069&ObjID=1441&ObjLa=1&Ext=PDF&WTR=1&_ts=1744119333",
+          "abgerufen": "2026-12-17T12:35:41.608Z",
+          "sha256": "53da2b29395ef872e6e8684c408bb1aab16957b413ed9f513b822df4adf2e610",
+          "mime": "application/pdf",
+          "bytes": 105912,
+          "archivpfad": "archiv/53/53da2b29395ef872e6e8684c408bb1aab16957b413ed9f513b822df4adf2e610.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer B 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03154014",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lehre.de/PDF/Haushaltsplan_2023.PDF?ObjSvrID=4069&ObjID=2145&ObjLa=1&Ext=PDF&WTR=1&_ts=1736246481",
+          "abgerufen": "2026-12-17T12:35:47.264Z",
+          "sha256": "7896bc41925bad128be656d86d40ac522b32b907f35fbe5d22fbd9c09549d3f1",
+          "mime": "application/pdf",
+          "bytes": 8414462,
+          "archivpfad": "archiv/c0/c0fd7203ef1496cea4815f2ce0660874a7eb177fb4c5370029af8a15ada501ff.pdf",
+          "auszug": {
+            "seiten": [
+              8
+            ],
+            "sha256": "c0fd7203ef1496cea4815f2ce0660874a7eb177fb4c5370029af8a15ada501ff"
+          }
+        },
+        "seite": 8,
+        "zitat": "Grundsteuer B 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03154014",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lehre.de/PDF/Haushaltsplan_2024.PDF?ObjSvrID=4069&ObjID=2245&ObjLa=1&Ext=PDF&WTR=1&_ts=1736255729",
+          "abgerufen": "2026-12-17T12:35:45.532Z",
+          "sha256": "f5b022690f3e1aa07fc8e7ae6cd28b891fc4e2cc30f1fbd09f887e4c0932d925",
+          "mime": "application/pdf",
+          "bytes": 8105812,
+          "archivpfad": "archiv/73/7337e73f6366cc021e1a7fe8df160e3f9225b9f212e016de3f29c1efb424ffc9.pdf",
+          "auszug": {
+            "seiten": [
+              13
+            ],
+            "sha256": "7337e73f6366cc021e1a7fe8df160e3f9225b9f212e016de3f29c1efb424ffc9"
+          }
+        },
+        "seite": 13,
+        "zitat": "Grundsteuer B 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03154014",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lehre.de/PDF/Haushaltsplan_2026.PDF?ObjSvrID=4069&ObjID=3439&ObjLa=1&Ext=PDF&WTR=1&_ts=1775547184",
+          "abgerufen": "2026-12-17T12:35:42.091Z",
+          "sha256": "d4bfd2f9f1d51bc24486769a1e6c37aa8517899b1cc35c723964480e872a8856",
+          "mime": "application/pdf",
+          "bytes": 9354086,
+          "archivpfad": "archiv/15/1587e6caba030b3de0cd5232ba4339992caffa35b5729e10fed58fe00ba8bd42.pdf",
+          "auszug": {
+            "seiten": [
+              16
+            ],
+            "sha256": "1587e6caba030b3de0cd5232ba4339992caffa35b5729e10fed58fe00ba8bd42"
+          }
+        },
+        "seite": 16,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.lehre.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.lehre.de/PDF/Bekanntmachung_Haushaltssatzung_2026.PDF?ObjSvrID=4069&ObjID=3440&ObjLa=1&Ext=PDF&WTR=1&_ts=1775547395",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.lehre.de/PDF/Bekanntmachung_Haushaltssatzung_2024.PDF?ObjSvrID=4069&ObjID=1376&ObjLa=1&Ext=PDF&WTR=1&_ts=1732099862",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lehre.de/PDF/Bekanntmachung_Haushaltssatzung_2023.PDF?ObjSvrID=4069&ObjID=1395&ObjLa=1&Ext=PDF&WTR=1&_ts=1738757699",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lehre.de/PDF/Bekanntmachung_Haushaltssatzung_2021.PDF?ObjSvrID=4069&ObjID=1424&ObjLa=1&Ext=PDF&WTR=1&_ts=1743685734",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.lehre.de/PDF/Hebesatzung.PDF?ObjSvrID=4069&ObjID=1841&ObjLa=1&Ext=PDF&WTR=1&_ts=1723548472",
+      "ergebnis": "Regel: GrSt B 2012: 440"
+    },
+    {
+      "url": "https://www.lehre.de/PDF/Bekanntmachung_Haushalt_2020.PDF?ObjSvrID=4069&ObjID=1441&ObjLa=1&Ext=PDF&WTR=1&_ts=1744119333",
+      "ergebnis": "Regel: GrSt B 2020: 440"
+    },
+    {
+      "url": "https://www.lehre.de/PDF/Bekanntmachung_Haushalt_2019.PDF?ObjSvrID=4069&ObjID=1449&ObjLa=1&Ext=PDF&WTR=1&_ts=1744121050",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.lehre.de/PDF/Haushaltsplan_2026.PDF?ObjSvrID=4069&ObjID=3439&ObjLa=1&Ext=PDF&WTR=1&_ts=1775547184",
+      "ergebnis": "Regel: GrSt B 2025: 440"
+    },
+    {
+      "url": "https://www.lehre.de/PDF/Haushaltsplan_2025.PDF?ObjSvrID=4069&ObjID=2677&ObjLa=1&Ext=PDF&WTR=1&_ts=1744365514",
+      "ergebnis": "Regel: GrSt B 2025: 440"
+    },
+    {
+      "url": "https://www.lehre.de/PDF/Haushaltsplan_2024.PDF?ObjSvrID=4069&ObjID=2245&ObjLa=1&Ext=PDF&WTR=1&_ts=1736255729",
+      "ergebnis": "Regel: GrSt B 2024: 440"
+    },
+    {
+      "url": "https://www.lehre.de/PDF/Haushaltsplan_2023.PDF?ObjSvrID=4069&ObjID=2145&ObjLa=1&Ext=PDF&WTR=1&_ts=1736246481",
+      "ergebnis": "Regel: GrSt B 2023: 440"
+    },
+    {
+      "url": "https://www.lehre.de/PDF/Bekanntmachung_zur_Benennung_von_Wahlausschussmitgliedern_und_Stellvertretungen_Kommunalwahl_2026.PDF?ObjSvrID=4069&ObjID=3263&ObjLa=1&Ext=PDF&WTR=1&_ts=1772099150",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.lehre.de/PDF/Bekanntmachung_zur_Neufassung_der_Zweitwohnungssteuersatzung.PDF?ObjSvrID=4069&ObjID=3137&ObjLa=1&Ext=PDF&WTR=1&_ts=1764662036",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.lehre.de/PDF/Bekanntmachung_Einschulung_2026.PDF?ObjSvrID=4069&ObjID=3049&ObjLa=1&Ext=PDF&WTR=1&_ts=1762165209",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.lehre.de/PDF/Wahlbekanntmachung_Bundestagswahl_2025.PDF?ObjSvrID=4069&ObjID=2509&ObjLa=1&Ext=PDF&WTR=1&_ts=1738019402",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:35:50.130Z",
+  "abgleich": [
+    {
+      "jahr": 2012,
+      "status": "neu",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2020,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 440
+    }
+  ]
+}

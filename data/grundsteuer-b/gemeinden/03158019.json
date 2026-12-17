@@ -1,0 +1,159 @@
+{
+  "gemeinde": {
+    "ags": "03158019",
+    "name": "Heiningen",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "http://www.sg-oderwald.de/",
+    "https://www.samtgemeinde-oderwald.de/Verwaltung-Politik/Gemeindeportr%C3%A4t/index.php?La=1&object=tx,2748.83.1&kuo=2&sub=0&NavID=2748.25&La=1"
+  ],
+  "belege": [
+    {
+      "ags": "03158019",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-oderwald.de/PDF/Satzung_%C3%BCber_die_Festsetzung_der_Realsteuerhebes%C3%A4tze_der_Gemeinde_Heiningen.PDF?ObjSvrID=3897&ObjID=2350&ObjLa=1&Ext=PDF&WTR=1&_ts=1749732779",
+          "abgerufen": "2026-12-17T12:37:00.695Z",
+          "sha256": "f81ff8bb13a24eb32831d47590c49e17525daed7f5363ec13dbe88f863c33f7e",
+          "mime": "application/pdf",
+          "bytes": 31889,
+          "archivpfad": "archiv/f8/f81ff8bb13a24eb32831d47590c49e17525daed7f5363ec13dbe88f863c33f7e.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer auf 420 v. H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    },
+    {
+      "ags": "03158019",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 200,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-oderwald.de/PDF/Satzung_%C3%BCber_die_Festsetzung_der_Realsteuerhebes%C3%A4tze_der_Gemeinde_Heiningen.PDF?ObjSvrID=3897&ObjID=2350&ObjLa=1&Ext=PDF&WTR=1&_ts=1749732779",
+          "abgerufen": "2026-12-17T12:37:00.695Z",
+          "sha256": "f81ff8bb13a24eb32831d47590c49e17525daed7f5363ec13dbe88f863c33f7e",
+          "mime": "application/pdf",
+          "bytes": 31889,
+          "archivpfad": "archiv/f8/f81ff8bb13a24eb32831d47590c49e17525daed7f5363ec13dbe88f863c33f7e.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) auf 200 v. H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    },
+    {
+      "ags": "03158019",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 480,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-oderwald.de/PDF/Satzung_%C3%BCber_die_Festsetzung_der_Realsteuerhebes%C3%A4tze_der_Gemeinde_Heiningen.PDF?ObjSvrID=3897&ObjID=2350&ObjLa=1&Ext=PDF&WTR=1&_ts=1749732779",
+          "abgerufen": "2026-12-17T12:37:00.695Z",
+          "sha256": "f81ff8bb13a24eb32831d47590c49e17525daed7f5363ec13dbe88f863c33f7e",
+          "mime": "application/pdf",
+          "bytes": 31889,
+          "archivpfad": "archiv/f8/f81ff8bb13a24eb32831d47590c49e17525daed7f5363ec13dbe88f863c33f7e.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) auf 480 v. H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.sg-oderwald.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-oderwald.de/Verwaltung-Politik/Gemeindeportr%C3%A4t/index.php?La=1&object=tx,2748.83.1&kuo=2&sub=0&NavID=2748.25&La=1",
+      "ergebnis": "8 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-oderwald.de/PDF/Satzung_%C3%BCber_die_Festsetzung_der_Realsteuerhebes%C3%A4tze_der_Gemeinde_Heiningen.PDF?ObjSvrID=3897&ObjID=2350&ObjLa=1&Ext=PDF&WTR=1&_ts=1749732779",
+      "ergebnis": "Regel: GrSt B 2025: 480"
+    },
+    {
+      "url": "https://www.samtgemeinde-oderwald.de/PDF/Hundesteuersatzung_der_Gemeinde_Heiningen.PDF?ObjSvrID=3897&ObjID=2342&ObjLa=1&Ext=PDF&WTR=1&_ts=1749732712",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-oderwald.de/PDF/Gesch%C3%A4ftsordnung_f%C3%BCr_den_Rat_sowie_die_Aussch%C3%BCsse_der_Gemeinde_Heiningen.PDF?ObjSvrID=3897&ObjID=3040&ObjLa=1&Ext=PDF&WTR=1&_ts=1794476619",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-oderwald.de/PDF/Satzung_der_Gemeinde_Heiningen_%C3%BCber_die_Gew%C3%A4hrung_von_Aufwands_Verdienstausfall_und_Auslagenentsch%C3%A4digung.PDF?ObjSvrID=3897&ObjID=2343&ObjLa=1&Ext=PDF&WTR=1&_ts=1749732724",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-oderwald.de/PDF/Satzung_%C3%BCber_die_Benutzung_des_Dorfgemeinschatshaus_Heiningen.PDF?ObjSvrID=3897&ObjID=2353&ObjLa=1&Ext=PDF&WTR=1&_ts=1749732736",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-oderwald.de/PDF/Satzung_%C3%BCber_die_Erhebung_von_Erschlie%C3%9Fungsbeitr%C3%A4gen_Gemeinde_Heiningen.PDF?ObjSvrID=3897&ObjID=2345&ObjLa=1&Ext=PDF&WTR=1&_ts=1749732750",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-oderwald.de/PDF/Satzung_%C3%BCber_die_Erhebung_von_Geb%C3%BChren_f%C3%BCr_das_Dorfgemeinschaftshaus_Heiningen.PDF?ObjSvrID=3897&ObjID=2354&ObjLa=1&Ext=PDF&WTR=1&_ts=1749732764",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-oderwald.de/PDF/Satzung_%C3%BCber_Stundung_Niederschlagung_und_Erlass_von_Anspr%C3%BCchen_der_Gemeinde_Heiningen.PDF?ObjSvrID=3897&ObjID=2348&ObjLa=1&Ext=PDF&WTR=1&_ts=1749732798",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:37:03.434Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 480
+    }
+  ]
+}

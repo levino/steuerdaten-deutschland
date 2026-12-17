@@ -1,0 +1,187 @@
+{
+  "gemeinde": {
+    "ags": "03154006",
+    "name": "Gevensleben",
+    "landkreis": "Helmstedt"
+  },
+  "websites": [
+    "http://www.samtgemeindeheeseberg.de/",
+    "https://www.samtgemeindeheeseberg.de/die-samtgemeinde/mitgliedsgemeinden/gevensleben"
+  ],
+  "belege": [
+    {
+      "ags": "03154006",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 385,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/7._AEnderung_der_Hebesatzsatzung_Gemeinde_Gevensleben.pdf",
+          "abgerufen": "2026-12-17T12:35:14.664Z",
+          "sha256": "3a7f8f94c4a15ba74bd9bfbfc6be281f67a41d3a0340e28cfa02c371b6d7909a",
+          "mime": "application/pdf",
+          "bytes": 252990,
+          "archivpfad": "archiv/3a/3a7f8f94c4a15ba74bd9bfbfc6be281f67a41d3a0340e28cfa02c371b6d7909a.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 385 v. H.",
+        "jahresangabe": "tritt zum 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03154006",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 590,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/7._AEnderung_der_Hebesatzsatzung_Gemeinde_Gevensleben.pdf",
+          "abgerufen": "2026-12-17T12:35:14.664Z",
+          "sha256": "3a7f8f94c4a15ba74bd9bfbfc6be281f67a41d3a0340e28cfa02c371b6d7909a",
+          "mime": "application/pdf",
+          "bytes": 252990,
+          "archivpfad": "archiv/3a/3a7f8f94c4a15ba74bd9bfbfc6be281f67a41d3a0340e28cfa02c371b6d7909a.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 590 v. H.",
+        "jahresangabe": "tritt zum 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03154006",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 138,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/7._AEnderung_der_Hebesatzsatzung_Gemeinde_Gevensleben.pdf",
+          "abgerufen": "2026-12-17T12:35:14.664Z",
+          "sha256": "3a7f8f94c4a15ba74bd9bfbfc6be281f67a41d3a0340e28cfa02c371b6d7909a",
+          "mime": "application/pdf",
+          "bytes": 252990,
+          "archivpfad": "archiv/3a/3a7f8f94c4a15ba74bd9bfbfc6be281f67a41d3a0340e28cfa02c371b6d7909a.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 138 v. H.",
+        "jahresangabe": "tritt zum 01. Januar 2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.samtgemeindeheeseberg.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/die-samtgemeinde/mitgliedsgemeinden/gevensleben",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/8._AEnderung_der_Hebesatzsatzung_der_Gemeinde_Beierstedt.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Satzungen_und_Haushalt/Hundesteuersatzung_Gemeinde_Gevensleben_ab_01.01.2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/7._AEnderung_der_Hebesatzsatzung_Gemeinde_Gevensleben.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 138"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Satzungen_und_Haushalt/Hundesteuersatzung_Gemeinde_Jerxheim_ab_01.01.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/6._AEnderung_der_Hebesatzsatzung_Gemeinde_Jerxheim.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Satzungen_und_Haushalt/Hundesteuersatzung_Gemeinde_Soellingen_ab_01.01.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/6._AEnderung_der_Hebesatzsatzung_der_Gemeinde_Soellingen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Kommunalwahl_2026/Bekanntmachung_Ergebnis_GR_Gevensleben.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Kommunalwahl_2026_Bekanntmachung_Mai_Gevensleben.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Satzungen_und_Haushalt/Kostenerstattungssatzung_Feuerwehr_2024.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Satzungen_und_Haushalt/HundesteuersatzungBeierstedt.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Bekanntmachung_Wahlleitung_Gemeinde_Gevensleben.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Satzungen_und_Haushalt/Hauptsatzung_der_Samtgemeinde_Heeseberg_2021.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Satzungen_und_Haushalt/Friedhofssatzung_aktuell.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Satzungen_und_Haushalt/Friedhofsgebuehrensatzung_2010.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:35:17.501Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 138
+    }
+  ]
+}

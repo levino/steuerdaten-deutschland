@@ -1,0 +1,284 @@
+{
+  "gemeinde": {
+    "ags": "03257035",
+    "name": "Stadthagen",
+    "landkreis": "Schaumburg"
+  },
+  "websites": [
+    "https://www.stadthagen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03257035",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 405,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420257",
+          "abgerufen": "2026-12-17T12:48:23.086Z",
+          "sha256": "d1109bf8efb74e9e616b94ee6c33cdb4a105cab0890f0dc482eff417db2085f5",
+          "mime": "application/pdf",
+          "bytes": 93910,
+          "archivpfad": "archiv/d1/d1109bf8efb74e9e616b94ee6c33cdb4a105cab0890f0dc482eff417db2085f5.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer wird für das Gebiet der Stadt Stadthagen auf 405 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03257035",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 405,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420341",
+          "abgerufen": "2026-12-17T12:48:23.823Z",
+          "sha256": "6c7566b3e5c50520bb21afe39772439cc8bae37bba475c7e5241ad11e8919b38",
+          "mime": "application/pdf",
+          "bytes": 1878133,
+          "archivpfad": "archiv/6c/6c7566b3e5c50520bb21afe39772439cc8bae37bba475c7e5241ad11e8919b38.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 405 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03257035",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 506,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420257",
+          "abgerufen": "2026-12-17T12:48:23.086Z",
+          "sha256": "d1109bf8efb74e9e616b94ee6c33cdb4a105cab0890f0dc482eff417db2085f5",
+          "mime": "application/pdf",
+          "bytes": 93910,
+          "archivpfad": "archiv/d1/d1109bf8efb74e9e616b94ee6c33cdb4a105cab0890f0dc482eff417db2085f5.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) auf 506 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03257035",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 506,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420341",
+          "abgerufen": "2026-12-17T12:48:23.823Z",
+          "sha256": "6c7566b3e5c50520bb21afe39772439cc8bae37bba475c7e5241ad11e8919b38",
+          "mime": "application/pdf",
+          "bytes": 1878133,
+          "archivpfad": "archiv/6c/6c7566b3e5c50520bb21afe39772439cc8bae37bba475c7e5241ad11e8919b38.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 506 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03257035",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2027,
+      "wert": 506,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420546",
+          "abgerufen": "2026-12-17T12:48:26.197Z",
+          "sha256": "2bed66ed41419f89768fa0ae8dedf787e27f0a2dcc2ab6e74c4030cca8d6f42d",
+          "mime": "application/pdf",
+          "bytes": 1888838,
+          "archivpfad": "archiv/2b/2bed66ed41419f89768fa0ae8dedf787e27f0a2dcc2ab6e74c4030cca8d6f42d.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 506 v.H.",
+        "jahresangabe": "Haushaltsjahr 2027"
+      }
+    },
+    {
+      "ags": "03257035",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 363,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420257",
+          "abgerufen": "2026-12-17T12:48:23.086Z",
+          "sha256": "d1109bf8efb74e9e616b94ee6c33cdb4a105cab0890f0dc482eff417db2085f5",
+          "mime": "application/pdf",
+          "bytes": 93910,
+          "archivpfad": "archiv/d1/d1109bf8efb74e9e616b94ee6c33cdb4a105cab0890f0dc482eff417db2085f5.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) auf 363 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03257035",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 363,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420341",
+          "abgerufen": "2026-12-17T12:48:23.823Z",
+          "sha256": "6c7566b3e5c50520bb21afe39772439cc8bae37bba475c7e5241ad11e8919b38",
+          "mime": "application/pdf",
+          "bytes": 1878133,
+          "archivpfad": "archiv/6c/6c7566b3e5c50520bb21afe39772439cc8bae37bba475c7e5241ad11e8919b38.pdf"
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 363 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03257035",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2027,
+      "wert": 363,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420546",
+          "abgerufen": "2026-12-17T12:48:26.197Z",
+          "sha256": "2bed66ed41419f89768fa0ae8dedf787e27f0a2dcc2ab6e74c4030cca8d6f42d",
+          "mime": "application/pdf",
+          "bytes": 1888838,
+          "archivpfad": "archiv/2b/2bed66ed41419f89768fa0ae8dedf787e27f0a2dcc2ab6e74c4030cca8d6f42d.pdf"
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 363 v.H.",
+        "jahresangabe": "Haushaltsjahr 2027"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.stadthagen.de/",
+      "ergebnis": "13 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420257",
+      "ergebnis": "Regel: GrSt B 2025: 363"
+    },
+    {
+      "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420533",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420534",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420535",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420341",
+      "ergebnis": "Regel: GrSt B 2026: 363"
+    },
+    {
+      "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420460",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=402522",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420261",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420539",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420536",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420519",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420522",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.stadthagen.de/city_info/display/dokument/show.cfm?region_id=228&id=420546",
+      "ergebnis": "Regel: GrSt B 2027: 363"
+    }
+  ],
+  "lauf": "2026-12-17T12:48:27.106Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 363
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 363
+    },
+    {
+      "jahr": 2027,
+      "status": "neu",
+      "gefunden": 363
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "gemeinde": {
+    "ags": "03357015",
+    "name": "Fintel",
+    "landkreis": "Rotenburg (Wümme)"
+  },
+  "websites": [
+    "http://www.fintel.de",
+    "https://www.fintel.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03357015",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://fintel.de/file/0294f00f-36a5-499f-8e2b-a4d37ce0801a",
+          "abgerufen": "2026-12-17T12:59:03.489Z",
+          "sha256": "316885b88260d30f2afc37f9708d954f4500798a8d43ebdf7719506d69622f39",
+          "mime": "application/pdf",
+          "bytes": 104813,
+          "archivpfad": "archiv/31/316885b88260d30f2afc37f9708d954f4500798a8d43ebdf7719506d69622f39.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03357015",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 550,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://fintel.de/file/0294f00f-36a5-499f-8e2b-a4d37ce0801a",
+          "abgerufen": "2026-12-17T12:59:03.489Z",
+          "sha256": "316885b88260d30f2afc37f9708d954f4500798a8d43ebdf7719506d69622f39",
+          "mime": "application/pdf",
+          "bytes": 104813,
+          "archivpfad": "archiv/31/316885b88260d30f2afc37f9708d954f4500798a8d43ebdf7719506d69622f39.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 550 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03357015",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 550,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://fintel.de/file/0294f00f-36a5-499f-8e2b-a4d37ce0801a",
+          "abgerufen": "2026-12-17T12:59:03.489Z",
+          "sha256": "316885b88260d30f2afc37f9708d954f4500798a8d43ebdf7719506d69622f39",
+          "mime": "application/pdf",
+          "bytes": 104813,
+          "archivpfad": "archiv/31/316885b88260d30f2afc37f9708d954f4500798a8d43ebdf7719506d69622f39.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 550 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.fintel.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.fintel.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://fintel.de/file/fcf80215-f8ed-4f1e-984c-4df8a2cbed80",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://fintel.de/file/0294f00f-36a5-499f-8e2b-a4d37ce0801a",
+      "ergebnis": "Regel: GrSt B 2023: 550"
+    },
+    {
+      "url": "https://fintel.de/file/cb49e293-6a27-4364-abbe-268d1037bf45",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://fintel.de/pdf/news/d8f78105-99b6-4f9b-8edf-10c2980ef788",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://fintel.de/file/56fc3227-47a5-4cdb-8ef0-40c64d0e1175",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://fintel.de/file/be4f76c4-7e01-417c-b9ea-4d2a9aec9d30",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://fintel.de/file/01428990-d0df-4ea2-b609-71ba997167bd",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://fintel.de/pdf/news/33410c17-5f12-49cd-80fd-00d0ae2994d3",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://fintel.de/pdf/news/a0a9956b-a41a-4925-8c5d-6aaf0462190d",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://fintel.de/file/bd4ea28e-07c2-47e5-9e67-2fbde7ecddf5",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://fintel.de/pdf/news/36ca8d9d-eb3d-48b9-b6c1-93bf2e0685bd",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://fintel.de/pdf/news/2550e441-6c65-48dc-b84e-ebba62c8a2ff",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://fintel.de/pdf/news/486a2949-c06d-480b-bb89-b11f084ec22f",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://fintel.de/pdf/news/5983c04f-2f94-4bf7-8789-9327310832d8",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://fintel.de/pdf/news/08f5f5bb-1730-48cc-9261-d19913501fa0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:59:18.239Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 550
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 550
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 330
+    }
+  ]
+}

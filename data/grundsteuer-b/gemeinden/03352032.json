@@ -1,0 +1,182 @@
+{
+  "gemeinde": {
+    "ags": "03352032",
+    "name": "Loxstedt",
+    "landkreis": "Cuxhaven"
+  },
+  "websites": [
+    "https://www.loxstedt.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03352032",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.loxstedt.de/downloads/datei/YzgwYjc5NWZiMTY5OGYyZERRMkt3ZzlMbk1SaThmNFBjQTBNZ1FzTnkyZ3JKVUpjOFJaTUY2SGZ2cHV3K0s4ZGVWL3JjSVlJK1lXaGxzVjNEMnJCcnVReU5Xb2tFaXA2c2NmOVc5clRjVWRjdzdMdGRxQXJKR2ZIencybllVbHpDSnNTa2N6RkRCZndXd0tF",
+          "abgerufen": "2026-12-17T12:49:37.538Z",
+          "sha256": "0fd50e3a3ccec88a9a168d3ed69ece88a522c3af2781f0bc84665b47f90ade1f",
+          "mime": "application/pdf",
+          "bytes": 12361,
+          "archivpfad": "archiv/0f/0fd50e3a3ccec88a9a168d3ed69ece88a522c3af2781f0bc84665b47f90ade1f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03352032",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 301,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.loxstedt.de/downloads/datei/YzgwYjc5NWZiMTY5OGYyZERRMkt3ZzlMbk1SaThmNFBjQTBNZ1FzTnkyZ3JKVUpjOFJaTUY2SGZ2cHV3K0s4ZGVWL3JjSVlJK1lXaGxzVjNEMnJCcnVReU5Xb2tFaXA2c2NmOVc5clRjVWRjdzdMdGRxQXJKR2ZIencybllVbHpDSnNTa2N6RkRCZndXd0tF",
+          "abgerufen": "2026-12-17T12:49:37.538Z",
+          "sha256": "0fd50e3a3ccec88a9a168d3ed69ece88a522c3af2781f0bc84665b47f90ade1f",
+          "mime": "application/pdf",
+          "bytes": 12361,
+          "archivpfad": "archiv/0f/0fd50e3a3ccec88a9a168d3ed69ece88a522c3af2781f0bc84665b47f90ade1f.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 301 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03352032",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 301,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.loxstedt.de/downloads/datei/YzgwYjc5NWZiMTY5OGYyZERRMkt3ZzlMbk1SaThmNFBjQTBNZ1FzTnkyZ3JKVUpjOFJaTUY2SGZ2cHV3K0s4ZGVWL3JjSVlJK1lXaGxzVjNEMnJCcnVReU5Xb2tFaXA2c2NmOVc5clRjVWRjdzdMdGRxQXJKR2ZIencybllVbHpDSnNTa2N6RkRCZndXd0tF",
+          "abgerufen": "2026-12-17T12:49:37.538Z",
+          "sha256": "0fd50e3a3ccec88a9a168d3ed69ece88a522c3af2781f0bc84665b47f90ade1f",
+          "mime": "application/pdf",
+          "bytes": 12361,
+          "archivpfad": "archiv/0f/0fd50e3a3ccec88a9a168d3ed69ece88a522c3af2781f0bc84665b47f90ade1f.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 301 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.loxstedt.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.loxstedt.de/downloads/datei/YzgwYjc5NWZiMTY5OGYyZERRMkt3ZzlMbk1SaThmNFBjQTBNZ1FzTnkyZ3JKVUpjOFJaTUY2SGZ2cHV3K0s4ZGVWL3JjSVlJK1lXaGxzVjNEMnJCcnVReU5Xb2tFaXA2c2NmOVc5clRjVWRjdzdMdGRxQXJKR2ZIencybllVbHpDSnNTa2N6RkRCZndXd0tF",
+      "ergebnis": "Regel: GrSt B 2025: 301"
+    },
+    {
+      "url": "https://www.loxstedt.de/downloads/datei/MDM5YzgzMzIwOTJkZGQ5NXJEK3hURHVlMmExQXFCWEdnMGR1M3J5bUtxbjVQMzhaM2lSamJRT2MrOUhLZE53dnhEQ1N6K1hhcGRob1NWUGI1SXBIQVlmQUJNdFZRTURGbW9ZYUJPaEZldjBHMjZxRE9HWml6bkxTMXc1anF4dDhORjRwQXN3Yy83aDB3NTFu",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.loxstedt.de/downloads/datei/MzZjMmM3ZjAzMTJmZGIwMzNOMWNkS3pTS09YdXdTc0VEU1JoKzE4V2prVHVmRUJEeDRyUmxSa3QxSEsrQ1g0cjdRSEFka2Qxd0M3QnpkUTk4dXhrWjk3bTZXU0Roa2RyL0p4SjRLczlvZFhPd0FxTXVITEdRc3J5N3RJNlBVZWpSQkdRUnkwTFprTmtpNXBXZkxOSXRWKzFVTnZpUXVkUFFlVkN4dG5QcU4zdENzYXlCcFMydHM2Q1psQT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.loxstedt.de/downloads/datei/YTc4ODBkZDNhM2IyYjg1YmY2T2RzZzZUV3JXdlRrejRSNXcwYTlGOEZMTW9ac1ZiL2ZaUkM0R3gvYnYvcWpxWTc4T1ZHM1c3Sk9wZEpMcmoyS1puZDRBMnIzb3I1NnAxYzB2bUhaQkV2RTkvS1VESTBFRUs0ZmxjUCtXUFJTTm5QZ1VydWZoVzdzRFdyaFdJT0dlOWJoeWlQd3NSS1BHUVFOUUZNZz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.loxstedt.de/downloads/datei/Yzk4OWQ0MDdmYmZjNmE4YzU1U05rQ1c5WUZ2V09JN3kzdWJ2dFZKdHlMaDB4RFdrSS9CdXM2UklwZm1PaStxTThjWDIwVWg3WWNMemRpTUJ0ZFc0NEh0UUI3VUg3RGlKaVFDS3ZhK3pWaldvY2t5b2FvNHg4b0ZiTFhhdVZQbERsandUb2l6d2RBQ0E5cU5WdUpRSUkvQnFvM2twSXpjZlp1Z2lreVV2blN6d0w1cFdBYVFtaVduYWxyOD0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.loxstedt.de/downloads/datei/YWFjMmJjNDA2MThhNmQzOVFFR2VJTGpic2NJSlhMbFRQKzk1ZEJJY1gxYkxuOFBudEFnSmwrTWo3V25PYzYyV1FrVCtnT2JYMTRnaHNGVFF5eUM1dzNnVUtuN0F0bXIyZE5FVU53bjJER3FqVDdqUnlqN2pWSmhubFJwUDVuaHpnalVSQ1YvWjdYQVprb0FwZTVLbGpVS2ZkbWhvL1d0MWlvc2lsUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.loxstedt.de/downloads/datei/NmJlYjIzM2UxZTgzYzJjMW1mcEZGVmlzV3hXVlJBQXBIbHdoaXNSUk52UTBubmdwQk5YVVFIcDg1NEk4U2ZYa3M2T3A2MTdzWVNkTWRrWEIzdWhnMVBVSWM0RllaOWR6K0JPMkdKaWFPSVpTTzNuc3EwMUVSUkFDZUZXNVlGVEhscmJJai9xNEdEZG1BUDJaWVA0cktza2MwSS9YT0hOdWl5KzdITmtSaHZ6bVI4cjV4bGlXc1dBbmtXSEQ4UDc5OGJCK1ZPaHROdmJUN1drUg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.loxstedt.de/downloads/datei/YWFjNWYwNTUwMGJjYThjYUVXbWsvU0p1NlkvbnJkTWRJNHFvYVJZMVc0Vlg4bE1KZm1XbE1LV0sxYmd0bHZlMWtEakx4aFBpY01TYTZRSjJSSmlCOWRkVW94WnE1bk1sYktYRm1obUgxTlNDazR6Vmk3RVMvUjFUdTRBRGxwM0NuZGZwN25iTEJCNVIrNE54ZGMzdUV6bWxWVEE4dTRUa1hZYzlDUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.loxstedt.de/downloads/datei/NGZjODM4YTNkNDNmZjI4ZnZneDA1c0pEdGs3bzgxY2dsYTUvcFpraXhVeUJodnoxdUYvSlVKYWZYUmZxczB0SEU0NWtIUDdZT1BheFJtMTFKRzlNQ1hrVnBsNVVJcVFJRTdlTncvMnJMS3RxRjVRZTh0dk5reE9yUzhyVmIzaHJvOXR6d3d3YklwSklhOU9xYXBiZ2ttak9zQzVVc1dwVTJ3b1dPbTFXVjB1NGlWbXZQdmM1cEg0RGh2Yz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.loxstedt.de/downloads/datei/OTMyOTRhNWFjN2ExNDdhYXNzN3JudzhDbmVSV0FPUFJxM0Y3SW1DY0l3Tnd1RFNDQ2U2QjJjSUQvaWk3ZSsxaFB2djZMMFRESVQ5OGg1aW5BNytOM1orY1Y0ZFRtL3pWS0JId1huMlVMNzFWQ05KaERWSHVRRlhscXN2bDJ1WmozNTBVbkZjd0VPalBCVU0rMG13aWk4eExSUk9ta1BhZlFjRk94QT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.loxstedt.de/downloads/datei/ZmNjMjZmNmQxNGJlNTA4NXE2M2Q3Ui9vMmZrOFI4Yld2YU9LZW5oUUtyTDFuSHlVSEhVWXlXWWVDbmNJTVNaOS8xeVplR1hFNzkvNkxZaEhBRlQrWjZoRzlITmtud2sxeExnSjhGM3RwSW5hNTdBU2ZWdnl4WUsxdk5FNEpoV1hYY0o0VDVIZmFBdU8vUGFLNDBiREsra1EwTHN1QlJzTTJISjNXdz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.loxstedt.de/downloads/datei/ZThlNTlkMzM1YjYxZGNiZVpvTmQreXRHbnlWTUVKTEV2dXRmREc5UFhkS2hIQ250ejFzZnIvdno1NnFKWHV3dXBWSFVjL0orb2NLSWV1aXR6MGFCdXZ5aTQ1OGRUTUxZQ0VyZDBQVSt0OTJwVFVDQ3J4bDU0RVNITnVLMS82K3NRZUY3TWlkeUljVkxwTlpWQ0ZreS9kUjRmTTVFcGVkek4zdHV4Zz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.loxstedt.de/downloads/datei/Zjk2M2Q1ZWI2Zjc4ZDdkNmRJWDJQbG4yM0NFa2E3NmZ6OHczVFdiNjNmWDAzbktsZlhBbGduRVg1eHF0ZmlXOHU3RHo1azFVeGVBcmx5RzI5Q0ppdnZlK2RXMldaU05hM25FWTB4WElUaHJpQkRhZzNKYjU4djhVaFZKVXlyQnMyd05oM2hTOUhOaU0zNS8wZHJhREl4T3JEMjN6RVcxMkp4bEYwQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.loxstedt.de/downloads/datei/ZWNjMTkwMWFiNWI5NGM4OFdxU2RkNFhBbmtFVVhhOU05S0h5anJaV0liSEdXYlg0OTFrTzMwMUFPQmZ2VlJqVXRBRnl5NFNDbmRUR2hoVitRWU1NbjFMcUxkWitSOXM2TXdseVMwOEpVZmh6WUkzYWUvZUxqTVZXRTh0RGd2UktJNU9YdnJnN05mSFRsNkhFYjRXWVVxeGFyNU5NTTFHdit2NFB4eVJ3VDhBTjVPZ2Joek9vYkVBTTNoZz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.loxstedt.de/downloads/datei/NmM5OGFkOWI1NjRkYWQ1ZGIzMW9VWGdUaG14NDFiYU5uUDRvTy9IbllXWGpGK2gxdHlEQnpkMm9GQ0F6KzlWWWdhVkFhL3Jjc00yNkpnUGFYcURCcVFmam1FL0xMSFJFS0E2UmdVK3NocnJ3Vy9KNWFFaFd1eitpR0hoWEtSd0k1RmpGME5xa2hCUE1PaC9oRzk0dThTVnB1ZnBZYkFmSnZHV0Q0ZDVwMGMwTmo2UUgyWWpWNzB5M2xRMD0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:49:42.837Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 301
+    }
+  ]
+}

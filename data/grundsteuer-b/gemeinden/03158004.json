@@ -1,0 +1,228 @@
+{
+  "gemeinde": {
+    "ags": "03158004",
+    "name": "Burgdorf",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "http://www.baddeckenstedt.de/",
+    "https://www.baddeckenstedt.de/Rathaus-Politik/Mitgliedsgemeinden/Gemeinde-Burgdorf/"
+  ],
+  "belege": [
+    {
+      "ags": "03158004",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Gemeinde_Burgdorf_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=643&ObjLa=1&Ext=PDF&WTR=1&_ts=1779093559",
+          "abgerufen": "2026-12-17T12:36:21.619Z",
+          "sha256": "1dd729446dde790815d33fb7d80ee2793016201b972a28b18dfb835ae959a02c",
+          "mime": "application/pdf",
+          "bytes": 589531,
+          "archivpfad": "archiv/1d/1dd729446dde790815d33fb7d80ee2793016201b972a28b18dfb835ae959a02c.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer .............................................................................................420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158004",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.baddeckenstedt.de/PDF/Haushalt_Gemeinde_Burgdorf_2026_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=974&ObjLa=1&Ext=PDF&WTR=1&_ts=1779093416",
+          "abgerufen": "2026-12-17T12:36:24.196Z",
+          "sha256": "a7ce4b7f95edb91b3746ddfcc48aaeed066d83fd8b60be690dd6fe67b4163dfd",
+          "mime": "application/pdf",
+          "bytes": 1472531,
+          "archivpfad": "archiv/a7/a7ce4b7f95edb91b3746ddfcc48aaeed066d83fd8b60be690dd6fe67b4163dfd.pdf"
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer.............................................................................................420v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158004",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Gemeinde_Burgdorf_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=643&ObjLa=1&Ext=PDF&WTR=1&_ts=1779093559",
+          "abgerufen": "2026-12-17T12:36:21.619Z",
+          "sha256": "1dd729446dde790815d33fb7d80ee2793016201b972a28b18dfb835ae959a02c",
+          "mime": "application/pdf",
+          "bytes": 589531,
+          "archivpfad": "archiv/1d/1dd729446dde790815d33fb7d80ee2793016201b972a28b18dfb835ae959a02c.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) ...........................380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158004",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.baddeckenstedt.de/PDF/Haushalt_Gemeinde_Burgdorf_2026_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=974&ObjLa=1&Ext=PDF&WTR=1&_ts=1779093416",
+          "abgerufen": "2026-12-17T12:36:24.196Z",
+          "sha256": "a7ce4b7f95edb91b3746ddfcc48aaeed066d83fd8b60be690dd6fe67b4163dfd",
+          "mime": "application/pdf",
+          "bytes": 1472531,
+          "archivpfad": "archiv/a7/a7ce4b7f95edb91b3746ddfcc48aaeed066d83fd8b60be690dd6fe67b4163dfd.pdf"
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A)...........................400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158004",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Gemeinde_Burgdorf_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=643&ObjLa=1&Ext=PDF&WTR=1&_ts=1779093559",
+          "abgerufen": "2026-12-17T12:36:21.619Z",
+          "sha256": "1dd729446dde790815d33fb7d80ee2793016201b972a28b18dfb835ae959a02c",
+          "mime": "application/pdf",
+          "bytes": 589531,
+          "archivpfad": "archiv/1d/1dd729446dde790815d33fb7d80ee2793016201b972a28b18dfb835ae959a02c.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) .............................................................380 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158004",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.baddeckenstedt.de/PDF/Haushalt_Gemeinde_Burgdorf_2026_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=974&ObjLa=1&Ext=PDF&WTR=1&_ts=1779093416",
+          "abgerufen": "2026-12-17T12:36:24.196Z",
+          "sha256": "a7ce4b7f95edb91b3746ddfcc48aaeed066d83fd8b60be690dd6fe67b4163dfd",
+          "mime": "application/pdf",
+          "bytes": 1472531,
+          "archivpfad": "archiv/a7/a7ce4b7f95edb91b3746ddfcc48aaeed066d83fd8b60be690dd6fe67b4163dfd.pdf"
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B).............,...............................................400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.baddeckenstedt.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/Rathaus-Politik/Mitgliedsgemeinden/Gemeinde-Burgdorf/",
+      "ergebnis": "9 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Gemeinde_Burgdorf_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=643&ObjLa=1&Ext=PDF&WTR=1&_ts=1779093559",
+      "ergebnis": "Regel: GrSt B 2025: 380"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Gemeinde_Baddeckenstedt_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=642&ObjLa=1&Ext=PDF&WTR=1&_ts=1773332655",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Gemeinde_Elbe_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=648&ObjLa=1&Ext=PDF&WTR=1&_ts=1777445335",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Gemeinde_Haverlah_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=649&ObjLa=1&Ext=PDF&WTR=1&_ts=1773333923",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Gemeinde_Heere_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=651&ObjLa=1&Ext=PDF&WTR=1&_ts=1773135671",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Gemeinde_Sehlde_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=696&ObjLa=1&Ext=PDF&WTR=1&_ts=1777445654",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushaltssatzung_der_Samtgemeinde_Baddeckenstedt_2025_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=654&ObjLa=1&Ext=PDF&WTR=1&_ts=1782213943",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushalt_Gemeinde_Burgdorf_2026_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=974&ObjLa=1&Ext=PDF&WTR=1&_ts=1779093416",
+      "ergebnis": "Regel: GrSt B 2026: 400"
+    },
+    {
+      "url": "https://www.baddeckenstedt.de/PDF/Haushalt_Gemeinde_Baddeckenstedt_2026_nicht_barrierefrei_.PDF?ObjSvrID=4162&ObjID=845&ObjLa=1&Ext=PDF&WTR=1&_ts=1773332263",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:36:25.404Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 355
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 355
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 355
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 355
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 400
+    }
+  ]
+}

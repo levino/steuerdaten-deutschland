@@ -1,0 +1,187 @@
+{
+  "gemeinde": {
+    "ags": "03154012",
+    "name": "Jerxheim",
+    "landkreis": "Helmstedt"
+  },
+  "websites": [
+    "http://www.jerxheim.de/",
+    "http://www.samtgemeindeheeseberg.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03154012",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/6._AEnderung_der_Hebesatzsatzung_Gemeinde_Jerxheim.pdf",
+          "abgerufen": "2026-12-17T12:35:16.286Z",
+          "sha256": "56a154c3929eb705060deb924308d704b11f5574432314ebedf8ea484f03a8b2",
+          "mime": "application/pdf",
+          "bytes": 93925,
+          "archivpfad": "archiv/56/56a154c3929eb705060deb924308d704b11f5574432314ebedf8ea484f03a8b2.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 400 v. H.",
+        "jahresangabe": "tritt zum 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03154012",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 600,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/6._AEnderung_der_Hebesatzsatzung_Gemeinde_Jerxheim.pdf",
+          "abgerufen": "2026-12-17T12:35:16.286Z",
+          "sha256": "56a154c3929eb705060deb924308d704b11f5574432314ebedf8ea484f03a8b2",
+          "mime": "application/pdf",
+          "bytes": 93925,
+          "archivpfad": "archiv/56/56a154c3929eb705060deb924308d704b11f5574432314ebedf8ea484f03a8b2.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 600 v. H.",
+        "jahresangabe": "tritt zum 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03154012",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 170,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/6._AEnderung_der_Hebesatzsatzung_Gemeinde_Jerxheim.pdf",
+          "abgerufen": "2026-12-17T12:35:16.286Z",
+          "sha256": "56a154c3929eb705060deb924308d704b11f5574432314ebedf8ea484f03a8b2",
+          "mime": "application/pdf",
+          "bytes": 93925,
+          "archivpfad": "archiv/56/56a154c3929eb705060deb924308d704b11f5574432314ebedf8ea484f03a8b2.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 170 v. H.",
+        "jahresangabe": "tritt zum 01. Januar 2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.jerxheim.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.samtgemeindeheeseberg.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/8._AEnderung_der_Hebesatzsatzung_der_Gemeinde_Beierstedt.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Satzungen_und_Haushalt/Hundesteuersatzung_Gemeinde_Gevensleben_ab_01.01.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/7._AEnderung_der_Hebesatzsatzung_Gemeinde_Gevensleben.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Satzungen_und_Haushalt/Hundesteuersatzung_Gemeinde_Jerxheim_ab_01.01.2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/6._AEnderung_der_Hebesatzsatzung_Gemeinde_Jerxheim.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 170"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Satzungen_und_Haushalt/Hundesteuersatzung_Gemeinde_Soellingen_ab_01.01.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/6._AEnderung_der_Hebesatzsatzung_der_Gemeinde_Soellingen.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Kommunalwahl_2026/Bekanntmachung_Ergebnis_GR_Jerxheim.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Kommunalwahl_2026_Bekanntmachung_Mai_Jerxheim.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Satzungen_und_Haushalt/Kostenerstattungssatzung_Feuerwehr_2024.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Satzungen_und_Haushalt/HundesteuersatzungBeierstedt.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Bekanntmachung_Wahlleitung_Gemeinde_Jerxheim.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Satzungen_und_Haushalt/Hauptsatzung_der_Samtgemeinde_Heeseberg_2021.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Satzungen_und_Haushalt/Friedhofssatzung_aktuell.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeindeheeseberg.de/fileadmin/user_upload/Satzungen_und_Haushalt/Friedhofsgebuehrensatzung_2010.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:35:18.231Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 170
+    }
+  ]
+}

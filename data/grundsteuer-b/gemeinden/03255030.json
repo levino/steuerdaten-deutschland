@@ -1,0 +1,369 @@
+{
+  "gemeinde": {
+    "ags": "03255030",
+    "name": "Negenborn",
+    "landkreis": "Holzminden"
+  },
+  "websites": [
+    "http://www.bevern.de/",
+    "https://www.samtgemeinde-bevern.de/de/gemeinde-erleben/orte-und-gemeinden/negenborn.php"
+  ],
+  "belege": [
+    {
+      "ags": "03255030",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 381,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-negenborn/Haushalt-Negenborn-2025-mit-Anlagen.pdf",
+          "abgerufen": "2026-12-17T12:46:04.066Z",
+          "sha256": "6238893d12bff8b09e4639bb305c79ca67da49be86e8b4c5c775fb23426c2bbb",
+          "mime": "application/pdf",
+          "bytes": 1308602,
+          "archivpfad": "archiv/62/6238893d12bff8b09e4639bb305c79ca67da49be86e8b4c5c775fb23426c2bbb.pdf"
+        },
+        "seite": 14,
+        "zitat": "Gewerbesteuer bleibt unverändert bei 381 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03255030",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 381,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-negenborn/Hebesatzsatzung-Negenborn-2025-gez.pdf",
+          "abgerufen": "2026-12-17T12:46:00.662Z",
+          "sha256": "c0eeedd84063e0483e5bbd0d0cd86af6d98ab3b18a1dccbea67625e836908fa0",
+          "mime": "application/pdf",
+          "bytes": 28777,
+          "archivpfad": "archiv/c0/c0eeedd84063e0483e5bbd0d0cd86af6d98ab3b18a1dccbea67625e836908fa0.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer auf 381 v.H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    },
+    {
+      "ags": "03255030",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-negenborn/Haushalt-Negenborn-2026-mit-Anlagen.pdf",
+          "abgerufen": "2026-12-17T12:46:03.523Z",
+          "sha256": "eae3810afd9367c3ed472bd23134aa4aba80b7e2b5282086487053f1164305ec",
+          "mime": "application/pdf",
+          "bytes": 1342717,
+          "archivpfad": "archiv/ea/eae3810afd9367c3ed472bd23134aa4aba80b7e2b5282086487053f1164305ec.pdf"
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03255030",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 407,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-negenborn/Haushalt-Negenborn-2024-mit-Anlagen.pdf",
+          "abgerufen": "2026-12-17T12:46:04.595Z",
+          "sha256": "b26e62b294f81b1ae84dc22726fb4800dcab0192c884bc2e6a9446218431653d",
+          "mime": "application/pdf",
+          "bytes": 5797978,
+          "archivpfad": "archiv/04/04cce072b09b8e18891b6a2b523f7fb1fce1dad2a3164f27fa57ca05c06051e4.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "04cce072b09b8e18891b6a2b523f7fb1fce1dad2a3164f27fa57ca05c06051e4"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 407 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03255030",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 546,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-negenborn/Haushalt-Negenborn-2026-mit-Anlagen.pdf",
+          "abgerufen": "2026-12-17T12:46:03.523Z",
+          "sha256": "eae3810afd9367c3ed472bd23134aa4aba80b7e2b5282086487053f1164305ec",
+          "mime": "application/pdf",
+          "bytes": 1342717,
+          "archivpfad": "archiv/ea/eae3810afd9367c3ed472bd23134aa4aba80b7e2b5282086487053f1164305ec.pdf"
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 546 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03255030",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 231,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-negenborn/Hebesatzsatzung-Negenborn-2025-gez.pdf",
+          "abgerufen": "2026-12-17T12:46:00.662Z",
+          "sha256": "c0eeedd84063e0483e5bbd0d0cd86af6d98ab3b18a1dccbea67625e836908fa0",
+          "mime": "application/pdf",
+          "bytes": 28777,
+          "archivpfad": "archiv/c0/c0eeedd84063e0483e5bbd0d0cd86af6d98ab3b18a1dccbea67625e836908fa0.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) auf 231 v.H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    },
+    {
+      "ags": "03255030",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 281,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-negenborn/Haushalt-Negenborn-2026-mit-Anlagen.pdf",
+          "abgerufen": "2026-12-17T12:46:03.523Z",
+          "sha256": "eae3810afd9367c3ed472bd23134aa4aba80b7e2b5282086487053f1164305ec",
+          "mime": "application/pdf",
+          "bytes": 1342717,
+          "archivpfad": "archiv/ea/eae3810afd9367c3ed472bd23134aa4aba80b7e2b5282086487053f1164305ec.pdf"
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 281 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [
+    [
+      {
+        "ags": "03255030",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 1615,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-negenborn/Hebesatzsatzung-Negenborn-2025-gez.pdf",
+            "abgerufen": "2026-12-17T12:46:00.662Z",
+            "sha256": "c0eeedd84063e0483e5bbd0d0cd86af6d98ab3b18a1dccbea67625e836908fa0",
+            "mime": "application/pdf",
+            "bytes": 28777,
+            "archivpfad": "archiv/c0/c0eeedd84063e0483e5bbd0d0cd86af6d98ab3b18a1dccbea67625e836908fa0.pdf"
+          },
+          "seite": 1,
+          "zitat": "Grundsteuer A) auf 1615 v.H.",
+          "jahresangabe": "Wirkung vom 01.01.2025"
+        }
+      },
+      {
+        "ags": "03255030",
+        "steuerart": "grundsteuer_a",
+        "jahr": 2025,
+        "wert": 615,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-negenborn/Haushalt-Negenborn-2025-mit-Anlagen.pdf",
+            "abgerufen": "2026-12-17T12:46:04.066Z",
+            "sha256": "6238893d12bff8b09e4639bb305c79ca67da49be86e8b4c5c775fb23426c2bbb",
+            "mime": "application/pdf",
+            "bytes": 1308602,
+            "archivpfad": "archiv/62/6238893d12bff8b09e4639bb305c79ca67da49be86e8b4c5c775fb23426c2bbb.pdf"
+          },
+          "seite": 6,
+          "zitat": "Grundsteuer A) 1.615 v.H.",
+          "jahresangabe": "Haushaltsjahr 2025"
+        }
+      }
+    ],
+    [
+      {
+        "ags": "03255030",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2024,
+        "wert": 231,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-negenborn/Haushalt-Negenborn-2025-mit-Anlagen.pdf",
+            "abgerufen": "2026-12-17T12:46:04.066Z",
+            "sha256": "6238893d12bff8b09e4639bb305c79ca67da49be86e8b4c5c775fb23426c2bbb",
+            "mime": "application/pdf",
+            "bytes": 1308602,
+            "archivpfad": "archiv/62/6238893d12bff8b09e4639bb305c79ca67da49be86e8b4c5c775fb23426c2bbb.pdf"
+          },
+          "seite": 14,
+          "zitat": "Grundsteuer B fallen sie von 404 auf 231 v.H.",
+          "jahresangabe": "Haushaltsjahr 2024"
+        }
+      },
+      {
+        "ags": "03255030",
+        "steuerart": "grundsteuer_b",
+        "jahr": 2024,
+        "wert": 404,
+        "methode": "regel",
+        "fundstelle": {
+          "dokument": {
+            "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-negenborn/Haushalt-Negenborn-2024-mit-Anlagen.pdf",
+            "abgerufen": "2026-12-17T12:46:04.595Z",
+            "sha256": "b26e62b294f81b1ae84dc22726fb4800dcab0192c884bc2e6a9446218431653d",
+            "mime": "application/pdf",
+            "bytes": 5797978,
+            "archivpfad": "archiv/04/04cce072b09b8e18891b6a2b523f7fb1fce1dad2a3164f27fa57ca05c06051e4.pdf",
+            "auszug": {
+              "seiten": [
+                6
+              ],
+              "sha256": "04cce072b09b8e18891b6a2b523f7fb1fce1dad2a3164f27fa57ca05c06051e4"
+            }
+          },
+          "seite": 6,
+          "zitat": "(Grundsteuer B) 404 v.H.",
+          "jahresangabe": "Haushaltsjahr 2024"
+        }
+      }
+    ]
+  ],
+  "protokoll": [
+    {
+      "url": "http://www.bevern.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de/gemeinde-erleben/orte-und-gemeinden/negenborn.php",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-negenborn/Hebesatzsatzung-Negenborn-2025-gez.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 231"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/flecken-bevern/Hebesatzsatzung-Bevern-2025-gez.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-golmbach/Hebesatzsatzung-Golmbach-2025-gez.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-holenberg/Hebesatzsatzung-Holenberg-2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-negenborn/Hundesteuersatzung-der-Gemeinde-Negenborn-1.-Aenderung-vom-12.09.2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-holenberg/Haushaltssatzung-Holenberg-2024-mit-Unterschriften.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-negenborn/Hundesteuersatzung-der-Gemeinde-Negenborn-vom-13.12.16.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-negenborn/2.-Aenderungssatzung-Strassenausbaubeitragssatzung-Gemeinde-Negenborn-vom-31.03.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-negenborn/Haushalt-Negenborn-2026-mit-Anlagen.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 281"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-negenborn/Haushalt-Negenborn-2025-mit-Anlagen.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 231, 2024: 231"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/finanzen/gemeinde-negenborn/Haushalt-Negenborn-2024-mit-Anlagen.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 404"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-negenborn/Aufwandsentschaedigungssatzung-Negenborn-vom-05.04.17.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-negenborn/Hauptsatzung-der-Gemeinde-Negenborn-vom-13.12.2021.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-negenborn/1.-Aenderungssatzung-Starssenausbaubeitragssatzung-Negenborn-30.01.24.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-bevern.de/de-wAssets/docs/rathaus-und-politik/ortsrecht/gemeinde-negenborn/Strassenausbaubeitragssatzung-Negenborn-vom-29.11.2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:46:07.188Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 364
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 364
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 371
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 371
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 384
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 384
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 404
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 231
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 281
+    }
+  ]
+}

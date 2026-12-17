@@ -1,0 +1,187 @@
+{
+  "gemeinde": {
+    "ags": "03352046",
+    "name": "Otterndorf",
+    "landkreis": "Cuxhaven"
+  },
+  "websites": [
+    "http://www.otterndorf.de/",
+    "https://www.samtgemeinde-land-hadeln.de/verwaltung-rat/mitgliedsgemeinden/otterndorf/"
+  ],
+  "belege": [
+    {
+      "ags": "03352046",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-land-hadeln.de/fileadmin/user/Otterndorf/satzungen/Otterndorf_Hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T12:51:12.287Z",
+          "sha256": "8cfa9785939cba86702fa97877a21e1729f36f0e0956f196c6f113a965c669df",
+          "mime": "application/pdf",
+          "bytes": 117742,
+          "archivpfad": "archiv/8c/8cfa9785939cba86702fa97877a21e1729f36f0e0956f196c6f113a965c669df.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 390 v.H.",
+        "jahresangabe": "tritt am 1. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03352046",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 550,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-land-hadeln.de/fileadmin/user/Otterndorf/satzungen/Otterndorf_Hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T12:51:12.287Z",
+          "sha256": "8cfa9785939cba86702fa97877a21e1729f36f0e0956f196c6f113a965c669df",
+          "mime": "application/pdf",
+          "bytes": 117742,
+          "archivpfad": "archiv/8c/8cfa9785939cba86702fa97877a21e1729f36f0e0956f196c6f113a965c669df.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 550 v.H.",
+        "jahresangabe": "tritt am 1. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03352046",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.samtgemeinde-land-hadeln.de/fileadmin/user/Otterndorf/satzungen/Otterndorf_Hebesatzsatzung.pdf",
+          "abgerufen": "2026-12-17T12:51:12.287Z",
+          "sha256": "8cfa9785939cba86702fa97877a21e1729f36f0e0956f196c6f113a965c669df",
+          "mime": "application/pdf",
+          "bytes": 117742,
+          "archivpfad": "archiv/8c/8cfa9785939cba86702fa97877a21e1729f36f0e0956f196c6f113a965c669df.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 420 v.H.",
+        "jahresangabe": "tritt am 1. Januar 2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.otterndorf.de/",
+      "ergebnis": "12 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-land-hadeln.de/verwaltung-rat/mitgliedsgemeinden/otterndorf/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-land-hadeln.de/fileadmin/user/Otterndorf/satzungen/Otterndorf_Hebesatzsatzung.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 420"
+    },
+    {
+      "url": "https://www.samtgemeinde-land-hadeln.de/fileadmin/user/Cadenberge/satzungen/Cadenberge_Haushaltssatzung_2025_und_2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-land-hadeln.de/fileadmin/user/Steinau/satzungen/Steinau_Haushaltssatzung_2025_und_2026.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-land-hadeln.de/fileadmin/user/Belum/satzungen/Belum_Hebesatzsatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-land-hadeln.de/fileadmin/user/Buelkau/satzungen/Buelkau_Hebesatzsatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-land-hadeln.de/fileadmin/user/Cadenberge/satzungen/Cadenberge_Hebesatzsatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-land-hadeln.de/fileadmin/user/Ihlienworth/satzungen/Ihlienworth_Hebesatzsatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-land-hadeln.de/fileadmin/user/Neuenkirchen/satzungen/Neuenkirchen_Hebesatzsatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-land-hadeln.de/fileadmin/user/Neuhaus-Oste/satzungen/Neuhaus_Hebesatzsatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-land-hadeln.de/fileadmin/user/Nordleda/satzungen/Nordleda_Hebesatzsatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-land-hadeln.de/fileadmin/user/Oberndorf/satzungen/Oberndorf_Hebesatzsatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-land-hadeln.de/fileadmin/user/Odisheim/satzungen/Odisheim_Hebesatzsatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-land-hadeln.de/fileadmin/user/Osterbruch/satzungen/Osterbruch_Hebesatzsatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-land-hadeln.de/fileadmin/user/Steinau/satzungen/Steinau_Hebesatzsatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-land-hadeln.de/fileadmin/user/Wanna/satzungen/Wanna_Hebesatzsatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:51:16.296Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 480
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 420
+    }
+  ]
+}

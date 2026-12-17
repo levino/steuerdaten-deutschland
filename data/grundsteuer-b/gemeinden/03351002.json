@@ -1,0 +1,210 @@
+{
+  "gemeinde": {
+    "ags": "03351002",
+    "name": "Ahnsbeck",
+    "landkreis": "Celle"
+  },
+  "websites": [
+    "http://www.ahnsbeck.de/",
+    "http://www.lachendorf.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03351002",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lachendorf.de/PDF/Haushalt_Gemeinde_Ahnsbeck_2026.PDF?ObjSvrID=4036&ObjID=539&ObjLa=1&Ext=PDF&WTR=1&_ts=1770046674",
+          "abgerufen": "2026-12-17T12:48:37.434Z",
+          "sha256": "1caaa2d86b84fbeea2b7b853fc5a052ecc1e114d654f0d24905ffe550f09c79a",
+          "mime": "application/pdf",
+          "bytes": 3849494,
+          "archivpfad": "archiv/43/43ec2d7fe806cdf1793d30f192f0c1f2949acba29848262a572f05e5d6750141.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "43ec2d7fe806cdf1793d30f192f0c1f2949acba29848262a572f05e5d6750141"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03351002",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lachendorf.de/PDF/Haushalt_Gemeinde_Ahnsbeck_2026.PDF?ObjSvrID=4036&ObjID=539&ObjLa=1&Ext=PDF&WTR=1&_ts=1770046674",
+          "abgerufen": "2026-12-17T12:48:37.434Z",
+          "sha256": "1caaa2d86b84fbeea2b7b853fc5a052ecc1e114d654f0d24905ffe550f09c79a",
+          "mime": "application/pdf",
+          "bytes": 3849494,
+          "archivpfad": "archiv/43/43ec2d7fe806cdf1793d30f192f0c1f2949acba29848262a572f05e5d6750141.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "43ec2d7fe806cdf1793d30f192f0c1f2949acba29848262a572f05e5d6750141"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03351002",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lachendorf.de/PDF/Haushalt_Gemeinde_Ahnsbeck_2026.PDF?ObjSvrID=4036&ObjID=539&ObjLa=1&Ext=PDF&WTR=1&_ts=1770046674",
+          "abgerufen": "2026-12-17T12:48:37.434Z",
+          "sha256": "1caaa2d86b84fbeea2b7b853fc5a052ecc1e114d654f0d24905ffe550f09c79a",
+          "mime": "application/pdf",
+          "bytes": 3849494,
+          "archivpfad": "archiv/43/43ec2d7fe806cdf1793d30f192f0c1f2949acba29848262a572f05e5d6750141.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "43ec2d7fe806cdf1793d30f192f0c1f2949acba29848262a572f05e5d6750141"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 300 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.ahnsbeck.de/",
+      "ergebnis": "12 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.lachendorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/Haushalt_Gemeinde_Ahnsbeck_2026.PDF?ObjSvrID=4036&ObjID=539&ObjLa=1&Ext=PDF&WTR=1&_ts=1770046674",
+      "ergebnis": "Regel: GrSt B 2026: 300"
+    },
+    {
+      "url": "https://www.ahnsbeck.de/media/Test_Rig_Info-Buergerinfo.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.ahnsbeck.de/media/190628_Test_Rig_Info-Buergerinfo.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/Satzung_%C3%BCber_die_Entsch%C3%A4digung_der_Leiterin_oder_des_Leiters_der_Gemeindeb%C3%BCcherei_Ahnsbeck.PDF?ObjSvrID=4036&ObjID=153&ObjLa=1&Ext=PDF&WTR=1&_ts=1744879737",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/Satzung_%C3%BCber_die_Erhebung_von_Erschlie%C3%9Fungsbeitr%C3%A4gen_in_der_Gemeinde_Ahnsbeck.PDF?ObjSvrID=4036&ObjID=154&ObjLa=1&Ext=PDF&WTR=1&_ts=1744879983",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/Haushalt_Samtgemeinde_Lachendorf_2026_2027.PDF?ObjSvrID=4036&ObjID=532&ObjLa=1&Ext=PDF&WTR=1&_ts=1765275195",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/Haushalt_Gemeinde_Beedenbostel_2026.PDF?ObjSvrID=4036&ObjID=526&ObjLa=1&Ext=PDF&WTR=1&_ts=1764833078",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "http://www.lachendorf.de/fileadmin/lachendorf/Rathaus_Online/Vordrucke/Abmeldung_Hundesteuer_ab_01.05.2015.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/Hundesteuersatzung.PDF?ObjSvrID=4036&ObjID=160&ObjLa=1&Ext=PDF&WTR=1&_ts=1744880738",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/Vergn%C3%BCgungssteuersatzung.PDF?ObjSvrID=4036&ObjID=159&ObjLa=1&Ext=PDF&WTR=1&_ts=1744880715",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "http://www.lachendorf.de/fileadmin/lachendorf/Rathaus_Online/Vordrucke/Antrag_Ehrenamtskarte_ab_April_2015__1_.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "http://www.lachendorf.de/fileadmin/lachendorf/Rathaus_Online/Vordrucke/SEPA-Basis-LastschriftmandatV1.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "http://www.lachendorf.de/fileadmin/lachendorf/Rathaus_Online/Vordrucke/Gewerbeanmeldung.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "http://www.lachendorf.de/fileadmin/lachendorf/Rathaus_Online/Vordrucke/Gewerbeummeldung.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "http://www.lachendorf.de/fileadmin/lachendorf/Rathaus_Online/Vordrucke/Gewerbeabmeldung.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    }
+  ],
+  "lauf": "2026-12-17T12:48:49.627Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 300
+    }
+  ]
+}

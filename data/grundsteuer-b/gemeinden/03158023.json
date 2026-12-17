@@ -1,0 +1,98 @@
+{
+  "gemeinde": {
+    "ags": "03158023",
+    "name": "Ohrum",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "http://www.sg-oderwald.de/",
+    "https://www.ohrum.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.sg-oderwald.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.ohrum.de/",
+      "ergebnis": "8 PDF-Kandidaten"
+    },
+    {
+      "url": "https://ohrum.de/wp-content/uploads/2026/04/Dienstplan-Aktive-Feuerwehr_1.-Halbjahr_2026_N.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://ohrum.de/wp-content/uploads/2026/06/Dienstplan-Aktive-Feuerwehr_2.-Halbjahr_2026_N.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://ohrum.de/wp-content/uploads/2026/06/Gemeindebrief_83_Juni_September_2026_H_komp.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://ohrum.de/wp-content/uploads/2026/11/Gemeindebrief_84_Dezember_2026_Februar_2027_J_komp.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://ohrum.de/wp-content/uploads/2026/03/Nutzungs-Gebuehrensatzung_DGH_Ohrum-2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://ohrum.de/wp-content/uploads/2026/02/hausordnung-dgh.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://ohrum.de/pdf/avv1u1.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://ohrum.de/pdf/toms1u1.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    }
+  ],
+  "lauf": "2026-12-17T12:37:14.022Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 470
+    }
+  ]
+}

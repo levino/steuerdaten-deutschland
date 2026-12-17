@@ -7,17 +7,17 @@
  */
 import { join } from "node:path";
 import { access } from "node:fs/promises";
-import { abgleichen } from "../lib/abgleich.ts";
-import type { Ausgangsdaten, Erwartung } from "../lib/ausgangsdaten.ts";
+import { abgleichen, jahrVon, kompakt } from "../lib/abgleich.ts";
+import type { Vergleichsbasis } from "../lib/vergleichsbasis.ts";
 import { mitBrowser } from "../lib/browser.ts";
 import { mitLimit } from "../lib/netz.ts";
 import { laufGemeinde } from "../lib/pipeline.ts";
 import type { Holer } from "../lib/suche.ts";
 import type { Website } from "../lib/websites.ts";
-import type { Abgleich, Gemeinde } from "../lib/typen.ts";
+import type { Gemeinde } from "../lib/typen.ts";
 import { DATEN, GSB, WURZEL, argument, leseJson, schalter, schreibeJson } from "./pfade.ts";
 
-const aus = await leseJson<Ausgangsdaten & { erwartungen: Erwartung[] }>(join(GSB, "ausgangsdaten.json"));
+const aus = await leseJson<Vergleichsbasis>(join(GSB, "vergleichsbasis.json"));
 const { websites } = await leseJson<{ websites: Website[] }>(join(DATEN, "websites.json"));
 const webs = new Map(websites.map((w) => [w.ags, w.urls]));
 
@@ -36,8 +36,6 @@ for (const g of auswahl) {
   if (!agsListe && ziel.length >= limit) break;
 }
 
-const jahrVon = (a: Abgleich): number => ("beleg" in a ? a.beleg.jahr : a.jahr);
-
 const ausfuehren = async (holeHtml?: Holer) => {
   await mitLimit(ziel, Number(argument("parallel") ?? "4"), async (g) => {
     const urls = webs.get(g.ags) ?? [];
@@ -47,9 +45,9 @@ const ausfuehren = async (holeHtml?: Holer) => {
     await schreibeJson(join(GSB, "gemeinden", `${g.ags}.json`), {
       ...lauf,
       lauf: new Date().toISOString(),
-      abgleich: abgleich.map((a) => ({ jahr: jahrVon(a), status: a.status, erwartet: "erwartet" in a ? a.erwartet : undefined, gefunden: "beleg" in a ? a.beleg.wert : undefined })),
+      abgleich: kompakt(abgleich),
     });
-    const kurz = abgleich.map((a) => `${jahrVon(a)}:${a.status}`).join(" ");
+    const kurz = abgleich.filter((a) => jahrVon(a) >= 2023).map((a) => `${jahrVon(a)}:${a.status}`).join(" ");
     console.log(`${g.ags} ${g.name.padEnd(28)} ${lauf.belege.length} Belege  ${kurz}`);
   });
 };

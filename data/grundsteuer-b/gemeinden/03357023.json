@@ -1,0 +1,54 @@
+{
+  "gemeinde": {
+    "ags": "03357023",
+    "name": "Helvesiek",
+    "landkreis": "Rotenburg (Wümme)"
+  },
+  "websites": [
+    "https://www.fintel.de/",
+    "https://www.helvesiek.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.fintel.de/",
+      "ergebnis": "2 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.helvesiek.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://fintel.de/file/fcf80215-f8ed-4f1e-984c-4df8a2cbed80",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://fintel.de/pdf/news/d8f78105-99b6-4f9b-8edf-10c2980ef788",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:59:38.342Z",
+  "abgleich": [
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 550
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 550
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 250
+    },
+    {
+      "jahr": 2026,
+      "status": "unbelegt",
+      "erwartet": 250
+    }
+  ]
+}

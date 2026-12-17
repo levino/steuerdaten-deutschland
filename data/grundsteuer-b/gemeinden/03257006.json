@@ -1,0 +1,187 @@
+{
+  "gemeinde": {
+    "ags": "03257006",
+    "name": "Bad Nenndorf",
+    "landkreis": "Schaumburg"
+  },
+  "websites": [
+    "http://www.badnenndorf.de/",
+    "http://www.nenndorf.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03257006",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.nenndorf.de/assets/Ortsrecht/Hebesatzsatzung-2025-Bad-Nenndorf-10.12.2024.pdf",
+          "abgerufen": "2026-12-17T12:48:11.436Z",
+          "sha256": "d63f34efebd7562b5c2803a75d20694db717b3d749efeef5c74b57f545fdaa59",
+          "mime": "application/pdf",
+          "bytes": 12239,
+          "archivpfad": "archiv/d6/d63f34efebd7562b5c2803a75d20694db717b3d749efeef5c74b57f545fdaa59.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03257006",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 760,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.nenndorf.de/assets/Ortsrecht/Hebesatzsatzung-2025-Bad-Nenndorf-10.12.2024.pdf",
+          "abgerufen": "2026-12-17T12:48:11.436Z",
+          "sha256": "d63f34efebd7562b5c2803a75d20694db717b3d749efeef5c74b57f545fdaa59",
+          "mime": "application/pdf",
+          "bytes": 12239,
+          "archivpfad": "archiv/d6/d63f34efebd7562b5c2803a75d20694db717b3d749efeef5c74b57f545fdaa59.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 760 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03257006",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.nenndorf.de/assets/Ortsrecht/Hebesatzsatzung-2025-Bad-Nenndorf-10.12.2024.pdf",
+          "abgerufen": "2026-12-17T12:48:11.436Z",
+          "sha256": "d63f34efebd7562b5c2803a75d20694db717b3d749efeef5c74b57f545fdaa59",
+          "mime": "application/pdf",
+          "bytes": 12239,
+          "archivpfad": "archiv/d6/d63f34efebd7562b5c2803a75d20694db717b3d749efeef5c74b57f545fdaa59.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 460 v. H.",
+        "jahresangabe": "tritt am 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.badnenndorf.de/",
+      "ergebnis": "3 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.nenndorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.nenndorf.de/assets/Ortsrecht/Hebesatzsatzung-2025-Bad-Nenndorf-10.12.2024.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 460"
+    },
+    {
+      "url": "https://www.nenndorf.de/assets/Archiv-Haushalte/Vollversion-Haushalt-SBN-2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nenndorf.de/assets/Ortsrecht/Kurparksatzung-Lesefassung-1-Aenderung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nenndorf.de/verwaltung-and-politik/ortsrecht-satzungen/ortsrecht-satzungen-der-samtgemeinde-nenndorf/assets/Uploads/SG-Gebuehrenerhebung-fuer-Sporthallen.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.nenndorf.de/assets/Archiv-Haushalte/Vollversion-Haushalt-SBN-2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nenndorf.de/assets/Ortsrecht/ST-Bekanntmachung-Angemessenheit-Aufwandsentschaedigungen.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.nenndorf.de/verwaltung-and-politik/ortsrecht-satzungen/neue-seite-2/assets/Uploads/St-Hundesteuersatzung.pdf",
+      "ergebnis": "Fehler: fetch failed"
+    },
+    {
+      "url": "https://www.nenndorf.de/assets/Bauen-Wirtschaft/B-Plaene/Gestaltungssatzung/10-OeBV-Satzung-18.09.15.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nenndorf.de/verwaltung-and-politik/ortsrecht-satzungen/neue-seite-2/assets/Uploads/St-Vergnuegungssteuersatzung-2011.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.nenndorf.de/assets/Ortsrecht/2026-Geschaeftsordnung-Stadt-unterschrieben.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.nenndorf.de/assets/Ortsrecht/Spielgeraetesteuersatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nenndorf.de/assets/Ortsrecht/ST-Strassenausbaubeitragssatzung-2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nenndorf.de/stadt-bad-nenndorf/bad-nenndorf-gegen-rechts/assets/Pressemitteilungen/Resolution-2015.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.nenndorf.de/verwaltung-and-politik/ortsrecht-satzungen/ortsrecht-satzungen-der-samtgemeinde-nenndorf/assets/Uploads/SG-Wasserabgabensatzung-2019.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.nenndorf.de/verwaltung-and-politik/ortsrecht-satzungen/neue-seite-2/assets/Uploads/St-Hauptsatzung-2011.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    }
+  ],
+  "lauf": "2026-12-17T12:48:19.076Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 460
+    }
+  ]
+}

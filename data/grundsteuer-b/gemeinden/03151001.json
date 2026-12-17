@@ -1,0 +1,94 @@
+{
+  "gemeinde": {
+    "ags": "03151001",
+    "name": "Adenbüttel",
+    "landkreis": "Gifhorn"
+  },
+  "websites": [
+    "http://www.papenteich.de/",
+    "https://www.adenbuettel.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.papenteich.de/",
+      "ergebnis": "7 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.adenbuettel.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Ortsrechtsausdehnungssatzung.PDF?ObjSvrID=3716&ObjID=79&ObjLa=1&Ext=PDF&WTR=1&_ts=1665383468",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Ortsrechtsausdehnungsverordnung.PDF?ObjSvrID=3716&ObjID=80&ObjLa=1&Ext=PDF&WTR=1&_ts=1665383500",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Ergebnisbekanntmachung_Direktwahl_2026.PDF?ObjSvrID=3716&ObjID=1985&ObjLa=1&Ext=PDF&WTR=1&_ts=1789556242",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Wahlbekanntmachung_Stichwahl_2026.PDF?ObjSvrID=3716&ObjID=1994&ObjLa=1&Ext=PDF&WTR=1&_ts=1789558185",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Ergebnisbekanntmachung_Stichwahl_Direktwahl_2026.PDF?ObjSvrID=3716&ObjID=2025&ObjLa=1&Ext=PDF&WTR=1&_ts=1793174144",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Wahlbekanntmachung_Europawahl_2024.PDF?ObjSvrID=3716&ObjID=1396&ObjLa=1&Ext=PDF&WTR=1&_ts=1717055604",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Bekanntmachung_Auftragserteilung_Lichtband.PDF?ObjSvrID=3716&ObjID=1942&ObjLa=1&Ext=PDF&WTR=1&_ts=1783529382",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:34:19.551Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 369
+    }
+  ]
+}

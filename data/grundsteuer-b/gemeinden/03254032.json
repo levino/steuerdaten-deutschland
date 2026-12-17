@@ -12,7 +12,7 @@
   "protokoll": [
     {
       "url": "http://www.soehlde.de",
-      "ergebnis": "20 PDF-Kandidaten"
+      "ergebnis": "15 PDF-Kandidaten"
     },
     {
       "url": "https://www.soehlde.de/PDF/Ank%C3%BCndigung_von_Trassenerkundungen_in_der_Gemeinde_S%C3%B6hlde_vom_24_08_2026_24_02_2027.PDF?ObjSvrID=4219&ObjID=646&ObjLa=1&Ext=PDF&WTR=1&_ts=1786603900",
@@ -73,30 +73,35 @@
     {
       "url": "https://www.soehlde.de/PDF/Erhebung_von_Geb%C3%BChren_f%C3%BCr_Dienst_und_Sachleistungen_der_Freiwilligen_Feuerwehr_der_Gemeinde_S%C3%B6hlde_au%C3%9Ferhalb_der_unentgeltlich_zu_erf%C3%BCllenden_Pflichtaufgaben_Feuerwehrgeb%C3%BChrensatzung_.PDF?ObjSvrID=4219&ObjID=96&ObjLa=1&Ext=PDF&WTR=1&_ts=1768984150",
       "ergebnis": "Scan ohne Textebene (OCR nötig)"
-    },
-    {
-      "url": "https://www.soehlde.de/PDF/Hausordnung_f%C3%BCr_die_Dorfgemeinschaftsh%C3%A4user_und_Dorfgemeinschaftsr%C3%A4ume_in_den_Ortschaften_der_Gemeinde_S%C3%B6hlde.PDF?ObjSvrID=4219&ObjID=106&ObjLa=1&Ext=PDF&WTR=1&_ts=1768555475",
-      "ergebnis": "keine Festsetzung mit Jahr gefunden"
-    },
-    {
-      "url": "https://www.soehlde.de/PDF/Kindertagesst%C3%A4tten_und_die_Kindertagespflege_in_der_Gemeinde_S%C3%B6hlde_Kostenbeitragssatzung.PDF?ObjSvrID=4219&ObjID=109&ObjLa=1&Ext=PDF&WTR=1&_ts=1768555778",
-      "ergebnis": "keine Festsetzung mit Jahr gefunden"
-    },
-    {
-      "url": "https://www.soehlde.de/PDF/Aufwandsentsch%C3%A4digung_und_Ersatz_f%C3%BCr_Auslagen_und_Verdienstausfall_Entsch%C3%A4digungssatzung_der_Gemeinde_S%C3%B6hlde.PDF?ObjSvrID=4219&ObjID=108&ObjLa=1&Ext=PDF&WTR=1&_ts=1768983462",
-      "ergebnis": "keine Festsetzung mit Jahr gefunden"
-    },
-    {
-      "url": "https://www.soehlde.de/PDF/Festlegung_von_Schulbezirken_f%C3%BCr_Schulen_in_der_Tr%C3%A4gerschaft_der_Gemeinde_S%C3%B6hlde_Satzung.PDF?ObjSvrID=4219&ObjID=102&ObjLa=1&Ext=PDF&WTR=1&_ts=1768984504",
-      "ergebnis": "keine Festsetzung mit Jahr gefunden"
-    },
-    {
-      "url": "https://www.soehlde.de/PDF/Hauptsatzung_der_Gemeinde_S%C3%B6hlde_ab_15_06_2022.PDF?ObjSvrID=4219&ObjID=89&ObjLa=1&Ext=PDF&WTR=1&_ts=1768983370",
-      "ergebnis": "Scan ohne Textebene (OCR nötig)"
     }
   ],
-  "lauf": "2026-12-17T12:16:06.934Z",
+  "lauf": "2026-12-17T12:45:11.988Z",
   "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
     {
       "jahr": 2023,
       "status": "unbelegt",
@@ -109,11 +114,6 @@
     },
     {
       "jahr": 2025,
-      "status": "unbelegt",
-      "erwartet": 420
-    },
-    {
-      "jahr": 2026,
       "status": "unbelegt",
       "erwartet": 420
     }

@@ -1,0 +1,328 @@
+{
+  "gemeinde": {
+    "ags": "03241016",
+    "name": "Sehnde",
+    "landkreis": "Region Hannover"
+  },
+  "websites": [
+    "https://www.sehnde.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03241016",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sehnde.de/downloads/datei/NDAzOGU4YzI1NTY3Y2NmZnduV1FkM2xjSSt4RzdBWXZZNnF3WUI5RnFuRnhXTXBFTmROaDE1TXN2dEp1NEJnNzNXSHhZZndLa2NUWG52ODZhNFJ0dlB4TkZkV3dIMkNZWCtnZjdoYzJneXB5QytxNE9EVXRvV29MZzAvbXpNbWJUODZPSmtYaGxmTTVCZGhz",
+          "abgerufen": "2026-12-17T12:41:46.467Z",
+          "sha256": "6da2b99fa8ff589c99ec521fe68d07dd147ad807dea11efab7c01c2bf81731c0",
+          "mime": "application/pdf",
+          "bytes": 186369,
+          "archivpfad": "archiv/6d/6da2b99fa8ff589c99ec521fe68d07dd147ad807dea11efab7c01c2bf81731c0.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03241016",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sehnde.de/downloads/datei/MTVmZTc1YmI2MzA5NTAxZXA0MGFyUm0vRk9rdThtVkVMeXBCMERudnZzTjFoVjdPRmZXM25UMFR0b0krbmY4Qjk4NWd6WGViOHpNVGtaUTlNbStBamVJQzErWCtYdnFvb0hzeSsyRmplT2FpT09rWkxCLzE1Q3E5ckFKdGY3clNSZEJkMmVVeC9xWXdtWFV3dHpEK3F5c2tTU2M4YUI0OTR4VEV1Zz09",
+          "abgerufen": "2026-12-17T12:41:50.978Z",
+          "sha256": "7b4913cd629d3d5268a5997a60ed85d93920b73da77ef23f1c15d74882ec38fe",
+          "mime": "application/pdf",
+          "bytes": 12539634,
+          "archivpfad": "archiv/4e/4e73280956df5689a8aa19cf7007dd42f5b46f6fe0cdca24fc26ddd48c3f17e9.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "4e73280956df5689a8aa19cf7007dd42f5b46f6fe0cdca24fc26ddd48c3f17e9"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 450 v. H.",
+        "jahresangabe": "Haushaltsjahre 2026 und 2027"
+      }
+    },
+    {
+      "ags": "03241016",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2027,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sehnde.de/downloads/datei/MTVmZTc1YmI2MzA5NTAxZXA0MGFyUm0vRk9rdThtVkVMeXBCMERudnZzTjFoVjdPRmZXM25UMFR0b0krbmY4Qjk4NWd6WGViOHpNVGtaUTlNbStBamVJQzErWCtYdnFvb0hzeSsyRmplT2FpT09rWkxCLzE1Q3E5ckFKdGY3clNSZEJkMmVVeC9xWXdtWFV3dHpEK3F5c2tTU2M4YUI0OTR4VEV1Zz09",
+          "abgerufen": "2026-12-17T12:41:50.978Z",
+          "sha256": "7b4913cd629d3d5268a5997a60ed85d93920b73da77ef23f1c15d74882ec38fe",
+          "mime": "application/pdf",
+          "bytes": 12539634,
+          "archivpfad": "archiv/4e/4e73280956df5689a8aa19cf7007dd42f5b46f6fe0cdca24fc26ddd48c3f17e9.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "4e73280956df5689a8aa19cf7007dd42f5b46f6fe0cdca24fc26ddd48c3f17e9"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 450 v. H.",
+        "jahresangabe": "Haushaltsjahre 2026 und 2027"
+      }
+    },
+    {
+      "ags": "03241016",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 560,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sehnde.de/downloads/datei/MTVmZTc1YmI2MzA5NTAxZXA0MGFyUm0vRk9rdThtVkVMeXBCMERudnZzTjFoVjdPRmZXM25UMFR0b0krbmY4Qjk4NWd6WGViOHpNVGtaUTlNbStBamVJQzErWCtYdnFvb0hzeSsyRmplT2FpT09rWkxCLzE1Q3E5ckFKdGY3clNSZEJkMmVVeC9xWXdtWFV3dHpEK3F5c2tTU2M4YUI0OTR4VEV1Zz09",
+          "abgerufen": "2026-12-17T12:41:50.978Z",
+          "sha256": "7b4913cd629d3d5268a5997a60ed85d93920b73da77ef23f1c15d74882ec38fe",
+          "mime": "application/pdf",
+          "bytes": 12539634,
+          "archivpfad": "archiv/4e/4e73280956df5689a8aa19cf7007dd42f5b46f6fe0cdca24fc26ddd48c3f17e9.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "4e73280956df5689a8aa19cf7007dd42f5b46f6fe0cdca24fc26ddd48c3f17e9"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 560 v. H.",
+        "jahresangabe": "Haushaltsjahre 2026 und 2027"
+      }
+    },
+    {
+      "ags": "03241016",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2027,
+      "wert": 560,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sehnde.de/downloads/datei/MTVmZTc1YmI2MzA5NTAxZXA0MGFyUm0vRk9rdThtVkVMeXBCMERudnZzTjFoVjdPRmZXM25UMFR0b0krbmY4Qjk4NWd6WGViOHpNVGtaUTlNbStBamVJQzErWCtYdnFvb0hzeSsyRmplT2FpT09rWkxCLzE1Q3E5ckFKdGY3clNSZEJkMmVVeC9xWXdtWFV3dHpEK3F5c2tTU2M4YUI0OTR4VEV1Zz09",
+          "abgerufen": "2026-12-17T12:41:50.978Z",
+          "sha256": "7b4913cd629d3d5268a5997a60ed85d93920b73da77ef23f1c15d74882ec38fe",
+          "mime": "application/pdf",
+          "bytes": 12539634,
+          "archivpfad": "archiv/4e/4e73280956df5689a8aa19cf7007dd42f5b46f6fe0cdca24fc26ddd48c3f17e9.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "4e73280956df5689a8aa19cf7007dd42f5b46f6fe0cdca24fc26ddd48c3f17e9"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 560 v. H.",
+        "jahresangabe": "Haushaltsjahre 2026 und 2027"
+      }
+    },
+    {
+      "ags": "03241016",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 515,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sehnde.de/downloads/datei/NDAzOGU4YzI1NTY3Y2NmZnduV1FkM2xjSSt4RzdBWXZZNnF3WUI5RnFuRnhXTXBFTmROaDE1TXN2dEp1NEJnNzNXSHhZZndLa2NUWG52ODZhNFJ0dlB4TkZkV3dIMkNZWCtnZjdoYzJneXB5QytxNE9EVXRvV29MZzAvbXpNbWJUODZPSmtYaGxmTTVCZGhz",
+          "abgerufen": "2026-12-17T12:41:46.467Z",
+          "sha256": "6da2b99fa8ff589c99ec521fe68d07dd147ad807dea11efab7c01c2bf81731c0",
+          "mime": "application/pdf",
+          "bytes": 186369,
+          "archivpfad": "archiv/6d/6da2b99fa8ff589c99ec521fe68d07dd147ad807dea11efab7c01c2bf81731c0.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 515 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03241016",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 540,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sehnde.de/downloads/datei/MTVmZTc1YmI2MzA5NTAxZXA0MGFyUm0vRk9rdThtVkVMeXBCMERudnZzTjFoVjdPRmZXM25UMFR0b0krbmY4Qjk4NWd6WGViOHpNVGtaUTlNbStBamVJQzErWCtYdnFvb0hzeSsyRmplT2FpT09rWkxCLzE1Q3E5ckFKdGY3clNSZEJkMmVVeC9xWXdtWFV3dHpEK3F5c2tTU2M4YUI0OTR4VEV1Zz09",
+          "abgerufen": "2026-12-17T12:41:50.978Z",
+          "sha256": "7b4913cd629d3d5268a5997a60ed85d93920b73da77ef23f1c15d74882ec38fe",
+          "mime": "application/pdf",
+          "bytes": 12539634,
+          "archivpfad": "archiv/4e/4e73280956df5689a8aa19cf7007dd42f5b46f6fe0cdca24fc26ddd48c3f17e9.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "4e73280956df5689a8aa19cf7007dd42f5b46f6fe0cdca24fc26ddd48c3f17e9"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 540 v. H.",
+        "jahresangabe": "Haushaltsjahre 2026 und 2027"
+      }
+    },
+    {
+      "ags": "03241016",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2027,
+      "wert": 540,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sehnde.de/downloads/datei/MTVmZTc1YmI2MzA5NTAxZXA0MGFyUm0vRk9rdThtVkVMeXBCMERudnZzTjFoVjdPRmZXM25UMFR0b0krbmY4Qjk4NWd6WGViOHpNVGtaUTlNbStBamVJQzErWCtYdnFvb0hzeSsyRmplT2FpT09rWkxCLzE1Q3E5ckFKdGY3clNSZEJkMmVVeC9xWXdtWFV3dHpEK3F5c2tTU2M4YUI0OTR4VEV1Zz09",
+          "abgerufen": "2026-12-17T12:41:50.978Z",
+          "sha256": "7b4913cd629d3d5268a5997a60ed85d93920b73da77ef23f1c15d74882ec38fe",
+          "mime": "application/pdf",
+          "bytes": 12539634,
+          "archivpfad": "archiv/4e/4e73280956df5689a8aa19cf7007dd42f5b46f6fe0cdca24fc26ddd48c3f17e9.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "4e73280956df5689a8aa19cf7007dd42f5b46f6fe0cdca24fc26ddd48c3f17e9"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 540 v. H.",
+        "jahresangabe": "Haushaltsjahre 2026 und 2027"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.sehnde.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.sehnde.de/downloads/datei/NDAzOGU4YzI1NTY3Y2NmZnduV1FkM2xjSSt4RzdBWXZZNnF3WUI5RnFuRnhXTXBFTmROaDE1TXN2dEp1NEJnNzNXSHhZZndLa2NUWG52ODZhNFJ0dlB4TkZkV3dIMkNZWCtnZjdoYzJneXB5QytxNE9EVXRvV29MZzAvbXpNbWJUODZPSmtYaGxmTTVCZGhz",
+      "ergebnis": "Regel: GrSt B 2025: 515"
+    },
+    {
+      "url": "https://www.sehnde.de/downloads/datei/ZTgyMTBmY2MyYmE4YjQzYUJhMVZ4L2QwdUtkcVhvZ3MvWDYwVlRWSHdSVE5oeUUrQzJqYmI5UHNHRHBVaG9mdjhEbWxqdmxCQmdsMFVFQ0Q5YWlHbHB3ZUtETit0WTg0cXBBT2p2UDhPUmhOai9HQjRqem4zWWVsbGMzZUViNDBrOGtDRDRxOFg3UXVRYUczTHhubEtyd3ZBU2NsWXl6QjVRUWdhK2dlMCs5VVQ5MEx3TkpTcitjV3JYdz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sehnde.de/downloads/datei/MjkwMTc3YjUwMDkwMGY4N1k4aG5KNUdDWWttMDdRKy9nWW03ZTNxUzM2T3RRZTRnTnVpa21WQlFGcFpFVHBwZ1Y3STFOdEM5U3NiSFhteXc3MU4zV2FKRGgwdWh5cmNUQyt6VlVzR3FXNHAranQvTzRISWxhNnBaRWZ5NjlySHNBajFMRmd1dUV2YVV1NElzcTg3ZTdtTUcwQXNDUjZ4NFl3alMrQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sehnde.de/downloads/datei/ZTY1OWRkMzgzZGZmYzNhOHBXbEIwTyttdEF4MWJtdEF5M3NRWUZGcHAxQ2NTeWdCd2VESnJJMzFyRzd5M3BaVlVDUXJxOTNsWHB0bHpucVhENVJ0REJzaWh4TG0wc2F0Z0p1dVJxRlYxeGFpeEFxZXBvRlhBM05jMThGem1id3pBQ0kwWHZBdVRsQWlQNWZzUGwxOTNPdGhENm1RcHY4Rk1oM1BMOWdYalJlcUFacnQ0eEJyRUUvVkJYOD0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sehnde.de/downloads/datei/MmM2OWY3OGI4MmU1YzljZGlUa2pwWDhUN05MWDE5dmpUVlBRZHpXUjI0VWhUTUxlNllZL3pMby9lRWlyWmREL0ZUdHVKdmViUWpBdFFlMDQxWE9oMkRMYTlyMklPdmZvN2VzOCt0YVlwaHZrTUJaamR1dFM0NXpIYlFYaHhXbTF5NmtCR1VOeGUwdkRYR3I0SUxsRDZTQjE1K3BBamV4OFVQN1NHU2tKeXBrY1h2TGx3RUZaY3czWXRmRT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sehnde.de/downloads/datei/MmFkYzcxMjg3ZTAwZTAzMWoxY3lNUmRJY1FNQ1RsZkd3Z3h0b2lQSDh2OWViR0JRMitoU2JkcHQxMWRPRTUvQUs3SlB2UkU4OVFUWU5GVkVLcitwZExmMDlMYllYOWF5Z0llTDlKRnF2V3N4RVRwbFlyU0ZoaWtHUmpxQjg0dkVMQ20zYlIwMi8xeWJsN2xtOFdwLzJKVXBmQXNBdU5xdmVSRmFIa05hUFN6V0NGRkV0bGk5dWswRjd5V1grdFozQVNkSlRTQjg3UWljZjFEYQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sehnde.de/downloads/datei/MjUyNjY5MjJmNDg4NWQzNU53aCtEbjgzU1hoRVpPdmJ0eFVEaUp1WWVKbHlQcjI2eGlZZXpyNjJWQjQzeVZtbTJ2YUcwZGtzTm8xck5vdWlONUZJMGJYQWk3NW9RYStQSXNVQkgydDhUYnRtTUJlZ2lhVmVVN2xVa2N5M3FyRzJCdVM2L3lIck05eFpnbzN4VVFzeGlzeU56TzNrZ3psb3VvNnpsUGR5aU1ROFhyVEJ5cXV6VVZNeUZlY3VLU3JESnNNbFpOajBhSjArcGdTRw",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sehnde.de/downloads/datei/NGM1MDI1ZDk5MTZjYmZlNmxZdTduVnUrK1Zuc2cwZnJXNWV1bEpYWUNicDJJRlo4cXNlWnd0TG5YSzNHRnZ4NTdCditvZ1IxMVc0bXRhZVB3V0o3U1JzS0poUVJ6V0RjdUpFQ01PTGJMUDNCUktUbmFTSEFkdFIza1RTVWZiTVZFMDJYNE9ULzJCSnFRVjZEVnBFSTg2WlhLMlhBVC81YWxEWHVHZz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sehnde.de/downloads/datei/MTVmZTc1YmI2MzA5NTAxZXA0MGFyUm0vRk9rdThtVkVMeXBCMERudnZzTjFoVjdPRmZXM25UMFR0b0krbmY4Qjk4NWd6WGViOHpNVGtaUTlNbStBamVJQzErWCtYdnFvb0hzeSsyRmplT2FpT09rWkxCLzE1Q3E5ckFKdGY3clNSZEJkMmVVeC9xWXdtWFV3dHpEK3F5c2tTU2M4YUI0OTR4VEV1Zz09",
+      "ergebnis": "Regel: GrSt B 2026: 540, 2027: 540"
+    },
+    {
+      "url": "https://www.sehnde.de/medien/dokumente/39.01_2024000723_amtliche_bekanntmachungen_bekanntmachung_ratspost_kw_51.docx.pdf?20261208083922",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sehnde.de/medien/dokumente/bekanntmachung_flurbereinigung_altwarmbuechener_moor.pdf?20261124105725",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sehnde.de/medien/dokumente/51._fnp_aenderung_bekanntmachung_3_1.pdf?20261120113544",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sehnde.de/medien/dokumente/938_bekanntmachung_3_1.pdf?20261113092709",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sehnde.de/medien/dokumente/wahlbekanntmachung_nr._13__1__.pdf?20261002124633",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sehnde.de/medien/dokumente/wahlbekanntmachung_nr._11__2__.pdf?20261002124442",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:42:14.480Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 560
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 560
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 560
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 560
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 515
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 540
+    },
+    {
+      "jahr": 2027,
+      "status": "neu",
+      "gefunden": 540
+    }
+  ]
+}

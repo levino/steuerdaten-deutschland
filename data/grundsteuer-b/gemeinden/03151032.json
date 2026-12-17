@@ -1,0 +1,126 @@
+{
+  "gemeinde": {
+    "ags": "03151032",
+    "name": "Tülau",
+    "landkreis": "Gifhorn"
+  },
+  "websites": [
+    "https://www.samtgemeinde-brome.de",
+    "https://www.tuelau.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.samtgemeinde-brome.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.tuelau.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-brome.de/wp-content/uploads/2021/06/01_HH2021_I_Haushaltssatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-brome.de/wp-content/uploads/2021/06/01_HH2020_I_Haushaltssatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.samtgemeinde-brome.de/wp-content/uploads/2021/06/01_HH2019_I_Haushaltssatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-brome.de/wp-content/uploads/2021/06/01_HH2018_I_Haushaltssatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-brome.de/wp-content/uploads/2021/06/01_HH2017_I_Haushaltssatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.samtgemeinde-brome.de/wp-content/uploads/2026/06/Wahlbekanntmachung_Gemeindewahlleitung_Tuelau.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-brome.de/wp-content/uploads/2026/06/Amtliche_Wahlbekanntmachung_Tuelau.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-brome.de/wp-content/uploads/2026/07/Bekanntmachung_Zusammensetzung_Wahlauschuss_Tuelau-PDF.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.samtgemeinde-brome.de/wp-content/uploads/2026/07/Bekanntmachung_1_Sitzung_Wahlausschuss_Gemeinde_Tuelau-PDF.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.tuelau.de/?loadCustomFile=Ortsrecht/2024.02.28_Hundesteuersatzung_neu.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.tuelau.de/?loadCustomFile=Ortsrecht/2024.02.28_Vergnugungssteuersatzung_neu.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.tuelau.de/?loadCustomFile=Ortsrecht/2025.11.12-Baumschutzsatzung_der_Gemeinde_Tulau.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.tuelau.de/?loadCustomFile=Ortsrecht/2025.11.12_Geltungsbereich_Tuelau_Baumschutz.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.tuelau.de/?loadCustomFile=Ortsrecht/2025.11.12_Geltungsbereich_Voitze_Baumschutz.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.tuelau.de/?loadCustomFile=Ortsrecht/Vergnuegungssteuersatzung_Tuelau.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    }
+  ],
+  "lauf": "2026-12-17T12:34:33.060Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 235
+    }
+  ]
+}

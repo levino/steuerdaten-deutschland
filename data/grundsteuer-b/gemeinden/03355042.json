@@ -1,0 +1,187 @@
+{
+  "gemeinde": {
+    "ags": "03355042",
+    "name": "Wittorf",
+    "landkreis": "Lüneburg"
+  },
+  "websites": [
+    "http://www.samtgemeinde-bardowick.de/",
+    "https://gemeinde-wittorf.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03355042",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://gemeinde-wittorf.de/wp-content/uploads/Haushaltssatzung_17_04_2024.pdf",
+          "abgerufen": "2026-12-17T12:55:16.851Z",
+          "sha256": "da35ae891945e77fd5c4c010d2fcf461f1162b334f52be0f88765e4191eabb5e",
+          "mime": "application/pdf",
+          "bytes": 18655,
+          "archivpfad": "archiv/da/da35ae891945e77fd5c4c010d2fcf461f1162b334f52be0f88765e4191eabb5e.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 350 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03355042",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://gemeinde-wittorf.de/wp-content/uploads/Haushaltssatzung_17_04_2024.pdf",
+          "abgerufen": "2026-12-17T12:55:16.851Z",
+          "sha256": "da35ae891945e77fd5c4c010d2fcf461f1162b334f52be0f88765e4191eabb5e",
+          "mime": "application/pdf",
+          "bytes": 18655,
+          "archivpfad": "archiv/da/da35ae891945e77fd5c4c010d2fcf461f1162b334f52be0f88765e4191eabb5e.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03355042",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://gemeinde-wittorf.de/wp-content/uploads/Haushaltssatzung_17_04_2024.pdf",
+          "abgerufen": "2026-12-17T12:55:16.851Z",
+          "sha256": "da35ae891945e77fd5c4c010d2fcf461f1162b334f52be0f88765e4191eabb5e",
+          "mime": "application/pdf",
+          "bytes": 18655,
+          "archivpfad": "archiv/da/da35ae891945e77fd5c4c010d2fcf461f1162b334f52be0f88765e4191eabb5e.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.samtgemeinde-bardowick.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://gemeinde-wittorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://gemeinde-wittorf.de/wp-content/uploads/Haushaltssatzung_17_04_2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 400"
+    },
+    {
+      "url": "https://gemeinde-wittorf.de/wp-content/uploads/2026-10-24-Oeffentl.-Bekanntmachung-Ratssitzung-Wittorf-02.11.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://gemeinde-wittorf.de/wp-content/uploads/2026-10-12-Oeffentl.-Bekanntmachung-Ratssitzung-Wittorf-29.10.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://gemeinde-wittorf.de/wp-content/uploads/2026-09-02-Oeffentliche-Bekanntmachung-Ratssitzung-Ergaenzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://gemeinde-wittorf.de/wp-content/uploads/2026-03-23-Oeffentl.-Bekanntmachung-Ratssitzung-Wittorf-31.03.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://gemeinde-wittorf.de/wp-content/uploads/2026-02-18-Oeffentl.-Bekanntmachung-Ratssitzung-Wittorf-04.03.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://gemeinde-wittorf.de/wp-content/uploads/2025-11-05-Oeffentliche-Bekanntmachung-Ratssitzung-Wittorf-19.11.2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://gemeinde-wittorf.de/wp-content/uploads/2025-09-04-Oeffentliche-Bekanntmachung-Ratssitzung-Wittorf.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://gemeinde-wittorf.de/wp-content/uploads/2025-07-10-Oeffentliche-Bekanntmachung-Ratssitzung-Wittorf.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://gemeinde-wittorf.de/wp-content/uploads/2025-02-25-Oeffentliche-Bekanntmachung-Ratssitzung-Wittorf.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://gemeinde-wittorf.de/wp-content/uploads/2024-11-18-Oeffentliche-Bekanntmachung-Ratssitzung-Wittorf-1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://gemeinde-wittorf.de/wp-content/uploads/2024-11-18-Oeffentliche-Bekanntmachung-Ratssitzung-Wittorf.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://gemeinde-wittorf.de/wp-content/uploads/2024-08-05-Oeffentliche-Bekanntmachung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://gemeinde-wittorf.de/wp-content/uploads/2024-04-08-Oeffentliche-Bekanntmachung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://gemeinde-wittorf.de/wp-content/uploads/Bekanntmachung-12.02.2024.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:55:21.240Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 400
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 375
+    }
+  ]
+}

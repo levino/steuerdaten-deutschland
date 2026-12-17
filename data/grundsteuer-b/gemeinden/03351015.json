@@ -1,0 +1,210 @@
+{
+  "gemeinde": {
+    "ags": "03351015",
+    "name": "Hohne",
+    "landkreis": "Celle"
+  },
+  "websites": [
+    "http://www.hohne.de",
+    "http://www.lachendorf.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03351015",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lachendorf.de/PDF/Haushalt_Gemeinde_Hohne_2026.PDF?ObjSvrID=4036&ObjID=536&ObjLa=1&Ext=PDF&WTR=1&_ts=1766420801",
+          "abgerufen": "2026-12-17T12:48:43.011Z",
+          "sha256": "8a18d9d62391ba933bbd34fb9c6ab710aba5f0fc54bc063be16322ed69c63e6c",
+          "mime": "application/pdf",
+          "bytes": 4678925,
+          "archivpfad": "archiv/48/483d182a7d0c26336b981a6432867825afe735377b3a8493adbf8fd0cd058b2e.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "483d182a7d0c26336b981a6432867825afe735377b3a8493adbf8fd0cd058b2e"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 400 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03351015",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 640,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lachendorf.de/PDF/Haushalt_Gemeinde_Hohne_2026.PDF?ObjSvrID=4036&ObjID=536&ObjLa=1&Ext=PDF&WTR=1&_ts=1766420801",
+          "abgerufen": "2026-12-17T12:48:43.011Z",
+          "sha256": "8a18d9d62391ba933bbd34fb9c6ab710aba5f0fc54bc063be16322ed69c63e6c",
+          "mime": "application/pdf",
+          "bytes": 4678925,
+          "archivpfad": "archiv/48/483d182a7d0c26336b981a6432867825afe735377b3a8493adbf8fd0cd058b2e.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "483d182a7d0c26336b981a6432867825afe735377b3a8493adbf8fd0cd058b2e"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 640 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03351015",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 280,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.lachendorf.de/PDF/Haushalt_Gemeinde_Hohne_2026.PDF?ObjSvrID=4036&ObjID=536&ObjLa=1&Ext=PDF&WTR=1&_ts=1766420801",
+          "abgerufen": "2026-12-17T12:48:43.011Z",
+          "sha256": "8a18d9d62391ba933bbd34fb9c6ab710aba5f0fc54bc063be16322ed69c63e6c",
+          "mime": "application/pdf",
+          "bytes": 4678925,
+          "archivpfad": "archiv/48/483d182a7d0c26336b981a6432867825afe735377b3a8493adbf8fd0cd058b2e.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "483d182a7d0c26336b981a6432867825afe735377b3a8493adbf8fd0cd058b2e"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 280 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.hohne.de",
+      "ergebnis": "11 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.lachendorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.lachendorf.de/fileadmin/lachendorf/Rathaus_Online/Ortsrecht/Hohne/Hohne_Vergnuegungssteuer.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.lachendorf.de/fileadmin/lachendorf/Rathaus_Online/Ortsrecht/Hohne/Hundesteuersatzung_Hohne_ab_01.01.2018.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.lachendorf.de/fileadmin/lachendorf/Rathaus_Online/Ortsrecht/Hohne/hauptsatzung.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.lachendorf.de/fileadmin/lachendorf/Rathaus_Online/Ortsrecht/Hohne/Entschaedigung_Ratsmitglieder_Hohne_ab_01.01.2018.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.lachendorf.de/fileadmin/lachendorf/Rathaus_Online/Ortsrecht/Hohne/GO_Hohne.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.lachendorf.de/fileadmin/lachendorf/Rathaus_Online/Ortsrecht/Hohne/buechereileiter.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.lachendorf.de/fileadmin/lachendorf/Rathaus_Online/Ortsrecht/Hohne/erschliessung.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.lachendorf.de/fileadmin/lachendorf/Rathaus_Online/Ortsrecht/Hohne/Hohne_Neufassung_NKAG_vom_01.07.2021.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.lachendorf.de/fileadmin/lachendorf/Rathaus_Online/Ortsrecht/Hohne/Benutzungsordnung_Festplaetze_idF_vom_17.09.2020.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.lachendorf.de/fileadmin/lachendorf/Rathaus_Online/Ortsrecht/Hohne/festplatzgebuehren.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.lachendorf.de/fileadmin/lachendorf/Rathaus_Online/Ortsrecht/Hohne/festplatzgebuehrentarif.pdf",
+      "ergebnis": "übersprungen (200 text/html)"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/Haushalt_Gemeinde_Hohne_2026.PDF?ObjSvrID=4036&ObjID=536&ObjLa=1&Ext=PDF&WTR=1&_ts=1766420801",
+      "ergebnis": "Regel: GrSt B 2026: 280"
+    },
+    {
+      "url": "https://www.gemeinde-hohne.de/fileadmin/user_upload/05-Gemeinde/15-Gemeinde/406-Rundwanderwege/00-Spuren%20der%20Geschichte.pdf",
+      "ergebnis": "übersprungen (403 text/html)"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/Satzung_%C3%BCber_die_Entsch%C3%A4digung_der_Leitung_der_Gemeindeb%C3%BCcherei_Hohne.PDF?ObjSvrID=4036&ObjID=184&ObjLa=1&Ext=PDF&WTR=1&_ts=1744882252",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.lachendorf.de/PDF/Hundesteuersatzung.PDF?ObjSvrID=4036&ObjID=188&ObjLa=1&Ext=PDF&WTR=1&_ts=1744882383",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:48:44.823Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 280
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 280
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "gemeinde": {
+    "ags": "03359010",
+    "name": "Buxtehude",
+    "landkreis": "Stade"
+  },
+  "websites": [
+    "https://www.buxtehude.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03359010",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2020,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buxtehude.de/downloads/datei/MTgzN2QwMzI1ZTNlYTI3MGVzNk5XYy96TzlGaEQycWJkeVFpTTJNaEVLWWgwWWVIS2ppUjVzeDYrK0IrL05nb2l3NW9IZlo4UzB5bkdhRjkydk9NbDJLRll2SnVyaG1FZFRQZ0dMRkxKTGFydUluRjRKcUZ3UVRxQXhaTXluYWdXYjRqWmVTVnpsS0dPSFV1",
+          "abgerufen": "2026-12-17T12:55:00.923Z",
+          "sha256": "50f283afabc87fb23a09e0d61a88faa4822ff617481ef9b8cbd12d661cad86ea",
+          "mime": "application/pdf",
+          "bytes": 4025932,
+          "archivpfad": "archiv/84/84a83c65542a94eccd700e884e4cf43a38a0e0088269c681aca487bb1f28bd39.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "84a83c65542a94eccd700e884e4cf43a38a0e0088269c681aca487bb1f28bd39"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 410 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03359010",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2022,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buxtehude.de/downloads/datei/NTgxOGIyMzU1NGYzMzQzNmFkRmU0NC9pci9jTzRRdWhhTytjN1VHQVZILzIvdDl2MUZ2a0RDbXdXc2llejRPWmFzdXhaR08zVXg2VTV1QXVEN1Q3TllOdlNza2RuV3k0STQ5NVFBSnp6cUIxR0IxMFVub0RwZUhHdkdmaTd5dWtRWWtKYlB6WUlwUmtiNXYx",
+          "abgerufen": "2026-12-17T12:54:50.864Z",
+          "sha256": "8390231d0e3341c304902e6f2dd743f8570254e1b6d3366f89f866a080d080e0",
+          "mime": "application/pdf",
+          "bytes": 4551584,
+          "archivpfad": "archiv/82/829808c3f78251d73d96784990d0ec46afe44e9c73646439cc2c11f10f3cd041.pdf",
+          "auszug": {
+            "seiten": [
+              6,
+              7
+            ],
+            "sha256": "829808c3f78251d73d96784990d0ec46afe44e9c73646439cc2c11f10f3cd041"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 410 v.H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03359010",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buxtehude.de/downloads/datei/NTgxOGIyMzU1NGYzMzQzNmFkRmU0NC9pci9jTzRRdWhhTytjN1VHQVZILzIvdDl2MUZ2a0RDbXdXc2llejRPWmFzdXhaR08zVXg2VTV1QXVEN1Q3TllOdlNza2RuV3k0STQ5NVFBSnp6cUIxR0IxMFVub0RwZUhHdkdmaTd5dWtRWWtKYlB6WUlwUmtiNXYx",
+          "abgerufen": "2026-12-17T12:54:50.864Z",
+          "sha256": "8390231d0e3341c304902e6f2dd743f8570254e1b6d3366f89f866a080d080e0",
+          "mime": "application/pdf",
+          "bytes": 4551584,
+          "archivpfad": "archiv/82/829808c3f78251d73d96784990d0ec46afe44e9c73646439cc2c11f10f3cd041.pdf",
+          "auszug": {
+            "seiten": [
+              6,
+              7
+            ],
+            "sha256": "829808c3f78251d73d96784990d0ec46afe44e9c73646439cc2c11f10f3cd041"
+          }
+        },
+        "seite": 7,
+        "zitat": "Gewerbesteuer 410 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03359010",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 435,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buxtehude.de/downloads/datei/MzIxNjIwNjRiNGFkNmUzME9NbU9ldS94RDlzWCtRWlhqVnZRMjFuemRVM21LWkZBWFMrWERpa1JoNkdvZWdQUDlGZ1UwUm5zMHVua3NSckJvSzA4ZFNLRUdqVVBFa0U0VmpsbytHQnlIdWlwcS9CQ1ZpemROQ3BkOWhBZDdtcEtQSllvSnlaQm93MmlpdS9y",
+          "abgerufen": "2026-12-17T12:54:31.538Z",
+          "sha256": "51904a9947f2e83ef23ca04d708bd682578e5496c2bf7fdebea0241c9e0aec12",
+          "mime": "application/pdf",
+          "bytes": 7081066,
+          "archivpfad": "archiv/4a/4a7a2f66cd8a6e2db7292d6591d9a0a19dd299150b3ff20505675bbe9538f934.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "4a7a2f66cd8a6e2db7292d6591d9a0a19dd299150b3ff20505675bbe9538f934"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 435 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03359010",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 435,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buxtehude.de/downloads/datei/MTJjNjY4NGY5MTFjZWZmNkg3TnBtWnpmcDlJdDhvUU5aUCtnRzk5MEIrSzJoVUgyMmRid2ZFSk9VVFFqWnB4M0dXNHdjYkdWekIvUGRFSmhmL0hZeFMrQlNSd2ZmMXRDRHZ6Z2dDNG9lNVdWZjBtMHJYQWdnOU03NkpCWWdJVlg3Rjd0TU40Rit3M3FWYXB1",
+          "abgerufen": "2026-12-17T12:54:16.314Z",
+          "sha256": "afc45e1810def41d9a29e8ad8be1d11512f718b49f1323f6dddc2c9dc0259592",
+          "mime": "application/pdf",
+          "bytes": 8704680,
+          "archivpfad": "archiv/ce/ce78688771c8714a73407a7e5ca28874d8ef944bc4ef6f6e1223f5a7d7c7e84a.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "ce78688771c8714a73407a7e5ca28874d8ef944bc4ef6f6e1223f5a7d7c7e84a"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 435 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03359010",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2020,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buxtehude.de/downloads/datei/MTgzN2QwMzI1ZTNlYTI3MGVzNk5XYy96TzlGaEQycWJkeVFpTTJNaEVLWWgwWWVIS2ppUjVzeDYrK0IrL05nb2l3NW9IZlo4UzB5bkdhRjkydk9NbDJLRll2SnVyaG1FZFRQZ0dMRkxKTGFydUluRjRKcUZ3UVRxQXhaTXluYWdXYjRqWmVTVnpsS0dPSFV1",
+          "abgerufen": "2026-12-17T12:55:00.923Z",
+          "sha256": "50f283afabc87fb23a09e0d61a88faa4822ff617481ef9b8cbd12d661cad86ea",
+          "mime": "application/pdf",
+          "bytes": 4025932,
+          "archivpfad": "archiv/84/84a83c65542a94eccd700e884e4cf43a38a0e0088269c681aca487bb1f28bd39.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "84a83c65542a94eccd700e884e4cf43a38a0e0088269c681aca487bb1f28bd39"
+          }
+        },
+        "seite": 6,
+        "zitat": "land- und forstwirtschaftlichen Betriebe (Grundst. A) 310 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03359010",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2022,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buxtehude.de/downloads/datei/NTgxOGIyMzU1NGYzMzQzNmFkRmU0NC9pci9jTzRRdWhhTytjN1VHQVZILzIvdDl2MUZ2a0RDbXdXc2llejRPWmFzdXhaR08zVXg2VTV1QXVEN1Q3TllOdlNza2RuV3k0STQ5NVFBSnp6cUIxR0IxMFVub0RwZUhHdkdmaTd5dWtRWWtKYlB6WUlwUmtiNXYx",
+          "abgerufen": "2026-12-17T12:54:50.864Z",
+          "sha256": "8390231d0e3341c304902e6f2dd743f8570254e1b6d3366f89f866a080d080e0",
+          "mime": "application/pdf",
+          "bytes": 4551584,
+          "archivpfad": "archiv/82/829808c3f78251d73d96784990d0ec46afe44e9c73646439cc2c11f10f3cd041.pdf",
+          "auszug": {
+            "seiten": [
+              6,
+              7
+            ],
+            "sha256": "829808c3f78251d73d96784990d0ec46afe44e9c73646439cc2c11f10f3cd041"
+          }
+        },
+        "seite": 6,
+        "zitat": "land- und forstwirtschaftlichen Betriebe (Grundst. A) 310 v.H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03359010",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 310,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buxtehude.de/downloads/datei/NTgxOGIyMzU1NGYzMzQzNmFkRmU0NC9pci9jTzRRdWhhTytjN1VHQVZILzIvdDl2MUZ2a0RDbXdXc2llejRPWmFzdXhaR08zVXg2VTV1QXVEN1Q3TllOdlNza2RuV3k0STQ5NVFBSnp6cUIxR0IxMFVub0RwZUhHdkdmaTd5dWtRWWtKYlB6WUlwUmtiNXYx",
+          "abgerufen": "2026-12-17T12:54:50.864Z",
+          "sha256": "8390231d0e3341c304902e6f2dd743f8570254e1b6d3366f89f866a080d080e0",
+          "mime": "application/pdf",
+          "bytes": 4551584,
+          "archivpfad": "archiv/82/829808c3f78251d73d96784990d0ec46afe44e9c73646439cc2c11f10f3cd041.pdf",
+          "auszug": {
+            "seiten": [
+              6,
+              7
+            ],
+            "sha256": "829808c3f78251d73d96784990d0ec46afe44e9c73646439cc2c11f10f3cd041"
+          }
+        },
+        "seite": 7,
+        "zitat": "land- und forstwirtschaftlichen Betriebe (Grundst. A) 310 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03359010",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 556,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buxtehude.de/downloads/datei/MzIxNjIwNjRiNGFkNmUzME9NbU9ldS94RDlzWCtRWlhqVnZRMjFuemRVM21LWkZBWFMrWERpa1JoNkdvZWdQUDlGZ1UwUm5zMHVua3NSckJvSzA4ZFNLRUdqVVBFa0U0VmpsbytHQnlIdWlwcS9CQ1ZpemROQ3BkOWhBZDdtcEtQSllvSnlaQm93MmlpdS9y",
+          "abgerufen": "2026-12-17T12:54:31.538Z",
+          "sha256": "51904a9947f2e83ef23ca04d708bd682578e5496c2bf7fdebea0241c9e0aec12",
+          "mime": "application/pdf",
+          "bytes": 7081066,
+          "archivpfad": "archiv/4a/4a7a2f66cd8a6e2db7292d6591d9a0a19dd299150b3ff20505675bbe9538f934.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "4a7a2f66cd8a6e2db7292d6591d9a0a19dd299150b3ff20505675bbe9538f934"
+          }
+        },
+        "seite": 6,
+        "zitat": "land- und forstwirtschaftlichen Betriebe (Grundst. A) 556 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03359010",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 642,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buxtehude.de/downloads/datei/MTJjNjY4NGY5MTFjZWZmNkg3TnBtWnpmcDlJdDhvUU5aUCtnRzk5MEIrSzJoVUgyMmRid2ZFSk9VVFFqWnB4M0dXNHdjYkdWekIvUGRFSmhmL0hZeFMrQlNSd2ZmMXRDRHZ6Z2dDNG9lNVdWZjBtMHJYQWdnOU03NkpCWWdJVlg3Rjd0TU40Rit3M3FWYXB1",
+          "abgerufen": "2026-12-17T12:54:16.314Z",
+          "sha256": "afc45e1810def41d9a29e8ad8be1d11512f718b49f1323f6dddc2c9dc0259592",
+          "mime": "application/pdf",
+          "bytes": 8704680,
+          "archivpfad": "archiv/ce/ce78688771c8714a73407a7e5ca28874d8ef944bc4ef6f6e1223f5a7d7c7e84a.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "ce78688771c8714a73407a7e5ca28874d8ef944bc4ef6f6e1223f5a7d7c7e84a"
+          }
+        },
+        "seite": 6,
+        "zitat": "land- und forstwirtschaftlichen Betriebe (Grundst. A) 642 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03359010",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2020,
+      "wert": 415,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buxtehude.de/downloads/datei/MTgzN2QwMzI1ZTNlYTI3MGVzNk5XYy96TzlGaEQycWJkeVFpTTJNaEVLWWgwWWVIS2ppUjVzeDYrK0IrL05nb2l3NW9IZlo4UzB5bkdhRjkydk9NbDJLRll2SnVyaG1FZFRQZ0dMRkxKTGFydUluRjRKcUZ3UVRxQXhaTXluYWdXYjRqWmVTVnpsS0dPSFV1",
+          "abgerufen": "2026-12-17T12:55:00.923Z",
+          "sha256": "50f283afabc87fb23a09e0d61a88faa4822ff617481ef9b8cbd12d661cad86ea",
+          "mime": "application/pdf",
+          "bytes": 4025932,
+          "archivpfad": "archiv/84/84a83c65542a94eccd700e884e4cf43a38a0e0088269c681aca487bb1f28bd39.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "84a83c65542a94eccd700e884e4cf43a38a0e0088269c681aca487bb1f28bd39"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 415 v.H.",
+        "jahresangabe": "Haushaltsjahr 2020"
+      }
+    },
+    {
+      "ags": "03359010",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2022,
+      "wert": 415,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buxtehude.de/downloads/datei/NTgxOGIyMzU1NGYzMzQzNmFkRmU0NC9pci9jTzRRdWhhTytjN1VHQVZILzIvdDl2MUZ2a0RDbXdXc2llejRPWmFzdXhaR08zVXg2VTV1QXVEN1Q3TllOdlNza2RuV3k0STQ5NVFBSnp6cUIxR0IxMFVub0RwZUhHdkdmaTd5dWtRWWtKYlB6WUlwUmtiNXYx",
+          "abgerufen": "2026-12-17T12:54:50.864Z",
+          "sha256": "8390231d0e3341c304902e6f2dd743f8570254e1b6d3366f89f866a080d080e0",
+          "mime": "application/pdf",
+          "bytes": 4551584,
+          "archivpfad": "archiv/82/829808c3f78251d73d96784990d0ec46afe44e9c73646439cc2c11f10f3cd041.pdf",
+          "auszug": {
+            "seiten": [
+              6,
+              7
+            ],
+            "sha256": "829808c3f78251d73d96784990d0ec46afe44e9c73646439cc2c11f10f3cd041"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 415 v.H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03359010",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 490,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buxtehude.de/downloads/datei/NTgxOGIyMzU1NGYzMzQzNmFkRmU0NC9pci9jTzRRdWhhTytjN1VHQVZILzIvdDl2MUZ2a0RDbXdXc2llejRPWmFzdXhaR08zVXg2VTV1QXVEN1Q3TllOdlNza2RuV3k0STQ5NVFBSnp6cUIxR0IxMFVub0RwZUhHdkdmaTd5dWtRWWtKYlB6WUlwUmtiNXYx",
+          "abgerufen": "2026-12-17T12:54:50.864Z",
+          "sha256": "8390231d0e3341c304902e6f2dd743f8570254e1b6d3366f89f866a080d080e0",
+          "mime": "application/pdf",
+          "bytes": 4551584,
+          "archivpfad": "archiv/82/829808c3f78251d73d96784990d0ec46afe44e9c73646439cc2c11f10f3cd041.pdf",
+          "auszug": {
+            "seiten": [
+              6,
+              7
+            ],
+            "sha256": "829808c3f78251d73d96784990d0ec46afe44e9c73646439cc2c11f10f3cd041"
+          }
+        },
+        "seite": 7,
+        "zitat": "(Grundsteuer B) 490 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03359010",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 533,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buxtehude.de/downloads/datei/MzIxNjIwNjRiNGFkNmUzME9NbU9ldS94RDlzWCtRWlhqVnZRMjFuemRVM21LWkZBWFMrWERpa1JoNkdvZWdQUDlGZ1UwUm5zMHVua3NSckJvSzA4ZFNLRUdqVVBFa0U0VmpsbytHQnlIdWlwcS9CQ1ZpemROQ3BkOWhBZDdtcEtQSllvSnlaQm93MmlpdS9y",
+          "abgerufen": "2026-12-17T12:54:31.538Z",
+          "sha256": "51904a9947f2e83ef23ca04d708bd682578e5496c2bf7fdebea0241c9e0aec12",
+          "mime": "application/pdf",
+          "bytes": 7081066,
+          "archivpfad": "archiv/4a/4a7a2f66cd8a6e2db7292d6591d9a0a19dd299150b3ff20505675bbe9538f934.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "4a7a2f66cd8a6e2db7292d6591d9a0a19dd299150b3ff20505675bbe9538f934"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 533 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03359010",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 560,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.buxtehude.de/downloads/datei/MTJjNjY4NGY5MTFjZWZmNkg3TnBtWnpmcDlJdDhvUU5aUCtnRzk5MEIrSzJoVUgyMmRid2ZFSk9VVFFqWnB4M0dXNHdjYkdWekIvUGRFSmhmL0hZeFMrQlNSd2ZmMXRDRHZ6Z2dDNG9lNVdWZjBtMHJYQWdnOU03NkpCWWdJVlg3Rjd0TU40Rit3M3FWYXB1",
+          "abgerufen": "2026-12-17T12:54:16.314Z",
+          "sha256": "afc45e1810def41d9a29e8ad8be1d11512f718b49f1323f6dddc2c9dc0259592",
+          "mime": "application/pdf",
+          "bytes": 8704680,
+          "archivpfad": "archiv/ce/ce78688771c8714a73407a7e5ca28874d8ef944bc4ef6f6e1223f5a7d7c7e84a.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "ce78688771c8714a73407a7e5ca28874d8ef944bc4ef6f6e1223f5a7d7c7e84a"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 560 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.buxtehude.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.buxtehude.de/downloads/datei/MTJjNjY4NGY5MTFjZWZmNkg3TnBtWnpmcDlJdDhvUU5aUCtnRzk5MEIrSzJoVUgyMmRid2ZFSk9VVFFqWnB4M0dXNHdjYkdWekIvUGRFSmhmL0hZeFMrQlNSd2ZmMXRDRHZ6Z2dDNG9lNVdWZjBtMHJYQWdnOU03NkpCWWdJVlg3Rjd0TU40Rit3M3FWYXB1",
+      "ergebnis": "Regel: GrSt B 2026: 560"
+    },
+    {
+      "url": "https://www.buxtehude.de/downloads/datei/MzIxNjIwNjRiNGFkNmUzME9NbU9ldS94RDlzWCtRWlhqVnZRMjFuemRVM21LWkZBWFMrWERpa1JoNkdvZWdQUDlGZ1UwUm5zMHVua3NSckJvSzA4ZFNLRUdqVVBFa0U0VmpsbytHQnlIdWlwcS9CQ1ZpemROQ3BkOWhBZDdtcEtQSllvSnlaQm93MmlpdS9y",
+      "ergebnis": "Regel: GrSt B 2025: 533"
+    },
+    {
+      "url": "https://www.buxtehude.de/downloads/datei/MjBkODJiNTM4NDQ4NzM5YnhjaUNOcHJNd1VTcGdhZUdHZ1dlMHJ5T1Zhc1VKMkt6T2JQc2tML29LQURRbjdqWjZ0dFo2NGpJU1RXemJTcTFUaEk3NzVBVE41UExkRUJLTnVMK1ZTVWZBbEI2U29BT1I4Yzd3NEg2TGRqS1NaVUdndk5xWGFyeDd6UnZCaGxa",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.buxtehude.de/downloads/datei/NTgxOGIyMzU1NGYzMzQzNmFkRmU0NC9pci9jTzRRdWhhTytjN1VHQVZILzIvdDl2MUZ2a0RDbXdXc2llejRPWmFzdXhaR08zVXg2VTV1QXVEN1Q3TllOdlNza2RuV3k0STQ5NVFBSnp6cUIxR0IxMFVub0RwZUhHdkdmaTd5dWtRWWtKYlB6WUlwUmtiNXYx",
+      "ergebnis": "Regel: GrSt B 2022: 415, 2023: 490"
+    },
+    {
+      "url": "https://www.buxtehude.de/medien/dokumente/wahlbekanntmachung_ergebnis_buergermeister1.pdf?20260918104212",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.buxtehude.de/medien/dokumente/wahlbekanntmachung_ergebnis_gemeindewahl_hansestadt_buxtehude1.pdf?20260917175537",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.buxtehude.de/medien/dokumente/wahlbekanntmachung_ergebnis_ortsratswahl_hedendorf1.pdf?20260917175652",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.buxtehude.de/medien/dokumente/wahlbekanntmachung_ergebnis_ortsratswahl_neukloster2.pdf?20260917175727",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.buxtehude.de/downloads/datei/YTBjYjQyMDVkYzViMTNiYWxWTng5QnZkNlhnYk9FKzBmZFBoZ2ZKWHludjB3ZmdNbnhhTFEwdUNoNS9Ed3Awc3ppSURlVFcrdE1POVNOTFAwOThBMnRxUlZPbDRkamc5SWJtWkZ4OXg4QnFNTW1vZk5HZnlCTWFaaWsvd0ttNmphT2U5TmY3Q0dxbWEvVEFh",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.buxtehude.de/downloads/datei/MTgzN2QwMzI1ZTNlYTI3MGVzNk5XYy96TzlGaEQycWJkeVFpTTJNaEVLWWgwWWVIS2ppUjVzeDYrK0IrL05nb2l3NW9IZlo4UzB5bkdhRjkydk9NbDJLRll2SnVyaG1FZFRQZ0dMRkxKTGFydUluRjRKcUZ3UVRxQXhaTXluYWdXYjRqWmVTVnpsS0dPSFV1",
+      "ergebnis": "Regel: GrSt B 2020: 415"
+    },
+    {
+      "url": "https://www.buxtehude.de/downloads/datei/YWYwNWQ0ZmUzYTZhMWQ0Zkk3Uys4bXFDWlRYNVJUaVplTUFDRTBocjRqUkNUTjd6dW4xbWFwaGtodSs5dmE0M0t6bjczN0Z3b3dIYzMrckZKTW9ON0Q4a2hyM2t3amZNMmI0UTF5T2s4UU9abFRKMzZRZ09NanVtVXhNdWphbWtFbHJibm5WM3BzUmM4a1Y5NmIxM0hBbjEwYkNReHB4ek42S2FYUT09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.buxtehude.de/downloads/datei/YjM5ZDYwODBhMTFjZjkzNjFGdWVTdnNETFQ1TzI1OW5YUHFZVTBQQjRMTU93T3JlRVNHUHNkNzdiZDJNZFVuMkhMclVMcEVFSExPUVpQK3VMWjB4M1dwNUZud2MzSG91OEw2ZEovTk9rWERBd05CYVcwWEtBYVR1T24yRTlNZGdEN2M0Yml6c055aUpROXA0bnhoMkNiL0R0Nm81SzVhSFEwdHNVdz09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.buxtehude.de/downloads/datei/OGJkZWZjYzZlNmVhMWVlY3R5UWE4eUxPUVpmV3RHMVZlRWtMcmR1M0dlWDJWUGZOUkNhUDlkRy9FeHp4QTRyZGR6a0M4NytOVWlIYzVKZDNOelRUNzNBN0VqYkdYNzBEVmFUWU52QUk3WllvZHJvbThicDc4VmtISktpdFJibFcxUFdTanB3QlByQW9selZFMEZpOUh3K01oeW1EallZZmZVaUNnZz09",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.buxtehude.de/downloads/datei/NzE0NzFjMzM4N2M0NTkzMTRlWmdCRUdtSkZ3K3BiMlBnVnF4aHp0RlNMVzFlUFZrQ0lSK2pvZGYwVFYvSC96WkwyT3h5NmlNVkNFZDl3bTBNd2x0bnVXcTdOOThZbW4yMFFRYlVGU0VVV2NxSHNWSUlwaEFKSXlwZFNxa0QyZFNEMmhvYzRLZDhsQUJvZnBreXVleFJpWTJ0aXpvOGJnY3h5OThGZz09",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.buxtehude.de/downloads/datei/YjllMzEwNDc2ZTY0Zjk4YVRqcFpZODkxSFh6eWRFY2xpdHFHaVE1OVFnQ2pxdG9QaXQwSkZZekFIb0QwLzJ3aDhFWlB4YWo0Q29wV24vVEF2NnZPVnBFaFkwcFRIN25hY1B6NTNmNFpZUVRkWXpJTlR1SFQxQS9LTXFIUDk2cXgxeWkyVDk1ZDg4MEdVM1dwQWxvUWRHRXNJMVg0ajN5Ull3UHlQdz09",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:55:08.364Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2020,
+      "status": "bestaetigt",
+      "gefunden": 415
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2022,
+      "status": "bestaetigt",
+      "gefunden": 415
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 490
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 490
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 533
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 560
+    }
+  ]
+}

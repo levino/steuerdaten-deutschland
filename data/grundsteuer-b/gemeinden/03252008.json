@@ -1,0 +1,235 @@
+{
+  "gemeinde": {
+    "ags": "03252008",
+    "name": "Salzhemmendorf",
+    "landkreis": "Hameln-Pyrmont"
+  },
+  "websites": [
+    "https://www.salzhemmendorf.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03252008",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.salzhemmendorf.de/wp-content/uploads/aktuell/Haushalt_2026.pdf",
+          "abgerufen": "2026-12-17T12:46:12.489Z",
+          "sha256": "339e847f54848cb3850d367737493be657253f75f411cf9bcafb7d20e4f8c295",
+          "mime": "application/pdf",
+          "bytes": 9996649,
+          "archivpfad": "archiv/f6/f67ed0371456185265f58773e04722014aa2a13a013eee5270b69845c55f5071.pdf",
+          "auszug": {
+            "seiten": [
+              36,
+              352
+            ],
+            "sha256": "f67ed0371456185265f58773e04722014aa2a13a013eee5270b69845c55f5071"
+          }
+        },
+        "seite": 36,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03252008",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.salzhemmendorf.de/wp-content/uploads/aktuell/Haushalt_2026.pdf",
+          "abgerufen": "2026-12-17T12:46:12.489Z",
+          "sha256": "339e847f54848cb3850d367737493be657253f75f411cf9bcafb7d20e4f8c295",
+          "mime": "application/pdf",
+          "bytes": 9996649,
+          "archivpfad": "archiv/f6/f67ed0371456185265f58773e04722014aa2a13a013eee5270b69845c55f5071.pdf",
+          "auszug": {
+            "seiten": [
+              36,
+              352
+            ],
+            "sha256": "f67ed0371456185265f58773e04722014aa2a13a013eee5270b69845c55f5071"
+          }
+        },
+        "seite": 352,
+        "zitat": "Grundsteuer A unverändert bei 460 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03252008",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.salzhemmendorf.de/wp-content/uploads/aktuell/Haushalt_2026.pdf",
+          "abgerufen": "2026-12-17T12:46:12.489Z",
+          "sha256": "339e847f54848cb3850d367737493be657253f75f411cf9bcafb7d20e4f8c295",
+          "mime": "application/pdf",
+          "bytes": 9996649,
+          "archivpfad": "archiv/f6/f67ed0371456185265f58773e04722014aa2a13a013eee5270b69845c55f5071.pdf",
+          "auszug": {
+            "seiten": [
+              36,
+              352
+            ],
+            "sha256": "f67ed0371456185265f58773e04722014aa2a13a013eee5270b69845c55f5071"
+          }
+        },
+        "seite": 36,
+        "zitat": "Grundsteuer A 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03252008",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 315,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.salzhemmendorf.de/wp-content/uploads/aktuell/Haushalt_2026.pdf",
+          "abgerufen": "2026-12-17T12:46:12.489Z",
+          "sha256": "339e847f54848cb3850d367737493be657253f75f411cf9bcafb7d20e4f8c295",
+          "mime": "application/pdf",
+          "bytes": 9996649,
+          "archivpfad": "archiv/f6/f67ed0371456185265f58773e04722014aa2a13a013eee5270b69845c55f5071.pdf",
+          "auszug": {
+            "seiten": [
+              36,
+              352
+            ],
+            "sha256": "f67ed0371456185265f58773e04722014aa2a13a013eee5270b69845c55f5071"
+          }
+        },
+        "seite": 36,
+        "zitat": "Grundsteuer B 315 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.salzhemmendorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.salzhemmendorf.de/wp-content/uploads/satzungen/Hebesatzsatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.salzhemmendorf.de/wp-content/uploads/satzungen/Entwaesserungsabgabensatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.salzhemmendorf.de/wp-content/uploads/satzungen/Hundesteuersatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.salzhemmendorf.de/wp-content/uploads/satzungen/Vergnuegungssteuersatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.salzhemmendorf.de/wp-content/uploads/satzungen/Wasserabgabensatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.salzhemmendorf.de/wp-content/uploads/satzungen/Verwaltungskostensatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.salzhemmendorf.de/wp-content/uploads/aktuell/Haushalt_2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 315"
+    },
+    {
+      "url": "https://www.salzhemmendorf.de/wp-content/uploads/satzungen/Abwasserbeseitigungssatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.salzhemmendorf.de/wp-content/uploads/satzungen/Aufwandsentschaedigungssatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.salzhemmendorf.de/wp-content/uploads/satzungen/Baumschutzsatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.salzhemmendorf.de/wp-content/uploads/satzungen/Feuerwehrentschaedigungssatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.salzhemmendorf.de/wp-content/uploads/satzungen/Friedhofsgebuehrensatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.salzhemmendorf.de/wp-content/uploads/satzungen/Friedhofssatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.salzhemmendorf.de/wp-content/uploads/satzungen/Gebuehrensatzung-Abwasser.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.salzhemmendorf.de/wp-content/uploads/satzungen/Gebuehrensatzung-Sporthallen.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:46:19.418Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 315
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 315
+    }
+  ]
+}

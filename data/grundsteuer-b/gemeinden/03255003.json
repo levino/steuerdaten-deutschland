@@ -1,0 +1,265 @@
+{
+  "gemeinde": {
+    "ags": "03255003",
+    "name": "Bodenwerder",
+    "landkreis": "Holzminden"
+  },
+  "websites": [
+    "https://www.muenchhausenland.de/",
+    "https://www.muenchhausenland.de/portal/seiten/bodenwerder-900000008-25640.html"
+  ],
+  "belege": [
+    {
+      "ags": "03255003",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 365,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.muenchhausenland.de/downloads/datei/MzIyYjUyMjRiMzUxNDRmM094d2xjREJURm54c3B0QmtjNCtSNWphOTJLMmJTQlZzcXlBYXBUWEpIZ0FIN0l1ODNXbVQ3RE1YTjB0MjNVaUM0WDRMTmpsZk1IVCtuU2lyWTBCY3l6Sm9TdDV0N01VaEdhaDZ5bm9Fblp5NFJHeEVQbEliZ0hFV1dpallqZ1VFOThuNUFKT0RVWHdsWnI4cGxYd3hMMlRQMmFsRVBzbFB6M01jaWRSUFlEZz0",
+          "abgerufen": "2026-12-17T12:45:19.084Z",
+          "sha256": "a2dd74db73c1106a1ccc77faaa74dd577f38356eaaa1cc1192b9a254559e04ed",
+          "mime": "application/pdf",
+          "bytes": 4291731,
+          "archivpfad": "archiv/2b/2ba798faf046701b14da048d1fd416589a5f5a7e172f356f8cfc8ae6c3f6c122.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "2ba798faf046701b14da048d1fd416589a5f5a7e172f356f8cfc8ae6c3f6c122"
+          }
+        },
+        "seite": 4,
+        "zitat": "Gewerbesteuer 365 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03255003",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 365,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.muenchhausenland.de/downloads/datei/MDQyZDEzNjZjNDliYjczZUJxR3d2N2dmUXROVER5Vy9vOVpSTEpiaTR6b1hLVG5uWTdCV0NHNXdtUFZMTTF1cU85K043TlhoNjYxSUhMUmNTRVF1c2FMKzBLOTREdEE3M3pFaTl5WjhvTFFNdXVUTEpmS2dReVYrZWMwSGxlTCtMdDc3TTRVMnBoa3JIWXFHaWEvbjZmcW5ZUlc4NnRhQW9hR3pIWFEreVhicDNwVDdlM3d3M1lRV2lSdytWcXp2VDNOcms3K3NDMVh0OHBOWHJiRS9zUmpPQ2psMkNRcXk5VXViRUE9PQ",
+          "abgerufen": "2026-12-17T12:45:15.951Z",
+          "sha256": "b191b1b601b9829713f9e657459558cbb921dd4be131072ed262c702ac306bad",
+          "mime": "application/pdf",
+          "bytes": 31720,
+          "archivpfad": "archiv/b1/b191b1b601b9829713f9e657459558cbb921dd4be131072ed262c702ac306bad.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 365 v. H.",
+        "jahresangabe": "tritt zum 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03255003",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 365,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.muenchhausenland.de/downloads/datei/MzIyYjUyMjRiMzUxNDRmM094d2xjREJURm54c3B0QmtjNCtSNWphOTJLMmJTQlZzcXlBYXBUWEpIZ0FIN0l1ODNXbVQ3RE1YTjB0MjNVaUM0WDRMTmpsZk1IVCtuU2lyWTBCY3l6Sm9TdDV0N01VaEdhaDZ5bm9Fblp5NFJHeEVQbEliZ0hFV1dpallqZ1VFOThuNUFKT0RVWHdsWnI4cGxYd3hMMlRQMmFsRVBzbFB6M01jaWRSUFlEZz0",
+          "abgerufen": "2026-12-17T12:45:19.084Z",
+          "sha256": "a2dd74db73c1106a1ccc77faaa74dd577f38356eaaa1cc1192b9a254559e04ed",
+          "mime": "application/pdf",
+          "bytes": 4291731,
+          "archivpfad": "archiv/2b/2ba798faf046701b14da048d1fd416589a5f5a7e172f356f8cfc8ae6c3f6c122.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "2ba798faf046701b14da048d1fd416589a5f5a7e172f356f8cfc8ae6c3f6c122"
+          }
+        },
+        "seite": 4,
+        "zitat": "Grundsteuer A) 365 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03255003",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.muenchhausenland.de/downloads/datei/MDQyZDEzNjZjNDliYjczZUJxR3d2N2dmUXROVER5Vy9vOVpSTEpiaTR6b1hLVG5uWTdCV0NHNXdtUFZMTTF1cU85K043TlhoNjYxSUhMUmNTRVF1c2FMKzBLOTREdEE3M3pFaTl5WjhvTFFNdXVUTEpmS2dReVYrZWMwSGxlTCtMdDc3TTRVMnBoa3JIWXFHaWEvbjZmcW5ZUlc4NnRhQW9hR3pIWFEreVhicDNwVDdlM3d3M1lRV2lSdytWcXp2VDNOcms3K3NDMVh0OHBOWHJiRS9zUmpPQ2psMkNRcXk5VXViRUE9PQ",
+          "abgerufen": "2026-12-17T12:45:15.951Z",
+          "sha256": "b191b1b601b9829713f9e657459558cbb921dd4be131072ed262c702ac306bad",
+          "mime": "application/pdf",
+          "bytes": 31720,
+          "archivpfad": "archiv/b1/b191b1b601b9829713f9e657459558cbb921dd4be131072ed262c702ac306bad.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 380 v. H.",
+        "jahresangabe": "tritt zum 01. Januar 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03255003",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 365,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.muenchhausenland.de/downloads/datei/MzIyYjUyMjRiMzUxNDRmM094d2xjREJURm54c3B0QmtjNCtSNWphOTJLMmJTQlZzcXlBYXBUWEpIZ0FIN0l1ODNXbVQ3RE1YTjB0MjNVaUM0WDRMTmpsZk1IVCtuU2lyWTBCY3l6Sm9TdDV0N01VaEdhaDZ5bm9Fblp5NFJHeEVQbEliZ0hFV1dpallqZ1VFOThuNUFKT0RVWHdsWnI4cGxYd3hMMlRQMmFsRVBzbFB6M01jaWRSUFlEZz0",
+          "abgerufen": "2026-12-17T12:45:19.084Z",
+          "sha256": "a2dd74db73c1106a1ccc77faaa74dd577f38356eaaa1cc1192b9a254559e04ed",
+          "mime": "application/pdf",
+          "bytes": 4291731,
+          "archivpfad": "archiv/2b/2ba798faf046701b14da048d1fd416589a5f5a7e172f356f8cfc8ae6c3f6c122.pdf",
+          "auszug": {
+            "seiten": [
+              4
+            ],
+            "sha256": "2ba798faf046701b14da048d1fd416589a5f5a7e172f356f8cfc8ae6c3f6c122"
+          }
+        },
+        "seite": 4,
+        "zitat": "(Grundsteuer B) 365 v.H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03255003",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 320,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.muenchhausenland.de/downloads/datei/MDQyZDEzNjZjNDliYjczZUJxR3d2N2dmUXROVER5Vy9vOVpSTEpiaTR6b1hLVG5uWTdCV0NHNXdtUFZMTTF1cU85K043TlhoNjYxSUhMUmNTRVF1c2FMKzBLOTREdEE3M3pFaTl5WjhvTFFNdXVUTEpmS2dReVYrZWMwSGxlTCtMdDc3TTRVMnBoa3JIWXFHaWEvbjZmcW5ZUlc4NnRhQW9hR3pIWFEreVhicDNwVDdlM3d3M1lRV2lSdytWcXp2VDNOcms3K3NDMVh0OHBOWHJiRS9zUmpPQ2psMkNRcXk5VXViRUE9PQ",
+          "abgerufen": "2026-12-17T12:45:15.951Z",
+          "sha256": "b191b1b601b9829713f9e657459558cbb921dd4be131072ed262c702ac306bad",
+          "mime": "application/pdf",
+          "bytes": 31720,
+          "archivpfad": "archiv/b1/b191b1b601b9829713f9e657459558cbb921dd4be131072ed262c702ac306bad.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 320 v. H.",
+        "jahresangabe": "tritt zum 01. Januar 2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.muenchhausenland.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.muenchhausenland.de/portal/seiten/bodenwerder-900000008-25640.html",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.muenchhausenland.de/downloads/datei/OGMzYzRiNjYzYTQ0ZWFkZWJnN1J0RThuYUFnenNvQ2VoQnFZWFo4K3J3RkhmdmZxQU45by9rY3RjV2ZyV2E0VTAwUTl2VkNyS1hHa09WcjcwUStic0lJQTdFUDBRZ1dUTGRWeTdUL1Q3eWNvdFFTQ1JuZDMyeVM2YXBUWS9NWHR0U1Vya0k4d25zYm0vdDlabi8vQTY2bm1YMlVlTmZxRjRncXFKMjhCbWhqajU1OUhNY2Z3dnY3d3o1amxEeFY2MGxsa2haYlRQSDdxOTlmU1JWM3QzTmVNWEZvQ2xWdVlxT2w4RWxUY0xPRGE4R1RHZTVqVlBOeHlBL2ROcHIvWEoyRW1NTUxiWUNDMEQ2d2s",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.muenchhausenland.de/downloads/datei/MDQyZDEzNjZjNDliYjczZUJxR3d2N2dmUXROVER5Vy9vOVpSTEpiaTR6b1hLVG5uWTdCV0NHNXdtUFZMTTF1cU85K043TlhoNjYxSUhMUmNTRVF1c2FMKzBLOTREdEE3M3pFaTl5WjhvTFFNdXVUTEpmS2dReVYrZWMwSGxlTCtMdDc3TTRVMnBoa3JIWXFHaWEvbjZmcW5ZUlc4NnRhQW9hR3pIWFEreVhicDNwVDdlM3d3M1lRV2lSdytWcXp2VDNOcms3K3NDMVh0OHBOWHJiRS9zUmpPQ2psMkNRcXk5VXViRUE9PQ",
+      "ergebnis": "Regel: GrSt B 2025: 320"
+    },
+    {
+      "url": "https://www.muenchhausenland.de/downloads/datei/ZjVmOWViOWU0YTg2MTlkZDh0UnpBckl3bStqOFVNSDNESktNaGpLRFB0Z3E0Q0lpSEtlL0ZrelZnREdpdlZnOUYvd0xKMncxUzQ3Nld2b2ZHaEVvNUJBWk9HeCt0WkZSOUxWQTJrMFRVUlBrR0M3Ly96eExSTDN4RjZhR1Yra0V6WDJJQmdXOHBGaEFhN0I1YkprSzJyN1R1M3VhZE9vbDIrMGZhOUdIN2xaQkExd0RSd01kdGxncUpDZUdJMkRWUjJNSWFwaEhjSmlyekkzNA",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.muenchhausenland.de/downloads/datei/MzIyYjUyMjRiMzUxNDRmM094d2xjREJURm54c3B0QmtjNCtSNWphOTJLMmJTQlZzcXlBYXBUWEpIZ0FIN0l1ODNXbVQ3RE1YTjB0MjNVaUM0WDRMTmpsZk1IVCtuU2lyWTBCY3l6Sm9TdDV0N01VaEdhaDZ5bm9Fblp5NFJHeEVQbEliZ0hFV1dpallqZ1VFOThuNUFKT0RVWHdsWnI4cGxYd3hMMlRQMmFsRVBzbFB6M01jaWRSUFlEZz0",
+      "ergebnis": "Regel: GrSt B 2021: 365"
+    },
+    {
+      "url": "https://www.muenchhausenland.de/downloads/datei/NWVlMGRlOWI5ZWEyNDI3MG9BZlNra2FSemEzVWNSOEIxbnZDZTJidXFNYWlUZkRsb2txcFBkTkpKK0M0NkpaeXh5ak0wTmdPT0IreU9MQTlidVBEOXVtbWViK3haeDhXOWdVZHNzUW5nQ2lwTXRqRmkyVWtpcWppQzBmN3pNbHRjOS9tSHYzVzFKakxaTVRFcVVuMm1uWmErRnpZOXdqaFZYQUtiQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.muenchhausenland.de/downloads/datei/NmMxOWViN2YzMGIwMGRjNDNGSXhma09VaFo3ZDcrbGdXWFY1VUxSOGRJdGw5MzJwMWx3N1RQZUhYanpzL2VReWNzYzNqMHJMdTY5TEREWWl5YkNONEx6QVdHZGxZUUF6N2d3aWM1VkZkeUthRTBXTkZTY2NLeTduZVo4VjFPMEtFck1Da2hUZ1hhd0NHZ25LL0ZOTnZWOHlCK0ZZcXVlWGVrOVRyUUp1K2M0RmNVOWVRbWxLRzZiRXVBZz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.muenchhausenland.de/fotos/cms_artikel/Haushalt/Haushaltsplan-2021-SG-Kommunalaufsicht.pdf",
+      "ergebnis": "übersprungen (404 text/html)"
+    },
+    {
+      "url": "https://www.muenchhausenland.de/downloads/datei/YWZlODAxMDE0N2QxOTZkY1k0a251Q08xTGVOU0NmR2pYMGxVakNGaU5vakhicWxMUUVFZzZTYnR5M2hLbHBRbmFaZnpPTUhnalAybGE2UGowY1lZOHB5a2pDRFFiNCsvaVRnN3IxYUpqT05vNytQQmhOY2dzcFc3QWNWRCticjhXRDNNUlNyRTE0REUxL2NZRHNsWE5vWWEzYzBtUFNsczBydmxUUT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.muenchhausenland.de/downloads/datei/NzUzM2U2MGJhMDA3MzliN2Rvc0Iyb1NDRVBmR2tNT29jYUpSRW9FNFNub2dmZkJnM2JoZENPK2U2VkQ5ZGpySXptMm1lZjY4UUg3ZHQrUFh2VmZ6djZsaExBRGxPKzJKWmxZR0hZS2Rvc1k5Z3lTZzNzZDEvWHVSZFBxQnA3OUNQbXZHSEN3cWVQd0JKWnFqendPOEVTbGFUdUliVk9wWU5uN0xqZz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.muenchhausenland.de/downloads/datei/YTNmMTNhYjNjZDA4ZWJkZUNmTmk0RFpPUVVhL3h3V3g1SHpIZnpOeVNEbWdEdVQxNFh1akQ3MmdXT292bHhvb0NEa2RGcG9KMFgyWUVWeDFDQ05jUHJVNXVjQXhaeWJrSnlWcmlVTFcyTnBQL3lhTHc2RHA3b3o2amxKSm44UFZvT21MaVFxYjI3cS9Ud0M4aFVNazd6V05wQzZpUjNpdkxaWFQ2dz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.muenchhausenland.de/downloads/datei/ZjIzZTk3ZmRjMTI2ZjViN1pHdlBGRFcyTjNWZ2YxTStWMkZMeENCVlBxakpEbnFpTHZFU2g3MldNRFlRSzlDSGJKOVg0T3ZDQ242cWc0YmVMM25yK1lkOTcrem9sMWlKZFhRRzFWcE9xelVVVWNiVnpzUG1qUjVhM3YxSG5jMW1CSTJJclBpRTR6NHpZZy80ZGl2T1ZTRXMvdEJ3d1FiOTgwandaVDBxWEF5VEJnWUN3T2dpMFV3RmRYUlhRdUdZcUl0RG1QUTMwRUVLZmFHcQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.muenchhausenland.de/downloads/datei/NGQ3MmJhOTAyYTQ5MTM5M2JTZmtnZXRSc3ZtVE80amNLS20zSWxhNmxFODM4czVMOGZhSy84MlZrQXBBbFdwQnNDY3oxL3M1eWxKelR3azBlaUg2eUVMY1ZoRVRXbGpIaEVSVHQzSlBxeUh6QjlSZUROQS92U2xSaEk2VGxCTEFobWtINmQzS3JCMys4WFArZnY2dDVHamRsZm5GNHFNR09aekpzaDR2MkRsb0E2ZXhlK1dhenBjOWZ0VWJlY3dkUFo1MWc2SjJkUlVabUwzRQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.muenchhausenland.de/downloads/datei/MTVmYWY5MWQ4NmNiYzQyNGZ6YTY2V0ZYR1VqTU1PbTEzOHh1OVFmd0lKcVk1MHJxcWdJTWZWcWVvUEc5cnd2MlRrYUZpakExRDd5WGQ4YlFSaXRXaFovcEtMYlhCbStnQWw4ZWQ2cmpaVnVkK1p2UUhqMys5b3o4NlJNUm42Q2pZeHN1MFluRkdQUm1FQm5DNUZwUjFxcDQvc093cTlnODNLREduSVlCWi8rdmVZNzFXV3FTWE40YjFDMD0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.muenchhausenland.de/downloads/datei/MjdhYmYxOTI2YWIyMTEzMXpUUlJjU1didDBkOUZOckNYZ2hOR2ZWNGhzZE9adkFHeGhmNlFhUlR3YVB0d09BR2Qyby9zWEIxTmNPOGgzekcwYjIxdWFjenpjeERrRWZuYnVnaER1N2pNem1HL3lZRERWM2tUd1B2L1VrS3QydDRwenV3L2xNc1gxZkg0YWV4V0tTTGF5TG9RbDVwazc5STR3U09oMGJROTNRb2tEK0VlRTluZ01jVHhhdz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.muenchhausenland.de/downloads/datei/NzFiZjc2MTllMWI2ZGJjYm9BRzQraXVvSXhvVDkrU2VsTkYyMTYzc05NUHpubFBzZ3hyeVhPZi80bDg0TWNEak5qTUdveHE0OTVPclNINjZMS0w1NHdqUU5uRzlkZHFjc2VhMWhCbUFxSlQrNDE3VHpHczNlWlM1Q0FRTzgrU2lJT3lPNDVScXFLaWxSdGd5eEwxTGJoZ1lQK3BsOHJXdkJCZ29zdz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:45:37.184Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 350
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 365
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 365
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 365
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 365
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 365
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 365
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 320
+    }
+  ]
+}

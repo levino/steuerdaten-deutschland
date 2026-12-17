@@ -1,0 +1,210 @@
+{
+  "gemeinde": {
+    "ags": "03158009",
+    "name": "Dettum",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "https://www.sickte.de/",
+    "https://www.sickte.de/content/dettum"
+  ],
+  "belege": [
+    {
+      "ags": "03158009",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Dettum_2026.PDF?ObjSvrID=4008&ObjID=386&ObjLa=1&Ext=PDF&WTR=1&_ts=1776250044",
+          "abgerufen": "2026-12-17T12:36:47.072Z",
+          "sha256": "129b95634b9191a927c1fed869a1e89b3f11a2482eaf817694860d3d90e37aac",
+          "mime": "application/pdf",
+          "bytes": 9244544,
+          "archivpfad": "archiv/fe/fefda570b735308022a876c539ea13b065abfde3d27d0f15b3cdcc09543fada4.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "fefda570b735308022a876c539ea13b065abfde3d27d0f15b3cdcc09543fada4"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158009",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Dettum_2026.PDF?ObjSvrID=4008&ObjID=386&ObjLa=1&Ext=PDF&WTR=1&_ts=1776250044",
+          "abgerufen": "2026-12-17T12:36:47.072Z",
+          "sha256": "129b95634b9191a927c1fed869a1e89b3f11a2482eaf817694860d3d90e37aac",
+          "mime": "application/pdf",
+          "bytes": 9244544,
+          "archivpfad": "archiv/fe/fefda570b735308022a876c539ea13b065abfde3d27d0f15b3cdcc09543fada4.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "fefda570b735308022a876c539ea13b065abfde3d27d0f15b3cdcc09543fada4"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 500v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158009",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 412,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Dettum_2026.PDF?ObjSvrID=4008&ObjID=386&ObjLa=1&Ext=PDF&WTR=1&_ts=1776250044",
+          "abgerufen": "2026-12-17T12:36:47.072Z",
+          "sha256": "129b95634b9191a927c1fed869a1e89b3f11a2482eaf817694860d3d90e37aac",
+          "mime": "application/pdf",
+          "bytes": 9244544,
+          "archivpfad": "archiv/fe/fefda570b735308022a876c539ea13b065abfde3d27d0f15b3cdcc09543fada4.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "fefda570b735308022a876c539ea13b065abfde3d27d0f15b3cdcc09543fada4"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 412v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.sickte.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.sickte.de/content/dettum",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Dettum_2026.PDF?ObjSvrID=4008&ObjID=386&ObjLa=1&Ext=PDF&WTR=1&_ts=1776250044",
+      "ergebnis": "Regel: GrSt B 2026: 412"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Dettum_ab_01_01_25.PDF?ObjSvrID=4008&ObjID=259&ObjLa=1&Ext=PDF&WTR=1&_ts=1732875007",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Samtgemeinde_Sickte_2026.PDF?ObjSvrID=4008&ObjID=417&ObjLa=1&Ext=PDF&WTR=1&_ts=1776249737",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Erkerode_2026.PDF?ObjSvrID=4008&ObjID=502&ObjLa=1&Ext=PDF&WTR=1&_ts=1776250354",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Evessen_2026.PDF?ObjSvrID=4008&ObjID=470&ObjLa=1&Ext=PDF&WTR=1&_ts=1776091419",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Sickte_2026.PDF?ObjSvrID=4008&ObjID=503&ObjLa=1&Ext=PDF&WTR=1&_ts=1776250371",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Haushaltssatzung_und_plan_der_Gemeinde_Veltheim_Ohe_2026.PDF?ObjSvrID=4008&ObjID=498&ObjLa=1&Ext=PDF&WTR=1&_ts=1776091323",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tzze_Gemeinde_Evessen_ab_01_01_2025.PDF?ObjSvrID=4008&ObjID=409&ObjLa=1&Ext=PDF&WTR=1&_ts=1754401037",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Erkerode_ab_01_01_25.PDF?ObjSvrID=4008&ObjID=250&ObjLa=1&Ext=PDF&WTR=1&_ts=1731929558",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Evessen_ab_01_01_25.PDF?ObjSvrID=4008&ObjID=266&ObjLa=1&Ext=PDF&WTR=1&_ts=1734073051",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Sickte_ab_01_01_25.PDF?ObjSvrID=4008&ObjID=267&ObjLa=1&Ext=PDF&WTR=1&_ts=1734073010",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Veltheim_Ohe_ab_01_01_25.PDF?ObjSvrID=4008&ObjID=268&ObjLa=1&Ext=PDF&WTR=1&_ts=1734073032",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Sickte.PDF?ObjSvrID=4008&ObjID=410&ObjLa=1&Ext=PDF&WTR=1&_ts=1754401151",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Hebes%C3%A4tze_Gemeinde_Veltheim_Ohe_.PDF?ObjSvrID=4008&ObjID=414&ObjLa=1&Ext=PDF&WTR=1&_ts=1754401289",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.sickte.de/PDF/Bekanntmachung_Bebauungsplan_Dettum_Sportplatz_Fr%C3%BChzeitige_Beteiligung_3_1_BauGB.PDF?ObjSvrID=4008&ObjID=552&ObjLa=1&Ext=PDF&WTR=1&_ts=1788349703",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:36:55.425Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 600
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 412
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 412
+    }
+  ]
+}

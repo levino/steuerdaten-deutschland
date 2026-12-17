@@ -1,0 +1,265 @@
+{
+  "gemeinde": {
+    "ags": "03159010",
+    "name": "Duderstadt",
+    "landkreis": "Göttingen"
+  },
+  "websites": [
+    "https://www.duderstadt.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03159010",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2014,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.duderstadt.de/seiten/haushalt/2016/downloads/2016---vorbericht.pdf",
+          "abgerufen": "2026-12-17T12:39:29.252Z",
+          "sha256": "a5732659111fc8461bfce59752b3d86be2b18f357cac21bb21240a3b8cedfd04",
+          "mime": "application/pdf",
+          "bytes": 992544,
+          "archivpfad": "archiv/a5/a5732659111fc8461bfce59752b3d86be2b18f357cac21bb21240a3b8cedfd04.pdf"
+        },
+        "seite": 14,
+        "zitat": "Gewerbesteuern von 360%",
+        "jahresangabe": "HAUSHALTSJAHRES 2014"
+      }
+    },
+    {
+      "ags": "03159010",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.duderstadt.de/downloads/datei/MGVjNzI5M2M1ODk5MDhiOTFXTHpRbWgvcnZFbGk3ZHlGcTk2YkpRT1ZpcWgrTGpNbDNMWXFwaEJzakQ4V3VjTUh5QTdaalNqMWV0RXNrbjByRU1nVlFqVSt1UXBrbzdnYW1JakcvTVVDbjdTSnVXV1hzZ2lybFg4NXVxc0hBZUEreVBwZElWT2h6bnI0TkpT",
+          "abgerufen": "2026-12-17T12:39:24.529Z",
+          "sha256": "257ba0ea334620088dcd29868564aad2737e7dc71975663ddb7671db879b7c5a",
+          "mime": "application/pdf",
+          "bytes": 11994448,
+          "archivpfad": "archiv/18/189d107bd6734a7b7527820cd1357c32841a44a3a822f400ea42ee8f30308909.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "189d107bd6734a7b7527820cd1357c32841a44a3a822f400ea42ee8f30308909"
+          }
+        },
+        "seite": 7,
+        "zitat": "Gewerbesteuer 420 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03159010",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2014,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.duderstadt.de/seiten/haushalt/2016/downloads/2016---vorbericht.pdf",
+          "abgerufen": "2026-12-17T12:39:29.252Z",
+          "sha256": "a5732659111fc8461bfce59752b3d86be2b18f357cac21bb21240a3b8cedfd04",
+          "mime": "application/pdf",
+          "bytes": 992544,
+          "archivpfad": "archiv/a5/a5732659111fc8461bfce59752b3d86be2b18f357cac21bb21240a3b8cedfd04.pdf"
+        },
+        "seite": 34,
+        "zitat": "Grundsteuer A Anhebung des 24.400 24.400 24.400 24.400 24.400 24.400 Hebesatzes (ggf. zum 01.01.2014 von derzeit 360 %",
+        "jahresangabe": "zum 01.01.2014"
+      }
+    },
+    {
+      "ags": "03159010",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 415,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.duderstadt.de/downloads/datei/MGVjNzI5M2M1ODk5MDhiOTFXTHpRbWgvcnZFbGk3ZHlGcTk2YkpRT1ZpcWgrTGpNbDNMWXFwaEJzakQ4V3VjTUh5QTdaalNqMWV0RXNrbjByRU1nVlFqVSt1UXBrbzdnYW1JakcvTVVDbjdTSnVXV1hzZ2lybFg4NXVxc0hBZUEreVBwZElWT2h6bnI0TkpT",
+          "abgerufen": "2026-12-17T12:39:24.529Z",
+          "sha256": "257ba0ea334620088dcd29868564aad2737e7dc71975663ddb7671db879b7c5a",
+          "mime": "application/pdf",
+          "bytes": 11994448,
+          "archivpfad": "archiv/18/189d107bd6734a7b7527820cd1357c32841a44a3a822f400ea42ee8f30308909.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "189d107bd6734a7b7527820cd1357c32841a44a3a822f400ea42ee8f30308909"
+          }
+        },
+        "seite": 7,
+        "zitat": "Grundsteuer A) 415 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03159010",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2014,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.duderstadt.de/seiten/haushalt/2016/downloads/2016---vorbericht.pdf",
+          "abgerufen": "2026-12-17T12:39:29.252Z",
+          "sha256": "a5732659111fc8461bfce59752b3d86be2b18f357cac21bb21240a3b8cedfd04",
+          "mime": "application/pdf",
+          "bytes": 992544,
+          "archivpfad": "archiv/a5/a5732659111fc8461bfce59752b3d86be2b18f357cac21bb21240a3b8cedfd04.pdf"
+        },
+        "seite": 34,
+        "zitat": "Grundsteuer B Anhebung des 248.700 248.700 248.700 248.700 248.700 248.700 Hebesatzes (ggf. zum 01.01.2014 von derzeit 380 %",
+        "jahresangabe": "zum 01.01.2014"
+      }
+    },
+    {
+      "ags": "03159010",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 415,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.duderstadt.de/downloads/datei/MGVjNzI5M2M1ODk5MDhiOTFXTHpRbWgvcnZFbGk3ZHlGcTk2YkpRT1ZpcWgrTGpNbDNMWXFwaEJzakQ4V3VjTUh5QTdaalNqMWV0RXNrbjByRU1nVlFqVSt1UXBrbzdnYW1JakcvTVVDbjdTSnVXV1hzZ2lybFg4NXVxc0hBZUEreVBwZElWT2h6bnI0TkpT",
+          "abgerufen": "2026-12-17T12:39:24.529Z",
+          "sha256": "257ba0ea334620088dcd29868564aad2737e7dc71975663ddb7671db879b7c5a",
+          "mime": "application/pdf",
+          "bytes": 11994448,
+          "archivpfad": "archiv/18/189d107bd6734a7b7527820cd1357c32841a44a3a822f400ea42ee8f30308909.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "189d107bd6734a7b7527820cd1357c32841a44a3a822f400ea42ee8f30308909"
+          }
+        },
+        "seite": 7,
+        "zitat": "(Grundsteuer B) 415 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.duderstadt.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.duderstadt.de/seiten/haushalt/2016/downloads/2016---haushaltssatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.duderstadt.de/seiten/haushalt/2017/downloads/2017-haushaltssatzung.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.duderstadt.de/seiten/haushalt/2016/downloads/thh-01.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.duderstadt.de/seiten/haushalt/2016/downloads/produktkontenuebersicht-thh-01.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.duderstadt.de/seiten/haushalt/2017/downloads/thh-1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.duderstadt.de/seiten/haushalt/2017/downloads/produktkontenuebersicht-th-1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.duderstadt.de/downloads/datei/MGVjNzI5M2M1ODk5MDhiOTFXTHpRbWgvcnZFbGk3ZHlGcTk2YkpRT1ZpcWgrTGpNbDNMWXFwaEJzakQ4V3VjTUh5QTdaalNqMWV0RXNrbjByRU1nVlFqVSt1UXBrbzdnYW1JakcvTVVDbjdTSnVXV1hzZ2lybFg4NXVxc0hBZUEreVBwZElWT2h6bnI0TkpT",
+      "ergebnis": "Regel: GrSt B 2023: 415"
+    },
+    {
+      "url": "https://www.duderstadt.de/seiten/haushalt/2016/downloads/2016---vorbericht.pdf",
+      "ergebnis": "Regel: GrSt B 2014: 380"
+    },
+    {
+      "url": "https://www.duderstadt.de/seiten/haushalt/2016/downloads/2016---ortsratsmittel-aufteilung-nach-einwohne.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.duderstadt.de/seiten/haushalt/2016/downloads/2016---ortsratsmittel-konten-u--buchungsstelle.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.duderstadt.de/seiten/haushalt/2016/downloads/2016---budgetierungsregelungen.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.duderstadt.de/seiten/haushalt/2016/downloads/2016---budgetierungsregelungen-anlage-1.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.duderstadt.de/seiten/haushalt/2016/downloads/2016---budgetierungsregelungen-anlage-2.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.duderstadt.de/seiten/haushalt/2016/downloads/2016---budgetierungsregelungen-anlage-3.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.duderstadt.de/seiten/haushalt/2016/downloads/2016---budgetierungsregelungen-anlage-4.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:39:31.616Z",
+  "abgleich": [
+    {
+      "jahr": 2014,
+      "status": "neu",
+      "gefunden": 380
+    },
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 415
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 415
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 340
+    }
+  ]
+}

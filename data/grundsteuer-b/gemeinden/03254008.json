@@ -12,7 +12,7 @@
   "protokoll": [
     {
       "url": "https://www.bockenem.de/",
-      "ergebnis": "20 PDF-Kandidaten"
+      "ergebnis": "15 PDF-Kandidaten"
     },
     {
       "url": "http://ratsinfo.bockenem.de/fileadmin/user_upload/Nachtragshaushaltssatzung_2025_der_Stadt_Bockenem.pdf",
@@ -73,30 +73,35 @@
     {
       "url": "http://www.bockenem.de/bockenem/fileadmin/user_upload/5_Bekanntmachung_Ergebnis_-_Ortsratswahl_Bornum_am_Harz_-_Stadt_Bockenem.pdf",
       "ergebnis": "übersprungen (200 text/html)"
-    },
-    {
-      "url": "http://www.bockenem.de/bockenem/fileadmin/user_upload/6_Bekanntmachung_Ergebnis_-_Ortsratswahl_Koenigsdahlum_-_Stadt_Bockenem.pdf",
-      "ergebnis": "übersprungen (200 text/html)"
-    },
-    {
-      "url": "http://www.bockenem.de/bockenem/fileadmin/user_upload/7_Bekanntmachung_Ergebnis_-_Ortsratswahl_Mahlum_-_Stadt_Bockenem.pdf",
-      "ergebnis": "übersprungen (200 text/html)"
-    },
-    {
-      "url": "http://www.bockenem.de/bockenem/fileadmin/user_upload/8_Bekanntmachung_Ergebnis_-_Ortsratswahl_Nette_-_Stadt_Bockenem.pdf",
-      "ergebnis": "übersprungen (200 text/html)"
-    },
-    {
-      "url": "http://www.bockenem.de/bockenem/fileadmin/user_upload/9_Bekanntmachung_Ergebnis_-_Ortsratswahl_Schlewecke_-_Stadt_Bockenem.pdf",
-      "ergebnis": "übersprungen (200 text/html)"
-    },
-    {
-      "url": "http://www.bockenem.de/bockenem/fileadmin/user_upload/10_Bekanntmachung_Ergebnis_-_Ortsratswahl_Volkersheim_-_Stadt_Bockenem.pdf",
-      "ergebnis": "übersprungen (200 text/html)"
     }
   ],
-  "lauf": "2026-12-17T12:15:35.201Z",
+  "lauf": "2026-12-17T12:45:35.211Z",
   "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 370
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
     {
       "jahr": 2023,
       "status": "unbelegt",
@@ -109,11 +114,6 @@
     },
     {
       "jahr": 2025,
-      "status": "unbelegt",
-      "erwartet": 350
-    },
-    {
-      "jahr": 2026,
       "status": "unbelegt",
       "erwartet": 350
     }

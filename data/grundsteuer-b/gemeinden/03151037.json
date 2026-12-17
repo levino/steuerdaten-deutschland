@@ -1,0 +1,144 @@
+{
+  "gemeinde": {
+    "ags": "03151037",
+    "name": "Wasbüttel",
+    "landkreis": "Gifhorn"
+  },
+  "websites": [
+    "http://www.isenbuettel.de/",
+    "https://www.wasbuettel.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03151037",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 385,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.isenbuettel.de/PDF/Haushalt_2026.PDF?ObjSvrID=4131&ObjID=1091&ObjLa=1&Ext=PDF&WTR=1&_ts=1790790535",
+          "abgerufen": "2026-12-17T12:35:33.739Z",
+          "sha256": "76dc211702665948ae820dcf3755054d21077e469d2bb6890a82bc437dae644c",
+          "mime": "application/pdf",
+          "bytes": 1770781,
+          "archivpfad": "archiv/76/76dc211702665948ae820dcf3755054d21077e469d2bb6890a82bc437dae644c.pdf"
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 385 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.isenbuettel.de/",
+      "ergebnis": "11 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.wasbuettel.de/",
+      "ergebnis": "2 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Benutzungs_und_Geb%C3%BChrensatzung_Alte_Schule.PDF?ObjSvrID=4131&ObjID=236&ObjLa=1&Ext=PDF&WTR=1&_ts=1785316768",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Gesch%C3%A4ftsordnung_Gemeinde_Wasb%C3%BCttel.PDF?ObjSvrID=4131&ObjID=228&ObjLa=1&Ext=PDF&WTR=1&_ts=1741973711",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Satzung_%C3%BCber_Aufwands_Verdienstausfall_u_Auslagenentsch%C3%A4digung_Ratsmitglieder_Wasb%C3%BCttel_v_01_01_2002.PDF?ObjSvrID=4131&ObjID=1089&ObjLa=1&Ext=PDF&WTR=1&_ts=1785316938",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Haushalt_2026.PDF?ObjSvrID=4131&ObjID=1091&ObjLa=1&Ext=PDF&WTR=1&_ts=1790790535",
+      "ergebnis": "Regel: GrSt B 2026: 385"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Haushaltsplan_und_satzung_2025.PDF?ObjSvrID=4131&ObjID=114&ObjLa=1&Ext=PDF&WTR=1&_ts=1738149268",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Haushaltsplan_und_satzung_2026.PDF?ObjSvrID=4131&ObjID=861&ObjLa=1&Ext=PDF&WTR=1&_ts=1766162378",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Haushalt_Gemeinde_Calberlah_2026.PDF?ObjSvrID=4131&ObjID=1112&ObjLa=1&Ext=PDF&WTR=1&_ts=1790790701",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Haushaltsplan_Isenb%C3%BCttel_2026.PDF?ObjSvrID=4131&ObjID=1039&ObjLa=1&Ext=PDF&WTR=1&_ts=1777405279",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Haushalt_Ribbesb%C3%BCttel_2026.PDF?ObjSvrID=4131&ObjID=1040&ObjLa=1&Ext=PDF&WTR=1&_ts=1777405260",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Hundesteuersatzung.PDF?ObjSvrID=4131&ObjID=231&ObjLa=1&Ext=PDF&WTR=1&_ts=1741973807",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.isenbuettel.de/PDF/Vergn%C3%BCgungssteuersatzung.PDF?ObjSvrID=4131&ObjID=235&ObjLa=1&Ext=PDF&WTR=1&_ts=1741974078",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wasbuettel.de/images/stories/Gemeindeverwaltung/AlteSchule/2024-08-20_-_Allgemeine_Informationen_Trauungen_Alte_Schule_Wasb%C3%BCttel.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.wasbuettel.de/images/stories/Gemeindeverwaltung/Ausleihen-ohne-Raumbuchung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:35:40.095Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 385
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 385
+    }
+  ]
+}

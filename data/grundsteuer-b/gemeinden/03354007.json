@@ -1,0 +1,193 @@
+{
+  "gemeinde": {
+    "ags": "03354007",
+    "name": "Gorleben",
+    "landkreis": "Lüchow-Dannenberg"
+  },
+  "websites": [
+    "http://www.gartow.de/",
+    "https://www.gorleben.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03354007",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gartow.de/downloads/datei/NjRhYTkxM2ZjNmVjMDY1MU5zdld4eTZQWEdiTGFZY1FWdkloYzFQQ3M4VklYMDlzSC8ydXVKTHM3SldGM3QxcEVEelNEckkxTnhoVmYrZzNiUSs0eFlZSk1pWHZRYmY4dkd2SzRleSt3Z05LRWpKdnIxV0RFMlVXK3U2cjBTOHpHYVp1VWlZY1JHZmFqRUMyN255NGwvYWNIaFFIWjRQWnNjOG8xZz09",
+          "abgerufen": "2026-12-17T12:51:27.296Z",
+          "sha256": "3424e76b52e627722e879037526e3d4850d12ee5d59692e5c634c3e480755b0c",
+          "mime": "application/pdf",
+          "bytes": 12635631,
+          "archivpfad": "archiv/96/96bae8b92329216ab322172c3c7bab5096721749f1369791d05ff5dc6088fb51.pdf",
+          "auszug": {
+            "seiten": [
+              2
+            ],
+            "sha256": "96bae8b92329216ab322172c3c7bab5096721749f1369791d05ff5dc6088fb51"
+          }
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 360 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03354007",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gartow.de/downloads/datei/NjRhYTkxM2ZjNmVjMDY1MU5zdld4eTZQWEdiTGFZY1FWdkloYzFQQ3M4VklYMDlzSC8ydXVKTHM3SldGM3QxcEVEelNEckkxTnhoVmYrZzNiUSs0eFlZSk1pWHZRYmY4dkd2SzRleSt3Z05LRWpKdnIxV0RFMlVXK3U2cjBTOHpHYVp1VWlZY1JHZmFqRUMyN255NGwvYWNIaFFIWjRQWnNjOG8xZz09",
+          "abgerufen": "2026-12-17T12:51:27.296Z",
+          "sha256": "3424e76b52e627722e879037526e3d4850d12ee5d59692e5c634c3e480755b0c",
+          "mime": "application/pdf",
+          "bytes": 12635631,
+          "archivpfad": "archiv/96/96bae8b92329216ab322172c3c7bab5096721749f1369791d05ff5dc6088fb51.pdf",
+          "auszug": {
+            "seiten": [
+              2
+            ],
+            "sha256": "96bae8b92329216ab322172c3c7bab5096721749f1369791d05ff5dc6088fb51"
+          }
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 300 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03354007",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 250,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gartow.de/downloads/datei/NjRhYTkxM2ZjNmVjMDY1MU5zdld4eTZQWEdiTGFZY1FWdkloYzFQQ3M4VklYMDlzSC8ydXVKTHM3SldGM3QxcEVEelNEckkxTnhoVmYrZzNiUSs0eFlZSk1pWHZRYmY4dkd2SzRleSt3Z05LRWpKdnIxV0RFMlVXK3U2cjBTOHpHYVp1VWlZY1JHZmFqRUMyN255NGwvYWNIaFFIWjRQWnNjOG8xZz09",
+          "abgerufen": "2026-12-17T12:51:27.296Z",
+          "sha256": "3424e76b52e627722e879037526e3d4850d12ee5d59692e5c634c3e480755b0c",
+          "mime": "application/pdf",
+          "bytes": 12635631,
+          "archivpfad": "archiv/96/96bae8b92329216ab322172c3c7bab5096721749f1369791d05ff5dc6088fb51.pdf",
+          "auszug": {
+            "seiten": [
+              2
+            ],
+            "sha256": "96bae8b92329216ab322172c3c7bab5096721749f1369791d05ff5dc6088fb51"
+          }
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 250 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.gartow.de/",
+      "ergebnis": "10 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.gorleben.de/",
+      "ergebnis": "2 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.gartow.de/downloads/datei/NWRmYmRjYjczMTlkOTdiNkpaS3VXRTNJYU9mbzJGVGJ4SnVKUmp0L3YyWk4rTE5kaHNmQlJIVTRtMGlDUFRuT1RlcjJJMXBaNU56U2xxMlpEUHZYaFBxNktRODVRMEVNTnNSSFJZaDB1ZmR3M3BwSkNzb3FVOWw1a25Wd1RoaVBJVmVkZC9WckNiamNvc1Ri",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gartow.de/downloads/datei/NjRhYTkxM2ZjNmVjMDY1MU5zdld4eTZQWEdiTGFZY1FWdkloYzFQQ3M4VklYMDlzSC8ydXVKTHM3SldGM3QxcEVEelNEckkxTnhoVmYrZzNiUSs0eFlZSk1pWHZRYmY4dkd2SzRleSt3Z05LRWpKdnIxV0RFMlVXK3U2cjBTOHpHYVp1VWlZY1JHZmFqRUMyN255NGwvYWNIaFFIWjRQWnNjOG8xZz09",
+      "ergebnis": "Regel: GrSt B 2024: 250"
+    },
+    {
+      "url": "https://www.gartow.de/downloads/datei/ZDgwMWE1MGFhYmFhMGIxYkQvVVhIOWphYmo4YWZ0TjVTQzQxNlcvcFlQTnlVWHVYbDZabytHSkZvc1I3T1RTM2ZrdzZqVzdLMUlzTTJPQVBVNHdhVjZWOThjaXQwZkIxYmRPTFNZM0sxdlYvZG43amJ4aFhEQVBUU0s0NGt5R3JKK1hXZEZNengwYU9kcDBYZC9EdW1XcnRnY0twYlcvdU52dWhxdz09",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gartow.de/downloads/datei/NzUzNjRhYzg5MzRlMTI0OXBCQmRvdHd3VFRzMHNvbkNZdGM3VWVUZUxqUmVLWitRRGF1YVlDc3QyMzV2QllIV2paalg3UlpLM3lYV3R1Vmd6a2RDenN4QjRONnJFRU9hV2V4QTRLbWRPd2hRNGxJYTU0RUl4SS9XTE9xV3VoYmgvV29CVEdVTUp6dzUyT0kyRWNmOWhvekJXNUsyaVlRYkJzM3JzWERqRWl2T2orZ1UyVzB0aVhPWk82bz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gartow.de/downloads/datei/YTQ5MmVlNzAwODQ3OWI4NkhRZHIwaWlvRGY5dTNyMlI4QmhSelQ5OHNMdUtlSG1xck1OOUJ4NnZwdEFJYWtTWFJyQTlLa3ZDbUJQcWREZlU4RG5ST0lnNUsxU29qaGZ0WU9WL29OQzl2TEFKRWpLV0trTVU5aHNTRE1vNEZqdDIwNjY2SG9zQm91MUp5d1VtckFoSEc1WTNOUzVlMWRoNExYK1RiNEVjTmVMTlZqQ08rZDJla3NKaU5NdGlNWHl0QnNDMFJFakxEaXZ4dktYUA",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gorleben.de/_files/ugd/b2fb58_a07063c8ad1542929f9d789c80421c0e.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gorleben.de/_files/ugd/b2fb58_0ae5ec36359c47978f5acf835bf82252.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gartow.de/downloads/datei/MTg4YmU4YmM2YjMwNWEyN3Q1K1hpb29wbkFtbXdlYUdFTzJRaEVEUTU5NzhwZGdVYSsxUUwrT2htOW9qUmxDN1BReHhFN0V6N2ppTzhPUHNjS2Z0Zml1ZkJuOFJ1aWM5VTRHQS9OUGYyU1BUQituRGpYaGlTT2M2UUcza01HZ0hQczN4aHFQTHh3UnpSUndMYTRNR1NrRHlXaWJ2cmhOK2ZxWDVsNW9RUldmeTJLQStXK1ZNTldIekhzYkpNbnoyVUxDL09pMlc0a3RabG5XSE5EanRJNzc4bzZWaWk2Vk91TlBMTVVqVkF3SUNmdUNlRk44UUxid0ZBTlU9",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.gartow.de/downloads/datei/YjZlNGZhODUzOTcwODljM2xFRHpueDdFV3pIc3pwWHVkSmtLOTh2MnZuTmJrQXkzcDBHWHdyRi9MZXg4aWljOHROckpPdURTTVBQQStsNFdzR25lalphZXE2U0duOUtkcllPQm1WbW4xbWtza0NTb2xXUDlHakJYTzBDSzRXRC9GOWg2U29nRkFoY2JBWTV4Z0JkbzY5UHc2YXJHYTB3VFBpTjY3cGZ6VWNvVjg5ZUk4NlQrMHUzeWgrZz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gartow.de/downloads/datei/YjMwYmU4ZGNlMjFlNGM4YVJuZHhUeU1lSktMem44MUt5Sy9iUG5FUWs4OS8vVDJWZmc3MFVScmsrUG8wMFRYTVp3bjNJM1NqQkJzMElOWG81dVRkNFQwTUJvalpYYnh0b3dRVnplNnVGYmduTFZibHV1RHp3a1lhT1JmQ2lYaUozL1cxOGR0MkVHVW5jSStjSWwzY0JMWDNxZ0FyMDFHUXR6dEE5RWRhMDBTNTBJTmRkODhRWkhQeGpHOTgwOHlpcmQ3bG93ZFlWU1FOTlEzd2NzditGUk1pSzI0OXdTK1A0bi85QVE9PQ",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.gartow.de/downloads/datei/YzU3YTc0NjI2NWEyOTdhZlduQlFoOGptaDlZK2daSnhzUlN0L3ljamwraVV1Q2MwQU5pSkdGTmt6Uys2WnM2WHlRVTZPa2JUNnB0T1N5Z1c1ZW12ZTF5NlpvQndxcVBUR2NmWUI1STNyUHhrdEdKN1Z0ZENvakZoQ3cyNWd2d3dQdHI5ZE9rdC9KQ2c0cmJIMHVjN0FoM05vcTFYZUZxeXJHQ0xHaVV1RmNPRW00YVZqc0FXbER4THZqWkszNVZJVFN1b0JuRkZ5TUJLaUowOE5iTENIUWRlbFVqSXJyeDdVa3lYMW1WM3pnWTFHVTdqRjR2RlprRzZZNUE9",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.gartow.de/downloads/datei/Y2NhNzA1OTEwOTg3YTUwMm80cHNnMzlqR0pDejQrdXF6S1hYVG1NaUNMVGFxVmlIczVOTkdjM3NZYlVFUytlb2UyY29NTy80MWEyTjN0VkF6aWZvelJCRnZicUdQTUpSYlVidEdJUUkrK21JZDh3WE1EVDhLeFowdWw4Ri9aTnlTTWlXZ0JoeDNqVEhhb3drMWRwNCsyZmJmUjkxSWI2VTNrQk44MzBobFRQUHdOWi85WmNKS01YNm5iSmEyUEZnTDFjbERvWStPYVB0aXFIQ2tWbCsvR0QzM1ZJUkV1b1QrMklhYkE9PQ",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:51:44.289Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 250
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 250
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 250
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 250
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 250
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 250
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 250
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 120
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "gemeinde": {
+    "ags": "03241012",
+    "name": "Neustadt am Rübenberge",
+    "landkreis": "Region Hannover"
+  },
+  "websites": [
+    "https://www.neustadt-a-rbge.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03241012",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2021,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/jahresabschlussbericht-2021.pdf?cid=23n1",
+          "abgerufen": "2026-12-17T12:42:11.796Z",
+          "sha256": "ed189e023fb4aaa044c307839ecd11f2da625350f8afd6f8940c231ef1e6accd",
+          "mime": "application/pdf",
+          "bytes": 35080497,
+          "archivpfad": "archiv/74/74427fc85135e0505c397b620863ae789196fb742d2f71fd4f0496a205fa9403.pdf",
+          "auszug": {
+            "seiten": [
+              140
+            ],
+            "sha256": "74427fc85135e0505c397b620863ae789196fb742d2f71fd4f0496a205fa9403"
+          }
+        },
+        "seite": 140,
+        "zitat": "Gewerbesteuer 430 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03241012",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2022,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/jahresabschlussbericht-2022.pdf?cid=2jbp",
+          "abgerufen": "2026-12-17T12:42:17.268Z",
+          "sha256": "bce541c88f6f7b4ec06e351b0dce7556b09280cce6babf6e063328751c2ea244",
+          "mime": "application/pdf",
+          "bytes": 4422649,
+          "archivpfad": "archiv/f9/f9e90e12e647259afe6b84f8889f8782d59076b3f7568d262816765da05806b3.pdf",
+          "auszug": {
+            "seiten": [
+              141
+            ],
+            "sha256": "f9e90e12e647259afe6b84f8889f8782d59076b3f7568d262816765da05806b3"
+          }
+        },
+        "seite": 141,
+        "zitat": "Gewerbesteuer 430 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03241012",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/haushaltsplan-2025-haushaltssatzung-und-anlagen-neu.pdf?cid=2cak",
+          "abgerufen": "2026-12-17T12:41:57.760Z",
+          "sha256": "b7fad9de7a410d77cbf8018b03fc9a3047d5b849bfee5d055a5de0c7c9d69014",
+          "mime": "application/pdf",
+          "bytes": 6885421,
+          "archivpfad": "archiv/e1/e12c341701e31c01ee59367589f5675f46529d1696ddaecea1266b80f6c1099f.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "e12c341701e31c01ee59367589f5675f46529d1696ddaecea1266b80f6c1099f"
+          }
+        },
+        "seite": 7,
+        "zitat": "Gewerbesteuer 460 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03241012",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/haushaltsplan-2026-satzung-und-anlagen.pdf?cid=2i6j",
+          "abgerufen": "2026-12-17T12:42:00.001Z",
+          "sha256": "f20d310544811e89207fdb83bae991eff5bfc7774a69ed4feeca72ebe660cb4b",
+          "mime": "application/pdf",
+          "bytes": 8600848,
+          "archivpfad": "archiv/44/44b9111df12be8b546bface884aa08111c80f41ff236b4cd4e70ec25b03bf918.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "44b9111df12be8b546bface884aa08111c80f41ff236b4cd4e70ec25b03bf918"
+          }
+        },
+        "seite": 7,
+        "zitat": "Gewerbesteuer 460 V. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03241012",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2021,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/jahresabschlussbericht-2021.pdf?cid=23n1",
+          "abgerufen": "2026-12-17T12:42:11.796Z",
+          "sha256": "ed189e023fb4aaa044c307839ecd11f2da625350f8afd6f8940c231ef1e6accd",
+          "mime": "application/pdf",
+          "bytes": 35080497,
+          "archivpfad": "archiv/74/74427fc85135e0505c397b620863ae789196fb742d2f71fd4f0496a205fa9403.pdf",
+          "auszug": {
+            "seiten": [
+              140
+            ],
+            "sha256": "74427fc85135e0505c397b620863ae789196fb742d2f71fd4f0496a205fa9403"
+          }
+        },
+        "seite": 140,
+        "zitat": "Grundsteuer A) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03241012",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2022,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/jahresabschlussbericht-2022.pdf?cid=2jbp",
+          "abgerufen": "2026-12-17T12:42:17.268Z",
+          "sha256": "bce541c88f6f7b4ec06e351b0dce7556b09280cce6babf6e063328751c2ea244",
+          "mime": "application/pdf",
+          "bytes": 4422649,
+          "archivpfad": "archiv/f9/f9e90e12e647259afe6b84f8889f8782d59076b3f7568d262816765da05806b3.pdf",
+          "auszug": {
+            "seiten": [
+              141
+            ],
+            "sha256": "f9e90e12e647259afe6b84f8889f8782d59076b3f7568d262816765da05806b3"
+          }
+        },
+        "seite": 141,
+        "zitat": "Grundsteuer A) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03241012",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 540,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/haushaltsplan-2025-haushaltssatzung-und-anlagen-neu.pdf?cid=2cak",
+          "abgerufen": "2026-12-17T12:41:57.760Z",
+          "sha256": "b7fad9de7a410d77cbf8018b03fc9a3047d5b849bfee5d055a5de0c7c9d69014",
+          "mime": "application/pdf",
+          "bytes": 6885421,
+          "archivpfad": "archiv/e1/e12c341701e31c01ee59367589f5675f46529d1696ddaecea1266b80f6c1099f.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "e12c341701e31c01ee59367589f5675f46529d1696ddaecea1266b80f6c1099f"
+          }
+        },
+        "seite": 7,
+        "zitat": "Grundsteuer A) 540 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03241012",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 540,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/haushaltsplan-2026-satzung-und-anlagen.pdf?cid=2i6j",
+          "abgerufen": "2026-12-17T12:42:00.001Z",
+          "sha256": "f20d310544811e89207fdb83bae991eff5bfc7774a69ed4feeca72ebe660cb4b",
+          "mime": "application/pdf",
+          "bytes": 8600848,
+          "archivpfad": "archiv/44/44b9111df12be8b546bface884aa08111c80f41ff236b4cd4e70ec25b03bf918.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "44b9111df12be8b546bface884aa08111c80f41ff236b4cd4e70ec25b03bf918"
+          }
+        },
+        "seite": 7,
+        "zitat": "Grundsteuer A) 540 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03241012",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2021,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/jahresabschlussbericht-2021.pdf?cid=23n1",
+          "abgerufen": "2026-12-17T12:42:11.796Z",
+          "sha256": "ed189e023fb4aaa044c307839ecd11f2da625350f8afd6f8940c231ef1e6accd",
+          "mime": "application/pdf",
+          "bytes": 35080497,
+          "archivpfad": "archiv/74/74427fc85135e0505c397b620863ae789196fb742d2f71fd4f0496a205fa9403.pdf",
+          "auszug": {
+            "seiten": [
+              140
+            ],
+            "sha256": "74427fc85135e0505c397b620863ae789196fb742d2f71fd4f0496a205fa9403"
+          }
+        },
+        "seite": 140,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2021"
+      }
+    },
+    {
+      "ags": "03241012",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2022,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/jahresabschlussbericht-2022.pdf?cid=2jbp",
+          "abgerufen": "2026-12-17T12:42:17.268Z",
+          "sha256": "bce541c88f6f7b4ec06e351b0dce7556b09280cce6babf6e063328751c2ea244",
+          "mime": "application/pdf",
+          "bytes": 4422649,
+          "archivpfad": "archiv/f9/f9e90e12e647259afe6b84f8889f8782d59076b3f7568d262816765da05806b3.pdf",
+          "auszug": {
+            "seiten": [
+              141
+            ],
+            "sha256": "f9e90e12e647259afe6b84f8889f8782d59076b3f7568d262816765da05806b3"
+          }
+        },
+        "seite": 141,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2022"
+      }
+    },
+    {
+      "ags": "03241012",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 435,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/haushaltsplan-2025-haushaltssatzung-und-anlagen-neu.pdf?cid=2cak",
+          "abgerufen": "2026-12-17T12:41:57.760Z",
+          "sha256": "b7fad9de7a410d77cbf8018b03fc9a3047d5b849bfee5d055a5de0c7c9d69014",
+          "mime": "application/pdf",
+          "bytes": 6885421,
+          "archivpfad": "archiv/e1/e12c341701e31c01ee59367589f5675f46529d1696ddaecea1266b80f6c1099f.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "e12c341701e31c01ee59367589f5675f46529d1696ddaecea1266b80f6c1099f"
+          }
+        },
+        "seite": 7,
+        "zitat": "(Grundsteuer B) 435 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03241012",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 435,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/haushaltsplan-2026-satzung-und-anlagen.pdf?cid=2i6j",
+          "abgerufen": "2026-12-17T12:42:00.001Z",
+          "sha256": "f20d310544811e89207fdb83bae991eff5bfc7774a69ed4feeca72ebe660cb4b",
+          "mime": "application/pdf",
+          "bytes": 8600848,
+          "archivpfad": "archiv/44/44b9111df12be8b546bface884aa08111c80f41ff236b4cd4e70ec25b03bf918.pdf",
+          "auszug": {
+            "seiten": [
+              7
+            ],
+            "sha256": "44b9111df12be8b546bface884aa08111c80f41ff236b4cd4e70ec25b03bf918"
+          }
+        },
+        "seite": 7,
+        "zitat": "(Grundsteuer B) 435 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.neustadt-a-rbge.de/",
+      "ergebnis": "11 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/haushaltsplan-2025-haushaltssatzung-und-anlagen-neu.pdf?cid=2cak",
+      "ergebnis": "Regel: GrSt B 2025: 435"
+    },
+    {
+      "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/haushaltsplan-2026-satzung-und-anlagen.pdf?cid=2i6j",
+      "ergebnis": "Regel: GrSt B 2026: 435"
+    },
+    {
+      "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/staedt-unternehmensbeteiligung/uebersicht-ueber-die-beteiligungen-der-stadt-neustadt-a.-rbge.-stand-30.06.2026.pdf?cid=2jbm",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/staedt-unternehmensbeteiligung/beteiligungsbericht-stand-30.06.2026.pdf?cid=2jrm",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/haushaltsplan-2025-ergebnis-finanz-und-investitionsplan-neu.pdf?cid=2cab",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/haushaltsplan-2026-ergebnis-finanz-und-investitionsplan.pdf?cid=2i6m",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/haushaltsplan-2026-1.-nachtrag.pdf?cid=2i6y",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/steuern-gebuehren/sepa-lastschriftmandat.pdf?cid=1ue1",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/jahresabschlussbericht-2020.pdf?cid=1p1m",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/jahresabschlussbericht-2021.pdf?cid=23n1",
+      "ergebnis": "Regel: GrSt B 2021: 440"
+    },
+    {
+      "url": "https://www.neustadt-a-rbge.de/rathaus/haushalt-finanzen/haushaltsplaene-und-jahresabschluesse/jahresabschlussbericht-2022.pdf?cid=2jbp",
+      "ergebnis": "Regel: GrSt B 2022: 440"
+    }
+  ],
+  "lauf": "2026-12-17T12:42:18.981Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2021,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2022,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 540
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 540
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 435
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 435
+    }
+  ]
+}

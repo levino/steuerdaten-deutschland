@@ -1,0 +1,187 @@
+{
+  "gemeinde": {
+    "ags": "03354024",
+    "name": "Waddeweitz",
+    "landkreis": "Lüchow-Dannenberg"
+  },
+  "websites": [
+    "http://www.luechow-wendland.de/",
+    "http://www.waddeweitz.de"
+  ],
+  "belege": [
+    {
+      "ags": "03354024",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.waddeweitz.de/files/Protokoll11062025.pdf",
+          "abgerufen": "2026-12-17T12:53:11.817Z",
+          "sha256": "1f73a9a423064ed77e7e5e5c3e8dfeeec6bf7479b9b5c7bbab65de2d6ee62539",
+          "mime": "application/pdf",
+          "bytes": 95479,
+          "archivpfad": "archiv/1f/1f73a9a423064ed77e7e5e5c3e8dfeeec6bf7479b9b5c7bbab65de2d6ee62539.pdf"
+        },
+        "seite": 8,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    },
+    {
+      "ags": "03354024",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 520,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.waddeweitz.de/files/Protokoll11062025.pdf",
+          "abgerufen": "2026-12-17T12:53:11.817Z",
+          "sha256": "1f73a9a423064ed77e7e5e5c3e8dfeeec6bf7479b9b5c7bbab65de2d6ee62539",
+          "mime": "application/pdf",
+          "bytes": 95479,
+          "archivpfad": "archiv/1f/1f73a9a423064ed77e7e5e5c3e8dfeeec6bf7479b9b5c7bbab65de2d6ee62539.pdf"
+        },
+        "seite": 8,
+        "zitat": "Grundsteuer A) 520 v. H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    },
+    {
+      "ags": "03354024",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 170,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.waddeweitz.de/files/Protokoll11062025.pdf",
+          "abgerufen": "2026-12-17T12:53:11.817Z",
+          "sha256": "1f73a9a423064ed77e7e5e5c3e8dfeeec6bf7479b9b5c7bbab65de2d6ee62539",
+          "mime": "application/pdf",
+          "bytes": 95479,
+          "archivpfad": "archiv/1f/1f73a9a423064ed77e7e5e5c3e8dfeeec6bf7479b9b5c7bbab65de2d6ee62539.pdf"
+        },
+        "seite": 8,
+        "zitat": "(Grundsteuer B) 170 v. H.",
+        "jahresangabe": "Wirkung vom 01.01.2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.luechow-wendland.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.waddeweitz.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.waddeweitz.de/files/2024-Zweitwohnungssteuersatzung-Waddeweitz.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/MGUyOTRjZTI2YTM3Y2NmODZLZVNveEhFTWVnVFNPbTBaTjVmL0J1R2ZSeHpQUklEUW01cTU3dzA4TlBTOWlQWkpPMklYa0hkSUQ3azI5ZnRtZFpoejNnR0dVaUdpYUUwRUl3bndPRlJkK0t6T3Vxak5XNjVvSDBZdFZoM2M5aVNlNVh3K3A2NXhYSDJ3dmE1SUJkYy8wWFc2RWRMYWZQcFNmSm0ydz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.luechow-wendland.de/downloads/datei/NmFlOTRmOGE0NDk5ODUyOWR0aGViSEtRZllHenAzOXRyNlhmZDNRWjdYQ28vRGtCWHpNN1FjL0JDYUpnZmtsTWh0WGF0Mis0UENRTEhuS3RJblZlMFArWlRqbmxEYVhhbFNnSVVpNGR4ckFtdE1GQVhQQ1FLMUZpKzJlYzhWaG9XZW9oOUw3bzQ0cUlLcVl1VWQ2cGZFZUdiRTBXMFpUMmFZSlJVYlljT1UvWEF6Ukg1SnhMT1c3a3JsST0",
+      "ergebnis": "Fehler: The operation was aborted due to timeout"
+    },
+    {
+      "url": "https://www.waddeweitz.de/files/Hundesteuersatzung.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.waddeweitz.de/files/Gebuehrenordnung-01062023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.waddeweitz.de/files/Kukatekonkret2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.waddeweitz.de/files/Einladung-Ratssitzung20260826.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.waddeweitz.de/files/Protokoll-Ratssitzung-20260826.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.waddeweitz.de/files/Protokoll-Ratssitzung20260610.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.waddeweitz.de/files/Einladung-Ratssitzung-04.03.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.waddeweitz.de/files/Einladung-Ratssitzung20251126.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.waddeweitz.de/files/Protokoll26112025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.waddeweitz.de/files/Einladung-Ratssitzung20250913.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.waddeweitz.de/files/Einladung-Ratssitzung20250611.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.waddeweitz.de/files/Protokoll11062025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 170"
+    }
+  ],
+  "lauf": "2026-12-17T12:53:12.020Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 170
+    }
+  ]
+}

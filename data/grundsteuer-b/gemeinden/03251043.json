@@ -1,0 +1,167 @@
+{
+  "gemeinde": {
+    "ags": "03251043",
+    "name": "Varrel",
+    "landkreis": "Diepholz"
+  },
+  "websites": [
+    "http://www.kirchdorf.de/",
+    "https://varrel.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03251043",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 390,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.kirchdorf.de/downloads/datei/MDQ1YWZkODFiYjAwMzNkYnJkVUpYaloycFlkSjBORlphUGw3RkNPeS94RFJrL1hTYXRvbnpOQk5tOWJNMnh0YkUyVUUyZ1ZwU1ArZjNQZkVwa1drSzZCcnNjMWUyVXZuc3oyWkFJcGQvM3d3eW5FVDFaR2w4RzZxWCthaGE4QkttMGtLa3JuZjBqTkpIQ2hLMUFIRVdLRkU4QXNqMVYxMkltbTE1dUZCM1JOcWk3MkNvLzlncDNhbWdKVT0",
+          "abgerufen": "2026-12-17T12:43:55.028Z",
+          "sha256": "9f682ab9c99915a40410533b853ac2e5dfa5211a521dc2789548cbab7e8c91a7",
+          "mime": "application/pdf",
+          "bytes": 6717,
+          "archivpfad": "archiv/9f/9f682ab9c99915a40410533b853ac2e5dfa5211a521dc2789548cbab7e8c91a7.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) auf 390 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03251043",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 174,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.kirchdorf.de/downloads/datei/MDQ1YWZkODFiYjAwMzNkYnJkVUpYaloycFlkSjBORlphUGw3RkNPeS94RFJrL1hTYXRvbnpOQk5tOWJNMnh0YkUyVUUyZ1ZwU1ArZjNQZkVwa1drSzZCcnNjMWUyVXZuc3oyWkFJcGQvM3d3eW5FVDFaR2w4RzZxWCthaGE4QkttMGtLa3JuZjBqTkpIQ2hLMUFIRVdLRkU4QXNqMVYxMkltbTE1dUZCM1JOcWk3MkNvLzlncDNhbWdKVT0",
+          "abgerufen": "2026-12-17T12:43:55.028Z",
+          "sha256": "9f682ab9c99915a40410533b853ac2e5dfa5211a521dc2789548cbab7e8c91a7",
+          "mime": "application/pdf",
+          "bytes": 6717,
+          "archivpfad": "archiv/9f/9f682ab9c99915a40410533b853ac2e5dfa5211a521dc2789548cbab7e8c91a7.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) auf 174 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.kirchdorf.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://varrel.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/MDQ1YWZkODFiYjAwMzNkYnJkVUpYaloycFlkSjBORlphUGw3RkNPeS94RFJrL1hTYXRvbnpOQk5tOWJNMnh0YkUyVUUyZ1ZwU1ArZjNQZkVwa1drSzZCcnNjMWUyVXZuc3oyWkFJcGQvM3d3eW5FVDFaR2w4RzZxWCthaGE4QkttMGtLa3JuZjBqTkpIQ2hLMUFIRVdLRkU4QXNqMVYxMkltbTE1dUZCM1JOcWk3MkNvLzlncDNhbWdKVT0",
+      "ergebnis": "Regel: GrSt B 2025: 174"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/ZGZhODQ0YTJiM2IzYjA0MzByTWpvaWVCZEYyK1Bta3FlL0kyb01QTXhySjVyRTFWdlk4T2duNHd2dm42Qm92bUNpNkVrbmpGNW8xY0llMWtPQjVmcXhhdDZSc0szc1QrTmQvajNWdGxjSWpuOHhMYjRUNWZVdGFvbDhNQVBFb3NZWnJHU0oyUm9hNGNINUNrNEFFMmhtZVVnMTlOM0Frb21IOGZZVDdJZmhhby9USFdTNFlnUWJ2OVNQcmNLRXBhT1ZDKzlxcyszK0xQOGo1THAzL2YrZFA1eUhuK1hTRkhJSllYQmc9PQ",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/M2JkMWUwZTEwNmI1ZDUzOGwyV2pSZFZncHRjRitwKzdLZjdIS3ZOSHBpVkVqZDErRzVWZFdsOFpVNy9yT3lDVmJpRllkNGhpbW1QcVpVcTlVeFl3d1JUdCt5Q0ZFc0twNGJPZXlLekZwbU5tWVE1enZjWHRma0MwTC84TXh4M1grVVZIV2JZZVpiUjgyeDVNV2d0bkkwR2JzeTg0L1BmWWFhUmloaTA3bVkzN2Z1ZUZmV1RNZFBqSnQ2emVLTnlVNTZ1NDR2cnFhTjUxd0R4VA",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/OTM3Y2Q5NjU3YjM4MzU4Y3M1NTgza0l4eW5iSTAvS0Q2WFZlTnBDVXZpOG5sOTFRSVZyU0FPSnMwVFNGc1dGTlJQWjFTdmlTWmprTU1FeEpyckkzT2J6Y2o5L2JIOU9adXBBeFU0YlR3UnhPbXdveTlLZFk4RFJONUI0N1FmemRZdzM2aE5lQVVNUjB6ZU1sVGhUWmZ4ZDBiREpURWxaUGdVeFRGaHNkaXBUUTNmd0pROTlycFhMTVI0RT0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/MTc5N2Q3YTBkYjcxMGIzMEo0UENjSzhtb2U4dW1yMlhIbUFUN255OUtUMzlCQklLT3d4Vy9NNm1OdCtobXNTdE1NUExZdzAwTlFJZEhMSkhkYk1uZjNZZVRDbjJYVUJTSmFNbUk4V2p6eVloRjJ2UlFoNnRnOEp3aFBldjN2RDBJc05BSlBFQkF0djhqTGdveTVUMHRXaGRWZVhhL3VYblVXTDdMK0d3MjJqWXR0eFVyc2ZoaVVxS0d1ST0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/N2U4NGNmYjEwNGNjYTAzNUQrci9ZTXY5MXdUQ2Vzd3dUOERJK0VLdS9lSFdLaVFSUy9pK01LWUFDWXhLa0pmb0d1OSt4aDVmbFJ4ekYweGt0SlNYU1RtMkNqSFUwaE5IalJuU1NJcUdCdjJUZ0pKVVh4WkNYRFhUVHZ3VDlVYjRXeWxrOXgvL0pLZklzWWZuNVpobXBaSkEvV3hQK2NHd1hzSW9GSHZ1RStBeEJGcUE5OHhNSjZlazMrST0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/MWRlMzAzOWVlYmQ0NzY4ZHJRbHRiQmdocjRSSElxdERlSjdpZklUOGNIc3psdjU0OCtWYmhPOStSZ3RNVHpqc0h4NjJqYzVScFRFU3VIc0dqME12Y2hzR0c2elpZd0U2bW9Hd3Zsci9CRFI5Sk8vdThvbG9IYk95MTNWa1ZiMlB1L0VROE44UHNQUWkxNEhQaUZrSE9aOHV4SWQ3TkFDV29XSU0vcnJhMGxjZVRJNU96cGE3NUxTNmJtVT0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/MDNhMjdhNWRlNjU1YTgxN2NPNzJxZHZiQXJtVENNOU9FM055bHY5Y3hjOUYreGFUSVJsQTlyaTVrblUyRWtVdXNIbzQ5S0RmS1k5N0pYQmJSV0tBNnFNTTZOdmJsT2ZhZm9TZHB5Wm4yUmUzNzE4TXg1MjRoMHhkSTBjcmNVeUlBL21nRDRoaTJZYnRXWjJ5aFkzWnVzQW1LRnF1OS9XMjVxQXErQTZYb29pNU9PRnpDdUxqelFua21UVVI4Zm1hTm03YkZFbzJlQXZxOEowTg",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/MTA2MTdlYjM5MWVmZmQ0NzJlUnBGTXJJTFZtSHpRUzJvMm0vbkNkMzk3TG9VQnoyQnpQZkdPaE12M21QcWxSR0lPR1Z2M0hIOWRsUndJcFVOcklTMmdZY1UrTkZpNmZOZWYrN0ZxVXlqNXI2aXl3U1cxNUozMzJOaVVwWUFSanJVVGZ0TlFmTCtYcUJQUHllSUd2YVdRMU05UFV6SXJJWEs5WU5Fdz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/NTc2ODgyYjJiYzRiN2M2NGhlTEVUb3orY3JNQ1pDd3h4cENaTTJKcjcza0NNc2xPVGhRMnFCc2FmRENIMmZiWGplL1lnayt6Y0JpZ2MwTjUwMWZPWHhoL09PTmkxaHF1R3hjdHhQamhmc2R6bUhXVjVxK3NwelczVXRjZVQ0eURNQ1d1VlBPSklpa3IvNUM4VjdhUWFuYThIUktJOVFTN0tSQnE1cGtxZWFSaFh2S2UvOGhyT1ovRlVYWEVNRTRJVkNiVzNQVm9naW4rUVFtSA",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/medien/dokumente/korrekturbogen_zur_grundsteuererklaerung.pdf?20260218105727",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.kirchdorf.de/medien/dokumente/merkblatt_aenderungsanzeige.pdf?20260616083434",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/MGI5ZmFjNWRmYTEwODliODN0WmFrWlhDVWNyOUsxZUh4QTd0cG9wUVVhbHJ0NHF1TUNyR0cyN09NQ29kOVVSMy9PVFN5VnNkWlRYckFvZnlLUHh1Q1U1QmZGRlJ3NDdHeks4SFI5NVZ5ZEtSemFra2tZRHoyVWVJSVNpUXVQSmpxN2wxWFlkazJEODUzOUd4UlZvbDNHL1MzK3BidWRIOUZBSjdXQT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/NTQ4MTUzMmRiNDA2M2NjMlF2UnpkQURreE1tQndMdUdBUlhRMnYxRytGUTNFRlBabjU4aEd3cUFyRStLVk4xTHlmSjdwZ3pWbmhVRi9oRXYrMjNXcXBJdEVxbitvSjF2cTMvN1IxL2VhTHlmOFBrU3pKNWo4MFpTS1VsZ2tLN09RY2dZb1NqT2t4Z3RxSWpCTWg2b0dERFBzek1jejEzbnludEx6QT09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.kirchdorf.de/downloads/datei/NzBjNTNiNzBhNjJiNDg2OENLYWtjMmtobGhrcFV1Vll0aVZkbkx1L1R1eVk5bTVPNWpRWmxMaWIvbXRqQjZJZlRwazV0ZUlEWWtKVE9wZ3daek5XWEE1RkVGVkt1L1dkblRzZHFRcklFUmI1aDU5VVB0clpjK0o4LzZEdkdFelh5M2xhTXNvQnJZbXdIYWFSOHFya2ZEYmV3VHZVZ2k1YTFNZ2FQZXV6b05Oem5LU2Rwamd2S1M5bFgrQT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:44:02.779Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 360
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 174
+    }
+  ]
+}

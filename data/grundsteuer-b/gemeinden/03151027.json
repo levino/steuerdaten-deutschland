@@ -1,0 +1,181 @@
+{
+  "gemeinde": {
+    "ags": "03151027",
+    "name": "Schwülper",
+    "landkreis": "Gifhorn"
+  },
+  "websites": [
+    "http://www.papenteich.de/",
+    "https://www.gemeinde-schwuelper.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03151027",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-schwuelper.de/attachments/article/147/Haushaltsplan%202026%20Schwu%CC%88lper.pdf",
+          "abgerufen": "2026-12-17T12:34:53.288Z",
+          "sha256": "6518a059985d3f9d524cad8129977b72b1231cf35ffd03533d38b8941276e1a9",
+          "mime": "application/pdf",
+          "bytes": 3450742,
+          "archivpfad": "archiv/cf/cf0678fa0d4c9cf1e30ae97460dbb2bf8ce961a819f11c69f1712e085feb9aee.pdf",
+          "auszug": {
+            "seiten": [
+              219,
+              222
+            ],
+            "sha256": "cf0678fa0d4c9cf1e30ae97460dbb2bf8ce961a819f11c69f1712e085feb9aee"
+          }
+        },
+        "seite": 219,
+        "zitat": "Gewerbesteuer wurde jedoch nicht angepasst und verbleibt damit bei 400 v. H.",
+        "jahresangabe": "Wirkung zum 01.01.2025"
+      }
+    },
+    {
+      "ags": "03151027",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 400,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.gemeinde-schwuelper.de/attachments/article/147/Haushaltsplan%202026%20Schwu%CC%88lper.pdf",
+          "abgerufen": "2026-12-17T12:34:53.288Z",
+          "sha256": "6518a059985d3f9d524cad8129977b72b1231cf35ffd03533d38b8941276e1a9",
+          "mime": "application/pdf",
+          "bytes": 3450742,
+          "archivpfad": "archiv/cf/cf0678fa0d4c9cf1e30ae97460dbb2bf8ce961a819f11c69f1712e085feb9aee.pdf",
+          "auszug": {
+            "seiten": [
+              219,
+              222
+            ],
+            "sha256": "cf0678fa0d4c9cf1e30ae97460dbb2bf8ce961a819f11c69f1712e085feb9aee"
+          }
+        },
+        "seite": 222,
+        "zitat": "Gewerbesteuer (ab 2018 = 400 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.papenteich.de/",
+      "ergebnis": "7 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.gemeinde-schwuelper.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.gemeinde-schwuelper.de/attachments/article/147/Bekanntmachung%20Haushaltssatzung%202025.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-schwuelper.de/attachments/article/148/Haushaltsplan%202020%20Gemeinde%20Schw%C3%BClper.pdf",
+      "ergebnis": "keine Grundsteuer B"
+    },
+    {
+      "url": "https://www.gemeinde-schwuelper.de/attachments/article/148/Baumschutzsatzung%20Gemeinde%20Schw%C3%BClper%202022.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-schwuelper.de/images/pdf/2026-12/OnePager_-_Hand_in_Hand__KJF_final.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.gemeinde-schwuelper.de/images/pdf/2026-10/Laubentsorgung_2026_Termine.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Ortsrechtsausdehnungssatzung.PDF?ObjSvrID=3716&ObjID=79&ObjLa=1&Ext=PDF&WTR=1&_ts=1665383468",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Ortsrechtsausdehnungsverordnung.PDF?ObjSvrID=3716&ObjID=80&ObjLa=1&Ext=PDF&WTR=1&_ts=1665383500",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Ergebnisbekanntmachung_Direktwahl_2026.PDF?ObjSvrID=3716&ObjID=1985&ObjLa=1&Ext=PDF&WTR=1&_ts=1789556242",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Wahlbekanntmachung_Stichwahl_2026.PDF?ObjSvrID=3716&ObjID=1994&ObjLa=1&Ext=PDF&WTR=1&_ts=1789558185",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Ergebnisbekanntmachung_Stichwahl_Direktwahl_2026.PDF?ObjSvrID=3716&ObjID=2025&ObjLa=1&Ext=PDF&WTR=1&_ts=1793174144",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Wahlbekanntmachung_Europawahl_2024.PDF?ObjSvrID=3716&ObjID=1396&ObjLa=1&Ext=PDF&WTR=1&_ts=1717055604",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.papenteich.de/PDF/Bekanntmachung_Auftragserteilung_Garten_und_Landschaftsbauarbeiten.PDF?ObjSvrID=3716&ObjID=1936&ObjLa=1&Ext=PDF&WTR=1&_ts=1783524959",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.gemeinde-schwuelper.de/attachments/article/148/Ausfertigung%20Hundesteuersatzung%202025.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-schwuelper.de/attachments/article/147/2026-09-11_Bekanntmachung%20Teileinziehung%20Spargelweg%20Parkplatz.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.gemeinde-schwuelper.de/attachments/article/147/Haushaltsplan%202026%20Schwu%CC%88lper.pdf",
+      "ergebnis": "Regel: GrSt B 2026: mehrdeutig"
+    }
+  ],
+  "lauf": "2026-12-17T12:34:54.404Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 445
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "gemeinde": {
+    "ags": "03256004",
+    "name": "Diepenau",
+    "landkreis": "Nienburg (Weser)"
+  },
+  "websites": [
+    "http://www.diepenau.de",
+    "http://www.uchte.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03256004",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2027,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6311686&type=do",
+          "abgerufen": "2026-12-17T12:47:04.921Z",
+          "sha256": "3e07c73978a5ab96b2056e480b73180928b8056e5bd9666225074c3fb18c3a32",
+          "mime": "application/pdf",
+          "bytes": 1280969,
+          "archivpfad": "archiv/3e/3e07c73978a5ab96b2056e480b73180928b8056e5bd9666225074c3fb18c3a32.pdf"
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2027"
+      }
+    },
+    {
+      "ags": "03256004",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2027,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6311686&type=do",
+          "abgerufen": "2026-12-17T12:47:04.921Z",
+          "sha256": "3e07c73978a5ab96b2056e480b73180928b8056e5bd9666225074c3fb18c3a32",
+          "mime": "application/pdf",
+          "bytes": 1280969,
+          "archivpfad": "archiv/3e/3e07c73978a5ab96b2056e480b73180928b8056e5bd9666225074c3fb18c3a32.pdf"
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 300 v. H.",
+        "jahresangabe": "Haushaltsjahr 2027"
+      }
+    },
+    {
+      "ags": "03256004",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2027,
+      "wert": 300,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6311686&type=do",
+          "abgerufen": "2026-12-17T12:47:04.921Z",
+          "sha256": "3e07c73978a5ab96b2056e480b73180928b8056e5bd9666225074c3fb18c3a32",
+          "mime": "application/pdf",
+          "bytes": 1280969,
+          "archivpfad": "archiv/3e/3e07c73978a5ab96b2056e480b73180928b8056e5bd9666225074c3fb18c3a32.pdf"
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 300 v. H.",
+        "jahresangabe": "Haushaltsjahr 2027"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.diepenau.de",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "http://www.uchte.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6311686&type=do",
+      "ergebnis": "Regel: GrSt B 2027: 300"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6312114&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6312276&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6311199&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6305786&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6305919&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6306345&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6306698&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6308058&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6308973&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6309338&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6309582&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6310876&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6311687&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://sessionnet.owl-it.de/uchte/bi/getfile.asp?id=6311634&type=do",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:47:24.364Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 300
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 232
+    },
+    {
+      "jahr": 2027,
+      "status": "neu",
+      "gefunden": 300
+    }
+  ]
+}

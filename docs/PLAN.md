@@ -19,9 +19,12 @@ Reihenfolge der Steuerarten:
 
 ## Ausgangsdaten
 
-- Hebesätze Grundsteuer B 2023 bis 2026 für 944 Gemeinden (Datawrapper-Tabelle,
-  `https://datawrapper.dwcdn.net/a6kZl/1/dataset.csv`). Die Werte gelten als
-  **Erwartung**, nicht als Beleg. Die CSV liegt mit Hash im Archiv.
+- Gemeindeliste und Hebesätze (A, B, Gewerbesteuer) je Gemeinde aus der amtlichen
+  Statistik: LSN-Online, Tabelle K9200002 (Realsteuervergleich, Stand 30.06.).
+  `pnpm seed` baut daraus `data/grundsteuer-b/vergleichsbasis.json`. Die Werte gelten
+  als **Erwartung**, nicht als Beleg. Für das laufende Jahr gibt es noch keine
+  LSN-Werte, dort zählen nur Satzungen. LSN schreibt teils Vorjahreswerte fort;
+  weicht die Satzung ab, gilt die Satzung und der Fall steht in `STAND.md`.
 - Offizielle Websites aus Wikidata (Gemeindeschlüssel P439, Website P856,
   Samtgemeinde über P131).
 
@@ -43,7 +46,7 @@ Reihenfolge der Steuerarten:
 6. **Archiv:** Belegende Dokumente landen inhaltsadressiert in `archiv/` (Git LFS auf R2).
    Große Haushaltspläne werden nur als Auszug der belegenden Seiten gespeichert; der
    SHA-256 des Originals bleibt im Beleg, damit jeder den Abruf nachprüfen kann.
-7. **Abgleich** mit dem Ausgangsdatensatz: bestätigt, abweichend, neu, unbelegt.
+7. **Abgleich** mit der amtlichen Statistik (LSN): bestätigt, abweichend, neu, unbelegt.
    Widersprechen sich zwei Dokumente für dasselbe Jahr, wird kein Wert übernommen
    und der Fall in `STAND.md` zur Prüfung ausgewiesen.
 

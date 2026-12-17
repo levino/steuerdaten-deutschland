@@ -1,0 +1,73 @@
+{
+  "gemeinde": {
+    "ags": "03151025",
+    "name": "Sassenburg",
+    "landkreis": "Gifhorn"
+  },
+  "websites": [
+    "https://www.sassenburg.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.sassenburg.de/",
+      "ergebnis": "3 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.sassenburg.de/PDF/Bekanntmachung_des_endg%C3%BCltigen_Wahlergebnisses_der_Wahl_des_Gemeinderates_am_13_09_2026_in_der_Gemeinde_Sassenburg.PDF?ObjSvrID=4082&ObjID=4419&ObjLa=1&Ext=PDF&WTR=1&_ts=1790253074",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sassenburg.de/PDF/Bekanntmachung_des_amtlichen_Endergebnisses_der_Wahlen_der_Ortsr%C3%A4te_in_der_Gemeinde_Sassenburg_am_13_09_2026.PDF?ObjSvrID=4082&ObjID=4420&ObjLa=1&Ext=PDF&WTR=1&_ts=1791275087",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.sassenburg.de/PDF/Bekanntmachung_des_endg%C3%BCltigen_Ergebnisses_der_Wahl_des_B%C3%BCrgermeisters_der_B%C3%BCrgermeisterin_in_der_Gemeinde_Sassenburg_am_13_09_2026.PDF?ObjSvrID=4082&ObjID=4417&ObjLa=1&Ext=PDF&WTR=1&_ts=1790252353",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:35:59.353Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 400
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 433
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "gemeinde": {
+    "ags": "03256022",
+    "name": "Nienburg (Weser)",
+    "landkreis": "Nienburg (Weser)"
+  },
+  "websites": [
+    "https://www.nienburg.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03256022",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.nienburg.de/medien/satzungen/900000285_hh_satzung_2024.pdf",
+          "abgerufen": "2026-12-17T12:46:51.675Z",
+          "sha256": "e4ce659981700938c5153be0eb2f45f5c7b5b7c7cef869b123150c09af2b6291",
+          "mime": "application/pdf",
+          "bytes": 19989,
+          "archivpfad": "archiv/e4/e4ce659981700938c5153be0eb2f45f5c7b5b7c7cef869b123150c09af2b6291.pdf"
+        },
+        "seite": 2,
+        "zitat": "Gewerbesteuer 420 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03256022",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 330,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.nienburg.de/medien/satzungen/900000285_hh_satzung_2024.pdf",
+          "abgerufen": "2026-12-17T12:46:51.675Z",
+          "sha256": "e4ce659981700938c5153be0eb2f45f5c7b5b7c7cef869b123150c09af2b6291",
+          "mime": "application/pdf",
+          "bytes": 19989,
+          "archivpfad": "archiv/e4/e4ce659981700938c5153be0eb2f45f5c7b5b7c7cef869b123150c09af2b6291.pdf"
+        },
+        "seite": 2,
+        "zitat": "Grundsteuer A) 330 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03256022",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.nienburg.de/medien/satzungen/900000285_hh_satzung_2024.pdf",
+          "abgerufen": "2026-12-17T12:46:51.675Z",
+          "sha256": "e4ce659981700938c5153be0eb2f45f5c7b5b7c7cef869b123150c09af2b6291",
+          "mime": "application/pdf",
+          "bytes": 19989,
+          "archivpfad": "archiv/e4/e4ce659981700938c5153be0eb2f45f5c7b5b7c7cef869b123150c09af2b6291.pdf"
+        },
+        "seite": 2,
+        "zitat": "(Grundsteuer B) 500 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.nienburg.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.nienburg.de/medien/satzungen/900000296_haushaltssatzung2025_beschluss.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.nienburg.de/medien/satzungen/900000199_haushaltssatzung_2019_20_mit_auslegungshinweis.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.nienburg.de/medien/satzungen/900000164_beschluss_nachtrag_haushaltssatzung_2016.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.nienburg.de/medien/satzungen/900000147_beschluss_haushaltssatzung_2016.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.nienburg.de/medien/satzungen/900000135_beschluss_haushaltssatzung_2015.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.nienburg.de/medien/satzungen/900000128_beschluss_haushaltssatzung_2014.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.nienburg.de/medien/satzungen/900000290_2_21_5_hebesatzsatzung_beschluss.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.nienburg.de/medien/satzungen/900000198_bekanntmachung_auslegung_2018.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.nienburg.de/medien/satzungen/900000197_bekanntmachung_auslegung_2017.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.nienburg.de/medien/satzungen/900000307_beschluss_hh_satzung_2026.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.nienburg.de/medien/satzungen/900000307_hh_satzung_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nienburg.de/medien/satzungen/900000296_hh_satzung_2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.nienburg.de/medien/satzungen/900000285_beschluss_hh_satzung_2024.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.nienburg.de/medien/satzungen/900000285_hh_satzung_2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 500"
+    },
+    {
+      "url": "https://www.nienburg.de/medien/satzungen/900000268_beschluss_hh_satzung_2023.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:46:52.397Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 390
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 410
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 430
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 500
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 523
+    }
+  ]
+}

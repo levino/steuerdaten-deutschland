@@ -1,0 +1,444 @@
+{
+  "gemeinde": {
+    "ags": "03158027",
+    "name": "Schöppenstedt",
+    "landkreis": "Wolfenbüttel"
+  },
+  "websites": [
+    "http://www.elm-asse.de/",
+    "https://www.elm-asse.de/samtgemeinde/mitgliedsgemeinden/schoeppenstedt/"
+  ],
+  "belege": [
+    {
+      "ags": "03158027",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8381/HaushaltStadtSchppenstedt2023.pdf",
+          "abgerufen": "2026-12-17T12:40:00.416Z",
+          "sha256": "ad165194e547f642381bb3c04511ae225ece1828ee687f6a1b616f456f808e1f",
+          "mime": "application/pdf",
+          "bytes": 6326127,
+          "archivpfad": "archiv/dc/dcfcfcc5821c867b2b78fc0fdf09c7432105b19f1d929ec9d5199bcb3916c6bc.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "dcfcfcc5821c867b2b78fc0fdf09c7432105b19f1d929ec9d5199bcb3916c6bc"
+          }
+        },
+        "seite": 6,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158027",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8764/HaushaltStadtSchppenstedt2024.pdf",
+          "abgerufen": "2026-12-17T12:40:09.249Z",
+          "sha256": "92149b8316712e9efca3d666da94ad7b2fe7941664c36e6f71a53e9f220572f2",
+          "mime": "application/pdf",
+          "bytes": 5742572,
+          "archivpfad": "archiv/37/37c9bb8c21d373c4cb6939aa9c6b1cab9cfcfa67331090632a8995d71a2fac6b.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "37c9bb8c21d373c4cb6939aa9c6b1cab9cfcfa67331090632a8995d71a2fac6b"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158027",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9495/HaushaltStadtSchppenstedt2025neu.pdf",
+          "abgerufen": "2026-12-17T12:40:12.618Z",
+          "sha256": "345d4b90d7b0aa35688f6bf5d55ee0f5bd0af1512c9092439264b59d9b538f20",
+          "mime": "application/pdf",
+          "bytes": 4834788,
+          "archivpfad": "archiv/09/09ce4f9ea0fbe2fc750628db903f7214629cc1342c950382edc39da0572bdd79.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "09ce4f9ea0fbe2fc750628db903f7214629cc1342c950382edc39da0572bdd79"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158027",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10212/HaushaltStadtSchppenstedt2026.pdf",
+          "abgerufen": "2026-12-17T12:40:16.274Z",
+          "sha256": "576a0238399661ae3ae957639b9b26844d85f1aa68ac86f25d93cdd4a6fca256",
+          "mime": "application/pdf",
+          "bytes": 4741191,
+          "archivpfad": "archiv/5c/5ce9941e6984b411761a219ccdd58ca4646672d5b00418734bc9200ea4fa997d.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "5ce9941e6984b411761a219ccdd58ca4646672d5b00418734bc9200ea4fa997d"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158027",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8381/HaushaltStadtSchppenstedt2023.pdf",
+          "abgerufen": "2026-12-17T12:40:00.416Z",
+          "sha256": "ad165194e547f642381bb3c04511ae225ece1828ee687f6a1b616f456f808e1f",
+          "mime": "application/pdf",
+          "bytes": 6326127,
+          "archivpfad": "archiv/dc/dcfcfcc5821c867b2b78fc0fdf09c7432105b19f1d929ec9d5199bcb3916c6bc.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "dcfcfcc5821c867b2b78fc0fdf09c7432105b19f1d929ec9d5199bcb3916c6bc"
+          }
+        },
+        "seite": 6,
+        "zitat": "Grundsteuer A) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158027",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8764/HaushaltStadtSchppenstedt2024.pdf",
+          "abgerufen": "2026-12-17T12:40:09.249Z",
+          "sha256": "92149b8316712e9efca3d666da94ad7b2fe7941664c36e6f71a53e9f220572f2",
+          "mime": "application/pdf",
+          "bytes": 5742572,
+          "archivpfad": "archiv/37/37c9bb8c21d373c4cb6939aa9c6b1cab9cfcfa67331090632a8995d71a2fac6b.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "37c9bb8c21d373c4cb6939aa9c6b1cab9cfcfa67331090632a8995d71a2fac6b"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158027",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 550,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9495/HaushaltStadtSchppenstedt2025neu.pdf",
+          "abgerufen": "2026-12-17T12:40:12.618Z",
+          "sha256": "345d4b90d7b0aa35688f6bf5d55ee0f5bd0af1512c9092439264b59d9b538f20",
+          "mime": "application/pdf",
+          "bytes": 4834788,
+          "archivpfad": "archiv/09/09ce4f9ea0fbe2fc750628db903f7214629cc1342c950382edc39da0572bdd79.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "09ce4f9ea0fbe2fc750628db903f7214629cc1342c950382edc39da0572bdd79"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 550 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158027",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 550,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10212/HaushaltStadtSchppenstedt2026.pdf",
+          "abgerufen": "2026-12-17T12:40:16.274Z",
+          "sha256": "576a0238399661ae3ae957639b9b26844d85f1aa68ac86f25d93cdd4a6fca256",
+          "mime": "application/pdf",
+          "bytes": 4741191,
+          "archivpfad": "archiv/5c/5ce9941e6984b411761a219ccdd58ca4646672d5b00418734bc9200ea4fa997d.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "5ce9941e6984b411761a219ccdd58ca4646672d5b00418734bc9200ea4fa997d"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 550 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03158027",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8381/HaushaltStadtSchppenstedt2023.pdf",
+          "abgerufen": "2026-12-17T12:40:00.416Z",
+          "sha256": "ad165194e547f642381bb3c04511ae225ece1828ee687f6a1b616f456f808e1f",
+          "mime": "application/pdf",
+          "bytes": 6326127,
+          "archivpfad": "archiv/dc/dcfcfcc5821c867b2b78fc0fdf09c7432105b19f1d929ec9d5199bcb3916c6bc.pdf",
+          "auszug": {
+            "seiten": [
+              6
+            ],
+            "sha256": "dcfcfcc5821c867b2b78fc0fdf09c7432105b19f1d929ec9d5199bcb3916c6bc"
+          }
+        },
+        "seite": 6,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03158027",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 440,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8764/HaushaltStadtSchppenstedt2024.pdf",
+          "abgerufen": "2026-12-17T12:40:09.249Z",
+          "sha256": "92149b8316712e9efca3d666da94ad7b2fe7941664c36e6f71a53e9f220572f2",
+          "mime": "application/pdf",
+          "bytes": 5742572,
+          "archivpfad": "archiv/37/37c9bb8c21d373c4cb6939aa9c6b1cab9cfcfa67331090632a8995d71a2fac6b.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "37c9bb8c21d373c4cb6939aa9c6b1cab9cfcfa67331090632a8995d71a2fac6b"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 440 v. H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03158027",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9495/HaushaltStadtSchppenstedt2025neu.pdf",
+          "abgerufen": "2026-12-17T12:40:12.618Z",
+          "sha256": "345d4b90d7b0aa35688f6bf5d55ee0f5bd0af1512c9092439264b59d9b538f20",
+          "mime": "application/pdf",
+          "bytes": 4834788,
+          "archivpfad": "archiv/09/09ce4f9ea0fbe2fc750628db903f7214629cc1342c950382edc39da0572bdd79.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "09ce4f9ea0fbe2fc750628db903f7214629cc1342c950382edc39da0572bdd79"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03158027",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 360,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10212/HaushaltStadtSchppenstedt2026.pdf",
+          "abgerufen": "2026-12-17T12:40:16.274Z",
+          "sha256": "576a0238399661ae3ae957639b9b26844d85f1aa68ac86f25d93cdd4a6fca256",
+          "mime": "application/pdf",
+          "bytes": 4741191,
+          "archivpfad": "archiv/5c/5ce9941e6984b411761a219ccdd58ca4646672d5b00418734bc9200ea4fa997d.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "5ce9941e6984b411761a219ccdd58ca4646672d5b00418734bc9200ea4fa997d"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 360 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.elm-asse.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/samtgemeinde/mitgliedsgemeinden/schoeppenstedt/",
+      "ergebnis": "0 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e8290/e9175/HebestzeSGElm-AsseStand13.01.2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5127/e5141/e5142/VergngungssteuersatzungStadtSchppenstedtvom26.03.2015Einspielergebnis.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8371/e8381/HaushaltStadtSchppenstedt2023.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 440"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e8753/e8764/HaushaltStadtSchppenstedt2024.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 440"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e9485/e9495/HaushaltStadtSchppenstedt2025neu.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 360"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e86/e4534/e10200/e10212/HaushaltStadtSchppenstedt2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 360"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5091/HundesteuerstzederSamtgemeindeElmab09.01.2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5168/e7819/5.Satzung_Benutzungsordnung_2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5168/e9931/NutzungsentgelteEulenspiegelhalleStadtSchppenstedt.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5127/e5141/e9932/VergngungssteuersatzungStadtSchppenstedt.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5089/e5113/e5114/Hundesteuersatzungvom27.11.2003.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8408/5.nderungderAbwasserabgabensatzungvom21.03.2023.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e8732/6.nderungderAbwasserabgabensatzungvom12.12.2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e9369/202412187.nderungderAbwasserabgabensatzung.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.elm-asse.de/www_elm-asse_de/content/e2340/e5083/e5085/e5087/e10224/8.nderungderAbwasserabgabensatzungvom17.11.2025.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:40:24.911Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 425
+    },
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 440
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 360
+    },
+    {
+      "jahr": 2026,
+      "status": "neu",
+      "gefunden": 360
+    }
+  ]
+}

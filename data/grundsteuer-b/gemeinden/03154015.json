@@ -1,0 +1,187 @@
+{
+  "gemeinde": {
+    "ags": "03154015",
+    "name": "Mariental",
+    "landkreis": "Helmstedt"
+  },
+  "websites": [
+    "http://www.samtgemeinde-grasleben.de/",
+    "https://www.samtgemeinde-grasleben.de/verzeichnis/objekt.php?mandat=118141"
+  ],
+  "belege": [
+    {
+      "ags": "03154015",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/7/Satzung_ueber_die_Festsetzung_der_Hebesaetze_der_Realsteuern_in_der_Gemeinde_Mariental.pdf",
+          "abgerufen": "2026-12-17T12:35:23.090Z",
+          "sha256": "ed5b945cfdbdabbc6225ac5d01c15ad41c4cfe3e3af696f6f21153d4bdf74107",
+          "mime": "application/pdf",
+          "bytes": 56104,
+          "archivpfad": "archiv/ed/ed5b945cfdbdabbc6225ac5d01c15ad41c4cfe3e3af696f6f21153d4bdf74107.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03154015",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/7/Satzung_ueber_die_Festsetzung_der_Hebesaetze_der_Realsteuern_in_der_Gemeinde_Mariental.pdf",
+          "abgerufen": "2026-12-17T12:35:23.090Z",
+          "sha256": "ed5b945cfdbdabbc6225ac5d01c15ad41c4cfe3e3af696f6f21153d4bdf74107",
+          "mime": "application/pdf",
+          "bytes": 56104,
+          "archivpfad": "archiv/ed/ed5b945cfdbdabbc6225ac5d01c15ad41c4cfe3e3af696f6f21153d4bdf74107.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 500 v. H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03154015",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 135,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/7/Satzung_ueber_die_Festsetzung_der_Hebesaetze_der_Realsteuern_in_der_Gemeinde_Mariental.pdf",
+          "abgerufen": "2026-12-17T12:35:23.090Z",
+          "sha256": "ed5b945cfdbdabbc6225ac5d01c15ad41c4cfe3e3af696f6f21153d4bdf74107",
+          "mime": "application/pdf",
+          "bytes": 56104,
+          "archivpfad": "archiv/ed/ed5b945cfdbdabbc6225ac5d01c15ad41c4cfe3e3af696f6f21153d4bdf74107.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 135 v. H.",
+        "jahresangabe": "tritt zum 01.01.2025 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.samtgemeinde-grasleben.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.samtgemeinde-grasleben.de/verzeichnis/objekt.php?mandat=118141",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/5/1/7/9/1.Aenderung_der_Satzung_ueber_die_Festsetzung_der_Hebesaetze_der_Realsteuern_in_der_Gemeinde_Mariental_1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/7/Satzung_ueber_die_Festsetzung_der_Hebesaetze_der_Realsteuern_in_der_Gemeinde_Mariental.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 135"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/5/Hebesatzsatzung_Gem._Grasleben.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/4/Satzung_ueber_die_Festsetzung_der_Hebesaetze_der_Realsteuern_in_der_Gemeinde_Querenhorst.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/5/3/8/1/6/Hebesatzsatzung_Rennau.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/2/6/0/7/8/Hundesteuersatzung_Mariental_1._Satzung_zur_nd._der_Satzung_Internet.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/rechtsgrundlagen/hundesteuer_2015_mariental.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/rechtsgrundlagen/vergnuegungssteuersatzung_mariental.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/3/2/8/8/1/Geschaeftsordnung_Gem._Mariental_ab_11.11.2026_1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/3/2/8/8/9/Hauptsatzung_Gem._Mariental_ab_11.11.2026_1.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/2/6/4/5/1/Beuntzungs-_und_Entgeltordnung_Gemeindezentrum_Mariental_Stand_01.05.2018_Internet.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/rechtsgrundlagen/erschliec39fungsbeitragssatzung_mariental.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/3/3/5/3/6/Aufwandsentschaedigungssatzung_Gem._Mariental_vom_.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/2/6/4/5/6/Aufhebungssatzung_STRABS_Gemeinde_Mariental_vom_06.10.2022.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://daten.verwaltungsportal.de/dateien/rechtsgrundlagen/strac39fenausbaubeitragssatzung_mariental.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:35:26.519Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 135
+    }
+  ]
+}

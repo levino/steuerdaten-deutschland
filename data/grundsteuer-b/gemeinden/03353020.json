@@ -1,0 +1,205 @@
+{
+  "gemeinde": {
+    "ags": "03353020",
+    "name": "Jesteburg",
+    "landkreis": "Harburg"
+  },
+  "websites": [
+    "http://www.jesteburg-online.de/",
+    "https://www.jesteburg.de/leben-freizeit/gemeinden/gemeinde-jesteburg/"
+  ],
+  "belege": [
+    {
+      "ags": "03353020",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.jesteburg.de/downloads/datei/MDIyMjZkNmE4NmM4NmFmZEpxVHU1WlozVGFBZ1FNODVVdFNLS1hmR0RZMjdxWVl3Wjd1TDh0S2lCSHhxWHRLTW9JTlNocnZYQ20rY1dyVW0vbjJDYi9HcHFFanpOMWZodXc2eW5UdTZuWWdyYTlYNzBwTmtMOTFWVjRxSkR6Ky85VTcrMHpMN3ZBRkp6Q3BrVWlHZEp2KzZ2V0RXQlZGK0xWZmJud1VCNXN0MWVzOUR1NC9ZWDZ3R2JFZz0",
+          "abgerufen": "2026-12-17T12:51:01.023Z",
+          "sha256": "4f43a96a29290422be6312005e090df3de3d3a49c65407c03de6b87fb6f12bbb",
+          "mime": "application/pdf",
+          "bytes": 4740103,
+          "archivpfad": "archiv/aa/aaa6d2eb090934be14288a295f1b33aa5bf4773e82d6ca344458e94ce5da8d67.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "aaa6d2eb090934be14288a295f1b33aa5bf4773e82d6ca344458e94ce5da8d67"
+          }
+        },
+        "seite": 3,
+        "zitat": "Gewerbesteuer 420 %",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03353020",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 460,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.jesteburg.de/downloads/datei/MDIyMjZkNmE4NmM4NmFmZEpxVHU1WlozVGFBZ1FNODVVdFNLS1hmR0RZMjdxWVl3Wjd1TDh0S2lCSHhxWHRLTW9JTlNocnZYQ20rY1dyVW0vbjJDYi9HcHFFanpOMWZodXc2eW5UdTZuWWdyYTlYNzBwTmtMOTFWVjRxSkR6Ky85VTcrMHpMN3ZBRkp6Q3BrVWlHZEp2KzZ2V0RXQlZGK0xWZmJud1VCNXN0MWVzOUR1NC9ZWDZ3R2JFZz0",
+          "abgerufen": "2026-12-17T12:51:01.023Z",
+          "sha256": "4f43a96a29290422be6312005e090df3de3d3a49c65407c03de6b87fb6f12bbb",
+          "mime": "application/pdf",
+          "bytes": 4740103,
+          "archivpfad": "archiv/aa/aaa6d2eb090934be14288a295f1b33aa5bf4773e82d6ca344458e94ce5da8d67.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "aaa6d2eb090934be14288a295f1b33aa5bf4773e82d6ca344458e94ce5da8d67"
+          }
+        },
+        "seite": 3,
+        "zitat": "Grundsteuer A) 460 %",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03353020",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 490,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.jesteburg.de/downloads/datei/MDIyMjZkNmE4NmM4NmFmZEpxVHU1WlozVGFBZ1FNODVVdFNLS1hmR0RZMjdxWVl3Wjd1TDh0S2lCSHhxWHRLTW9JTlNocnZYQ20rY1dyVW0vbjJDYi9HcHFFanpOMWZodXc2eW5UdTZuWWdyYTlYNzBwTmtMOTFWVjRxSkR6Ky85VTcrMHpMN3ZBRkp6Q3BrVWlHZEp2KzZ2V0RXQlZGK0xWZmJud1VCNXN0MWVzOUR1NC9ZWDZ3R2JFZz0",
+          "abgerufen": "2026-12-17T12:51:01.023Z",
+          "sha256": "4f43a96a29290422be6312005e090df3de3d3a49c65407c03de6b87fb6f12bbb",
+          "mime": "application/pdf",
+          "bytes": 4740103,
+          "archivpfad": "archiv/aa/aaa6d2eb090934be14288a295f1b33aa5bf4773e82d6ca344458e94ce5da8d67.pdf",
+          "auszug": {
+            "seiten": [
+              3
+            ],
+            "sha256": "aaa6d2eb090934be14288a295f1b33aa5bf4773e82d6ca344458e94ce5da8d67"
+          }
+        },
+        "seite": 3,
+        "zitat": "(Grundsteuer B) 490 %",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.jesteburg-online.de/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.jesteburg.de/leben-freizeit/gemeinden/gemeinde-jesteburg/",
+      "ergebnis": "15 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.jesteburg.de/downloads/datei/ZWRiNTY0ZjdlZWYwOTc3ZEFaMlhtQXAwN3dzYmkyQ0UvekpHNjhjd3pLZzJDQTVodldJWnEyRUdFTWVTQ3lMOHFrMzRoRDkxdVJjSUc3Tnp4YVRpdzRKbUx3Y2pRMlJlclo2NERiUGgyR3VMaC9BeWwrZmRYNGdEOERsV3ZJdE41UlJrcHgrcisrN3FZclgyajlwd2xkK2FUVlY2enJoeHhnR3Z5QTAvL1BlTG1TSlRyTy9JelBQU0RwMD0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.jesteburg.de/downloads/datei/MDUwYzBjNmYxNThiMzBkYjRiZmhKYUxEb3hnY3V2WVlkMEV4VjdwTFVSYUZMVU5lTzBxRmgwb3FHUFB5Z2FzU1p5THNuMUYvRmErZkpzTFFYY1F6V1M4MlRDdUtqRXNOUjRQNUVIZkFDTTBzelM2bDloUC9TM3ExTHAzSTNtb09FRENaSEoxZWRrdkVhalkvZ3NjcGlSY3gvMlJZQm4zak1SMDJINjFWeW9GRGNYdVRvd0ROaHBuZkNRTT0",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.jesteburg.de/downloads/datei/MGZiMzJlYjA4NGNlZmVhMTlYNGVnTnlML3htZS9iSTFwS2NNZ3VLTW1LbjV4ZnQwM0xMTGdIaG1TS2RObGJOUkt3aUVNYmVkZW8wSk1CU05NVUhzcEFPRnVTVVR0TTh6M1BVSE5aSUN1VUd1WWFaZ1JhUXJpMmxxNlpEMnBibkxsSXlWd2c3S2JGcHpSNnBJQThEUjNyQVE4MGxOMHdqZHJIcmVwL3hTalFCUGlISjRmQWxxSHhKYWR2ND0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.jesteburg.de/downloads/datei/ZDVkNGY1MWI4OWQwNjM2M1Vob1lJQzdPS2xjNENBOHdVa2p5bnZGQStWUDQ3bkRLNDlseXBKSmtMdVBhV1BPQXA4VGtHSGtoY0d1SWRBZDZYSjF4aFJpNU5YK2t6b2wyL25HQ0wweTBwdk4yN2dSWjhTamJXT1Q0ZnV4cnU4U0FuNW1WMUpKK3k1cHJVMWNPVG5jY05WK29tNHZWUS8yMTRVamE4dnlwMU5wT2F2b013RzNhQ3Z0WDl0VT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.jesteburg.de/downloads/datei/YjE4MjA1OGM0MzA3NTZkMjhqTVFsd3d4THQvYnhhWmpDcXZBRTBZV2Y0QXB6VmxFUzlVZW0vNS9mMzEzMHVIRkhOOEFjbVFsUGFIakVvcFJsZjVrYkREaXJKZ29ZMlJZQzZpL1QvcGl4SHFoZFVRdk1DaGxURnZaLzlNdDJXbkFCbEJkNU8rQTY4cCt6RlpVeGlxajhRSHkwT3FlbTUvQzZZeFJpb0l6bEd1STFOTTg0cFoyMG1vSStzaz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.jesteburg.de/downloads/datei/YzNjZTMxNzQ3NDNjZDE2ZXkwVk1SaVFNNWNDZ21hUnp4djFLT21yektxWGpzZWVpSGZTSFRPaXQ4b1BJdlZuWmU3ZEFMNFEwOHdPc01OSU1VVjJXRENZOFM1bEFXVFk4eEZBZUoyRHMrUXFWWHhZdnBqajFNUGFDU3A5cWVOcDNKSjlTWVJmbDBZOVd2R1JDc2JTc2YyNzdZRTRkOVMyKzZUSmZ0cmowVEtLc01rVmpoNUN0WkV3K1JmOD0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.jesteburg.de/downloads/datei/MjliYzgyODUyZmJjYmM2YXdqdjVJSjFuMUNvakc1MkdSejZNQjNQRXR1dEN0aEpWdk82QTUxNzBBUk5JYytFbHBqaXJHaVRVbTFEUFRHTVVUb1ZIWmtQYXY3TlRnT2FaamladndLcE5vbVE1aC9wWkwxV3FtYjVxWjhQYnBjVFY1MS82b0dxZUFZbkZwTFpCM3EvaTEyNVhBWEFpM2hXY1ZwRjBMdz09",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.jesteburg.de/downloads/datei/NzY2NjEwMjUyYTBmNDU1Y1pXeENkT3ZkVS9BbzhJZDJPNXY0YWZQaVU0MVZtdFl1ZEViamovMkdCUlZmNzFQRGlMM0dadFZvSFlULzZEM0NWRnlRNjVNd0JUVUlPazZyek00V1VDU2hyaGh0V3RvdmlnMWE0K0V3ZFFwc0VNclFNR2lRdXZybi9Wdng3UkFzYkphazVVNmpEVDQvSmtSMURJRUZ3WHNYMElWR1RhNDBTcEJaem1vV3N2MD0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.jesteburg.de/downloads/datei/OTk0OWRjNDBlMWZhNDc5YXhJZ3pGSzMxdFJ2QWxUTy9RWFRCTHEvQUNxcURSc0gxdDBpZW5YdTdadWlURjQrdmdZR3REYTFQcXVrRVFMNXozM3FlUCt6T0tmL1hROXNvdzkrSVloNzBSSmwwMmxYeHRGVGprU2phQ1FiVXZYa0t6aFFmUmp6VE50c1U5c2tpcG5qYzJYZ0R6RkpVeWt0MWJBNUdFenhScEIwYllUZHIzclBxYU5RbFl1TT0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.jesteburg.de/downloads/datei/NzBkNjg1YWI3NDY1OGE0Y2NJU25USzhxOGN5em1RSG1JcU9HT3RwWnVPdThrOVdIb0VBZmFiUnNqOCtTb3I4cnBDd2d0TktCRW1NVlBZbWtjaHU3WEZhdHlzNUlDZXNSaWxCeEJ2QWNCNUFFWUcwbzJkYnVjUElHMmtnQXNBWWVaM0F3UDQ4OVNDK3FJKzF0YTZEV1FqWUJtOU9jWnQ2MkpNOXlYRklEbjZZMFFZMFVKaG1rVWRNZ3krQT0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.jesteburg.de/downloads/datei/MWVhNmMzNmM0MGJhOTNkMEJlcWVVUHl3M1FkaWUzbFVDYmE3elVRSGZlRFNLSHUvRGIyQzk3bVZCQmtYWWx3by9hZkI5dnJKSFBVeEF2a0RYbnBQbHEvSS83aTBiUkFFZTNZWlZERktMU0ZNVFA0RStZY0lZTkh3ZklIMXNXQ3hUanprblhoT0ZhMkNlUEd3NmxKbDQ0TjNpRjlRZjduKzdPTTdSWFlCbFZyR3hrbHBORThZQjZBMm1GST0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.jesteburg.de/downloads/datei/ODk3MmJjYzE5ZTI4NWE2M1FXeHBXYlppSEY1b25yQ1BRdUFjbmhscmpDNXVqakRZU1ZXM3J3ZnI1QmJCZFZ5YmMzbDUvQjZtRHlKVUhqTTFBWG9pbTFwMWcrcWRjWTRQU3hzaWhnaS9uV2tZbm1kRGF4K1FTQ09PeHBDS3pydm1rOUtnS0dhb1RHWEdBUTRnOUJkdzFyZS9Fay9CVGk3blRvSWdhSmtKNjA2Y29xSVREMUZsUjhuY1M1TT0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.jesteburg.de/downloads/datei/N2JjN2VkYWI3NTEwZDUwM3NscnE2SGlDUURzWW5qVFBLMGpEWjdCb3luVGF6NGJuMTdRd2NYV3RuRThSMkhhU2ZlL3hVWUxyejdhQTJybmJSWjFBM1R0cDZMSHRpMVFXaFVmRnJOMjduQkg5L01XTlE5L1dpa2pKVHFyaFhieU5hQVRNOGhYTXNkMW5GWHB2U0FreFluWUovZHYzWEs3dm9oMTVOdFk2dkpPR2ltR1B2dm9udDVHdzA0bz0",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.jesteburg.de/downloads/datei/MDIyMjZkNmE4NmM4NmFmZEpxVHU1WlozVGFBZ1FNODVVdFNLS1hmR0RZMjdxWVl3Wjd1TDh0S2lCSHhxWHRLTW9JTlNocnZYQ20rY1dyVW0vbjJDYi9HcHFFanpOMWZodXc2eW5UdTZuWWdyYTlYNzBwTmtMOTFWVjRxSkR6Ky85VTcrMHpMN3ZBRkp6Q3BrVWlHZEp2KzZ2V0RXQlZGK0xWZmJud1VCNXN0MWVzOUR1NC9ZWDZ3R2JFZz0",
+      "ergebnis": "Regel: GrSt B 2025: 490"
+    },
+    {
+      "url": "https://www.jesteburg.de/downloads/datei/MzRmMjBmZWUwNjA3ZTU3OUFSVzVnZFczcXN0bExzamJ0SEh3YVF6dDN4NFkxZDNJOEJrZktqUnBzbUt2MGFzN1NtMnZRcEFGMVQ0Q214Z0x4Q0ZhM1dqZ2c3NTcwYzBSZEhiZm4wV1dWNnFsdkVaNGZ1K2l2eS9GR245RkRrOUFVL0pqQ0JwRThTUVUyQ096M0tFcDVxUEk3b1liczFMUGV1NS9sQytFTWVPc0UxY01nRGxsMFFPRTJDZz0",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:51:03.062Z",
+  "abgleich": [
+    {
+      "jahr": 2018,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2019,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2020,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2021,
+      "status": "unbelegt",
+      "erwartet": 460
+    },
+    {
+      "jahr": 2022,
+      "status": "unbelegt",
+      "erwartet": 525
+    },
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 525
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 525
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 490
+    }
+  ]
+}
