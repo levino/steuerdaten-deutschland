@@ -11,9 +11,8 @@ liegen in `archiv/` (Git LFS).
 
 | Datei | Inhalt |
 |---|---|
-| `data/grundsteuer-b/belege.csv` | alle Belege, eine Zeile je Gemeinde, Steuerart und Jahr |
 | `data/grundsteuer-b/STAND.md` | Abdeckung, Abgleich mit dem Ausgangsdatensatz, offene Widersprüche |
-| `data/grundsteuer-b/gemeinden/<AGS>.json` | Lauf je Gemeinde: Belege, Protokoll der geprüften Dokumente |
+| `data/grundsteuer-b/gemeinden/<AGS>.json` | **maßgebliche Daten** je Gemeinde: Belege mit Fundstelle, Abgleich, Protokoll (Schema in `src/lib/schema.ts`, als Astro Content Collection nutzbar) |
 | `data/grundsteuer-b/ausgangsdaten.json` | Ausgangsdatensatz (Erwartungswerte) mit Quelle |
 | `data/websites.json` | offizielle Websites der Gemeinden (Wikidata) |
 | `archiv/` | belegende Dokumente, benannt nach SHA-256 |
@@ -28,7 +27,10 @@ pnpm install
 pnpm seed                         # Ausgangsdatensatz laden und archivieren
 pnpm websites                     # Websites aus Wikidata
 pnpm sammeln --kreis Hildesheim   # oder --ags 03254026,03254021 oder --limit 50 --offen
-pnpm bericht                      # belege.csv und STAND.md erzeugen
+pnpm bericht                      # STAND.md erzeugen
+pnpm validieren                   # Schema und Archiv prüfen
+pnpm db                           # lokale SQLite unter .cache/ für Abfragen
+pnpm aktualisieren                # alles neu: Websites, alle Gemeinden, Bericht, Prüfung
 pnpm text <pdf-url> [begriff]     # Hilfe: Text eines PDFs seitenweise ansehen
 pnpm test
 ```
@@ -40,7 +42,9 @@ Mit gesetztem `ANTHROPIC_API_KEY` liest ein Sprachmodell PDFs, bei denen die Reg
 nichts finden. Seine Angaben werden nur übernommen, wenn das genannte Zitat
 wörtlich auf der genannten Seite steht.
 
-Der Plan steht in [docs/PLAN.md](docs/PLAN.md).
+Der Plan steht in [docs/PLAN.md](docs/PLAN.md), der Ablauf für Agenten in [AGENTS.md](AGENTS.md).
+
+Es gibt bewusst keine CI, die scrapt: Updates laufen lokal, und das Ergebnis kommt samt Quellen als PR.
 
 ## Repositories
 

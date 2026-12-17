@@ -95,6 +95,23 @@ const holeHtmlPerFetch: Holer = async (url) => {
   }
 };
 
+type Gecacht = { readonly art: "pdf"; readonly url: string } | { readonly art: "html"; readonly links: readonly Link[] } | null;
+const CACHE = new Map<string, Promise<Gecacht>>();
+const CACHE_MAX = 30_000;
+
+/**
+ * Samtgemeinde-Seiten werden für jede Mitgliedsgemeinde durchsucht; die
+ * Links einer Seite werden deshalb pro Lauf nur einmal abgerufen.
+ */
+const mitCache = (hole: Holer, url: string): Promise<Gecacht> => {
+  const alt = CACHE.get(url);
+  if (alt) return alt;
+  if (CACHE.size > CACHE_MAX) CACHE.clear();
+  const neu = hole(url).then((s): Gecacht => (s === null ? null : s.art === "pdf" ? s : { art: "html", links: linksAus(s.html, s.url) }));
+  CACHE.set(url, neu);
+  return neu;
+};
+
 /** Bestensuche über die Website: immer den vielversprechendsten Link zuerst. */
 export const sucheKandidaten = async (start: string, o: Suchoptionen): Promise<Kandidat[]> => {
   const hole = o.holeHtml ?? holeHtmlPerFetch;
@@ -108,13 +125,13 @@ export const sucheKandidaten = async (start: string, o: Suchoptionen): Promise<K
     warteschlange = rest;
     if (!naechste || besucht.has(naechste.url)) continue;
     besucht.add(naechste.url);
-    const seite = await hole(naechste.url);
+    const seite = await mitCache(hole, naechste.url);
     if (!seite) continue;
     if (seite.art === "pdf") {
       pdfs.set(seite.url, { url: seite.url, text: naechste.text, punkte: naechste.punkte });
       continue;
     }
-    for (const l of linksAus(seite.html, seite.url)) {
+    for (const l of seite.links) {
       const nennt = o.gemeinde && kernname(o.gemeinde).test(`${l.text} ${dekodiere(l.url)}`) ? 8 : 0;
       const punkte = bewerte(l) + nennt + (naechste.punkte >= 100 ? 0 : Math.floor(naechste.punkte / 4));
       if (punkte <= 0) continue;
