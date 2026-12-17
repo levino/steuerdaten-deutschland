@@ -1,0 +1,41 @@
+{
+  "gemeinde": {
+    "ags": "03254045",
+    "name": "Sibbesse",
+    "landkreis": "Hildesheim"
+  },
+  "websites": [
+    "https://www.sibbesse.de/"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.sibbesse.de/",
+      "ergebnis": "0 PDF-Kandidaten"
+    }
+  ],
+  "lauf": "2026-12-17T12:15:44.947Z",
+  "abgleich": [
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 440
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 290
+    },
+    {
+      "jahr": 2026,
+      "status": "unbelegt",
+      "erwartet": 290
+    }
+  ]
+}

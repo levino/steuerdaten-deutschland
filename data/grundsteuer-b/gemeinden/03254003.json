@@ -1,0 +1,260 @@
+{
+  "gemeinde": {
+    "ags": "03254003",
+    "name": "Algermissen",
+    "landkreis": "Hildesheim"
+  },
+  "websites": [
+    "https://www.algermissen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03254003",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.algermissen.de/media/custom/2598_4327_1.PDF?1793714103",
+          "abgerufen": "2026-12-17T12:14:56.240Z",
+          "sha256": "f3c4439493f819227c5f3c891e79bd926a8545c32620fc7cc823c42c2409d6d1",
+          "mime": "application/pdf",
+          "bytes": 45515,
+          "archivpfad": "archiv/f3/f3c4439493f819227c5f3c891e79bd926a8545c32620fc7cc823c42c2409d6d1.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "tritt am 01. 01. 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03254003",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.algermissen.de/media/custom/2598_4047_1.PDF?1771938478",
+          "abgerufen": "2026-12-17T12:14:57.233Z",
+          "sha256": "6217977feaeeac1160c704a815ab74945f526d099ae40d352f284884353ac960",
+          "mime": "application/pdf",
+          "bytes": 6410679,
+          "archivpfad": "archiv/fa/fa6b457aa311427ea6eae22cfdc5ff3a345a6d1e93a32dc5af927d158ab5ff20.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "fa6b457aa311427ea6eae22cfdc5ff3a345a6d1e93a32dc5af927d158ab5ff20"
+          }
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer 410 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03254003",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 553,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.algermissen.de/media/custom/2598_4327_1.PDF?1793714103",
+          "abgerufen": "2026-12-17T12:14:56.240Z",
+          "sha256": "f3c4439493f819227c5f3c891e79bd926a8545c32620fc7cc823c42c2409d6d1",
+          "mime": "application/pdf",
+          "bytes": 45515,
+          "archivpfad": "archiv/f3/f3c4439493f819227c5f3c891e79bd926a8545c32620fc7cc823c42c2409d6d1.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 553 v. H.",
+        "jahresangabe": "tritt am 01. 01. 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03254003",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 553,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.algermissen.de/media/custom/2598_4047_1.PDF?1771938478",
+          "abgerufen": "2026-12-17T12:14:57.233Z",
+          "sha256": "6217977feaeeac1160c704a815ab74945f526d099ae40d352f284884353ac960",
+          "mime": "application/pdf",
+          "bytes": 6410679,
+          "archivpfad": "archiv/fa/fa6b457aa311427ea6eae22cfdc5ff3a345a6d1e93a32dc5af927d158ab5ff20.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "fa6b457aa311427ea6eae22cfdc5ff3a345a6d1e93a32dc5af927d158ab5ff20"
+          }
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) 553 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03254003",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 553,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.algermissen.de/media/custom/2598_4327_1.PDF?1793714103",
+          "abgerufen": "2026-12-17T12:14:56.240Z",
+          "sha256": "f3c4439493f819227c5f3c891e79bd926a8545c32620fc7cc823c42c2409d6d1",
+          "mime": "application/pdf",
+          "bytes": 45515,
+          "archivpfad": "archiv/f3/f3c4439493f819227c5f3c891e79bd926a8545c32620fc7cc823c42c2409d6d1.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 553 v. H.",
+        "jahresangabe": "tritt am 01. 01. 2025 in Kraft"
+      }
+    },
+    {
+      "ags": "03254003",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 553,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.algermissen.de/media/custom/2598_4047_1.PDF?1771938478",
+          "abgerufen": "2026-12-17T12:14:57.233Z",
+          "sha256": "6217977feaeeac1160c704a815ab74945f526d099ae40d352f284884353ac960",
+          "mime": "application/pdf",
+          "bytes": 6410679,
+          "archivpfad": "archiv/fa/fa6b457aa311427ea6eae22cfdc5ff3a345a6d1e93a32dc5af927d158ab5ff20.pdf",
+          "auszug": {
+            "seiten": [
+              5
+            ],
+            "sha256": "fa6b457aa311427ea6eae22cfdc5ff3a345a6d1e93a32dc5af927d158ab5ff20"
+          }
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) 553 v. H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.algermissen.de/",
+      "ergebnis": "20 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_4327_1.PDF?1793714103",
+      "ergebnis": "Regel: GrSt B 2025: 553"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_4053_1.PDF?1772622832",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_3588_1.PDF?1736237293",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_4108_1.PDF?1777295192",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_3701_1.PDF?1744892379",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_3555_1.PDF?1733232310",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_3173_1.PDF?1712299045",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_4047_1.PDF?1771938478",
+      "ergebnis": "Regel: GrSt B 2026: 553"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_4067_1.PDF?1773843163",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_3909_1.PDF?1763453456",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_4068_1.PDF?1773843228",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_3560_1.PDF?1733390718",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_4227_1.PDF?1785389602",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_4328_1.PDF?1793714145",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_4335_1.PDF?1793714905",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_212_1.PDF?1447151388",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_213_1.PDF?1447151435",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_3032_1.PDF?1698310875",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_214_1.PDF?1447151480",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.algermissen.de/media/custom/2598_216_1.PDF?1447151574",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    }
+  ],
+  "lauf": "2026-12-17T12:15:01.072Z",
+  "abgleich": [
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 495
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 553
+    },
+    {
+      "jahr": 2026,
+      "status": "bestaetigt",
+      "gefunden": 553
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "gemeinde": {
+    "ags": "03254041",
+    "name": "Duingen",
+    "landkreis": "Hildesheim"
+  },
+  "websites": [
+    "http://www.Duingen.de"
+  ],
+  "belege": [],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "http://www.Duingen.de",
+      "ergebnis": "0 PDF-Kandidaten"
+    }
+  ],
+  "lauf": "2026-12-17T12:15:33.073Z",
+  "abgleich": [
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 450
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 283
+    },
+    {
+      "jahr": 2026,
+      "status": "unbelegt",
+      "erwartet": 283
+    }
+  ]
+}

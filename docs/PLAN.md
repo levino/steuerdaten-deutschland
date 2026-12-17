@@ -1,0 +1,61 @@
+# Plan: Kommunale Steuerdaten automatisch sammeln und belegen
+
+Stand: 17.12.2026
+
+## Ziel
+
+Für jede Gemeinde in Niedersachsen, später bundesweit, die kommunalen Steuersätze
+automatisch finden, auslesen und **jede Zahl mit ihrer amtlichen Quelle belegen**:
+URL, Abrufzeitpunkt, SHA-256 des abgerufenen Dokuments, Seite und wörtliches Zitat.
+Eine Zahl ohne Fundstelle wird nicht veröffentlicht.
+
+Reihenfolge der Steuerarten:
+
+1. Grundsteuer B (Niedersachsen, 2023 bis 2026), dabei Grundsteuer A und Gewerbesteuer
+   gleich mit, weil sie im selben Paragrafen der Haushaltssatzung stehen
+2. Hundesteuer (eigene Satzung, gestaffelte Sätze je Hund)
+3. Gewerbesteuer vollständig
+4. Haushaltskennzahlen (Ergebnishaushalt, Schulden, Liquiditätskredite)
+
+## Ausgangsdaten
+
+- Hebesätze Grundsteuer B 2023 bis 2026 für 944 Gemeinden (Datawrapper-Tabelle,
+  `https://datawrapper.dwcdn.net/a6kZl/1/dataset.csv`). Die Werte gelten als
+  **Erwartung**, nicht als Beleg. Die CSV liegt mit Hash im Archiv.
+- Offizielle Websites aus Wikidata (Gemeindeschlüssel P439, Website P856,
+  Samtgemeinde über P131).
+
+## Ablauf je Gemeinde
+
+1. **Website** aus Wikidata, bei Mitgliedsgemeinden zusätzlich die Samtgemeinde.
+2. **Suche:** Bestensuche über die Website. Links werden nach Stichworten bewertet
+   (Hebesatz, Haushaltssatzung, Grundsteuer, Ortsrecht …), PDFs gesammelt.
+   Optional Headless Chrome (`--browser`) für Seiten, die Links per JavaScript bauen.
+3. **Abruf:** PDF laden, Textebene mit `pdftotext -layout` seitenweise lesen.
+4. **Regeln:** Hebesätze nach den Bezeichnern (Grundsteuer A/B, Gewerbesteuer) suchen,
+   Haushaltsjahr aus der Stelle direkt davor, dem Inkrafttreten oder dem Kopf ableiten.
+   Seiten mit dem Satzungstext („Die Steuersätze (Hebesätze) … werden … festgesetzt“)
+   haben Vorrang vor Erläuterungen. Der aufkommensneutrale Hebesatz und Vergleichswerte
+   werden ausgeschlossen.
+5. **Sprachmodell** (nur wenn die Regeln nichts finden und `ANTHROPIC_API_KEY` gesetzt ist):
+   Das Modell liest das PDF und muss je Wert ein wörtliches Zitat und die Seite nennen.
+   Steht das Zitat nicht im Seitentext, wird der Wert verworfen.
+6. **Archiv:** Belegende Dokumente landen inhaltsadressiert in `archiv/` (Git LFS auf R2).
+   Große Haushaltspläne werden nur als Auszug der belegenden Seiten gespeichert; der
+   SHA-256 des Originals bleibt im Beleg, damit jeder den Abruf nachprüfen kann.
+7. **Abgleich** mit dem Ausgangsdatensatz: bestätigt, abweichend, neu, unbelegt.
+   Widersprechen sich zwei Dokumente für dasselbe Jahr, wird kein Wert übernommen
+   und der Fall in `STAND.md` zur Prüfung ausgewiesen.
+
+## Nächste Schritte
+
+- **Amtsblätter der Landkreise** als zweite Quelle: Viele Landkreise veröffentlichen
+  alle Haushaltssatzungen ihrer Gemeinden im Amtsblatt (z. B. Landkreis Hildesheim).
+  Ein Amtsblatt-Index je Kreis schließt die Lücken der Gemeindewebsites.
+- **Ratsinformationssysteme** (SessionNet, ALLRIS) gezielt durchsuchen.
+- **OCR** für gescannte Satzungen (derzeit als „Scan ohne Textebene“ protokolliert).
+- **Hundesteuer:** eigenes Extraktionsmodul (erster Hund, zweiter Hund, gefährliche Hunde).
+- Ganz Niedersachsen laufen lassen (`pnpm sammeln --limit 1000 --offen`), danach
+  regelmäßig (z. B. monatlich) neu abrufen und Änderungen als Diff sichtbar machen.
+- Auswertung: Erhöhungen 2025 gegenüber aufkommensneutralem Satz, Trend 2023/2024
+  gegen Reformeffekt trennen, jede Aussage mit Belegtabelle.

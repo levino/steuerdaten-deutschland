@@ -1,0 +1,126 @@
+{
+  "gemeinde": {
+    "ags": "03254017",
+    "name": "Giesen",
+    "landkreis": "Hildesheim"
+  },
+  "websites": [
+    "https://www.giesen.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03254017",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 380,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.giesen.de/PDF/Haushaltsplan_2026.PDF?ObjSvrID=3817&ObjID=348&ObjLa=1&Ext=PDF&WTR=1&_ts=1772693205",
+          "abgerufen": "2026-12-17T12:14:57.591Z",
+          "sha256": "c5e121a8a72072007be99f5308332b8f8f3f7d64ff1275f38010498463c960fa",
+          "mime": "application/pdf",
+          "bytes": 2086286,
+          "archivpfad": "archiv/c5/c5e121a8a72072007be99f5308332b8f8f3f7d64ff1275f38010498463c960fa.pdf"
+        },
+        "seite": 5,
+        "zitat": "Gewerbesteuer = 380 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03254017",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.giesen.de/PDF/Haushaltsplan_2026.PDF?ObjSvrID=3817&ObjID=348&ObjLa=1&Ext=PDF&WTR=1&_ts=1772693205",
+          "abgerufen": "2026-12-17T12:14:57.591Z",
+          "sha256": "c5e121a8a72072007be99f5308332b8f8f3f7d64ff1275f38010498463c960fa",
+          "mime": "application/pdf",
+          "bytes": 2086286,
+          "archivpfad": "archiv/c5/c5e121a8a72072007be99f5308332b8f8f3f7d64ff1275f38010498463c960fa.pdf"
+        },
+        "seite": 5,
+        "zitat": "Grundsteuer A) = 420 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03254017",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 420,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.giesen.de/PDF/Haushaltsplan_2026.PDF?ObjSvrID=3817&ObjID=348&ObjLa=1&Ext=PDF&WTR=1&_ts=1772693205",
+          "abgerufen": "2026-12-17T12:14:57.591Z",
+          "sha256": "c5e121a8a72072007be99f5308332b8f8f3f7d64ff1275f38010498463c960fa",
+          "mime": "application/pdf",
+          "bytes": 2086286,
+          "archivpfad": "archiv/c5/c5e121a8a72072007be99f5308332b8f8f3f7d64ff1275f38010498463c960fa.pdf"
+        },
+        "seite": 5,
+        "zitat": "(Grundsteuer B) = 420 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.giesen.de/",
+      "ergebnis": "6 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.giesen.de/PDF/Haushaltsplan_2026.PDF?ObjSvrID=3817&ObjID=348&ObjLa=1&Ext=PDF&WTR=1&_ts=1772693205",
+      "ergebnis": "Regel: GrSt B 2026: 420"
+    },
+    {
+      "url": "https://www.giesen.de/PDF/Abwasserbeseitigungs_Abgabensatzung_ab_2026.PDF?ObjSvrID=3817&ObjID=305&ObjLa=1&Ext=PDF&WTR=1&_ts=1758692220",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.giesen.de/PDF/Hundesteuersatzung_ab_2023.PDF?ObjSvrID=3817&ObjID=99&ObjLa=1&Ext=PDF&WTR=1&_ts=1678276022",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.giesen.de/PDF/Vergn%C3%BCgungssteuersatzung_ab_2016.PDF?ObjSvrID=1734&ObjID=327&ObjLa=1&Ext=PDF&WTR=1&_ts=1588594818",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.giesen.de/PDF/Satzung_der_Gemeinde_Giesen_%C3%BCber_die_Erhebung_von_Verwaltungskosten_im_eigenen_Wirkungskreis.PDF?ObjSvrID=1734&ObjID=305&ObjLa=1&Ext=PDF&WTR=1&_ts=1588594786",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.giesen.de/PDF/Kostentarif_zur_Verwaltungskostensatzung.PDF?ObjSvrID=1734&ObjID=311&ObjLa=1&Ext=PDF&WTR=1&_ts=1697795570",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:15:00.422Z",
+  "abgleich": [
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 380
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 420
+    },
+    {
+      "jahr": 2026,
+      "status": "bestaetigt",
+      "gefunden": 420
+    }
+  ]
+}

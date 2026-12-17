@@ -1,0 +1,182 @@
+{
+  "gemeinde": {
+    "ags": "03254042",
+    "name": "Freden (Leine)",
+    "landkreis": "Hildesheim"
+  },
+  "websites": [
+    "https://freden.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03254042",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 450,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://freden.de/media/custom/3090_635_1.PDF?1769420543",
+          "abgerufen": "2026-12-17T12:15:45.974Z",
+          "sha256": "54f4e7603da096abd3d901a842a449572f662db6f5fb696ce9e610e87ce04b1c",
+          "mime": "application/pdf",
+          "bytes": 322776,
+          "archivpfad": "archiv/54/54f4e7603da096abd3d901a842a449572f662db6f5fb696ce9e610e87ce04b1c.pdf"
+        },
+        "seite": 1,
+        "zitat": "Gewerbesteuer 450 v. H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03254042",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 500,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://freden.de/media/custom/3090_635_1.PDF?1769420543",
+          "abgerufen": "2026-12-17T12:15:45.974Z",
+          "sha256": "54f4e7603da096abd3d901a842a449572f662db6f5fb696ce9e610e87ce04b1c",
+          "mime": "application/pdf",
+          "bytes": 322776,
+          "archivpfad": "archiv/54/54f4e7603da096abd3d901a842a449572f662db6f5fb696ce9e610e87ce04b1c.pdf"
+        },
+        "seite": 1,
+        "zitat": "Grundsteuer A) 500 v. H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    },
+    {
+      "ags": "03254042",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 350,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://freden.de/media/custom/3090_635_1.PDF?1769420543",
+          "abgerufen": "2026-12-17T12:15:45.974Z",
+          "sha256": "54f4e7603da096abd3d901a842a449572f662db6f5fb696ce9e610e87ce04b1c",
+          "mime": "application/pdf",
+          "bytes": 322776,
+          "archivpfad": "archiv/54/54f4e7603da096abd3d901a842a449572f662db6f5fb696ce9e610e87ce04b1c.pdf"
+        },
+        "seite": 1,
+        "zitat": "(Grundsteuer B) 350 v. H.",
+        "jahresangabe": "tritt am 01.01.2026 in Kraft"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://freden.de/",
+      "ergebnis": "20 PDF-Kandidaten"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_635_1.PDF?1769420543",
+      "ergebnis": "Regel: GrSt B 2026: 350"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_657_1.PDF?1774949275",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_53_1.PDF?1531987912",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_497_1.PDF?1719316447",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_54_1.PDF?1531987978",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_634_1.PDF?1769420497",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_586_1.PDF?1741070834",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_642_1.PDF?1769673348",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_584_1.PDF?1741070737",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_585_1.PDF?1741070788",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_538_1.PDF?1728997097",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_493_1.PDF?1715685457",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_10_1.PDF?1527664614",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_14_1.PDF?1527667678",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_121_1.PDF?1576652797",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_122_1.PDF?1576653673",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_123_1.PDF?1716801453",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_114_1.PDF?1575982044",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_113_1.PDF?1575981031",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://freden.de/media/custom/3090_115_1.PDF?1575982069",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    }
+  ],
+  "lauf": "2026-12-17T12:15:50.897Z",
+  "abgleich": [
+    {
+      "jahr": 2023,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2024,
+      "status": "unbelegt",
+      "erwartet": 500
+    },
+    {
+      "jahr": 2025,
+      "status": "unbelegt",
+      "erwartet": 325
+    },
+    {
+      "jahr": 2026,
+      "status": "bestaetigt",
+      "gefunden": 350
+    }
+  ]
+}

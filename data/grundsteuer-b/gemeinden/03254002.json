@@ -1,0 +1,434 @@
+{
+  "gemeinde": {
+    "ags": "03254002",
+    "name": "Alfeld (Leine)",
+    "landkreis": "Hildesheim"
+  },
+  "websites": [
+    "https://www.alfeld.de/"
+  ],
+  "belege": [
+    {
+      "ags": "03254002",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2023,
+      "wert": 410,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Haushalte-Finanz/StadtAlfeld-Haushalt2023_Stand080223.pdf",
+          "abgerufen": "2026-12-17T12:15:11.051Z",
+          "sha256": "1847abedb0d0b28c0a94efac7590aac214028dd35f3270535187677e61d024bc",
+          "mime": "application/pdf",
+          "bytes": 7165805,
+          "archivpfad": "archiv/a6/a6f0bba318b3be210caadc801edd9aaf77fb7376a96b0d0507819604321fd532.pdf",
+          "auszug": {
+            "seiten": [
+              18
+            ],
+            "sha256": "a6f0bba318b3be210caadc801edd9aaf77fb7376a96b0d0507819604321fd532"
+          }
+        },
+        "seite": 18,
+        "zitat": "Gewerbesteuer 410 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03254002",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2024,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Haushalte-Finanz/GESAMT_HH2024-nachBeitritt.pdf",
+          "abgerufen": "2026-12-17T12:15:09.537Z",
+          "sha256": "73937d6bb62b82fe6685ad99e0a0f8a7d55ebca85784a48a8d10b4cfd12795df",
+          "mime": "application/pdf",
+          "bytes": 7816191,
+          "archivpfad": "archiv/44/44fa2219cc6808226a8082887155b1d142bd6892f5b11ed9da84abc89bfa83f7.pdf",
+          "auszug": {
+            "seiten": [
+              18
+            ],
+            "sha256": "44fa2219cc6808226a8082887155b1d142bd6892f5b11ed9da84abc89bfa83f7"
+          }
+        },
+        "seite": 18,
+        "zitat": "Gewerbesteuer 430 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03254002",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2025,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Haushalte-Finanz/ALFELD_GESAMT_HH2025.pdf",
+          "abgerufen": "2026-12-17T12:15:08.264Z",
+          "sha256": "d20bdd35466618aa1ba04cb30bd334be8bf39d2ca43c3f1c6a33200917dbd349",
+          "mime": "application/pdf",
+          "bytes": 7535575,
+          "archivpfad": "archiv/8c/8c25448f87f0a51d543576f8946afe325136f580e7d861a6e0b6b3cb72ff7dd9.pdf",
+          "auszug": {
+            "seiten": [
+              18
+            ],
+            "sha256": "8c25448f87f0a51d543576f8946afe325136f580e7d861a6e0b6b3cb72ff7dd9"
+          }
+        },
+        "seite": 18,
+        "zitat": "Gewerbesteuer 430 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03254002",
+      "steuerart": "gewerbesteuer",
+      "jahr": 2026,
+      "wert": 430,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Haushalte-Finanz/ALFELD_GESAMT_HH2026.pdf",
+          "abgerufen": "2026-12-17T12:15:06.926Z",
+          "sha256": "7073cf35c55bbae695126f876ee30f2b75a89047576043626aa23998514cf5ec",
+          "mime": "application/pdf",
+          "bytes": 3387387,
+          "archivpfad": "archiv/a1/a15f5eb1dce115749d0481ce8a6e4269cfe09e07ac24dabe59dcab75192ac478.pdf",
+          "auszug": {
+            "seiten": [
+              16
+            ],
+            "sha256": "a15f5eb1dce115749d0481ce8a6e4269cfe09e07ac24dabe59dcab75192ac478"
+          }
+        },
+        "seite": 16,
+        "zitat": "Gewerbesteuer 430 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03254002",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2023,
+      "wert": 510,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Haushalte-Finanz/StadtAlfeld-Haushalt2023_Stand080223.pdf",
+          "abgerufen": "2026-12-17T12:15:11.051Z",
+          "sha256": "1847abedb0d0b28c0a94efac7590aac214028dd35f3270535187677e61d024bc",
+          "mime": "application/pdf",
+          "bytes": 7165805,
+          "archivpfad": "archiv/a6/a6f0bba318b3be210caadc801edd9aaf77fb7376a96b0d0507819604321fd532.pdf",
+          "auszug": {
+            "seiten": [
+              18
+            ],
+            "sha256": "a6f0bba318b3be210caadc801edd9aaf77fb7376a96b0d0507819604321fd532"
+          }
+        },
+        "seite": 18,
+        "zitat": "Grundsteuer A) 510 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03254002",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2024,
+      "wert": 530,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Haushalte-Finanz/GESAMT_HH2024-nachBeitritt.pdf",
+          "abgerufen": "2026-12-17T12:15:09.537Z",
+          "sha256": "73937d6bb62b82fe6685ad99e0a0f8a7d55ebca85784a48a8d10b4cfd12795df",
+          "mime": "application/pdf",
+          "bytes": 7816191,
+          "archivpfad": "archiv/44/44fa2219cc6808226a8082887155b1d142bd6892f5b11ed9da84abc89bfa83f7.pdf",
+          "auszug": {
+            "seiten": [
+              18
+            ],
+            "sha256": "44fa2219cc6808226a8082887155b1d142bd6892f5b11ed9da84abc89bfa83f7"
+          }
+        },
+        "seite": 18,
+        "zitat": "Grundsteuer A) 530 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03254002",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2025,
+      "wert": 459,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Haushalte-Finanz/ALFELD_GESAMT_HH2025.pdf",
+          "abgerufen": "2026-12-17T12:15:08.264Z",
+          "sha256": "d20bdd35466618aa1ba04cb30bd334be8bf39d2ca43c3f1c6a33200917dbd349",
+          "mime": "application/pdf",
+          "bytes": 7535575,
+          "archivpfad": "archiv/8c/8c25448f87f0a51d543576f8946afe325136f580e7d861a6e0b6b3cb72ff7dd9.pdf",
+          "auszug": {
+            "seiten": [
+              18
+            ],
+            "sha256": "8c25448f87f0a51d543576f8946afe325136f580e7d861a6e0b6b3cb72ff7dd9"
+          }
+        },
+        "seite": 18,
+        "zitat": "Grundsteuer A) 459 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03254002",
+      "steuerart": "grundsteuer_a",
+      "jahr": 2026,
+      "wert": 459,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Haushalte-Finanz/ALFELD_GESAMT_HH2026.pdf",
+          "abgerufen": "2026-12-17T12:15:06.926Z",
+          "sha256": "7073cf35c55bbae695126f876ee30f2b75a89047576043626aa23998514cf5ec",
+          "mime": "application/pdf",
+          "bytes": 3387387,
+          "archivpfad": "archiv/a1/a15f5eb1dce115749d0481ce8a6e4269cfe09e07ac24dabe59dcab75192ac478.pdf",
+          "auszug": {
+            "seiten": [
+              16
+            ],
+            "sha256": "a15f5eb1dce115749d0481ce8a6e4269cfe09e07ac24dabe59dcab75192ac478"
+          }
+        },
+        "seite": 16,
+        "zitat": "Grundsteuer A) 459 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    },
+    {
+      "ags": "03254002",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2023,
+      "wert": 510,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Haushalte-Finanz/StadtAlfeld-Haushalt2023_Stand080223.pdf",
+          "abgerufen": "2026-12-17T12:15:11.051Z",
+          "sha256": "1847abedb0d0b28c0a94efac7590aac214028dd35f3270535187677e61d024bc",
+          "mime": "application/pdf",
+          "bytes": 7165805,
+          "archivpfad": "archiv/a6/a6f0bba318b3be210caadc801edd9aaf77fb7376a96b0d0507819604321fd532.pdf",
+          "auszug": {
+            "seiten": [
+              18
+            ],
+            "sha256": "a6f0bba318b3be210caadc801edd9aaf77fb7376a96b0d0507819604321fd532"
+          }
+        },
+        "seite": 18,
+        "zitat": "(Grundsteuer B) 510 v.H.",
+        "jahresangabe": "Haushaltsjahr 2023"
+      }
+    },
+    {
+      "ags": "03254002",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2024,
+      "wert": 530,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Haushalte-Finanz/GESAMT_HH2024-nachBeitritt.pdf",
+          "abgerufen": "2026-12-17T12:15:09.537Z",
+          "sha256": "73937d6bb62b82fe6685ad99e0a0f8a7d55ebca85784a48a8d10b4cfd12795df",
+          "mime": "application/pdf",
+          "bytes": 7816191,
+          "archivpfad": "archiv/44/44fa2219cc6808226a8082887155b1d142bd6892f5b11ed9da84abc89bfa83f7.pdf",
+          "auszug": {
+            "seiten": [
+              18
+            ],
+            "sha256": "44fa2219cc6808226a8082887155b1d142bd6892f5b11ed9da84abc89bfa83f7"
+          }
+        },
+        "seite": 18,
+        "zitat": "(Grundsteuer B) 530 v.H.",
+        "jahresangabe": "Haushaltsjahr 2024"
+      }
+    },
+    {
+      "ags": "03254002",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2025,
+      "wert": 459,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Haushalte-Finanz/ALFELD_GESAMT_HH2025.pdf",
+          "abgerufen": "2026-12-17T12:15:08.264Z",
+          "sha256": "d20bdd35466618aa1ba04cb30bd334be8bf39d2ca43c3f1c6a33200917dbd349",
+          "mime": "application/pdf",
+          "bytes": 7535575,
+          "archivpfad": "archiv/8c/8c25448f87f0a51d543576f8946afe325136f580e7d861a6e0b6b3cb72ff7dd9.pdf",
+          "auszug": {
+            "seiten": [
+              18
+            ],
+            "sha256": "8c25448f87f0a51d543576f8946afe325136f580e7d861a6e0b6b3cb72ff7dd9"
+          }
+        },
+        "seite": 18,
+        "zitat": "(Grundsteuer B) 459 v.H.",
+        "jahresangabe": "Haushaltsjahr 2025"
+      }
+    },
+    {
+      "ags": "03254002",
+      "steuerart": "grundsteuer_b",
+      "jahr": 2026,
+      "wert": 459,
+      "methode": "regel",
+      "fundstelle": {
+        "dokument": {
+          "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Haushalte-Finanz/ALFELD_GESAMT_HH2026.pdf",
+          "abgerufen": "2026-12-17T12:15:06.926Z",
+          "sha256": "7073cf35c55bbae695126f876ee30f2b75a89047576043626aa23998514cf5ec",
+          "mime": "application/pdf",
+          "bytes": 3387387,
+          "archivpfad": "archiv/a1/a15f5eb1dce115749d0481ce8a6e4269cfe09e07ac24dabe59dcab75192ac478.pdf",
+          "auszug": {
+            "seiten": [
+              16
+            ],
+            "sha256": "a15f5eb1dce115749d0481ce8a6e4269cfe09e07ac24dabe59dcab75192ac478"
+          }
+        },
+        "seite": 16,
+        "zitat": "(Grundsteuer B) 459 v.H.",
+        "jahresangabe": "Haushaltsjahr 2026"
+      }
+    }
+  ],
+  "widersprueche": [],
+  "protokoll": [
+    {
+      "url": "https://www.alfeld.de/",
+      "ergebnis": "20 PDF-Kandidaten"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/2025-01-15_-_Beiblatt_Grundsteuerbescheid_2025.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/2024-02-19_-_Pressemitteilung_Grundsteuerreform.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/20220503_lstn_checkliste_grundsteuer_a.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Muster_Info-Schreiben_LuF.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/20220503_lstn_checkliste_grundsteuer_b.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Muster_Info-Schreiben_GV.pdf",
+      "ergebnis": "betrifft eine andere Gemeinde"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/ortsrecht/2026/Abwasserbeseitigungsabgabensatzung_-_Lesefassung_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/ortsrecht/2026/Hundesteuersatzung-Lesefassung__2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/ortsrecht/2026/Hundesteuersatzung_-_Lesefassung_07-2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/ortsrecht/2026/Vergnuegungssteuersatzung_-_Lesefassung_2026.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/ortsrecht/2024/Verwaltungskostensatzung_-_Lesefassung_-_Stand_2024.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/ortsrecht/Feuerwehrgebuehrensatzung_08.06.2023.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Haushalte-Finanz/ALFELD_GESAMT_HH2026.pdf",
+      "ergebnis": "Regel: GrSt B 2026: 459"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Haushalte-Finanz/Nachtrag2026gesamt.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Haushalte-Finanz/ALFELD_GESAMT_HH2025.pdf",
+      "ergebnis": "Regel: GrSt B 2025: 459"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Haushalte-Finanz/GESAMT_HH2024-nachBeitritt.pdf",
+      "ergebnis": "Regel: GrSt B 2024: 530"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Haushalte-Finanz/StadtAlfeld-Haushalt2023_Stand080223.pdf",
+      "ergebnis": "Regel: GrSt B 2023: 510"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/finanzen/Haushalte-Finanz/Haushalt_2023_1._NT_GESAMT.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/ortsrecht/2026/Hauptsatzung_2026.pdf",
+      "ergebnis": "Scan ohne Textebene (OCR nötig)"
+    },
+    {
+      "url": "https://www.alfeld.de/fileadmin/Redakteure/bilderarchiv/pdf_dateien/ortsrecht/Abwasserbeseitigungsabgabensatzung_dezentral_01.pdf",
+      "ergebnis": "keine Festsetzung mit Jahr gefunden"
+    }
+  ],
+  "lauf": "2026-12-17T12:15:13.532Z",
+  "abgleich": [
+    {
+      "jahr": 2023,
+      "status": "bestaetigt",
+      "gefunden": 510
+    },
+    {
+      "jahr": 2024,
+      "status": "bestaetigt",
+      "gefunden": 530
+    },
+    {
+      "jahr": 2025,
+      "status": "bestaetigt",
+      "gefunden": 459
+    },
+    {
+      "jahr": 2026,
+      "status": "bestaetigt",
+      "gefunden": 459
+    }
+  ]
+}
