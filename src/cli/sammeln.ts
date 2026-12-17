@@ -2,6 +2,7 @@
  * Sammelt Belege für Grundsteuer B.
  *   pnpm sammeln --ags 03254026,03254021
  *   pnpm sammeln --kreis Hildesheim
+ *   pnpm sammeln --alle            (alle Gemeinden neu)
  *   pnpm sammeln --limit 50 [--offen] [--browser]
  */
 import { join } from "node:path";
@@ -22,7 +23,7 @@ const webs = new Map(websites.map((w) => [w.ags, w.urls]));
 
 const agsListe = argument("ags")?.split(",");
 const kreis = argument("kreis");
-const limit = Number(argument("limit") ?? "10");
+const limit = schalter("alle") ? Number.POSITIVE_INFINITY : Number(argument("limit") ?? "10");
 const nurOffene = schalter("offen");
 
 const vorhanden = (ags: string) => access(join(GSB, "gemeinden", `${ags}.json`)).then(() => true, () => false);

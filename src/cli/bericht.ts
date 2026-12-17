@@ -1,4 +1,4 @@
-/** Fasst alle Gemeindeläufe zu einer CSV und einem Stand-Bericht zusammen. */
+/** Fasst alle Gemeindeläufe in einem Stand-Bericht (STAND.md) zusammen. */
 import { readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import type { Lauf } from "../lib/pipeline.ts";
@@ -10,24 +10,11 @@ interface Datei extends Lauf {
   readonly abgleich: ReadonlyArray<{ jahr: number; status: string; erwartet?: number; gefunden?: number }>;
 }
 
-const csvFeld = (x: unknown): string => {
-  const s = x === undefined || x === null ? "" : String(x);
-  return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
-};
-
 const aus = await leseJson<Ausgangsdaten>(join(GSB, "ausgangsdaten.json"));
 const dateien = (await readdir(join(GSB, "gemeinden"))).filter((f) => f.endsWith(".json")).sort();
 const laeufe = await Promise.all(dateien.map((f) => leseJson<Datei>(join(GSB, "gemeinden", f))));
 
-const kopf = ["ags", "gemeinde", "landkreis", "steuerart", "jahr", "hebesatz", "methode", "url", "abgerufen", "sha256", "seite", "zitat", "jahresangabe", "archiv"];
-const zeilen = laeufe.flatMap((l) =>
-  l.belege.map((b) =>
-    [b.ags, l.gemeinde.name, l.gemeinde.landkreis, b.steuerart, b.jahr, b.wert, b.methode, b.fundstelle.dokument.url, b.fundstelle.dokument.abgerufen, b.fundstelle.dokument.sha256, b.fundstelle.seite, b.fundstelle.zitat, b.fundstelle.jahresangabe, b.fundstelle.dokument.archivpfad]
-      .map(csvFeld)
-      .join(","),
-  ),
-);
-await writeFile(join(GSB, "belege.csv"), `${kopf.join(",")}\n${zeilen.join("\n")}\n`);
+const anzahlBelege = laeufe.reduce((n, l) => n + l.belege.length, 0);
 
 const zaehle = (status: string, jahr?: number) =>
   laeufe.flatMap((l) => l.abgleich).filter((a) => a.status === status && (jahr === undefined || a.jahr === jahr)).length;
@@ -48,7 +35,7 @@ Automatisch erzeugt von \`pnpm bericht\` am ${new Date().toISOString().slice(0, 
 - Gemeinden im Ausgangsdatensatz: ${aus.gemeinden.length}
 - bisher durchsucht: ${laeufe.length}
 - davon mit mindestens einem Beleg für Grundsteuer B: ${mitBeleg}
-- Belege insgesamt (alle Steuerarten): ${zeilen.length}
+- Belege insgesamt (alle Steuerarten): ${anzahlBelege}
 
 ## Abgleich mit dem Ausgangsdatensatz (festgesetzte Hebesätze, nur durchsuchte Gemeinden)
 

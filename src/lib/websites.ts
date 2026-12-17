@@ -11,7 +11,7 @@ SELECT ?ags ?item ?site ?sgSite WHERE {
   ?item wdt:P439 ?ags .
   FILTER(STRSTARTS(?ags, "03"))
   OPTIONAL { ?item wdt:P856 ?site . }
-  OPTIONAL { ?item wdt:P131 ?sg . ?sg wdt:P31 wd:Q685309 ; wdt:P856 ?sgSite . }
+  OPTIONAL { ?item wdt:P131 ?sg . ?sg wdt:P31 wd:Q447523 ; wdt:P856 ?sgSite . }
 }`;
 
 export interface Website {
