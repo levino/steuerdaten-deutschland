@@ -13,7 +13,7 @@ liegen in `archiv/` (Git LFS).
 |---|---|
 | `data/grundsteuer-b/STAND.md` | Abdeckung, Abgleich mit der amtlichen Statistik (LSN), offene Widersprüche |
 | `data/grundsteuer-b/gemeinden/<AGS>.json` | **maßgebliche Daten** je Gemeinde: Belege mit Fundstelle, Abgleich, Protokoll (Schema in `src/lib/schema.ts`, als Astro Content Collection nutzbar) |
-| `lsn-dolt/` (nicht in Git) | LSN-Online als Dolt-Datenbank, eigenes Repo, siehe `docs/DOLT.md` |
+| `data/lsn/` | LSN-Online (amtliche Statistik): Katalog, je Tabelle und Stichtag eine TSV-Datei, `meta.json` mit Quelle und Spaltenbedeutung |
 | `data/websites.json` | offizielle Websites der Gemeinden (Wikidata) |
 | `archiv/` | belegende Dokumente, benannt nach SHA-256 |
 
@@ -26,11 +26,12 @@ für `--browser` ein installiertes Chrome (`CHROME_PATH`).
 pnpm install
 pnpm websites                     # Websites und Namen aus Wikidata
 pnpm lsn abruf --tabelle K9200002 # LSN-Online: Hebesätze je Gemeinde (alle Jahre)
-pnpm seed                         # Vergleichsbasis aus der LSN-Datenbank nach .cache/ (ohne Netz)
+pnpm seed                         # Vergleichsbasis aus den LSN-Tabellen nach .cache/ (ohne Netz)
 pnpm sammeln --kreis Hildesheim   # oder --ags 03254026,03254021 oder --limit 50 --offen
 pnpm bericht                      # STAND.md erzeugen
 pnpm validieren                   # Schema und Archiv prüfen
-pnpm db                           # lokale SQLite unter .cache/ für Abfragen
+pnpm db                           # lokale SQLite unter .cache/ mit allen Daten (Sekunden)
+pnpm db --dump                    # zusätzlich .cache/steuerdaten.sql, z. B. für Postgres
 pnpm aktualisieren                # alles neu: Websites, alle Gemeinden, Bericht, Prüfung
 pnpm text <pdf-url> [begriff]     # Hilfe: Text eines PDFs seitenweise ansehen
 pnpm abgleichen                   # Belege neu mit der Vergleichsbasis abgleichen (ohne Netz)

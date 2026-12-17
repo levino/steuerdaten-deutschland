@@ -16,7 +16,7 @@ Für 2026 gibt es noch keine LSN-Werte; dort zählen nur die Satzungsbelege (Sta
 | 2023 | 128 | 5 | 0 | 805 |
 | 2024 | 157 | 11 | 0 | 770 |
 | 2025 | 312 | 35 | 0 | 591 |
-| 2026 | 3 | 0 | 225 | 8 |
+| 2026 | 0 | 0 | 228 | 0 |
 
 ## Abweichungen zwischen Satzung und LSN (zu prüfen, ab 2023)
 
