@@ -135,3 +135,69 @@ export const zahl = (s: string): number | null => {
 
 /** LSN-Regionalschlüssel (z. B. "254026") -> AGS ("03254026"); kürzere Schlüssel sind Kreise, Regionen, Land. */
 export const agsAus = (region: string): string | null => (region.length === 6 ? `03${region}` : null);
+
+export interface Spalte {
+  /** z. B. "Hebesätze – Grundsteuer – B" */
+  readonly name: string;
+  /** z. B. "%" oder "Euro je Einw.", sonst null */
+  readonly einheit: string | null;
+  /** Fußnotenzeichen, z. B. ["1"] */
+  readonly fussnoten: readonly string[];
+}
+
+/** Zelltext mit Zeilenumbrüchen: Silbentrennung am Zeilenende auflösen ("Ge-<br>werbe-<br>steuer" -> "Gewerbesteuer"). */
+const kopfText = (html: string): string => {
+  const zeilen = html.split(/<br\s*\/?>/i).map((z) => text(z)).filter(Boolean);
+  return zeilen.reduce((acc, z) => (acc === "" ? z : /[a-zäöüß]-$/.test(acc) && /^[a-zäöüß]/.test(z) ? acc.slice(0, -1) + z : `${acc} ${z}`), "");
+};
+
+const zerlege = (roh: string): Spalte => {
+  const fussnoten = [...roh.matchAll(/(?:^|\s)(\d)\)(?=\s|$)/g)].map((m) => m[1]!);
+  const ohneFn = roh.replace(/(?:^|\s)\d\)(?=\s|$)/g, " ");
+  const einheiten = [...ohneFn.matchAll(/\(([^)]+)\)/g)].map((m) => m[1]!.trim());
+  const name = ohneFn.replace(/\s*\([^)]*\)/g, "").replace(/\s+/g, " ").replace(/\s*–\s*$/, "").trim();
+  return { name, einheit: einheiten.at(-1) ?? null, fussnoten };
+};
+
+/**
+ * Spaltennamen der Werte aus dem Tabellenkopf (mit ROWSPAN/COLSPAN), ohne die erste Spalte (Region).
+ * Übereinanderliegende Kopfzellen werden mit " – " verbunden.
+ */
+export const spaltenAus = (html: string): Spalte[] => {
+  const zeilen = html.replace(/\r/g, "").split(/<tr\b/i).slice(1);
+  const kopfZeilen: { html: string; rs: number; cs: number }[][] = [];
+  for (const z of zeilen) {
+    const zellen = [...z.matchAll(/<th\b([^>]*)>([\s\S]*?)<\/th>/gi)].map((c) => ({
+      html: c[2]!,
+      rs: Number(/rowspan\s*=\s*["']?(\d+)/i.exec(c[1]!)?.[1] ?? 1),
+      cs: Number(/colspan\s*=\s*["']?(\d+)/i.exec(c[1]!)?.[1] ?? 1),
+    }));
+    if (zellen.length === 0) {
+      if (kopfZeilen.length > 0) break;
+      continue;
+    }
+    if (zellen.every((c, i) => text(c.html) === String(i + 1))) break; // Nummernzeile beendet den Kopf
+    kopfZeilen.push(zellen);
+  }
+  // Raster füllen
+  const raster: string[][] = [];
+  kopfZeilen.forEach((zellen, r) => {
+    raster[r] ??= [];
+    let c = 0;
+    for (const z of zellen) {
+      while (raster[r]![c] !== undefined) c++;
+      for (let dr = 0; dr < z.rs; dr++)
+        for (let dc = 0; dc < z.cs; dc++) {
+          raster[r + dr] ??= [];
+          raster[r + dr]![c + dc] = kopfText(z.html);
+        }
+      c += z.cs;
+    }
+  });
+  const breite = Math.max(0, ...raster.map((r) => r.length));
+  return Array.from({ length: Math.max(0, breite - 1) }, (_, i) => {
+    const teile = raster.map((r) => r[i + 1] ?? "").filter(Boolean);
+    const eindeutig = teile.filter((t, j) => t !== teile[j - 1]);
+    return zerlege(eindeutig.join(" – "));
+  });
+};

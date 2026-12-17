@@ -39,6 +39,21 @@ pnpm lsn abruf --alle             # LSN-Online komplett (fortsetzbar, rate-limit
 pnpm test
 ```
 
+
+Beispielabfragen auf `.cache/steuerdaten.sqlite`:
+
+```sql
+-- ein Merkmal für alle Gemeinden
+SELECT ags, name, zahl FROM lsn_daten
+WHERE merkmal = 'hebesatz_grundsteuer_b' AND jahr = 2025 AND typ = 'gemeinde' ORDER BY zahl DESC;
+-- alle Merkmale einer Gemeinde über die Jahre
+SELECT jahr, merkmal, zahl, einheit FROM lsn_daten WHERE ags = '03254026' ORDER BY jahr, merkmal;
+-- Satzungsbeleg gegen Statistik
+SELECT b.ags, b.jahr, b.wert AS satzung, d.zahl AS lsn FROM belege b
+JOIN lsn_daten d ON d.ags = b.ags AND d.jahr = b.jahr AND d.merkmal = 'hebesatz_grundsteuer_b'
+WHERE b.steuerart = 'grundsteuer_b' AND b.wert <> d.zahl;
+```
+
 Optionen für `sammeln`: `--parallel 4`, `--seiten 60` (Seiten je Website), `--pdfs 15`
 (PDFs je Gemeinde), `--browser` (Headless Chrome), `--offen` (nur noch nicht durchsuchte).
 

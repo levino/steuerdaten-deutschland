@@ -5,10 +5,10 @@
  *   data/lsn/<CODE>/<ZEIT>.tsv        eine Zeile je Region: region, name, s0, s1, … (Rohtext wie veröffentlicht)
  *   data/lsn/<CODE>/meta.json         je Stichtag: Quelle (URL, Abrufzeit, SHA-256, Archivpfad), Kopfzeilen, Fußnoten
  *
- * Was die Spalten s0, s1, … bedeuten, steht in den Kopfzeilen in meta.json.
+ * Was die Spalten s0, s1, … bedeuten, steht in meta.json unter `spalten` (Name, Einheit).
  * `pnpm db` baut daraus eine SQLite (Tabelle lsn_werte im Langformat).
  */
-import type { Ergebnistabelle, Tabelle } from "./parse.ts";
+import type { Ergebnistabelle, Spalte, Tabelle } from "./parse.ts";
 
 const zelle = (s: string): string => s.replace(/[\t\r\n]+/g, " ").trim();
 
@@ -50,6 +50,8 @@ export interface Abrufmeta {
   readonly ebene: number;
   readonly tabellentitel: readonly string[];
   readonly kopf: readonly (readonly string[])[];
+  /** Bedeutung der Spalten s0, s1, … (aus dem Tabellenkopf) */
+  readonly spalten?: readonly Spalte[];
   readonly fussnoten: readonly string[];
   readonly auswahl: unknown;
 }
