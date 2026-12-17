@@ -14,7 +14,8 @@
     "typecheck": "tsc --noEmit",
     "validieren": "tsx src/cli/validieren.ts",
     "db": "tsx src/cli/db.ts",
-    "aktualisieren": "pnpm websites && pnpm sammeln --alle --parallel 16 && pnpm bericht && pnpm validieren"
+    "aktualisieren": "pnpm websites && pnpm sammeln --alle --parallel 16 && pnpm bericht && pnpm validieren",
+    "lsn": "NODE_USE_ENV_PROXY=1 tsx src/cli/lsn.ts"
   },
   "packageManager": "pnpm@10.28.0",
   "devDependencies": {

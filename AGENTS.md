@@ -30,6 +30,20 @@ Es läuft **lokal**, nicht in CI. Ergebnisse und Quellen werden committet.
 Für einzelne Gemeinden oder Kreise: `pnpm sammeln --ags 03254026` bzw. `pnpm sammeln --kreis Hildesheim`.
 Um in ein PDF zu schauen: `pnpm text <url> [suchbegriff]`.
 
+## Amtliche Statistik: LSN-Online
+
+`pnpm lsn` zieht die Regionaldatenbank des Landesamts für Statistik Niedersachsen ab
+(1.301 Tabellen, viele je Gemeinde und seit den 1980ern). Es gibt keine API; das Skript
+bedient die ASP-Formulare mit Sitzungscookie (Ablauf in `src/lsn/sitzung.ts` und `src/lsn/parse.ts`).
+
+- `pnpm lsn katalog` aktualisiert `data/lsn/katalog.json`.
+- `pnpm lsn abruf --tabelle K9200002` holt eine Tabelle, `pnpm lsn abruf --alle` alles (Tage).
+- Ergebnis je Tabelle und Stichtag: `data/lsn/tabellen/<CODE>/<YYYYMM>.json` (Rohwerte wie veröffentlicht),
+  Rohantwort gzip-komprimiert in `archiv/lsn/` mit SHA-256.
+- Fortsetzbar: vorhandene Dateien werden übersprungen. Standardpause 3 s zwischen Anfragen (`--pause`);
+  nicht verkürzen, der Server ist alt.
+- Der Daueranlauf läuft auf dem Mac Studio (tmux). Ergebnisse täglich als PR committen und direkt mergen.
+
 ## Wenn etwas nicht gefunden wird
 
 Im Protokoll der Gemeindedatei steht, welche Dokumente geprüft wurden und warum sie nichts ergaben

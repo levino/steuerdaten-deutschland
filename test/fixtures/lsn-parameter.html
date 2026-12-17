@@ -1,0 +1,220 @@
+
+<html>
+
+<head>
+<title>Parameter</title>
+<meta http-equiv="expires" content="0">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<meta http-equiv="Content-Language" content="de">
+<link rel="stylesheet" type="text/css" href="links.css">
+<script language=javascript>
+<!--
+
+function PopupKarte()
+{
+Fenster = window.open("param_karte.asp?DT=K9200002&LN=&RANGE0=&RANGE1=", "NLSLANDKARTE","width=500,height=450,menubar=no,resizable=no,dependent=yes,scrollbars=yes,status=no,toolbar=no,location=no,left=100,top=50");
+}
+
+function Schliessen()
+{
+ parent.close();
+}
+
+function Weiter()
+{
+ var el0 = document.getElementById("parambody");
+ if(el0)
+ {
+  if(el0.scrollY) el0.scrollY = 0;
+  if(el0.scrollTop) el0.scrollTop = 0;
+ }
+ if(window)
+ {
+  if(window.scrollY) window.scrollY = 0;
+  if(window.scrollTop) window.scrollTop = 0;
+ }
+ var el = document.getElementById("result");
+ if(el)
+ {
+   el.style.visibility = "visible";
+   el = document.getElementById("parambody");
+   if(el) el.style.overflow = "hidden";
+ }
+ document.formweiter.submit();
+}
+
+function HideResult()
+{
+ var el = document.getElementById("result");
+ if(el)
+ {
+  el.style.visibility = "hidden";
+  
+  var eli = document.getElementById("if_result");
+  if(eli) eli.src = "";
+  
+  el = document.getElementById("parambody");
+  if(el) el.style.overflow = "";
+ }
+}
+
+function begrenzen()
+{
+ vaw = '';
+ if(document.formweiter.VAW.checked) vaw = 'Y';
+ tsrt = '';
+ if(document.formweiter.TEXTSORT[1].checked) tsrt = 'Y';
+ newurl = 'param_haupt.asp?DT=K9200002&IFR=1&LN=&RANGE0=' + document.formweiter.RANGE0.value + '&RANGE1=' + document.formweiter.RANGE1.value + '&VAW=' + vaw + '&TEXTSORT=' + tsrt, 'paramhaupt';
+ self.location.href = newurl;
+}
+
+function neuEbene(eb)
+{
+ vaw = '';
+ if(document.formweiter.VAW.checked) vaw = 'Y';
+ tsrt = '';
+ if(document.formweiter.TEXTSORT[1].checked) tsrt = 'Y';
+ newurl = 'param_haupt.asp?DT=K9200002&IFR=1&LN='+eb+'&RANGE0=' + document.formweiter.RANGE0.value + '&RANGE1=' + document.formweiter.RANGE1.value + '&VAW=' + vaw + '&TEXTSORT=' + tsrt, 'paramhaupt';
+ self.location.href = newurl;
+}
+
+function resize_ifr()
+{
+  var el0 = document.getElementById("result");
+  var el1 = document.getElementById("if_result");
+  if(el0 && el1)
+  {
+    var h0 = el0.offsetHeight;
+    el1.style.height = h0 + "px";
+  }
+}
+
+//-->
+</script>
+
+<style>
+div#result {position:absolute; left:0px; right:0px; top:0px; bottom:0px; background-color:#FFF; visibility:hidden;}
+iframe#if_result {position:absolute; width:100%;}
+
+button {background-color:#E5EFF5; border: 1px solid #008; color:#000; font-family:arial;}
+
+</style>
+</head>
+<body id="parambody" TOPMARGIN=1 LEFTMARGIN=5 MARGINWIDTH=2 MARGINHEIGHT=2 onload="resize_ifr()" onresize="resize_ifr()">
+<div id="result"><iframe id="if_result" name="iframe_table" src="" frameborder="0" allowTransparency="false"></iframe></div>
+<form name=formweiter action=mustertabelle.asp method=post target="iframe_table">
+
+<input type=hidden name=DT value=K9200002>
+<input type=hidden name=ZUFALL value=0,8851129>
+
+<table style="border-width:0; border-type:none;" cellpadding=5 cellspacing=2>
+<tr>
+
+<td class='paramcolumn' width=25>
+<table border=0 cellspacing=0 cellpadding=1><tr><td class='menutitel'>&nbsp</td><td class='menutitel'><font class='menutitel'>&nbsp;Tabelle:&nbsp;K9200002&nbsp;</font></td><td class='menutitel'>&nbsp</td></tr>
+<tr><td class='menuleft' colspan=3><img src=bilder/clear.gif border=0 width=1 height=2></td></tr>
+<tr><td class='menuleft'>&nbsp</td><td class='button'>&nbsp;<a href='javascript:neuEbene(1)'>Land Niedersachsen</a>&nbsp;</td><td class='menuleft'>&lt;
+</td></tr>
+<tr><td class='menuleft' colspan=3><img src=bilder/clear.gif border=0 width=1 height=2></td></tr>
+<tr><td class='menuleft'>&nbsp</td><td class='button'>&nbsp;<a href='javascript:neuEbene(2)'>Statistische Region</a>&nbsp;</td><td class='menuleft'>&nbsp;
+</td></tr>
+<tr><td class='menuleft' colspan=3><img src=bilder/clear.gif border=0 width=1 height=2></td></tr>
+<tr><td class='menuleft'>&nbsp</td><td class='button'>&nbsp;<a href='javascript:neuEbene(3)'>Kreisfr. Stadt, Landkreis</a>&nbsp;</td><td class='menuleft'>&nbsp;
+</td></tr>
+<tr><td class='menuleft' colspan=3><img src=bilder/clear.gif border=0 width=1 height=2></td></tr>
+<tr><td class='menuleft'>&nbsp</td><td class='button'>&nbsp;<a href='javascript:neuEbene(4)'>Einheits/Samtgemeinde</a>&nbsp;</td><td class='menuleft'>&nbsp;
+</td></tr>
+<tr><td class='menuleft' colspan=3><img src=bilder/clear.gif border=0 width=1 height=2></td></tr>
+<tr><td class='menuleft'>&nbsp</td><td class='button'>&nbsp;<a href='javascript:neuEbene(5)'>Mitgliedsgemeinde</a>&nbsp;</td><td class='menuleft'>&nbsp;
+</td></tr>
+
+
+<tr><td class='menuleft'>&nbsp</td>
+<td  class='menuright'><font color=#FFFFFF><font class='menutext2'><br>Gebiete&nbsp;eingrenzen:&nbsp;</font></font></td>
+<td class='menuleft'>&nbsp</td></tr>
+
+<tr><td class='menuleft'>&nbsp</td>
+<td  class='menuright'><font color=#FFFFFF><font class='menutext2'>
+Von:<input type=text maxlength=6 size=6 name=RANGE0 value="">&nbsp;
+bis:<input type=text maxlength=6 size=6 name=RANGE1 value="">&nbsp;<br>
+(alle ausw&auml;hlen&nbsp;<input type=checkbox  name=VAW value="1">)&nbsp;</font></font></td>
+<td class='menuleft'>&nbsp</td></tr>
+
+<tr><td class='menuleft'>&nbsp</td>
+<td  class='menuright'><font color=#FFFFFF><font class='menutext2'>&nbsp;Gebiete&nbsp;sortieren:&nbsp;</font></font></td>
+<td class='menuleft'>&nbsp</td></tr>
+
+<tr><td class='menuleft'>&nbsp</td>
+<td  class='menuright'><font color=#FFFFFF><font class='menutext2'>
+<table border=0 cellspacing=0 cellpadding=0 width=100%><tr>
+<td nowrap valign=middle align=right><font class='menutext2'>&nbsp;hierarchisch<input type=radio checked name=TEXTSORT value=''><br>&nbsp;alphabetisch<input type=radio  name=TEXTSORT value="Y">&nbsp;</font></td>
+<td class='button'>&nbsp;<a href="javascript:begrenzen();">OK</a>&nbsp;</td></tr></table>&nbsp;</td><td class='menuleft'>&nbsp</td>
+</tr>
+
+<input type=hidden name=LN value="0"><input type=hidden name=LN2 value="9">
+<tr><td class='menuleft'>&nbsp</td><td class='menuleft'><font size=-2>&nbsp;</font></td><td class='menuleft'>&nbsp</td></tr>
+</table>
+</td>
+
+<td class='paramcolumn'><table class='param' cellpadding=2 cellspacing=0><tr><td class='paramtitel' colspan=3><font class='paramtitel'>&nbsp;Land Niedersachsen&nbsp;</font></td></tr>
+<tr><td class='paramleft'><input class='param' type=checkbox  name=UG value='000000000'></td><td class='paramleft'><font class='param'>&nbsp;0&nbsp;</font></td><td class='paramleft'><font class='param'>&nbsp;Niedersachsen&nbsp;</font></td></tr>
+</table></td>
+<td class='paramcolumn' width=20><table class='param' cellpadding=2 cellspacing=0><tr><td class='paramtitel' colspan=2><font class='paramtitel'>&nbsp;Zeitperiode:&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT checked VALUE="202506                    20252025"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2025&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="202406                    20242024"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2024&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="202306                    20232023"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2023&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="202206                    20222022"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2022&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="202106                    20212021"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2021&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="202006                    20202020"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2020&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="201906                    20192019"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2019&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="201806                    20182018"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2018&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="201706                    20172017"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2017&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="201606                    20162016"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2016&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="201506                    20152015"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2015&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="201406                    20142014"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2014&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="201306                    20132013"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2013&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="201206                    20122012"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2012&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="201106                    20112011"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2011&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="201006                    20102010"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2010&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="200906                    20092009"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2009&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="200806                    20082008"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2008&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="200706                    20072007"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2007&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="200606                    20062006"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2006&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="200506                    20052005"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2005&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="200406                    20042004"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2004&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="200306                    20032003"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2003&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="200206                    20022002"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2002&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="200106                    20012001"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2001&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="200006                    20002000"></td><td class='paramleft' nowrap><font class='param'>&nbsp;2000&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="199906                    19991999"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1999&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="199806                    19981998"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1998&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="199706                    19971997"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1997&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="199606                    19961996"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1996&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="199506                    19951995"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1995&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="199406                    19941994"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1994&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="199306                    19931993"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1993&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="199206                    19921992"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1992&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="199106                    19911991"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1991&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="199006                    19901990"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1990&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="198906                    19891989"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1989&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="198806                    19881988"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1988&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="198706                    19871987"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1987&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="198606                    19861986"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1986&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="198506                    19851985"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1985&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="198406                    19841984"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1984&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="198306                    19831983"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1983&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="198206                    19821982"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1982&nbsp;</font></td></tr>
+<tr><td class='paramleft' nowrap><input class='param' type=radio name=ZEIT  VALUE="198106                    19811981"></td><td class='paramleft' nowrap><font class='param'>&nbsp;1981&nbsp;</font></td></tr>
+</table></td>
+
+<!--input type=hidden name=LDT value=RG9K_GB9-->
+<!--input type=hidden name=ZFILE value=j81_2920.zei-->
+
+<!--tr><td></td></tr></table></td-->
+
+</tr>
+</table>
+</form>
+
+</body>
+</html>
