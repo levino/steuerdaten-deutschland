@@ -11,6 +11,8 @@
  *   lsn_werte     (tabelle, zeit, region, kategorie, spalte, wert = Rohtext, zahl)
  *   lsn_daten     Sicht: ags, name, typ, kreis, tabelle, merkmal, einheit, jahr, stichtag, zahl, zeichen
  * dazu lsn_katalog, lsn_abrufe (Quellen) und die Sicht lsn_hebesaetze.
+ * GENESIS (Regionaldatenbank, Destatis): genesis_abrufe (Quellen) und genesis_werte
+ *   (datenbank, tabelle, jahr, ags, kategorie, merkmal, bezeichnung, einheit, wert = Rohtext, zahl, q).
  */
 import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
@@ -20,6 +22,8 @@ import { gemeindeDatei } from "../lib/schema.ts";
 import { katalogAusTsv, zeilenAusTsv, type Tabellenmeta } from "../lsn/tsv.ts";
 import { zahl } from "../lsn/parse.ts";
 import { merkmaleAus, regionAus } from "../lsn/normalisieren.ts";
+import { agsAusSchluessel, jahrAus, werteAusTsv } from "../genesis/ffcsv.ts";
+import type { GenesisMeta } from "./genesis.ts";
 import { DATEN, GSB, WURZEL, leseJson, schalter } from "./pfade.ts";
 
 const ziel = join(WURZEL, ".cache", "steuerdaten.sqlite");
@@ -55,6 +59,12 @@ CREATE VIEW lsn_hebesaetze AS
     MAX(CASE WHEN merkmal = 'hebesatz_grundsteuer_b' THEN zahl END) AS grundsteuer_b,
     MAX(CASE WHEN merkmal = 'hebesatz_gewerbesteuer' THEN zahl END) AS gewerbesteuer
   FROM lsn_daten WHERE tabelle = 'K9200002' GROUP BY ags, name, typ, jahr;
+CREATE TABLE genesis_abrufe (datenbank TEXT, tabelle TEXT, abgerufen TEXT, url TEXT, formular TEXT, sha256 TEXT, archivpfad TEXT,
+  PRIMARY KEY (datenbank, tabelle));
+CREATE TABLE genesis_werte (datenbank TEXT, tabelle TEXT, zeit TEXT, jahr INTEGER, ebene TEXT, region TEXT, ags TEXT, name TEXT,
+  kategorie TEXT NOT NULL DEFAULT '', merkmal TEXT, bezeichnung TEXT, einheit TEXT, wert TEXT, zahl REAL, q TEXT,
+  PRIMARY KEY (datenbank, tabelle, zeit, ebene, region, kategorie, merkmal));
+CREATE INDEX genesis_werte_ags ON genesis_werte (ags, jahr);
 `);
 const insG = db.prepare("INSERT INTO gemeinden VALUES (?, ?, ?, ?)");
 const insD = db.prepare("INSERT OR IGNORE INTO dokumente VALUES (?, ?, ?, ?, ?, ?)");
@@ -114,6 +124,27 @@ if (existsSync(join(lsn, "katalog.tsv"))) {
   db.exec("COMMIT");
 }
 
+// GENESIS (Regionaldatenbank, Destatis), siehe src/cli/genesis.ts
+const genesis = join(DATEN, "genesis");
+let gWerte = 0;
+if (existsSync(genesis)) {
+  db.exec("BEGIN");
+  const insGA = db.prepare("INSERT INTO genesis_abrufe VALUES (?, ?, ?, ?, ?, ?, ?)");
+  const insGW = db.prepare("INSERT OR REPLACE INTO genesis_werte VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)");
+  for (const dbName of (await readdir(genesis, { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name).sort()) {
+    for (const t of (await readdir(join(genesis, dbName), { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name).sort()) {
+      const m = await leseJson<GenesisMeta>(join(genesis, dbName, t, "meta.json"));
+      insGA.run(dbName, t, m.abgerufen, m.url, JSON.stringify(m.formular), m.sha256, m.archivpfad);
+      for (const w of werteAusTsv(await readFile(join(genesis, dbName, t, "werte.tsv"), "utf8"))) {
+        insGW.run(dbName, t, w.zeit, jahrAus(w.zeit), w.ebene, w.region, agsAusSchluessel(w.ebene, w.region), w.name, w.kategorie,
+          w.merkmal, w.bezeichnung, w.einheit, w.wert, zahl(w.wert), w.q);
+        gWerte++;
+      }
+    }
+  }
+  db.exec("COMMIT");
+}
+
 if (schalter("dump")) {
   const sql = join(WURZEL, ".cache", "steuerdaten.sql");
   const lit = (v: unknown) => (v === null || v === undefined ? "NULL" : typeof v === "number" || typeof v === "bigint" ? String(v) : `'${String(v).replace(/'/g, "''")}'`);
@@ -132,4 +163,4 @@ if (schalter("dump")) {
   console.log(`${sql} geschrieben (Postgres: createdb steuerdaten && psql steuerdaten -f ${sql})`);
 }
 db.close();
-console.log(`${ziel}: ${n} Belege, ${zellen} LSN-Werte. Beispiel: sqlite3 ${ziel} "select merkmal, jahr, zahl from lsn_daten where ags = '03254026' and jahr = 2025"`);
+console.log(`${ziel}: ${n} Belege, ${zellen} LSN-Werte, ${gWerte} GENESIS-Werte. Beispiel: sqlite3 ${ziel} "select merkmal, jahr, zahl from lsn_daten where ags = '03254026' and jahr = 2025"`);

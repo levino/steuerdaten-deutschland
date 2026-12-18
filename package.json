@@ -16,6 +16,7 @@
     "db": "tsx src/cli/db.ts",
     "aktualisieren": "pnpm websites && pnpm lsn abruf --tabelle K9200002 && pnpm seed && pnpm sammeln --alle --parallel 16 && pnpm bericht && pnpm validieren",
     "lsn": "NODE_USE_ENV_PROXY=1 tsx src/cli/lsn.ts",
+    "genesis": "NODE_USE_ENV_PROXY=1 tsx src/cli/genesis.ts",
     "abgleichen": "tsx src/cli/abgleichen.ts"
   },
   "packageManager": "pnpm@10.28.0",

@@ -51,6 +51,19 @@ bedient die ASP-Formulare mit Sitzungscookie (Ablauf in `src/lsn/sitzung.ts` und
   Lasttest 18.12.2026: bis 8 parallel ohne Fehler, ab 16 deutlich langsamer. Nicht über 8 gehen.
 - Der Daueranlauf läuft auf dem Mac Studio (tmux). Ablauf Schritt für Schritt: `docs/MAC-STUDIO.md`.
 
+## Amtliche Statistik: GENESIS (Regionaldatenbank, Destatis)
+
+`pnpm genesis` ruft Tabellen über den GENESIS-Webservice ab (`src/genesis/ffcsv.ts`, `src/cli/genesis.ts`):
+`pnpm genesis logincheck [--db regionalstatistik|destatis]`, `pnpm genesis abruf --tabelle 71231-01-03-5 [--von 1990]`,
+`pnpm genesis neu-einlesen`. Hebesätze je Gemeinde: Regionaldatenbank-Tabelle 71231-01-03-5.
+
+- Nur POST, Zugang in den Headern `username`/`password` (kein Authorization-Header), User-Agent schlicht „Mozilla/5.0“
+  (der Filter vor regionalstatistik.de blockt viele Browser-UAs).
+- Regionaldatenbank: eigenes Konto, `REGIONALSTATISTIK_USER`/`REGIONALSTATISTIK_PASSWORT`; Tokens gehen dort nicht.
+  Destatis: `GENESIS_TOKEN` (oder `GENESIS_USER`/`GENESIS_PASSWORT`), Host `genesis.destatis.de`.
+- Ablage: `data/genesis/<db>/<TABELLE>/werte.tsv` (Langformat: zeit, ebene, region, name, kategorie, merkmal, bezeichnung,
+  einheit, wert, q) und `meta.json`; Rohantwort gzip in `archiv/genesis/`. `pnpm db` lädt `genesis_werte` und `genesis_abrufe`.
+
 ## Wenn etwas nicht gefunden wird
 
 Im Protokoll der Gemeindedatei steht, welche Dokumente geprüft wurden und warum sie nichts ergaben
