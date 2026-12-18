@@ -1,0 +1,812 @@
+{
+  "tabelle": "A9170102",
+  "titel": "Steuerpflichtige; Einkünfte; zu verst. Einkommen; Steuer; Bruttolohn nach Größenklassen des Gesamtbetrags der Einkünfte (12) (gr.Stadt, Kreis)",
+  "abrufe": {
+    "2007": {
+      "abgerufen": "2026-12-18T07:29:29.703Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0F4954D918B826DD2520FD4CD605DC4CA09216C550.asp",
+      "sha256": "8e4b35c29e0a89bdd1c6ff954fc30979dda7d3c775bd9563ed19a6a69bc25038",
+      "archivpfad": "archiv/lsn/8e/8e4b35c29e0a89bdd1c6ff954fc30979dda7d3c775bd9563ed19a6a69bc25038.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0F4954D918B826DD2520FD4CD605DC4CA09216C550.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170102 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Jahr: 2007*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* ------ Gesamtbetrag der Einkünfte von ... bis unter ... Euro",
+          "Anzahl Steuer- pflichtige",
+          "Summe der positiven Einkünfte (1000 Euro)",
+          "Gesamtbetrag der Einkünfte (1000 Euro)",
+          "zu ver- steuerndes Einkommen (1000 Euro)",
+          "Jahreslohn- steuer/ Festgesetzte Einkommen- steuer (1000 Euro)",
+          "Bruttolohn der Lohnsteuer- pflichtigen (A+B) (1000 Euro)",
+          "Einbehaltene Lohnsteuer (1000 Euro)"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Anzahl Steuerpflichtige",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Summe der positiven Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "zu versteuerndes Einkommen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Jahreslohnsteuer/ Festgesetzte Einkommensteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Bruttolohn der Lohnsteuerpflichtigen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Einbehaltene Lohnsteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2010": {
+      "abgerufen": "2026-12-18T07:29:28.188Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0F46DA802BE693FE475B0154F40449E3CF9D4CFD08.asp",
+      "sha256": "04556d9f9c864752ff6fe0bcacbc5c69b4ffad2b4c099db44edfb459b8086e0c",
+      "archivpfad": "archiv/lsn/04/04556d9f9c864752ff6fe0bcacbc5c69b4ffad2b4c099db44edfb459b8086e0c.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0F46DA802BE693FE475B0154F40449E3CF9D4CFD08.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170102 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Jahr: 2010*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* ------ Gesamtbetrag der Einkünfte von ... bis unter ... Euro",
+          "Anzahl Steuer- pflichtige",
+          "Summe der positiven Einkünfte (1000 Euro)",
+          "Gesamtbetrag der Einkünfte (1000 Euro)",
+          "zu ver- steuerndes Einkommen (1000 Euro)",
+          "Jahreslohn- steuer/ Festgesetzte Einkommen- steuer (1000 Euro)",
+          "Bruttolohn der Lohnsteuer- pflichtigen (A+B) (1000 Euro)",
+          "Einbehaltene Lohnsteuer (1000 Euro)"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Anzahl Steuerpflichtige",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Summe der positiven Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "zu versteuerndes Einkommen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Jahreslohnsteuer/ Festgesetzte Einkommensteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Bruttolohn der Lohnsteuerpflichtigen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Einbehaltene Lohnsteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2012": {
+      "abgerufen": "2026-12-18T07:29:26.550Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0F9CD73147BD1B223821440F8E17704811FA320E91.asp",
+      "sha256": "946ff38f7621c5b0d662d9f6547ecbe26448a8c07e4355b829e4072ab9e0a90c",
+      "archivpfad": "archiv/lsn/94/946ff38f7621c5b0d662d9f6547ecbe26448a8c07e4355b829e4072ab9e0a90c.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0F9CD73147BD1B223821440F8E17704811FA320E91.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170102 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Jahr: 2012*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* ------ Gesamtbetrag der Einkünfte von ... bis unter ... Euro",
+          "Anzahl Steuer- pflichtige",
+          "Summe der positiven Einkünfte (1000 Euro)",
+          "Gesamtbetrag der Einkünfte (1000 Euro)",
+          "zu ver- steuerndes Einkommen (1000 Euro)",
+          "Jahreslohn- steuer/ Festgesetzte Einkommen- steuer (1000 Euro)",
+          "Bruttolohn der Lohnsteuer- pflichtigen (A+B) (1000 Euro)",
+          "Einbehaltene Lohnsteuer (1000 Euro)"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Anzahl Steuerpflichtige",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Summe der positiven Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "zu versteuerndes Einkommen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Jahreslohnsteuer/ Festgesetzte Einkommensteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Bruttolohn der Lohnsteuerpflichtigen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Einbehaltene Lohnsteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2013": {
+      "abgerufen": "2026-12-18T07:29:24.807Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0FF42BBC53E85B2D45495BC8120D8839AFB842268B.asp",
+      "sha256": "3e57db7806aafbdd4d3e8796e99f32ee11125e073a66c1922102e6000c09be44",
+      "archivpfad": "archiv/lsn/3e/3e57db7806aafbdd4d3e8796e99f32ee11125e073a66c1922102e6000c09be44.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0FF42BBC53E85B2D45495BC8120D8839AFB842268B.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170102 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Jahr: 2013*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* ------ Gesamtbetrag der Einkünfte von ... bis unter ... Euro",
+          "Anzahl Steuer- pflichtige",
+          "Summe der positiven Einkünfte (1000 Euro)",
+          "Gesamtbetrag der Einkünfte (1000 Euro)",
+          "zu ver- steuerndes Einkommen (1000 Euro)",
+          "Jahreslohn- steuer/ Festgesetzte Einkommen- steuer (1000 Euro)",
+          "Bruttolohn der Lohnsteuer- pflichtigen (A+B) (1000 Euro)",
+          "Einbehaltene Lohnsteuer (1000 Euro)"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Anzahl Steuerpflichtige",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Summe der positiven Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "zu versteuerndes Einkommen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Jahreslohnsteuer/ Festgesetzte Einkommensteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Bruttolohn der Lohnsteuerpflichtigen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Einbehaltene Lohnsteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2014": {
+      "abgerufen": "2026-12-18T07:29:23.070Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0F2F78DF2897C00D9B3F9171B0F8BF8136BE5304B8.asp",
+      "sha256": "5b02a9472af1f3cb55b7d68f7a4a8daa51ce30d70139e8bc7a2e921f36269f0f",
+      "archivpfad": "archiv/lsn/5b/5b02a9472af1f3cb55b7d68f7a4a8daa51ce30d70139e8bc7a2e921f36269f0f.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0F2F78DF2897C00D9B3F9171B0F8BF8136BE5304B8.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170102 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Jahr: 2014*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* ------ Gesamtbetrag der Einkünfte von ... bis unter ... Euro",
+          "Anzahl Steuer- pflichtige",
+          "Summe der positiven Einkünfte (1000 Euro)",
+          "Gesamtbetrag der Einkünfte (1000 Euro)",
+          "zu ver- steuerndes Einkommen (1000 Euro)",
+          "Jahreslohn- steuer/ Festgesetzte Einkommen- steuer (1000 Euro)",
+          "Bruttolohn der Lohnsteuer- pflichtigen (A+B) (1000 Euro)",
+          "Einbehaltene Lohnsteuer (1000 Euro)"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Anzahl Steuerpflichtige",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Summe der positiven Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "zu versteuerndes Einkommen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Jahreslohnsteuer/ Festgesetzte Einkommensteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Bruttolohn der Lohnsteuerpflichtigen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Einbehaltene Lohnsteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2015": {
+      "abgerufen": "2026-12-18T07:29:21.339Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0F0EC8691E2258E14914B57F8D4FAD56FB15FF89B8.asp",
+      "sha256": "8235ce22fe6a63d13f0321f0a8d0f33646b16896fe487f5af50b2898cf0db53e",
+      "archivpfad": "archiv/lsn/82/8235ce22fe6a63d13f0321f0a8d0f33646b16896fe487f5af50b2898cf0db53e.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0F0EC8691E2258E14914B57F8D4FAD56FB15FF89B8.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170102 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Jahr: 2015*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* ------ Gesamtbetrag der Einkünfte von ... bis unter ... Euro",
+          "Anzahl Steuer- pflichtige",
+          "Summe der positiven Einkünfte (1000 Euro)",
+          "Gesamtbetrag der Einkünfte (1000 Euro)",
+          "zu ver- steuerndes Einkommen (1000 Euro)",
+          "Jahreslohn- steuer/ Festgesetzte Einkommen- steuer (1000 Euro)",
+          "Bruttolohn der Lohnsteuer- pflichtigen (A+B) (1000 Euro)",
+          "Einbehaltene Lohnsteuer (1000 Euro)"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Anzahl Steuerpflichtige",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Summe der positiven Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "zu versteuerndes Einkommen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Jahreslohnsteuer/ Festgesetzte Einkommensteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Bruttolohn der Lohnsteuerpflichtigen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Einbehaltene Lohnsteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2016": {
+      "abgerufen": "2026-12-18T07:29:19.498Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0F5200BA684EAB051FC82A0234B70FE0A63DC0865B.asp",
+      "sha256": "869395d9ff1b765d20ed938cb436c08fcb3d61a712809e48abc756683e5bbefd",
+      "archivpfad": "archiv/lsn/86/869395d9ff1b765d20ed938cb436c08fcb3d61a712809e48abc756683e5bbefd.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0F5200BA684EAB051FC82A0234B70FE0A63DC0865B.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170102 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Jahr: 2016*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* ------ Gesamtbetrag der Einkünfte von ... bis unter ... Euro",
+          "Anzahl Steuer- pflichtige",
+          "Summe der positiven Einkünfte (1000 Euro)",
+          "Gesamtbetrag der Einkünfte (1000 Euro)",
+          "zu ver- steuerndes Einkommen (1000 Euro)",
+          "Jahreslohn- steuer/ Festgesetzte Einkommen- steuer (1000 Euro)",
+          "Bruttolohn der Lohnsteuer- pflichtigen (A+B) (1000 Euro)",
+          "Einbehaltene Lohnsteuer (1000 Euro)"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Anzahl Steuerpflichtige",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Summe der positiven Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "zu versteuerndes Einkommen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Jahreslohnsteuer/ Festgesetzte Einkommensteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Bruttolohn der Lohnsteuerpflichtigen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Einbehaltene Lohnsteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2017": {
+      "abgerufen": "2026-12-18T07:29:17.832Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0F9FAF6CC5732BFBDFF285EFE24608535E944B04D8.asp",
+      "sha256": "83b7c93ba93ed625fda1cdcfae5f1173ba802b14aaa23069c88c134f6428f319",
+      "archivpfad": "archiv/lsn/83/83b7c93ba93ed625fda1cdcfae5f1173ba802b14aaa23069c88c134f6428f319.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0F9FAF6CC5732BFBDFF285EFE24608535E944B04D8.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170102 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Jahr: 2017*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* ------ Gesamtbetrag der Einkünfte von ... bis unter ... Euro",
+          "Anzahl Steuer- pflichtige",
+          "Summe der positiven Einkünfte (1000 Euro)",
+          "Gesamtbetrag der Einkünfte (1000 Euro)",
+          "zu ver- steuerndes Einkommen (1000 Euro)",
+          "Jahreslohn- steuer/ Festgesetzte Einkommen- steuer (1000 Euro)",
+          "Bruttolohn der Lohnsteuer- pflichtigen (A+B) (1000 Euro)",
+          "Einbehaltene Lohnsteuer (1000 Euro)"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Anzahl Steuerpflichtige",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Summe der positiven Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "zu versteuerndes Einkommen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Jahreslohnsteuer/ Festgesetzte Einkommensteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Bruttolohn der Lohnsteuerpflichtigen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Einbehaltene Lohnsteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2018": {
+      "abgerufen": "2026-12-18T07:29:15.746Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0FBF040B2DC59FFF7B75957B23451981B0566CAFFD.asp",
+      "sha256": "4a3c79ecfa30e584efcef9d7fe8dea894cb594b072951c5d493204ebab3e1638",
+      "archivpfad": "archiv/lsn/4a/4a3c79ecfa30e584efcef9d7fe8dea894cb594b072951c5d493204ebab3e1638.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0FBF040B2DC59FFF7B75957B23451981B0566CAFFD.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170102 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Jahr: 2018*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* ------ Gesamtbetrag der Einkünfte von ... bis unter ... Euro",
+          "Anzahl Steuer- pflichtige",
+          "Summe der positiven Einkünfte (1000 Euro)",
+          "Gesamtbetrag der Einkünfte (1000 Euro)",
+          "zu ver- steuerndes Einkommen (1000 Euro)",
+          "Jahreslohn- steuer/ Festgesetzte Einkommen- steuer (1000 Euro)",
+          "Bruttolohn der Lohnsteuer- pflichtigen (A+B) (1000 Euro)",
+          "Einbehaltene Lohnsteuer (1000 Euro)"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Anzahl Steuerpflichtige",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Summe der positiven Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "zu versteuerndes Einkommen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Jahreslohnsteuer/ Festgesetzte Einkommensteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Bruttolohn der Lohnsteuerpflichtigen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Einbehaltene Lohnsteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2019": {
+      "abgerufen": "2026-12-18T07:29:14.110Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0FA46CA5F9C4E023A33E0C8354EAB7FCDFFB710324.asp",
+      "sha256": "69b988dea415900f12318ad2d5803a55a20b1efa0d9aad7fb154d91cebf1b19c",
+      "archivpfad": "archiv/lsn/69/69b988dea415900f12318ad2d5803a55a20b1efa0d9aad7fb154d91cebf1b19c.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0FA46CA5F9C4E023A33E0C8354EAB7FCDFFB710324.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170102 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Jahr: 2019*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* ------ Gesamtbetrag der Einkünfte von ... bis unter ... Euro",
+          "Anzahl Steuer- pflichtige",
+          "Summe der positiven Einkünfte (1000 Euro)",
+          "Gesamtbetrag der Einkünfte (1000 Euro)",
+          "zu ver- steuerndes Einkommen (1000 Euro)",
+          "Jahreslohn- steuer/ Festgesetzte Einkommen- steuer (1000 Euro)",
+          "Bruttolohn der Lohnsteuer- pflichtigen (A+B) (1000 Euro)",
+          "Einbehaltene Lohnsteuer (1000 Euro)"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Anzahl Steuerpflichtige",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Summe der positiven Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "zu versteuerndes Einkommen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Jahreslohnsteuer/ Festgesetzte Einkommensteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Bruttolohn der Lohnsteuerpflichtigen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Einbehaltene Lohnsteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2020": {
+      "abgerufen": "2026-12-18T07:29:12.591Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0F7E1B1B63E491D6F23302F130BE10D7A148D5EF4F.asp",
+      "sha256": "a3a10462c2f2517e39287800f7808d5e6b0497343f11d9e04cf9dc1a742503fc",
+      "archivpfad": "archiv/lsn/a3/a3a10462c2f2517e39287800f7808d5e6b0497343f11d9e04cf9dc1a742503fc.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0F7E1B1B63E491D6F23302F130BE10D7A148D5EF4F.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170102 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Jahr: 2020*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* ------ Gesamtbetrag der Einkünfte von ... bis unter ... Euro",
+          "Anzahl Steuer- pflichtige",
+          "Summe der positiven Einkünfte (1000 Euro)",
+          "Gesamtbetrag der Einkünfte (1000 Euro)",
+          "zu ver- steuerndes Einkommen (1000 Euro)",
+          "Jahreslohn- steuer/ Festgesetzte Einkommen- steuer (1000 Euro)",
+          "Bruttolohn der Lohnsteuer- pflichtigen (A+B) (1000 Euro)",
+          "Einbehaltene Lohnsteuer (1000 Euro)"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Anzahl Steuerpflichtige",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Summe der positiven Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "zu versteuerndes Einkommen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Jahreslohnsteuer/ Festgesetzte Einkommensteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Bruttolohn der Lohnsteuerpflichtigen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Einbehaltene Lohnsteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2021": {
+      "abgerufen": "2026-12-18T07:29:10.490Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0FA49909E66E6A374FF07F9EC8D31C093457D8D570.asp",
+      "sha256": "86d9603b590c8378f3f9b40b2d4b50168b70c95a62ded1eab5a95a9fa670d2af",
+      "archivpfad": "archiv/lsn/86/86d9603b590c8378f3f9b40b2d4b50168b70c95a62ded1eab5a95a9fa670d2af.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0FA49909E66E6A374FF07F9EC8D31C093457D8D570.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170102 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Jahr: 2021*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* ------ Gesamtbetrag der Einkünfte von ... bis unter ... Euro",
+          "Anzahl Steuer- pflichtige",
+          "Summe der positiven Einkünfte (1000 Euro)",
+          "Gesamtbetrag der Einkünfte (1000 Euro)",
+          "zu ver- steuerndes Einkommen (1000 Euro)",
+          "Jahreslohn- steuer/ Festgesetzte Einkommen- steuer (1000 Euro)",
+          "Bruttolohn der Lohnsteuer- pflichtigen (A+B) (1000 Euro)",
+          "Einbehaltene Lohnsteuer (1000 Euro)"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Anzahl Steuerpflichtige",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Summe der positiven Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "zu versteuerndes Einkommen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Jahreslohnsteuer/ Festgesetzte Einkommensteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Bruttolohn der Lohnsteuerpflichtigen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Einbehaltene Lohnsteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2022": {
+      "abgerufen": "2026-12-18T07:29:08.842Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0F1AA8DC1311FC009B00A1171BDD8FB10E174A995E.asp",
+      "sha256": "2f54ff1dbe23c402204c8529295ee1bee0c5b4a2a0a817090540cae5fc8ea5f3",
+      "archivpfad": "archiv/lsn/2f/2f54ff1dbe23c402204c8529295ee1bee0c5b4a2a0a817090540cae5fc8ea5f3.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170102/A9170102_00001A263B0F1AA8DC1311FC009B00A1171BDD8FB10E174A995E.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170102 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Jahr: 2022*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* ------ Gesamtbetrag der Einkünfte von ... bis unter ... Euro",
+          "Anzahl Steuer- pflichtige",
+          "Summe der positiven Einkünfte (1000 Euro)",
+          "Gesamtbetrag der Einkünfte (1000 Euro)",
+          "zu ver- steuerndes Einkommen (1000 Euro)",
+          "Jahreslohn- steuer/ Festgesetzte Einkommen- steuer (1000 Euro)",
+          "Bruttolohn der Lohnsteuer- pflichtigen (A+B) (1000 Euro)",
+          "Einbehaltene Lohnsteuer (1000 Euro)"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Anzahl Steuerpflichtige",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Summe der positiven Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "zu versteuerndes Einkommen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Jahreslohnsteuer/ Festgesetzte Einkommensteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Bruttolohn der Lohnsteuerpflichtigen",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        },
+        {
+          "name": "Einbehaltene Lohnsteuer",
+          "einheit": "1000 Euro",
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    }
+  }
+}

@@ -1,0 +1,851 @@
+{
+  "tabelle": "A9170100",
+  "titel": "Steuerpflichtige; Einkünfte; zu verst. Einkommen; Steuer; Bruttolohn nach Größenklassen des Gesamtbetrags der Einkünfte (6) (Verwaltungseinheit)",
+  "abrufe": {
+    "2007": {
+      "abgerufen": "2026-12-18T07:28:58.913Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0FD3F6EE63138C26B1A462CB98ED5C68443F35EE54.asp",
+      "sha256": "a4d1fd569b90841593a88c6345b008d5f6ad8d7b1f5e15ac75d92cd779adc812",
+      "archivpfad": "archiv/lsn/a4/a4d1fd569b90841593a88c6345b008d5f6ad8d7b1f5e15ac75d92cd779adc812.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0FD3F6EE63138C26B1A462CB98ED5C68443F35EE54.zip",
+      "ebene": 5,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170100 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Anzahl Steuerpflichtige* Jahr: 2007*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* Einheits-/Samtgem.*",
+          "Gesamtbetrag der Einkünfte von ... bis unter ... Euro"
+        ],
+        [
+          "Insgesamt",
+          "0 - 10000",
+          "10000 - 25000",
+          "25000 - 35000",
+          "35000 - 50000",
+          "50000 - 125000",
+          "125000 und mehr"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 0 - 10000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 10000 - 25000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 25000 - 35000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 35000 - 50000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 50000 - 125000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 125000 und mehr",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2010": {
+      "abgerufen": "2026-12-18T07:28:57.318Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F280C2086C3E488E374C7093C4DEDE4B4D8E47150.asp",
+      "sha256": "c27e0646e09ff5cbac1cb47e00d7419af8fb248dc0f479afffe25679306e3236",
+      "archivpfad": "archiv/lsn/c2/c27e0646e09ff5cbac1cb47e00d7419af8fb248dc0f479afffe25679306e3236.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F280C2086C3E488E374C7093C4DEDE4B4D8E47150.zip",
+      "ebene": 5,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170100 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Anzahl Steuerpflichtige* Jahr: 2010*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* Einheits-/Samtgem.*",
+          "Gesamtbetrag der Einkünfte von ... bis unter ... Euro"
+        ],
+        [
+          "Insgesamt",
+          "0 - 10000",
+          "10000 - 25000",
+          "25000 - 35000",
+          "35000 - 50000",
+          "50000 - 125000",
+          "125000 und mehr"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 0 - 10000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 10000 - 25000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 25000 - 35000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 35000 - 50000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 50000 - 125000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 125000 und mehr",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2012": {
+      "abgerufen": "2026-12-18T07:28:55.363Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F660E934A402A92F07BF1FDD011F5A42B1CACD6ED.asp",
+      "sha256": "bf4036a56acd11f4f147afd1b12597e482e22454db0b072cd99883c31792c948",
+      "archivpfad": "archiv/lsn/bf/bf4036a56acd11f4f147afd1b12597e482e22454db0b072cd99883c31792c948.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F660E934A402A92F07BF1FDD011F5A42B1CACD6ED.zip",
+      "ebene": 5,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170100 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Anzahl Steuerpflichtige* Jahr: 2012*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* Einheits-/Samtgem.*",
+          "Gesamtbetrag der Einkünfte von ... bis unter ... Euro"
+        ],
+        [
+          "Insgesamt",
+          "0 - 10000",
+          "10000 - 25000",
+          "25000 - 35000",
+          "35000 - 50000",
+          "50000 - 125000",
+          "125000 und mehr"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 0 - 10000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 10000 - 25000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 25000 - 35000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 35000 - 50000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 50000 - 125000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 125000 und mehr",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2013": {
+      "abgerufen": "2026-12-18T07:28:53.641Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F21D946DF79430AFF5635AAA87A165D2F38D74B2C.asp",
+      "sha256": "af254378957ce0c7d25fc95c682dea693eb0cdbfcb4814e5f5037fbde5f53558",
+      "archivpfad": "archiv/lsn/af/af254378957ce0c7d25fc95c682dea693eb0cdbfcb4814e5f5037fbde5f53558.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F21D946DF79430AFF5635AAA87A165D2F38D74B2C.zip",
+      "ebene": 5,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170100 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Anzahl Steuerpflichtige* Jahr: 2013*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* Einheits-/Samtgem.*",
+          "Gesamtbetrag der Einkünfte von ... bis unter ... Euro"
+        ],
+        [
+          "Insgesamt",
+          "0 - 10000",
+          "10000 - 25000",
+          "25000 - 35000",
+          "35000 - 50000",
+          "50000 - 125000",
+          "125000 und mehr"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 0 - 10000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 10000 - 25000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 25000 - 35000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 35000 - 50000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 50000 - 125000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 125000 und mehr",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2014": {
+      "abgerufen": "2026-12-18T07:28:51.588Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F57F68EBC12D3ECC76E0C89979CD7581213E46BE6.asp",
+      "sha256": "2726c0cb0f2ecea810559f72843e9d8df9a21f72fc86eab275cbe3dcce0b9664",
+      "archivpfad": "archiv/lsn/27/2726c0cb0f2ecea810559f72843e9d8df9a21f72fc86eab275cbe3dcce0b9664.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F57F68EBC12D3ECC76E0C89979CD7581213E46BE6.zip",
+      "ebene": 5,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170100 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Anzahl Steuerpflichtige* Jahr: 2014*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* Einheits-/Samtgem.*",
+          "Gesamtbetrag der Einkünfte von ... bis unter ... Euro"
+        ],
+        [
+          "Insgesamt",
+          "0 - 10000",
+          "10000 - 25000",
+          "25000 - 35000",
+          "35000 - 50000",
+          "50000 - 125000",
+          "125000 und mehr"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 0 - 10000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 10000 - 25000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 25000 - 35000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 35000 - 50000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 50000 - 125000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 125000 und mehr",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2015": {
+      "abgerufen": "2026-12-18T07:28:49.985Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F62EAF14540AB5ED50F3925F4D6639FCB911A61C2.asp",
+      "sha256": "9c7b8b42014c84687eb2ede810320c5be5263f0d79b0ea7db17ab40720905ced",
+      "archivpfad": "archiv/lsn/9c/9c7b8b42014c84687eb2ede810320c5be5263f0d79b0ea7db17ab40720905ced.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F62EAF14540AB5ED50F3925F4D6639FCB911A61C2.zip",
+      "ebene": 5,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170100 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Anzahl Steuerpflichtige* Jahr: 2015*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* Einheits-/Samtgem.*",
+          "Gesamtbetrag der Einkünfte von ... bis unter ... Euro"
+        ],
+        [
+          "Insgesamt",
+          "0 - 10000",
+          "10000 - 25000",
+          "25000 - 35000",
+          "35000 - 50000",
+          "50000 - 125000",
+          "125000 und mehr"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 0 - 10000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 10000 - 25000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 25000 - 35000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 35000 - 50000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 50000 - 125000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 125000 und mehr",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2016": {
+      "abgerufen": "2026-12-18T07:28:48.056Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F5A7DB20F718F543B71E89BFA7C0AE37A2532EFDB.asp",
+      "sha256": "d6726881e884dcae558fe22fe7210591e43c0caaae9f9ca01a5742e9048b9c82",
+      "archivpfad": "archiv/lsn/d6/d6726881e884dcae558fe22fe7210591e43c0caaae9f9ca01a5742e9048b9c82.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F5A7DB20F718F543B71E89BFA7C0AE37A2532EFDB.zip",
+      "ebene": 5,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170100 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Anzahl Steuerpflichtige* Jahr: 2016*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* Einheits-/Samtgem.*",
+          "Gesamtbetrag der Einkünfte von ... bis unter ... Euro"
+        ],
+        [
+          "Insgesamt",
+          "0 - 10000",
+          "10000 - 25000",
+          "25000 - 35000",
+          "35000 - 50000",
+          "50000 - 125000",
+          "125000 und mehr"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 0 - 10000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 10000 - 25000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 25000 - 35000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 35000 - 50000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 50000 - 125000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 125000 und mehr",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2017": {
+      "abgerufen": "2026-12-18T07:28:46.222Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F8FA1EE889FD46CB5751E465283F2E06C8F64283B.asp",
+      "sha256": "abda1179a77a0fb911654ce6758692b96554346d0353321d7f3d6ca95ecbfb12",
+      "archivpfad": "archiv/lsn/ab/abda1179a77a0fb911654ce6758692b96554346d0353321d7f3d6ca95ecbfb12.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F8FA1EE889FD46CB5751E465283F2E06C8F64283B.zip",
+      "ebene": 5,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170100 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Anzahl Steuerpflichtige* Jahr: 2017*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* Einheits-/Samtgem.*",
+          "Gesamtbetrag der Einkünfte von ... bis unter ... Euro"
+        ],
+        [
+          "Insgesamt",
+          "0 - 10000",
+          "10000 - 25000",
+          "25000 - 35000",
+          "35000 - 50000",
+          "50000 - 125000",
+          "125000 und mehr"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 0 - 10000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 10000 - 25000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 25000 - 35000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 35000 - 50000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 50000 - 125000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 125000 und mehr",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2018": {
+      "abgerufen": "2026-12-18T07:28:44.278Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0FF2108B187ADA29B2B449F4FB3547569D6CA8CC41.asp",
+      "sha256": "51152f2a5ccb4740172c3a1d1c9544e75eb8a4ffcadf5bc3db385bb6486a8d07",
+      "archivpfad": "archiv/lsn/51/51152f2a5ccb4740172c3a1d1c9544e75eb8a4ffcadf5bc3db385bb6486a8d07.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0FF2108B187ADA29B2B449F4FB3547569D6CA8CC41.zip",
+      "ebene": 5,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170100 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Anzahl Steuerpflichtige* Jahr: 2018*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* Einheits-/Samtgem.*",
+          "Gesamtbetrag der Einkünfte von ... bis unter ... Euro"
+        ],
+        [
+          "Insgesamt",
+          "0 - 10000",
+          "10000 - 25000",
+          "25000 - 35000",
+          "35000 - 50000",
+          "50000 - 125000",
+          "125000 und mehr"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 0 - 10000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 10000 - 25000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 25000 - 35000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 35000 - 50000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 50000 - 125000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 125000 und mehr",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2019": {
+      "abgerufen": "2026-12-18T07:28:42.672Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F46CA5DB02BE40B40ADC1C8363AF9B0E9ECA961E0.asp",
+      "sha256": "2b4f223f1bb270aad65c37397438dc970db67e80c2c74d6df1e57fcca61a9ef4",
+      "archivpfad": "archiv/lsn/2b/2b4f223f1bb270aad65c37397438dc970db67e80c2c74d6df1e57fcca61a9ef4.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F46CA5DB02BE40B40ADC1C8363AF9B0E9ECA961E0.zip",
+      "ebene": 5,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170100 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Anzahl Steuerpflichtige* Jahr: 2019*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* Einheits-/Samtgem.*",
+          "Gesamtbetrag der Einkünfte von ... bis unter ... Euro"
+        ],
+        [
+          "Insgesamt",
+          "0 - 10000",
+          "10000 - 25000",
+          "25000 - 35000",
+          "35000 - 50000",
+          "50000 - 125000",
+          "125000 und mehr"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 0 - 10000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 10000 - 25000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 25000 - 35000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 35000 - 50000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 50000 - 125000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 125000 und mehr",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2020": {
+      "abgerufen": "2026-12-18T07:28:40.604Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F760FCD47FCBBDFC70297D0BC5D3A380534BFCC7E.asp",
+      "sha256": "22e846e5b91f1a05d783e601b1ab4d6444d864edffb056926cb8838db6c7d7cc",
+      "archivpfad": "archiv/lsn/22/22e846e5b91f1a05d783e601b1ab4d6444d864edffb056926cb8838db6c7d7cc.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F760FCD47FCBBDFC70297D0BC5D3A380534BFCC7E.zip",
+      "ebene": 5,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170100 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Anzahl Steuerpflichtige* Jahr: 2020*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* Einheits-/Samtgem.*",
+          "Gesamtbetrag der Einkünfte von ... bis unter ... Euro"
+        ],
+        [
+          "Insgesamt",
+          "0 - 10000",
+          "10000 - 25000",
+          "25000 - 35000",
+          "35000 - 50000",
+          "50000 - 125000",
+          "125000 und mehr"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 0 - 10000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 10000 - 25000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 25000 - 35000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 35000 - 50000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 50000 - 125000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 125000 und mehr",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2021": {
+      "abgerufen": "2026-12-18T07:28:38.990Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F5A9D5A484CD3FDCEE542CEB9A5645E76CB5A6801.asp",
+      "sha256": "5c5dc919eab0a48f569ef8d148f27fc4c7f6cd9195accfe7444d25f9b3efbd98",
+      "archivpfad": "archiv/lsn/5c/5c5dc919eab0a48f569ef8d148f27fc4c7f6cd9195accfe7444d25f9b3efbd98.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0F5A9D5A484CD3FDCEE542CEB9A5645E76CB5A6801.zip",
+      "ebene": 5,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170100 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Anzahl Steuerpflichtige* Jahr: 2021*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* Einheits-/Samtgem.*",
+          "Gesamtbetrag der Einkünfte von ... bis unter ... Euro"
+        ],
+        [
+          "Insgesamt",
+          "0 - 10000",
+          "10000 - 25000",
+          "25000 - 35000",
+          "35000 - 50000",
+          "50000 - 125000",
+          "125000 und mehr"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 0 - 10000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 10000 - 25000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 25000 - 35000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 35000 - 50000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 50000 - 125000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 125000 und mehr",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2022": {
+      "abgerufen": "2026-12-18T07:28:37.066Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0FECCE68E03B6913C7AF8EB58C07AA43E74CD5A81B.asp",
+      "sha256": "e6b1becf729982fe1679eb559fb12e095e6c156241acc2a7c6d06c6a16e09016",
+      "archivpfad": "archiv/lsn/e6/e6b1becf729982fe1679eb559fb12e095e6c156241acc2a7c6d06c6a16e09016.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A9170100/A9170100_00001A263B0FECCE68E03B6913C7AF8EB58C07AA43E74CD5A81B.zip",
+      "ebene": 5,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A9170100 Landesamt für Statistik Niedersachsen Lohn- und Einkommensteuer in Niedersachsen Einheitliche Schichtung der Lohn- und Einkommensteuerpflichtigen Gebietsstand: 01.11.2021 Anzahl Steuerpflichtige* Jahr: 2022*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* Große Stadt* Einheits-/Samtgem.*",
+          "Gesamtbetrag der Einkünfte von ... bis unter ... Euro"
+        ],
+        [
+          "Insgesamt",
+          "0 - 10000",
+          "10000 - 25000",
+          "25000 - 35000",
+          "35000 - 50000",
+          "50000 - 125000",
+          "125000 und mehr"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 0 - 10000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 10000 - 25000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 25000 - 35000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 35000 - 50000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 50000 - 125000",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Gesamtbetrag der Einkünfte von ... bis unter ... Euro – 125000 und mehr",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    }
+  }
+}

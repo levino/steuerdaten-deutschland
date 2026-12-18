@@ -43,7 +43,8 @@ tmux new-session -d -s lsn 'cd "$PWD" && mkdir -p .cache && pnpm lsn katalog && 
 
 - Fortsetzbar: vorhandene Dateien unter `data/lsn/` werden übersprungen.
   Nach Neustart, Absturz oder Netzausfall denselben Befehl erneut starten.
-- Pause zwischen Anfragen: 3 s (Standard). **Nicht verkürzen**, der Server ist alt.
+- Standard: 6 parallele Sitzungen, 0,5 s Pause je Sitzung. Lasttest: bis 8 parallel unauffällig,
+  ab 16 deutlich langsamer. **Nicht über 8 gehen**, der Server ist ein öffentlicher Dienst.
 - Stand ansehen: `tmux attach -t lsn` (mit Ctrl-b d wieder lösen) oder
   `tail -f .cache/lsn-abruf.log`.
 - Fehlermeldungen einzelner Tabellen sind normal (leere Tabellen, Geheimhaltung).

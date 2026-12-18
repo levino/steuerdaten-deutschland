@@ -1,0 +1,706 @@
+{
+  "tabelle": "K1061311",
+  "titel": "Einbürgerungen am Wohnort nach Geschlecht, Altersgruppen, Aufenthaltsdauer und Kontinentalzugehörigkeit (2018-2024) (Land)",
+  "abrufe": {
+    "2018": {
+      "abgerufen": "2026-12-18T07:30:16.993Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061311/K1061311_00001A263B0F5476D96640CBD2F2A015F218D77E5880E38D34B6.asp",
+      "sha256": "6a1afe54902346cdc40e13c6fddfdd023f6a7b28385f29d2bd10101cbaccc671",
+      "archivpfad": "archiv/lsn/6a/6a1afe54902346cdc40e13c6fddfdd023f6a7b28385f29d2bd10101cbaccc671.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061311/K1061311_00001A263B0F5476D96640CBD2F2A015F218D77E5880E38D34B6.zip",
+      "ebene": 1,
+      "tabellentitel": [
+        "LSN-Online: Tabelle K1061311 Landesamt für Statistik Niedersachsen Einbürgerungen am Wohnort nach Geschlecht, Altersgruppen, Aufenthaltsdauer und Kontinentalzugehörigkeit in Niedersachsen (Gebietsstand: 1.7.2017) Jahr: 2018*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen -------------- Geschlecht",
+          "Einbürgerungen am Wohnort"
+        ],
+        [
+          "Insgesamt",
+          "davon im Alter von ... bis unter ... Jahren",
+          "davon nach Aufenthaltsdauer in Jahren",
+          "davon nach Kontinent"
+        ],
+        [
+          "0 - 18",
+          "18 - 35",
+          "35 - 45",
+          "45 u.ä.",
+          "unter 8",
+          "8 - 14",
+          "15 - 19",
+          "20 u.m.",
+          "Europa",
+          "Asien",
+          "übrige"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Einbürgerungen am Wohnort – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 0 - 18",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 18 - 35",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 35 - 45",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 45 u.ä.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – unter 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 8 - 14",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 15 - 19",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 20 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – Europa",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – Asien",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – übrige",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2019": {
+      "abgerufen": "2026-12-18T07:30:15.567Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061311/K1061311_00001A263B0FE240A2022E60C896C4A5E68B05F33E21A4FEA1CE.asp",
+      "sha256": "2a72408202b5e5fd662cb06868982faa2a7870d99675d5591318917ddee2b6e3",
+      "archivpfad": "archiv/lsn/2a/2a72408202b5e5fd662cb06868982faa2a7870d99675d5591318917ddee2b6e3.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061311/K1061311_00001A263B0FE240A2022E60C896C4A5E68B05F33E21A4FEA1CE.zip",
+      "ebene": 1,
+      "tabellentitel": [
+        "LSN-Online: Tabelle K1061311 Landesamt für Statistik Niedersachsen Einbürgerungen am Wohnort nach Geschlecht, Altersgruppen, Aufenthaltsdauer und Kontinentalzugehörigkeit in Niedersachsen (Gebietsstand: 1.7.2017) Jahr: 2019*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen -------------- Geschlecht",
+          "Einbürgerungen am Wohnort"
+        ],
+        [
+          "Insgesamt",
+          "davon im Alter von ... bis unter ... Jahren",
+          "davon nach Aufenthaltsdauer in Jahren",
+          "davon nach Kontinent"
+        ],
+        [
+          "0 - 18",
+          "18 - 35",
+          "35 - 45",
+          "45 u.ä.",
+          "unter 8",
+          "8 - 14",
+          "15 - 19",
+          "20 u.m.",
+          "Europa",
+          "Asien",
+          "übrige"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Einbürgerungen am Wohnort – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 0 - 18",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 18 - 35",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 35 - 45",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 45 u.ä.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – unter 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 8 - 14",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 15 - 19",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 20 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – Europa",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – Asien",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – übrige",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2020": {
+      "abgerufen": "2026-12-18T07:30:14.123Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061311/K1061311_00001A263B0FC61B7CF2FA125963D5BDDEA444B12EB02231AEE6.asp",
+      "sha256": "9b0a00babd51d6a20ed95924c8a055fd90fa2f3e7aa6509a1d9a08eba1e17c7c",
+      "archivpfad": "archiv/lsn/9b/9b0a00babd51d6a20ed95924c8a055fd90fa2f3e7aa6509a1d9a08eba1e17c7c.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061311/K1061311_00001A263B0FC61B7CF2FA125963D5BDDEA444B12EB02231AEE6.zip",
+      "ebene": 1,
+      "tabellentitel": [
+        "LSN-Online: Tabelle K1061311 Landesamt für Statistik Niedersachsen Einbürgerungen am Wohnort nach Geschlecht, Altersgruppen, Aufenthaltsdauer und Kontinentalzugehörigkeit in Niedersachsen (Gebietsstand: 1.7.2017) Jahr: 2020*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen -------------- Geschlecht",
+          "Einbürgerungen am Wohnort"
+        ],
+        [
+          "Insgesamt",
+          "davon im Alter von ... bis unter ... Jahren",
+          "davon nach Aufenthaltsdauer in Jahren",
+          "davon nach Kontinent"
+        ],
+        [
+          "0 - 18",
+          "18 - 35",
+          "35 - 45",
+          "45 u.ä.",
+          "unter 8",
+          "8 - 14",
+          "15 - 19",
+          "20 u.m.",
+          "Europa",
+          "Asien",
+          "übrige"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Einbürgerungen am Wohnort – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 0 - 18",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 18 - 35",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 35 - 45",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 45 u.ä.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – unter 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 8 - 14",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 15 - 19",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 20 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – Europa",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – Asien",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – übrige",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2021": {
+      "abgerufen": "2026-12-18T07:30:12.680Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061311/K1061311_00001A263B0FFEF419A36DBD62AAC05C29D6A23E0FCE6E08E5A1.asp",
+      "sha256": "dbb06dd72c7b811760467d3cefc6de3f96b0b0978daef65c2d610682ce42e3cd",
+      "archivpfad": "archiv/lsn/db/dbb06dd72c7b811760467d3cefc6de3f96b0b0978daef65c2d610682ce42e3cd.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061311/K1061311_00001A263B0FFEF419A36DBD62AAC05C29D6A23E0FCE6E08E5A1.zip",
+      "ebene": 1,
+      "tabellentitel": [
+        "LSN-Online: Tabelle K1061311 Landesamt für Statistik Niedersachsen Einbürgerungen am Wohnort nach Geschlecht, Altersgruppen, Aufenthaltsdauer und Kontinentalzugehörigkeit in Niedersachsen (Gebietsstand: 1.7.2017) Jahr: 2021*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen -------------- Geschlecht",
+          "Einbürgerungen am Wohnort"
+        ],
+        [
+          "Insgesamt",
+          "davon im Alter von ... bis unter ... Jahren",
+          "davon nach Aufenthaltsdauer in Jahren",
+          "davon nach Kontinent"
+        ],
+        [
+          "0 - 18",
+          "18 - 35",
+          "35 - 45",
+          "45 u.ä.",
+          "unter 8",
+          "8 - 14",
+          "15 - 19",
+          "20 u.m.",
+          "Europa",
+          "Asien",
+          "übrige"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Einbürgerungen am Wohnort – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 0 - 18",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 18 - 35",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 35 - 45",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 45 u.ä.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – unter 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 8 - 14",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 15 - 19",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 20 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – Europa",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – Asien",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – übrige",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2022": {
+      "abgerufen": "2026-12-18T07:30:11.259Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061311/K1061311_00001A263B0F7BAEB3A367E16F4FFDCEE37E601CB71E09995228.asp",
+      "sha256": "dfbbc6e58488dccfd5b7780869c71a3497e1f0df2ffd01e2d0322079721fbba9",
+      "archivpfad": "archiv/lsn/df/dfbbc6e58488dccfd5b7780869c71a3497e1f0df2ffd01e2d0322079721fbba9.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061311/K1061311_00001A263B0F7BAEB3A367E16F4FFDCEE37E601CB71E09995228.zip",
+      "ebene": 1,
+      "tabellentitel": [
+        "LSN-Online: Tabelle K1061311 Landesamt für Statistik Niedersachsen Einbürgerungen am Wohnort nach Geschlecht, Altersgruppen, Aufenthaltsdauer und Kontinentalzugehörigkeit in Niedersachsen (Gebietsstand: 1.7.2017) Jahr: 2022*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen -------------- Geschlecht",
+          "Einbürgerungen am Wohnort"
+        ],
+        [
+          "Insgesamt",
+          "davon im Alter von ... bis unter ... Jahren",
+          "davon nach Aufenthaltsdauer in Jahren",
+          "davon nach Kontinent"
+        ],
+        [
+          "0 - 18",
+          "18 - 35",
+          "35 - 45",
+          "45 u.ä.",
+          "unter 8",
+          "8 - 14",
+          "15 - 19",
+          "20 u.m.",
+          "Europa",
+          "Asien",
+          "übrige"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Einbürgerungen am Wohnort – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 0 - 18",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 18 - 35",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 35 - 45",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 45 u.ä.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – unter 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 8 - 14",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 15 - 19",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 20 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – Europa",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – Asien",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – übrige",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2023": {
+      "abgerufen": "2026-12-18T07:30:09.798Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061311/K1061311_00001A263B0FA34DEF2456E4F981373583E82CF03B1D6B3FF619.asp",
+      "sha256": "946d661241935836c7da533e0f22bdecf620a799118ede16c853d96abeb7d88c",
+      "archivpfad": "archiv/lsn/94/946d661241935836c7da533e0f22bdecf620a799118ede16c853d96abeb7d88c.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061311/K1061311_00001A263B0FA34DEF2456E4F981373583E82CF03B1D6B3FF619.zip",
+      "ebene": 1,
+      "tabellentitel": [
+        "LSN-Online: Tabelle K1061311 Landesamt für Statistik Niedersachsen Einbürgerungen am Wohnort nach Geschlecht, Altersgruppen, Aufenthaltsdauer und Kontinentalzugehörigkeit in Niedersachsen (Gebietsstand: 1.7.2017) Jahr: 2023*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen -------------- Geschlecht",
+          "Einbürgerungen am Wohnort"
+        ],
+        [
+          "Insgesamt",
+          "davon im Alter von ... bis unter ... Jahren",
+          "davon nach Aufenthaltsdauer in Jahren",
+          "davon nach Kontinent"
+        ],
+        [
+          "0 - 18",
+          "18 - 35",
+          "35 - 45",
+          "45 u.ä.",
+          "unter 8",
+          "8 - 14",
+          "15 - 19",
+          "20 u.m.",
+          "Europa",
+          "Asien",
+          "übrige"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Einbürgerungen am Wohnort – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 0 - 18",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 18 - 35",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 35 - 45",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 45 u.ä.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – unter 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 8 - 14",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 15 - 19",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 20 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – Europa",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – Asien",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – übrige",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2024": {
+      "abgerufen": "2026-12-18T07:30:08.472Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061311/K1061311_00001A263B0F4EE87F445ED4D0B4CD98A65F4731DF3A016C977E.asp",
+      "sha256": "1f7a4b398c41fc8da1593ce5481bc7a3c62a9cba92b112a769749e8dcc2c5a84",
+      "archivpfad": "archiv/lsn/1f/1f7a4b398c41fc8da1593ce5481bc7a3c62a9cba92b112a769749e8dcc2c5a84.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061311/K1061311_00001A263B0F4EE87F445ED4D0B4CD98A65F4731DF3A016C977E.zip",
+      "ebene": 1,
+      "tabellentitel": [
+        "LSN-Online: Tabelle K1061311 Landesamt für Statistik Niedersachsen Einbürgerungen am Wohnort nach Geschlecht, Altersgruppen, Aufenthaltsdauer und Kontinentalzugehörigkeit in Niedersachsen (Gebietsstand: 1.7.2017) Jahr: 2024*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen -------------- Geschlecht",
+          "Einbürgerungen am Wohnort"
+        ],
+        [
+          "Insgesamt",
+          "davon im Alter von ... bis unter ... Jahren",
+          "davon nach Aufenthaltsdauer in Jahren",
+          "davon nach Kontinent"
+        ],
+        [
+          "0 - 18",
+          "18 - 35",
+          "35 - 45",
+          "45 u.ä.",
+          "unter 8",
+          "8 - 14",
+          "15 - 19",
+          "20 u.m.",
+          "Europa",
+          "Asien",
+          "übrige"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Einbürgerungen am Wohnort – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 0 - 18",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 18 - 35",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 35 - 45",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 45 u.ä.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – unter 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 8 - 14",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 15 - 19",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 20 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – Europa",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – Asien",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Kontinent – übrige",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    }
+  }
+}

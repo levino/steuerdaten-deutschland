@@ -1,0 +1,1662 @@
+{
+  "tabelle": "A1050002",
+  "titel": "Ausländische Bevölkerung nach Staatsangehörigkeit (119) und Geschlecht (Kreis)",
+  "abrufe": {
+    "31.12.1990": {
+      "abgerufen": "2026-12-18T07:27:45.100Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F0860938C0CED3EBAD8D3BDE329A464818A31328A.asp",
+      "sha256": "7e40102f5357256edec88a8ec37da0ff80ea40b7e0bc90daf4755af51d8a3e0e",
+      "archivpfad": "archiv/lsn/7e/7e40102f5357256edec88a8ec37da0ff80ea40b7e0bc90daf4755af51d8a3e0e.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F0860938C0CED3EBAD8D3BDE329A464818A31328A.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.1990*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.1991": {
+      "abgerufen": "2026-12-18T07:27:41.883Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F68BD4714D0FDD9DC9F187C6E4EE7D4BA7EBC1EC8.asp",
+      "sha256": "376dad81d274e5dd8d438b1d22fdb22e6df46fb3020abb6a990ad19653228fca",
+      "archivpfad": "archiv/lsn/37/376dad81d274e5dd8d438b1d22fdb22e6df46fb3020abb6a990ad19653228fca.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F68BD4714D0FDD9DC9F187C6E4EE7D4BA7EBC1EC8.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.1991*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.1992": {
+      "abgerufen": "2026-12-18T07:27:38.746Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F2271B887A2BE0BDFCFD82328DE82458434099E91.asp",
+      "sha256": "74bc67bf6fb6c295e22445e52ee7b4ebb99bc67400d960074e44927edcb0603d",
+      "archivpfad": "archiv/lsn/74/74bc67bf6fb6c295e22445e52ee7b4ebb99bc67400d960074e44927edcb0603d.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F2271B887A2BE0BDFCFD82328DE82458434099E91.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.1992*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.1993": {
+      "abgerufen": "2026-12-18T07:27:35.530Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F559C6BE5EE87D7EAC748F59A59EA5A080D058E2D.asp",
+      "sha256": "81e8403fa2d545b5a4e45d10f207067f55827d0203d588f2a31ce1303d4692bc",
+      "archivpfad": "archiv/lsn/81/81e8403fa2d545b5a4e45d10f207067f55827d0203d588f2a31ce1303d4692bc.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F559C6BE5EE87D7EAC748F59A59EA5A080D058E2D.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.1993*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.1994": {
+      "abgerufen": "2026-12-18T07:27:32.268Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FB8137117097663BC7E3DC02775ADADE91F367C7C.asp",
+      "sha256": "2f648682fdc271b2bc4c7bed2f7b5d28ea4dcc101bccbde25f0b29b0d7f88a08",
+      "archivpfad": "archiv/lsn/2f/2f648682fdc271b2bc4c7bed2f7b5d28ea4dcc101bccbde25f0b29b0d7f88a08.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FB8137117097663BC7E3DC02775ADADE91F367C7C.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.1994*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.1995": {
+      "abgerufen": "2026-12-18T07:27:29.133Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F78711A72DAF80788D012C4318A9583C6967D609D.asp",
+      "sha256": "1e07a2e9d553715dc3542b98edb2e40762678cc02150628879558e3670a76c89",
+      "archivpfad": "archiv/lsn/1e/1e07a2e9d553715dc3542b98edb2e40762678cc02150628879558e3670a76c89.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F78711A72DAF80788D012C4318A9583C6967D609D.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.1995*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.1996": {
+      "abgerufen": "2026-12-18T07:27:26.002Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F1B2742BCD7AFEE0057621664E71FE12E1D997082.asp",
+      "sha256": "f78e470b6224e4dc4f440a35e121ede12725ccdddcdbb460e3c6f0b2062af3a5",
+      "archivpfad": "archiv/lsn/f7/f78e470b6224e4dc4f440a35e121ede12725ccdddcdbb460e3c6f0b2062af3a5.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F1B2742BCD7AFEE0057621664E71FE12E1D997082.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.1996*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.1997": {
+      "abgerufen": "2026-12-18T07:27:22.698Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FB6D9D376201C5AAD931A4DDDF747BA380C1C92F7.asp",
+      "sha256": "ea669717d6f2dbb43f4c791c39d367b94199ed59e273c37661b5bd31acf6dc34",
+      "archivpfad": "archiv/lsn/ea/ea669717d6f2dbb43f4c791c39d367b94199ed59e273c37661b5bd31acf6dc34.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FB6D9D376201C5AAD931A4DDDF747BA380C1C92F7.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.1997*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.1998": {
+      "abgerufen": "2026-12-18T07:27:19.331Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FCCE08D1C27CD3E5FB2851E22419FB66FFE031ED4.asp",
+      "sha256": "54bf098898eabd2098a33bda067b120a2f517f6c07bbb0c7d403d341dfea7933",
+      "archivpfad": "archiv/lsn/54/54bf098898eabd2098a33bda067b120a2f517f6c07bbb0c7d403d341dfea7933.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FCCE08D1C27CD3E5FB2851E22419FB66FFE031ED4.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.1998*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.1999": {
+      "abgerufen": "2026-12-18T07:27:15.995Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F7FB3D0117A4E5DF5E2E94AF965DF20B43FEFDECE.asp",
+      "sha256": "5f52fd7f804cafa9cc8a68182cf5666296dda32d18761bf840cde89d82599b6d",
+      "archivpfad": "archiv/lsn/5f/5f52fd7f804cafa9cc8a68182cf5666296dda32d18761bf840cde89d82599b6d.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F7FB3D0117A4E5DF5E2E94AF965DF20B43FEFDECE.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.1999*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2000": {
+      "abgerufen": "2026-12-18T07:27:12.430Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F73B88D4D0289CE0A00588E086C74C2601AD67E1B.asp",
+      "sha256": "33a860fae33dcef83c18b176a2df14f990ce3c7b8aaa3c87113b4cc76493400d",
+      "archivpfad": "archiv/lsn/33/33a860fae33dcef83c18b176a2df14f990ce3c7b8aaa3c87113b4cc76493400d.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F73B88D4D0289CE0A00588E086C74C2601AD67E1B.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2000*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2001": {
+      "abgerufen": "2026-12-18T07:27:08.986Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F19D55EB3DD2E1D7D55D0B4E67E4BE276C396F078.asp",
+      "sha256": "d7696ee21d81c9aea070fdcff05913ec47c41e6e1fce11c262a510ee320c7640",
+      "archivpfad": "archiv/lsn/d7/d7696ee21d81c9aea070fdcff05913ec47c41e6e1fce11c262a510ee320c7640.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F19D55EB3DD2E1D7D55D0B4E67E4BE276C396F078.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2001*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2002": {
+      "abgerufen": "2026-12-18T07:27:05.485Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F51D62C258E940F26A43B11D5824DC6DDEE04E437.asp",
+      "sha256": "20a982d667215521bc2f9ee0b7f78c7c94c1dfaa3d3e8a2c280fbb8ba7764162",
+      "archivpfad": "archiv/lsn/20/20a982d667215521bc2f9ee0b7f78c7c94c1dfaa3d3e8a2c280fbb8ba7764162.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F51D62C258E940F26A43B11D5824DC6DDEE04E437.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2002*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2003": {
+      "abgerufen": "2026-12-18T07:27:02.564Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FBB8452894B9CA746A20A50EFA2876D4D37E4A386.asp",
+      "sha256": "b2bb797066ebe71335c6ccb4c11ae16ce956ddf6b7e5ba3a0df13f54453c0dd9",
+      "archivpfad": "archiv/lsn/b2/b2bb797066ebe71335c6ccb4c11ae16ce956ddf6b7e5ba3a0df13f54453c0dd9.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FBB8452894B9CA746A20A50EFA2876D4D37E4A386.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2003*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2004": {
+      "abgerufen": "2026-12-18T07:26:59.195Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F1C6AAA7BB1C1B1C067710AE23C960B041CD4E481.asp",
+      "sha256": "e6b85e4a13060b8b954ebf8f4bd72ca6feab86a519f486ec38fbc2fec212a630",
+      "archivpfad": "archiv/lsn/e6/e6b85e4a13060b8b954ebf8f4bd72ca6feab86a519f486ec38fbc2fec212a630.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F1C6AAA7BB1C1B1C067710AE23C960B041CD4E481.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2004*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2005": {
+      "abgerufen": "2026-12-18T07:26:56.159Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F721CBBE1DBA77152CC6EF411A2FFBDB7911EBB23.asp",
+      "sha256": "56afd2a032d0e03e5ca8e8cb53a1f942b942a0ef58564fc33dc6737fc7a7d5fa",
+      "archivpfad": "archiv/lsn/56/56afd2a032d0e03e5ca8e8cb53a1f942b942a0ef58564fc33dc6737fc7a7d5fa.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F721CBBE1DBA77152CC6EF411A2FFBDB7911EBB23.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2005*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2006": {
+      "abgerufen": "2026-12-18T07:26:52.828Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FDADAAF34720FE496901E3A6F780C4A5AC53CE098.asp",
+      "sha256": "8eff0061c1eae08dae73a55c480c4e51b0fa402f6ab43f449305345c194b93b8",
+      "archivpfad": "archiv/lsn/8e/8eff0061c1eae08dae73a55c480c4e51b0fa402f6ab43f449305345c194b93b8.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FDADAAF34720FE496901E3A6F780C4A5AC53CE098.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2006*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2007": {
+      "abgerufen": "2026-12-18T07:26:49.856Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FE9973671668DC4E49F3F5EB46EB4DF7881E1BC36.asp",
+      "sha256": "975bdb8271584b32cd51fe0e839940baed03f862527ba7a9eb37e444cfe69ebd",
+      "archivpfad": "archiv/lsn/97/975bdb8271584b32cd51fe0e839940baed03f862527ba7a9eb37e444cfe69ebd.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FE9973671668DC4E49F3F5EB46EB4DF7881E1BC36.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2007*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2008": {
+      "abgerufen": "2026-12-18T07:26:46.563Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F6E43E646FFC786235AEC6A1C3EC179F8582AEAB6.asp",
+      "sha256": "d00265bb6f19e026970c6c6c6aeb2a60fef0fb334da8b8b45a3af8715550b2f9",
+      "archivpfad": "archiv/lsn/d0/d00265bb6f19e026970c6c6c6aeb2a60fef0fb334da8b8b45a3af8715550b2f9.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F6E43E646FFC786235AEC6A1C3EC179F8582AEAB6.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2008*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2009": {
+      "abgerufen": "2026-12-18T07:26:43.426Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FF21CA962DCA3D1F34AB202B4CB4F3C2DD3FC6491.asp",
+      "sha256": "14d8e31566e57ba17a6bbb734835ba6be79bcae7ae7b06b4c8b1b735b2076596",
+      "archivpfad": "archiv/lsn/14/14d8e31566e57ba17a6bbb734835ba6be79bcae7ae7b06b4c8b1b735b2076596.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FF21CA962DCA3D1F34AB202B4CB4F3C2DD3FC6491.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2009*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2010": {
+      "abgerufen": "2026-12-18T07:26:40.228Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FE1226F5037919BC44108095EEB9AA750FC900CAC.asp",
+      "sha256": "95521a38e67763a56b5d0445cca9fddbfe36297ab8af9738d9328d685a8ef4cf",
+      "archivpfad": "archiv/lsn/95/95521a38e67763a56b5d0445cca9fddbfe36297ab8af9738d9328d685a8ef4cf.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FE1226F5037919BC44108095EEB9AA750FC900CAC.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2010*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2011": {
+      "abgerufen": "2026-12-18T07:26:36.796Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FD369B1471913D903D928B3B2A45394CE1832B4DD.asp",
+      "sha256": "9b8c90b31d419513e8b204bcff146ebc83ec6a8b2deb15bfbffab67b222ba970",
+      "archivpfad": "archiv/lsn/9b/9b8c90b31d419513e8b204bcff146ebc83ec6a8b2deb15bfbffab67b222ba970.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FD369B1471913D903D928B3B2A45394CE1832B4DD.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2011*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2012": {
+      "abgerufen": "2026-12-18T07:26:33.681Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FC7C11C907DF030D6AD05B9A96BE6735C780D9068.asp",
+      "sha256": "faddc7c5d0e751f6522f48ba3f24642c57f5f2fc1dfce07d8f9edda04b3ebae7",
+      "archivpfad": "archiv/lsn/fa/faddc7c5d0e751f6522f48ba3f24642c57f5f2fc1dfce07d8f9edda04b3ebae7.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FC7C11C907DF030D6AD05B9A96BE6735C780D9068.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2012*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2013": {
+      "abgerufen": "2026-12-18T07:26:30.346Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F7942955C74ED7F6F0FA1BC214F4E6FBBD17E946D.asp",
+      "sha256": "7303a437df08a101348587e7db9c1a9c45e470eaa4e6dfea013e7977764c97d2",
+      "archivpfad": "archiv/lsn/73/7303a437df08a101348587e7db9c1a9c45e470eaa4e6dfea013e7977764c97d2.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F7942955C74ED7F6F0FA1BC214F4E6FBBD17E946D.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2013*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2014": {
+      "abgerufen": "2026-12-18T07:26:27.002Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F371600A3CFCCC4C36EF7692CD91C4275294B5F80.asp",
+      "sha256": "b3cb5ed927a36810298e44e7e8411055d32d2237bc158c5d424c19fb9ce0b77f",
+      "archivpfad": "archiv/lsn/b3/b3cb5ed927a36810298e44e7e8411055d32d2237bc158c5d424c19fb9ce0b77f.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F371600A3CFCCC4C36EF7692CD91C4275294B5F80.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2014*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2015": {
+      "abgerufen": "2026-12-18T07:26:23.249Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F547561A5EC327E7CFB5A97064AACCCFD60FCA801.asp",
+      "sha256": "b12a6662f4709c160ee1342999ea500b2cdfc473d5629d7f5babf5fdc1f4a0ae",
+      "archivpfad": "archiv/lsn/b1/b12a6662f4709c160ee1342999ea500b2cdfc473d5629d7f5babf5fdc1f4a0ae.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F547561A5EC327E7CFB5A97064AACCCFD60FCA801.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2015*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2016": {
+      "abgerufen": "2026-12-18T07:26:20.494Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F0B030EA13B596845EB04D32E28CAD48EF89010A8.asp",
+      "sha256": "d5e9a94a4a67f21243133285b8b7d34716314ce4ef0030ffd380be6d39d186b2",
+      "archivpfad": "archiv/lsn/d5/d5e9a94a4a67f21243133285b8b7d34716314ce4ef0030ffd380be6d39d186b2.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F0B030EA13B596845EB04D32E28CAD48EF89010A8.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2016*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2017": {
+      "abgerufen": "2026-12-18T07:26:17.147Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F5DED913643D794FB3CE96FE8FC103CDFF2A61F23.asp",
+      "sha256": "5e9e9139c658b6edbd7536dde324c761b9352e4b90392d2da735d4ab551d3adf",
+      "archivpfad": "archiv/lsn/5e/5e9e9139c658b6edbd7536dde324c761b9352e4b90392d2da735d4ab551d3adf.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F5DED913643D794FB3CE96FE8FC103CDFF2A61F23.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2017*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2018": {
+      "abgerufen": "2026-12-18T07:26:13.877Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FC4A56D2A399B4200260C7EAC237E037FF71FF93A.asp",
+      "sha256": "8e299b50cc0e8cd0112fd4e706f911e1b56d95e428ed9cb7f2fb612fc3801468",
+      "archivpfad": "archiv/lsn/8e/8e299b50cc0e8cd0112fd4e706f911e1b56d95e428ed9cb7f2fb612fc3801468.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FC4A56D2A399B4200260C7EAC237E037FF71FF93A.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2018*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2019": {
+      "abgerufen": "2026-12-18T07:26:10.342Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F2B63814EAB712270802063E3B12285B348AD5EB0.asp",
+      "sha256": "ed6febc028b69888e7fbfde1c83bc64a67077c9c4e19627536c4f8a38c8d335a",
+      "archivpfad": "archiv/lsn/ed/ed6febc028b69888e7fbfde1c83bc64a67077c9c4e19627536c4f8a38c8d335a.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F2B63814EAB712270802063E3B12285B348AD5EB0.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2019*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2020": {
+      "abgerufen": "2026-12-18T07:26:07.512Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FEF641C15402076CE69942B8CE0AC5AD2A640DFBA.asp",
+      "sha256": "082dcaeccbcc42c22b438a09c540552f23d936f8c5570e3495d6f1d889b6cee5",
+      "archivpfad": "archiv/lsn/08/082dcaeccbcc42c22b438a09c540552f23d936f8c5570e3495d6f1d889b6cee5.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FEF641C15402076CE69942B8CE0AC5AD2A640DFBA.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2020*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2021": {
+      "abgerufen": "2026-12-18T07:26:04.183Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F6E981FBB47F5FF97A0258A0BB235175AD7E59830.asp",
+      "sha256": "a8d3d1d9e5920d71c7cf5fe14b92c2d66c1e3f8be1bde2be9623c6226d3c426d",
+      "archivpfad": "archiv/lsn/a8/a8d3d1d9e5920d71c7cf5fe14b92c2d66c1e3f8be1bde2be9623c6226d3c426d.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F6E981FBB47F5FF97A0258A0BB235175AD7E59830.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2021*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2022": {
+      "abgerufen": "2026-12-18T07:26:00.882Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FF4E7DF32EFBBD49034AAEDC1E7AEC8A7DC1E62A0.asp",
+      "sha256": "a614b458eff3f7495a2d9f7998fbfba73c3988e00e39666fbe9a57a3d1c23f79",
+      "archivpfad": "archiv/lsn/a6/a614b458eff3f7495a2d9f7998fbfba73c3988e00e39666fbe9a57a3d1c23f79.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FF4E7DF32EFBBD49034AAEDC1E7AEC8A7DC1E62A0.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2022*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2023": {
+      "abgerufen": "2026-12-18T07:25:57.500Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FCD6E8365CF93AA181BFEA569854E56037CA2E563.asp",
+      "sha256": "a42d19227f3169f6fc1bd606e4381ee907add1a7775aa0be6435c13834fcbdc7",
+      "archivpfad": "archiv/lsn/a4/a42d19227f3169f6fc1bd606e4381ee907add1a7775aa0be6435c13834fcbdc7.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FCD6E8365CF93AA181BFEA569854E56037CA2E563.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2023*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2024": {
+      "abgerufen": "2026-12-18T07:25:54.319Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F9F65C891FBA54EC95C13CA28AE5EFA03B01D5D06.asp",
+      "sha256": "54872fe04f5e0bed6ac815b8a5b455909ba3269cf84037ad39fa7851f9bd8dec",
+      "archivpfad": "archiv/lsn/54/54872fe04f5e0bed6ac815b8a5b455909ba3269cf84037ad39fa7851f9bd8dec.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0F9F65C891FBA54EC95C13CA28AE5EFA03B01D5D06.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2024*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2025": {
+      "abgerufen": "2026-12-18T07:25:50.647Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FCC7259865063A52B9C2EED40269D030DCAC902BB.asp",
+      "sha256": "03a88eecc6bbb2685743cb1f62af363613fa157d5950420e8e3d1d4fef4eac2a",
+      "archivpfad": "archiv/lsn/03/03a88eecc6bbb2685743cb1f62af363613fa157d5950420e8e3d1d4fef4eac2a.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050002/A1050002_00001A263B0FCC7259865063A52B9C2EED40269D030DCAC902BB.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050002 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - 31.12.2025*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* --------- Land der Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Insgesamt",
+          "Männlich",
+          "Weiblich"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Weiblich",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet. Das Landesergebnis für 1994 weicht von der Addition der Kreisergebnisse ab, da für die 3498 Asylbewerber (darunter 1148 weibliche) der Regionalnachweis nicht geführt wurde.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    }
+  }
+}
