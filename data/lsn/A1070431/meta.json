@@ -1,0 +1,300 @@
+{
+  "tabelle": "A1070431",
+  "titel": "Schutzsuchende nach Region des Herkunftslandes und Schutzstatus (ab 2023) (Kreis)",
+  "abrufe": {
+    "31.12.2023": {
+      "abgerufen": "2026-12-18T07:28:34.395Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1070431/A1070431_00001A263B0FA88F126A242A55C08F9E101D2F392AAE74427199.asp",
+      "sha256": "e57df79d5e28e95f9be4ea1452413417987580ddf2a8c704d79984f8b69df0d5",
+      "archivpfad": "archiv/lsn/e5/e57df79d5e28e95f9be4ea1452413417987580ddf2a8c704d79984f8b69df0d5.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1070431/A1070431_00001A263B0FA88F126A242A55C08F9E101D2F392AAE74427199.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1070431 Landesamt für Statistik Niedersachsen Schutzsuchende in Niedersachsen (Gebietsstand 1.7.2017) 31.12.2023*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* ------- Region des Herkunftslandes",
+          "Schutzsuchende nach Schutzstatus"
+        ],
+        [
+          "Insgesamt",
+          "mit offenem Schutzstatus",
+          "mit aner- kanntem Schutzstatus",
+          "davon",
+          "mit ab- gelehntem Schutzstatus",
+          "davon"
+        ],
+        [
+          "unbe- fristet",
+          "befristet",
+          "davon"
+        ],
+        [
+          "aus Asyl- verfahren",
+          "nicht aus Asyl- verfahren",
+          "geduldet ausreise- pflichtig",
+          "latent ausreise- pflichtig",
+          "vollziehbar ausreise- pflichtig"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Schutzsuchende nach Schutzstatus – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – mit offenem Schutzstatus",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – mit anerkanntem Schutzstatus",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – unbefristet",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – befristet",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – aus Asylverfahren",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – nicht aus Asylverfahren",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – mit abgelehntem Schutzstatus",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – geduldet ausreisepflichtig",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – latent ausreisepflichtig",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – vollziehbar ausreisepflichtig",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Zur Sicherstellung der Geheimhaltung wird ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2024": {
+      "abgerufen": "2026-12-18T07:28:32.149Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1070431/A1070431_00001A263B0FB83D0C94260526A56E4EEEEF946390D9B4490523.asp",
+      "sha256": "3a94ab7413113f4868155564833d807f46125a25f1ac7d8231dff64a295df28c",
+      "archivpfad": "archiv/lsn/3a/3a94ab7413113f4868155564833d807f46125a25f1ac7d8231dff64a295df28c.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1070431/A1070431_00001A263B0FB83D0C94260526A56E4EEEEF946390D9B4490523.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1070431 Landesamt für Statistik Niedersachsen Schutzsuchende in Niedersachsen (Gebietsstand 1.7.2017) 31.12.2024*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* ------- Region des Herkunftslandes",
+          "Schutzsuchende nach Schutzstatus"
+        ],
+        [
+          "Insgesamt",
+          "mit offenem Schutzstatus",
+          "mit aner- kanntem Schutzstatus",
+          "davon",
+          "mit ab- gelehntem Schutzstatus",
+          "davon"
+        ],
+        [
+          "unbe- fristet",
+          "befristet",
+          "davon"
+        ],
+        [
+          "aus Asyl- verfahren",
+          "nicht aus Asyl- verfahren",
+          "geduldet ausreise- pflichtig",
+          "latent ausreise- pflichtig",
+          "vollziehbar ausreise- pflichtig"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Schutzsuchende nach Schutzstatus – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – mit offenem Schutzstatus",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – mit anerkanntem Schutzstatus",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – unbefristet",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – befristet",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – aus Asylverfahren",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – nicht aus Asylverfahren",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – mit abgelehntem Schutzstatus",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – geduldet ausreisepflichtig",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – latent ausreisepflichtig",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – vollziehbar ausreisepflichtig",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Zur Sicherstellung der Geheimhaltung wird ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2025": {
+      "abgerufen": "2026-12-18T07:28:30.202Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1070431/A1070431_00001A263B0FC2492239DF1193585BCC5BADED4C3FE10DCB1A7D.asp",
+      "sha256": "1e549f5451969fc879eec8400594ed1d6acda2d52ea6e03d9dc5b3db9887c5ca",
+      "archivpfad": "archiv/lsn/1e/1e549f5451969fc879eec8400594ed1d6acda2d52ea6e03d9dc5b3db9887c5ca.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1070431/A1070431_00001A263B0FC2492239DF1193585BCC5BADED4C3FE10DCB1A7D.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1070431 Landesamt für Statistik Niedersachsen Schutzsuchende in Niedersachsen (Gebietsstand 1.7.2017) 31.12.2025*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region*, Kreis* ------- Region des Herkunftslandes",
+          "Schutzsuchende nach Schutzstatus"
+        ],
+        [
+          "Insgesamt",
+          "mit offenem Schutzstatus",
+          "mit aner- kanntem Schutzstatus",
+          "davon",
+          "mit ab- gelehntem Schutzstatus",
+          "davon"
+        ],
+        [
+          "unbe- fristet",
+          "befristet",
+          "davon"
+        ],
+        [
+          "aus Asyl- verfahren",
+          "nicht aus Asyl- verfahren",
+          "geduldet ausreise- pflichtig",
+          "latent ausreise- pflichtig",
+          "vollziehbar ausreise- pflichtig"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Schutzsuchende nach Schutzstatus – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – mit offenem Schutzstatus",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – mit anerkanntem Schutzstatus",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – unbefristet",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – befristet",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – aus Asylverfahren",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – nicht aus Asylverfahren",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – mit abgelehntem Schutzstatus",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – geduldet ausreisepflichtig",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – latent ausreisepflichtig",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Schutzsuchende nach Schutzstatus – davon – vollziehbar ausreisepflichtig",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Zur Sicherstellung der Geheimhaltung wird ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    }
+  }
+}

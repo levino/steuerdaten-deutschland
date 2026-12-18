@@ -1,0 +1,1612 @@
+{
+  "tabelle": "A1050101",
+  "titel": "Ausländische Bevölkerung nach Staatsangehörigkeit (70), Geschlecht und Aufenthaltsdauer (Kreis)",
+  "abrufe": {
+    "31.12.2004": {
+      "abgerufen": "2026-12-18T07:27:01.477Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F0C2831439EA577C4581ECEE3E7B25C67CACFC0A4.asp",
+      "sha256": "f52b8e24087849e4e649759a45989a53a7542027539885123ea7685e5923f69b",
+      "archivpfad": "archiv/lsn/f5/f52b8e24087849e4e649759a45989a53a7542027539885123ea7685e5923f69b.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F0C2831439EA577C4581ECEE3E7B25C67CACFC0A4.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2004*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2005": {
+      "abgerufen": "2026-12-18T07:26:58.291Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F0C9FB255DCC2A5B2713EA659E04951BCAABC1983.asp",
+      "sha256": "beaa95f87f2a6a53dadab3299590e1c744a247cb25700c78f9304a3a1bb147dd",
+      "archivpfad": "archiv/lsn/be/beaa95f87f2a6a53dadab3299590e1c744a247cb25700c78f9304a3a1bb147dd.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F0C9FB255DCC2A5B2713EA659E04951BCAABC1983.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2005*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2006": {
+      "abgerufen": "2026-12-18T07:26:54.902Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F5D9C8464D61AE86A73070DDB8A8AA0F2CAE09233.asp",
+      "sha256": "0a026f2d95fa70bf88f07f87eb6f460ab0657248e2cc1e8f77e4abd45192b000",
+      "archivpfad": "archiv/lsn/0a/0a026f2d95fa70bf88f07f87eb6f460ab0657248e2cc1e8f77e4abd45192b000.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F5D9C8464D61AE86A73070DDB8A8AA0F2CAE09233.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2006*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2007": {
+      "abgerufen": "2026-12-18T07:26:51.304Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0FC7FFEA5C325DFD1C289733991457F75E464071B5.asp",
+      "sha256": "b926e530166d1f45e2fc1c3126f3b43bb5f93e73d95b527c7a23d4e3c11d907f",
+      "archivpfad": "archiv/lsn/b9/b926e530166d1f45e2fc1c3126f3b43bb5f93e73d95b527c7a23d4e3c11d907f.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0FC7FFEA5C325DFD1C289733991457F75E464071B5.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2007*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2008": {
+      "abgerufen": "2026-12-18T07:26:48.262Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0FBB21A0D9ABC89758FA3F5281EAA44EC5F0CCBF21.asp",
+      "sha256": "1509488ebd2a9a490e1cccd2e1a81cf952198517f6496805d17cfedf386cf4fd",
+      "archivpfad": "archiv/lsn/15/1509488ebd2a9a490e1cccd2e1a81cf952198517f6496805d17cfedf386cf4fd.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0FBB21A0D9ABC89758FA3F5281EAA44EC5F0CCBF21.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2008*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2009": {
+      "abgerufen": "2026-12-18T07:26:44.811Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F3EDE5DBF6E9CCC1CE69E28FFFF4BF6036A565EF8.asp",
+      "sha256": "d435747d3507619a2f7b5e44692f9128a42f564b77932fa51150adf4ec5f9ae7",
+      "archivpfad": "archiv/lsn/d4/d435747d3507619a2f7b5e44692f9128a42f564b77932fa51150adf4ec5f9ae7.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F3EDE5DBF6E9CCC1CE69E28FFFF4BF6036A565EF8.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2009*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2010": {
+      "abgerufen": "2026-12-18T07:26:41.104Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F216D01E655C987DCB0608E5FF1B8E80AB899749C.asp",
+      "sha256": "64ec9eff08e9392b9dc69c19fbbccc67f596af79a8800d52c0a7730640339437",
+      "archivpfad": "archiv/lsn/64/64ec9eff08e9392b9dc69c19fbbccc67f596af79a8800d52c0a7730640339437.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F216D01E655C987DCB0608E5FF1B8E80AB899749C.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2010*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2011": {
+      "abgerufen": "2026-12-18T07:26:38.111Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F4FED434B083B1C71D30E97827A23CCD697A7153D.asp",
+      "sha256": "76ad8a4d4195d2ca920e4f52e332a70a23530bd028ee3a81a7903d85b8010aaf",
+      "archivpfad": "archiv/lsn/76/76ad8a4d4195d2ca920e4f52e332a70a23530bd028ee3a81a7903d85b8010aaf.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F4FED434B083B1C71D30E97827A23CCD697A7153D.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2011*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2012": {
+      "abgerufen": "2026-12-18T07:26:34.766Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F692B58AD79DDC7658F274BA24D73E26E2B0A6046.asp",
+      "sha256": "dda321044295cb29376f49dc59a3d3cf823d5a0b16a90b2018e8fbb9ae176e2f",
+      "archivpfad": "archiv/lsn/dd/dda321044295cb29376f49dc59a3d3cf823d5a0b16a90b2018e8fbb9ae176e2f.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F692B58AD79DDC7658F274BA24D73E26E2B0A6046.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2012*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2013": {
+      "abgerufen": "2026-12-18T07:26:31.297Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0FF2F5B0187416DB916F89E525AEC2FE7FC888C99C.asp",
+      "sha256": "f31387bb4ee0895a00ba614864a403d84e9dac5b50087b23ce61fbd5d4aabb77",
+      "archivpfad": "archiv/lsn/f3/f31387bb4ee0895a00ba614864a403d84e9dac5b50087b23ce61fbd5d4aabb77.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0FF2F5B0187416DB916F89E525AEC2FE7FC888C99C.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2013*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2014": {
+      "abgerufen": "2026-12-18T07:26:27.780Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F1D03D4B0765B1D1BACF80FC1A80E63B4E03E64C2.asp",
+      "sha256": "2ad2e31e1e352225985293f1252b854a51a201d51da345dfbf16c1c2174c808d",
+      "archivpfad": "archiv/lsn/2a/2ad2e31e1e352225985293f1252b854a51a201d51da345dfbf16c1c2174c808d.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F1D03D4B0765B1D1BACF80FC1A80E63B4E03E64C2.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2014*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2015": {
+      "abgerufen": "2026-12-18T07:26:24.543Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0FA74894E9AB96D776AAA09B179DDEB4D4F9CEC42A.asp",
+      "sha256": "fa44a75906e25d9acfbc01805221174422c5f916a9b1e71d3a8ed1afbd68b112",
+      "archivpfad": "archiv/lsn/fa/fa44a75906e25d9acfbc01805221174422c5f916a9b1e71d3a8ed1afbd68b112.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0FA74894E9AB96D776AAA09B179DDEB4D4F9CEC42A.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2015*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2016": {
+      "abgerufen": "2026-12-18T07:26:21.149Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F3A2CDF71F139BFA6B0166C24D422891F5BEC6577.asp",
+      "sha256": "b3704c83930584faf2be79cb0e37891fc2dda4f8d21787f89a588db78875b988",
+      "archivpfad": "archiv/lsn/b3/b3704c83930584faf2be79cb0e37891fc2dda4f8d21787f89a588db78875b988.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F3A2CDF71F139BFA6B0166C24D422891F5BEC6577.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2016*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2017": {
+      "abgerufen": "2026-12-18T07:26:17.866Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F2D0B8413215F7DB5C9381C3D0F95AFA6F0852617.asp",
+      "sha256": "3ccfac5dfb19837c16a245a1d903b330c9a5b2a6748032061d9a76da687bfc5a",
+      "archivpfad": "archiv/lsn/3c/3ccfac5dfb19837c16a245a1d903b330c9a5b2a6748032061d9a76da687bfc5a.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F2D0B8413215F7DB5C9381C3D0F95AFA6F0852617.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2017*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2018": {
+      "abgerufen": "2026-12-18T07:26:14.703Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F99BCF532BC726B76E04AF4360416E5AC110B6A57.asp",
+      "sha256": "f373ea947d15d7e5c3af461f4ba4e6b0486f292d78015ca2f4cb6c4f80da812f",
+      "archivpfad": "archiv/lsn/f3/f373ea947d15d7e5c3af461f4ba4e6b0486f292d78015ca2f4cb6c4f80da812f.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F99BCF532BC726B76E04AF4360416E5AC110B6A57.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2018*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2019": {
+      "abgerufen": "2026-12-18T07:26:11.314Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F39B6BC4868D1CC1DFE7EF7278C5BE09CA7D388EC.asp",
+      "sha256": "e4234e7265b322c497f21c04c7247e100f299818f175be40621375db1492abc2",
+      "archivpfad": "archiv/lsn/e4/e4234e7265b322c497f21c04c7247e100f299818f175be40621375db1492abc2.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F39B6BC4868D1CC1DFE7EF7278C5BE09CA7D388EC.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2019*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2020": {
+      "abgerufen": "2026-12-18T07:26:08.140Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0FA9D384064EEDDDE5DBA30AC5D9BC96724C855F9C.asp",
+      "sha256": "5d53a41417c95139dcb3315f84dd846fe22af46149254e1622cc2c4288385620",
+      "archivpfad": "archiv/lsn/5d/5d53a41417c95139dcb3315f84dd846fe22af46149254e1622cc2c4288385620.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0FA9D384064EEDDDE5DBA30AC5D9BC96724C855F9C.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2020*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2021": {
+      "abgerufen": "2026-12-18T07:26:04.517Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0FF1F6EF500094BA4424C5A62D20B3402A089FF328.asp",
+      "sha256": "7f4e309f545421b61e13e0174c4fdb3e93f8bf7b461e5fa70543846e60a0e0a5",
+      "archivpfad": "archiv/lsn/7f/7f4e309f545421b61e13e0174c4fdb3e93f8bf7b461e5fa70543846e60a0e0a5.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0FF1F6EF500094BA4424C5A62D20B3402A089FF328.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2021*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2022": {
+      "abgerufen": "2026-12-18T07:26:01.527Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F7F23859DE0BF0C21E93233488CF81D22F7FE5432.asp",
+      "sha256": "20f0ad10f21c12754610f1ef1608ffed7585ec53d7306e360663e9f5fb31c03c",
+      "archivpfad": "archiv/lsn/20/20f0ad10f21c12754610f1ef1608ffed7585ec53d7306e360663e9f5fb31c03c.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F7F23859DE0BF0C21E93233488CF81D22F7FE5432.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2022*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2023": {
+      "abgerufen": "2026-12-18T07:25:58.037Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0FBEC5D9C74437893FFF216FF4A52C247977C123EA.asp",
+      "sha256": "27ae0e3a4c172a25967dbbe8095a0d2597cc0b94e5792fed1da79f486f06bbf7",
+      "archivpfad": "archiv/lsn/27/27ae0e3a4c172a25967dbbe8095a0d2597cc0b94e5792fed1da79f486f06bbf7.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0FBEC5D9C74437893FFF216FF4A52C247977C123EA.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2023*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2024": {
+      "abgerufen": "2026-12-18T07:25:54.566Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0FFBB70F6092F93FE09CDCCB64F2549B7213168610.asp",
+      "sha256": "e0ffdcb419e15777f545edd0274f5a9843c9290392e86d2e2fa151746900c4c3",
+      "archivpfad": "archiv/lsn/e0/e0ffdcb419e15777f545edd0274f5a9843c9290392e86d2e2fa151746900c4c3.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0FFBB70F6092F93FE09CDCCB64F2549B7213168610.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2024*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    },
+    "31.12.2025": {
+      "abgerufen": "2026-12-18T07:25:50.841Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F9956732BE9B7DF22972973263958B268F8D07DBD.asp",
+      "sha256": "204a87c682164b068c7ee93c89b9ca6878b0319c5e46fe4610fa23d285d675c0",
+      "archivpfad": "archiv/lsn/20/204a87c682164b068c7ee93c89b9ca6878b0319c5e46fe4610fa23d285d675c0.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/A1050101/A1050101_00001A263B0F9956732BE9B7DF22972973263958B268F8D07DBD.zip",
+      "ebene": 4,
+      "tabellentitel": [
+        "LSN-Online: Tabelle A1050101 Landesamt für Statistik Niedersachsen Ausländische Bevölkerung in Niedersachsen (Gebietsstand 1.7.2017) - Ausländerzentralregister - Geschlecht: Insgesamt* 31.12.2025*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen Statistische Region* Kreis* ------- Staatsangehörigkeit (ausgewählte Staaten)",
+          "Ausländische Bevölkerung"
+        ],
+        [
+          "Ins- gesamt",
+          "Aufenthaltsdauer von ... bis unter ... Jahre"
+        ],
+        [
+          "unter 1",
+          "1 - 4",
+          "4 - 6",
+          "6 - 8",
+          "8 - 10",
+          "10 u.m."
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Ausländische Bevölkerung – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – unter 1",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 1 - 4",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 4 - 6",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 6 - 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 8 - 10",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Ausländische Bevölkerung – Aufenthaltsdauer von ... bis unter ... Jahre – 10 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [
+        "Hinweis: In den Jahren 1998 - 2004 wurde ein Teil der ausländischen Bevölkerung den Bezirksregierungen zugeordnet.",
+        "1) Vereinigtes Königreich GB und Nordirland, sowie Krongebiete (Kanalinseln, Ilse of man und Gibraltar).",
+        "2) Einschließlich Britische Überseegebiete und brit abh. Gebiete (195,295,395,495,59",
+        "5) (Briten, aber keine EU-Bürger). Zur Sicherstellung der Geheimhaltung wird ab 2016 im Ausländerzentralregister ein Rundungsverfahren angewendet. Alle Tabellenfelder mit Fallzahlen werden zunächst ohne Rundung ermittelt. Anschließend wird jede Zahl für sich auf ein Vielfaches von 5 auf- oder abgerundet (0 bis 2 auf 0, 3 bis 7 auf 5 und 8 bis 12 auf 10 gerundet usw.). Die Abweichung je ausgewiesenem Datenfeld vom Echtwert beträgt maximal 2 Personen. Zu beachten ist, dass in den Tabellen Rundungsdifferenzen auftreten können, wenn man innerhalb einer Tabelle die gerundeten Werte aufsummiert."
+      ],
+      "auswahl": []
+    }
+  }
+}

@@ -1,0 +1,797 @@
+{
+  "tabelle": "K1061322",
+  "titel": "Einbürgerungen am Wohnort nach Geschlecht, Staatsangehörigkeit (43), Altersgruppen, Aufenthaltsdauer und Familienstand (2018-2024) (Land)",
+  "abrufe": {
+    "2018": {
+      "abgerufen": "2026-12-18T07:30:20.335Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061322/K1061322_00001A263B0F15D97F284F220E58C0613E0DF5C7731CD38627AB.asp",
+      "sha256": "80e2925dc3d7d18b229efc5004fe3a54e41dc8dc70287089458139188ca6cfcc",
+      "archivpfad": "archiv/lsn/80/80e2925dc3d7d18b229efc5004fe3a54e41dc8dc70287089458139188ca6cfcc.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061322/K1061322_00001A263B0F15D97F284F220E58C0613E0DF5C7731CD38627AB.zip",
+      "ebene": 1,
+      "tabellentitel": [
+        "LSN-Online: Tabelle K1061322 Landesamt für Statistik Niedersachsen Einbürgerungen am Wohnort nach Staatsangehörigkeit, Geschlecht, Altersgruppen, Aufenthaltsdauer und Familienstand in Niedersachsen (Gebietsstand: 1.7.2017) Jahr: 2018*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen --------------- Staat",
+          "Einbürgerungen am Wohnort"
+        ],
+        [
+          "Insgesamt",
+          "davon",
+          "davon im Alter von ... bis unter ... Jahren",
+          "davon nach Aufenthaltsdauer in Jahren",
+          "davon nach Familienstand"
+        ],
+        [
+          "männlich",
+          "weiblich",
+          "0 - 18",
+          "18 - 35",
+          "35 - 45",
+          "45 u.ä.",
+          "unter 8",
+          "8 - 14",
+          "15 - 19",
+          "20 u.m.",
+          "ledig",
+          "geschieden",
+          "übrige"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Einbürgerungen am Wohnort – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon – männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon – weiblich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 0 - 18",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 18 - 35",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 35 - 45",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 45 u.ä.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – unter 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 8 - 14",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 15 - 19",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 20 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – ledig",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – geschieden",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – übrige",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2019": {
+      "abgerufen": "2026-12-18T07:30:18.597Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061322/K1061322_00001A263B0F85BE34B04684B3D8CACA47AFF69D85A05391DAFE.asp",
+      "sha256": "a2f072450f448a784ad3d5cde716fea8f3d7046b79082f8fc281f9344741f813",
+      "archivpfad": "archiv/lsn/a2/a2f072450f448a784ad3d5cde716fea8f3d7046b79082f8fc281f9344741f813.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061322/K1061322_00001A263B0F85BE34B04684B3D8CACA47AFF69D85A05391DAFE.zip",
+      "ebene": 1,
+      "tabellentitel": [
+        "LSN-Online: Tabelle K1061322 Landesamt für Statistik Niedersachsen Einbürgerungen am Wohnort nach Staatsangehörigkeit, Geschlecht, Altersgruppen, Aufenthaltsdauer und Familienstand in Niedersachsen (Gebietsstand: 1.7.2017) Jahr: 2019*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen --------------- Staat",
+          "Einbürgerungen am Wohnort"
+        ],
+        [
+          "Insgesamt",
+          "davon",
+          "davon im Alter von ... bis unter ... Jahren",
+          "davon nach Aufenthaltsdauer in Jahren",
+          "davon nach Familienstand"
+        ],
+        [
+          "männlich",
+          "weiblich",
+          "0 - 18",
+          "18 - 35",
+          "35 - 45",
+          "45 u.ä.",
+          "unter 8",
+          "8 - 14",
+          "15 - 19",
+          "20 u.m.",
+          "ledig",
+          "geschieden",
+          "übrige"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Einbürgerungen am Wohnort – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon – männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon – weiblich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 0 - 18",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 18 - 35",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 35 - 45",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 45 u.ä.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – unter 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 8 - 14",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 15 - 19",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 20 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – ledig",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – geschieden",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – übrige",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2020": {
+      "abgerufen": "2026-12-18T07:30:16.944Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061322/K1061322_00001A263B0F0DA11B2D379C01A3011F726F0463E254AE22F5E1.asp",
+      "sha256": "ecf465de9ba56187a217afb2ec9bd8b798489d231343d89517e246c887e6e0f4",
+      "archivpfad": "archiv/lsn/ec/ecf465de9ba56187a217afb2ec9bd8b798489d231343d89517e246c887e6e0f4.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061322/K1061322_00001A263B0F0DA11B2D379C01A3011F726F0463E254AE22F5E1.zip",
+      "ebene": 1,
+      "tabellentitel": [
+        "LSN-Online: Tabelle K1061322 Landesamt für Statistik Niedersachsen Einbürgerungen am Wohnort nach Staatsangehörigkeit, Geschlecht, Altersgruppen, Aufenthaltsdauer und Familienstand in Niedersachsen (Gebietsstand: 1.7.2017) Jahr: 2020*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen --------------- Staat",
+          "Einbürgerungen am Wohnort"
+        ],
+        [
+          "Insgesamt",
+          "davon",
+          "davon im Alter von ... bis unter ... Jahren",
+          "davon nach Aufenthaltsdauer in Jahren",
+          "davon nach Familienstand"
+        ],
+        [
+          "männlich",
+          "weiblich",
+          "0 - 18",
+          "18 - 35",
+          "35 - 45",
+          "45 u.ä.",
+          "unter 8",
+          "8 - 14",
+          "15 - 19",
+          "20 u.m.",
+          "ledig",
+          "geschieden",
+          "übrige"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Einbürgerungen am Wohnort – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon – männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon – weiblich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 0 - 18",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 18 - 35",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 35 - 45",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 45 u.ä.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – unter 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 8 - 14",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 15 - 19",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 20 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – ledig",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – geschieden",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – übrige",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2021": {
+      "abgerufen": "2026-12-18T07:30:15.397Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061322/K1061322_00001A263B0FA75D5345B2DAF4081FB37DBC0E2F0DE3D6F52081.asp",
+      "sha256": "9addd633a222753d34c82826b33d20b652b69eb021bb4a0c47a818f4db0ee206",
+      "archivpfad": "archiv/lsn/9a/9addd633a222753d34c82826b33d20b652b69eb021bb4a0c47a818f4db0ee206.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061322/K1061322_00001A263B0FA75D5345B2DAF4081FB37DBC0E2F0DE3D6F52081.zip",
+      "ebene": 1,
+      "tabellentitel": [
+        "LSN-Online: Tabelle K1061322 Landesamt für Statistik Niedersachsen Einbürgerungen am Wohnort nach Staatsangehörigkeit, Geschlecht, Altersgruppen, Aufenthaltsdauer und Familienstand in Niedersachsen (Gebietsstand: 1.7.2017) Jahr: 2021*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen --------------- Staat",
+          "Einbürgerungen am Wohnort"
+        ],
+        [
+          "Insgesamt",
+          "davon",
+          "davon im Alter von ... bis unter ... Jahren",
+          "davon nach Aufenthaltsdauer in Jahren",
+          "davon nach Familienstand"
+        ],
+        [
+          "männlich",
+          "weiblich",
+          "0 - 18",
+          "18 - 35",
+          "35 - 45",
+          "45 u.ä.",
+          "unter 8",
+          "8 - 14",
+          "15 - 19",
+          "20 u.m.",
+          "ledig",
+          "geschieden",
+          "übrige"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Einbürgerungen am Wohnort – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon – männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon – weiblich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 0 - 18",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 18 - 35",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 35 - 45",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 45 u.ä.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – unter 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 8 - 14",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 15 - 19",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 20 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – ledig",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – geschieden",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – übrige",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2022": {
+      "abgerufen": "2026-12-18T07:30:13.758Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061322/K1061322_00001A263B0FBD40828B4EC485B0296D6CCA59AEFC23D21AD9BE.asp",
+      "sha256": "8dc4db59939d8351c9a155e7acab0f6b81e88c582986b6c4dbe21ecd513cba5e",
+      "archivpfad": "archiv/lsn/8d/8dc4db59939d8351c9a155e7acab0f6b81e88c582986b6c4dbe21ecd513cba5e.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061322/K1061322_00001A263B0FBD40828B4EC485B0296D6CCA59AEFC23D21AD9BE.zip",
+      "ebene": 1,
+      "tabellentitel": [
+        "LSN-Online: Tabelle K1061322 Landesamt für Statistik Niedersachsen Einbürgerungen am Wohnort nach Staatsangehörigkeit, Geschlecht, Altersgruppen, Aufenthaltsdauer und Familienstand in Niedersachsen (Gebietsstand: 1.7.2017) Jahr: 2022*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen --------------- Staat",
+          "Einbürgerungen am Wohnort"
+        ],
+        [
+          "Insgesamt",
+          "davon",
+          "davon im Alter von ... bis unter ... Jahren",
+          "davon nach Aufenthaltsdauer in Jahren",
+          "davon nach Familienstand"
+        ],
+        [
+          "männlich",
+          "weiblich",
+          "0 - 18",
+          "18 - 35",
+          "35 - 45",
+          "45 u.ä.",
+          "unter 8",
+          "8 - 14",
+          "15 - 19",
+          "20 u.m.",
+          "ledig",
+          "geschieden",
+          "übrige"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Einbürgerungen am Wohnort – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon – männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon – weiblich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 0 - 18",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 18 - 35",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 35 - 45",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 45 u.ä.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – unter 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 8 - 14",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 15 - 19",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 20 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – ledig",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – geschieden",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – übrige",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2023": {
+      "abgerufen": "2026-12-18T07:30:12.000Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061322/K1061322_00001A263B0F77461BB5A7CED2C6FE078C7E4EB5ED22C31F82DD.asp",
+      "sha256": "5c4b7a00e87304f8183fbd5f486e5da340359b40739a9b9d2c44bd2d44b97276",
+      "archivpfad": "archiv/lsn/5c/5c4b7a00e87304f8183fbd5f486e5da340359b40739a9b9d2c44bd2d44b97276.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061322/K1061322_00001A263B0F77461BB5A7CED2C6FE078C7E4EB5ED22C31F82DD.zip",
+      "ebene": 1,
+      "tabellentitel": [
+        "LSN-Online: Tabelle K1061322 Landesamt für Statistik Niedersachsen Einbürgerungen am Wohnort nach Staatsangehörigkeit, Geschlecht, Altersgruppen, Aufenthaltsdauer und Familienstand in Niedersachsen (Gebietsstand: 1.7.2017) Jahr: 2023*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen --------------- Staat",
+          "Einbürgerungen am Wohnort"
+        ],
+        [
+          "Insgesamt",
+          "davon",
+          "davon im Alter von ... bis unter ... Jahren",
+          "davon nach Aufenthaltsdauer in Jahren",
+          "davon nach Familienstand"
+        ],
+        [
+          "männlich",
+          "weiblich",
+          "0 - 18",
+          "18 - 35",
+          "35 - 45",
+          "45 u.ä.",
+          "unter 8",
+          "8 - 14",
+          "15 - 19",
+          "20 u.m.",
+          "ledig",
+          "geschieden",
+          "übrige"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Einbürgerungen am Wohnort – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon – männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon – weiblich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 0 - 18",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 18 - 35",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 35 - 45",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 45 u.ä.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – unter 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 8 - 14",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 15 - 19",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 20 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – ledig",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – geschieden",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – übrige",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    },
+    "2024": {
+      "abgerufen": "2026-12-18T07:30:10.349Z",
+      "url": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061322/K1061322_00001A263B0FC75C86F1DB784C69CD1C57A9972E6DA61CC0392C.asp",
+      "sha256": "20fe9a08495d4b440e08b3095c3c35df7ebc6ef56473650d4b8c37ee97f1e68c",
+      "archivpfad": "archiv/lsn/20/20fe9a08495d4b440e08b3095c3c35df7ebc6ef56473650d4b8c37ee97f1e68c.html.gz",
+      "excel": "https://www1.nls.niedersachsen.de/Statistik/pool/K1061322/K1061322_00001A263B0FC75C86F1DB784C69CD1C57A9972E6DA61CC0392C.zip",
+      "ebene": 1,
+      "tabellentitel": [
+        "LSN-Online: Tabelle K1061322 Landesamt für Statistik Niedersachsen Einbürgerungen am Wohnort nach Staatsangehörigkeit, Geschlecht, Altersgruppen, Aufenthaltsdauer und Familienstand in Niedersachsen (Gebietsstand: 1.7.2017) Jahr: 2024*"
+      ],
+      "kopf": [
+        [
+          "Niedersachsen --------------- Staat",
+          "Einbürgerungen am Wohnort"
+        ],
+        [
+          "Insgesamt",
+          "davon",
+          "davon im Alter von ... bis unter ... Jahren",
+          "davon nach Aufenthaltsdauer in Jahren",
+          "davon nach Familienstand"
+        ],
+        [
+          "männlich",
+          "weiblich",
+          "0 - 18",
+          "18 - 35",
+          "35 - 45",
+          "45 u.ä.",
+          "unter 8",
+          "8 - 14",
+          "15 - 19",
+          "20 u.m.",
+          "ledig",
+          "geschieden",
+          "übrige"
+        ]
+      ],
+      "spalten": [
+        {
+          "name": "Einbürgerungen am Wohnort – Insgesamt",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon – männlich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon – weiblich",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 0 - 18",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 18 - 35",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 35 - 45",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon im Alter von ... bis unter ... Jahren – 45 u.ä.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – unter 8",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 8 - 14",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 15 - 19",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Aufenthaltsdauer in Jahren – 20 u.m.",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – ledig",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – geschieden",
+          "einheit": null,
+          "fussnoten": []
+        },
+        {
+          "name": "Einbürgerungen am Wohnort – davon nach Familienstand – übrige",
+          "einheit": null,
+          "fussnoten": []
+        }
+      ],
+      "fussnoten": [],
+      "auswahl": []
+    }
+  }
+}

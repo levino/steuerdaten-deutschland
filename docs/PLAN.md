@@ -80,3 +80,18 @@ amtliche Statistik (Historie, Gegenprobe). Abweichungen werden ausgewiesen.
 LSN liefert jede Tabelle im aktuellen Gebietsstand (z. B. Langelsheim seit 2021 mit Lutter, Hahausen,
 Wallmoden). Für Zeitreihen über Fusionen hinweg fehlt noch eine Tabelle der Gebietsänderungen
 (Quelle: Destatis-Gemeindeverzeichnis, Änderungslisten).
+
+## Stand LSN-Abzug (18.12.2026, pausiert)
+
+- Lauf `pnpm lsn abruf --alle --parallel 6` aus einer Cloud-Sitzung, nach ca. 20 Minuten pausiert:
+  51 Tabellen angefangen (Katalog alphabetisch, bis etwa Position 50 von 962), 1.019 Stichtage, 0 HTTP-Fehler,
+  etwa 65 Stichtage pro Minute. Hochgerechnet rund 6 Stunden für alles.
+- Fortsetzen von einem anderen Rechner: derselbe Befehl, vorhandene Dateien werden übersprungen
+  (eine angefangene Tabelle wird nur um die fehlenden Stichtage ergänzt).
+- Lasttest: bis 8 parallele Sitzungen unauffällig, ab 16 deutlich langsamer (Durchsatz sinkt). Kein Rate-Limit gesehen.
+- **Offen, Parser:** 377 der 1.019 Stichtage ergaben 0 Zeilen. Das sind Tabellen mit zweiter Gliederung:
+  eine Kopfzeile je Region (`<TD COLSPAN=…>0 Niedersachsen</TD>`), darunter Zeilen je Kategorie
+  (z. B. Staatsangehörigkeit). `ergebnisAus` erwartet in jeder Zeile einen Regionalschlüssel.
+  Die Rohantworten liegen im Archiv; nach dem Fix aus dem Archiv neu einlesen statt neu abzurufen
+  (eigener Befehl, noch zu bauen). Diese TSV-Dateien enthalten bis dahin nur die Kopfzeile.
+- In solchen Tabellen stehen Tausender mit Leerzeichen („8 785“); `zahl()` entfernt Leerzeichen bereits.

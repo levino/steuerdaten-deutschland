@@ -1,0 +1,448 @@
+region	name	s0	s1	s2	s3	s4	s5	s6
+0	Niedersachsen	65326	2299	10171	19067	19707	11681	2401
+1	Braunschweig	12786	401	2031	3822	3871	2199	462
+101	Braunschweig,Stadt	2192	54	340	632	679	405	82
+102	Salzgitter,Stadt	816	25	155	284	214	121	17
+103	Wolfsburg,Stadt	946	35	178	312	254	142	25
+151	Gifhorn	1520	52	206	443	494	276	49
+151009	Gifhorn,Stadt	337	13	58	104	103	50	9
+151025	Sassenburg	106	4	11	34	33	21	3
+151040	Wittingen,Stadt	89	7	14	31	19	17	1
+151401	Boldecker Land	75	-	3	21	30	18	3
+151402	Brome	156	3	21	54	54	19	5
+151403	Hankensbüttel	80	5	13	23	24	13	2
+151404	Isenbüttel	151	1	22	48	46	28	6
+151405	Meinersen	190	9	34	48	50	42	7
+151406	Papenteich	219	2	14	43	97	54	9
+151407	Wesendorf	117	8	16	37	38	14	4
+153	Goslar	931	32	177	273	269	150	30
+153002	Bad Harzburg,Stadt	119	4	29	30	36	16	4
+153008	Liebenburg	43	2	9	15	14	3	-
+153012	Seesen,Stadt	166	8	20	58	50	22	8
+153016	Braunlage,Stadt	30	.	.	.	.	.	.
+153017	Goslar,Stadt	367	12	77	99	97	70	12
+153018	Clausthal-Zellerfeld,B	107	3	18	35	38	12	1
+153019	Langelsheim,Stadt	99	.	.	.	.	.	.
+154	Helmstedt	727	25	121	244	200	113	24
+154013	Königslutter am Elm,St	128	4	22	44	39	18	1
+154014	Lehre	107	1	7	34	37	22	6
+154019	Schöningen,Stadt	88	6	18	30	18	14	2
+154028	Helmstedt,Stadt	202	.	.	.	.	.	.
+154401	Grasleben	30	.	.	.	.	.	.
+154402	Heeseberg	32	.	.	.	.	.	.
+154403	Nord-Elm	54	-	8	25	6	14	1
+154404	Velpke	86	1	9	34	29	10	3
+155	Northeim	1035	47	178	304	312	160	34
+155001	Bad Gandersheim,Stadt	78	5	17	16	29	9	2
+155002	Bodenfelde,Flecken	18	.	.	.	.	.	.
+155003	Dassel,Stadt	73	2	11	26	24	7	3
+155005	Hardegsen,Stadt	60	2	10	18	16	13	1
+155006	Kalefeld	46	.	.	.	.	.	.
+155007	Katlenburg-Lindau	55	3	4	18	18	10	2
+155009	Moringen,Stadt	59	-	9	14	18	14	4
+155010	Nörten-Hardenberg,Flec	58	1	2	26	16	11	2
+155011	Northeim,Stadt	242	6	61	66	60	38	11
+155012	Uslar,Stadt	108	6	17	31	34	18	2
+155013	Einbeck,Stadt	238	19	36	68	76	34	5
+157	Peine	1040	34	150	309	323	189	35
+157001	Edemissen	83	-	6	19	37	18	3
+157002	Hohenhameln	67	2	9	18	22	14	2
+157005	Lengede	110	5	13	38	34	18	2
+157006	Peine,Stadt	419	20	93	112	115	67	12
+157007	Vechelde	100	3	7	34	33	19	4
+157008	Wendeburg	90	-	2	29	27	29	3
+157009	Ilsede	171	4	20	59	55	24	9
+158	Wolfenbüttel	911	22	112	273	295	173	36
+158006	Cremlingen	101	2	3	30	38	26	2
+158037	Wolfenbüttel,Stadt	396	9	61	122	118	67	19
+158039	Schladen-Werla	64	1	13	23	15	11	1
+158402	Baddeckenstedt	90	3	7	29	32	17	2
+158403	Oderwald	38	1	3	14	10	8	2
+158406	Sickte	75	2	6	14	30	18	5
+158407	Elm-Asse	147	4	19	41	52	26	5
+159	Göttingen	2668	75	414	748	831	470	130
+159001	Adelebsen,Flecken	56	2	4	20	15	11	4
+159002	Bad Grund (Harz)	56	1	9	16	20	6	4
+159003	Bad Lauterberg im Harz	71	4	13	24	20	9	1
+159004	Bad Sachsa, Stadt	50	5	9	13	17	4	2
+159007	Bovenden,Flecken	114	2	11	28	44	24	5
+159010	Duderstadt,Stadt	180	4	30	58	50	33	5
+159013	Friedland	58	2	4	15	18	16	3
+159015	Gleichen	70	-	3	24	16	16	11
+159016	Göttingen,Stadt	1038	27	157	267	338	192	57
+159017	Hann. Münden,Stadt	199	5	39	62	60	26	7
+159019	Herzberg am Harz, Stad	107	1	26	35	24	16	5
+159026	Osterode am Harz, Stad	176	10	37	47	47	25	10
+159029	Rosdorf	101	1	15	20	36	24	5
+159034	Staufenberg	46	1	5	17	14	9	-
+159036	Walkenried	38	.	.	.	.	.	.
+159401	Dransfeld	66	-	10	17	25	10	4
+159402	Gieboldehausen	140	4	23	44	39	26	4
+159403	Hattorf am Harz	52	.	.	.	.	.	.
+159404	Radolfshausen	50	1	9	12	21	6	1
+2	Hannover	17483	586	2567	5026	5247	3330	727
+241	Hannover,Region	9749	281	1391	2774	2964	1918	421
+241001	Hannover,Landeshauptst	5017	135	696	1402	1559	1005	220
+241002	Barsinghausen,Stadt	238	10	34	68	71	46	9
+241003	Burgdorf,Stadt	233	10	34	66	67	42	14
+241004	Burgwedel,Stadt	153	3	18	42	44	38	8
+241005	Garbsen,Stadt	485	16	81	156	122	81	29
+241006	Gehrden,Stadt	112	4	21	34	33	17	3
+241007	Hemmingen,Stadt	142	2	16	42	40	34	8
+241008	Isernhagen	172	3	14	41	59	49	6
+241009	Laatzen,Stadt	332	9	51	103	103	61	5
+241010	Langenhagen,Stadt	412	14	60	129	125	64	20
+241011	Lehrte,Stadt	340	15	52	109	94	60	10
+241012	Neustadt am Rbge.,Stad	325	12	61	80	85	77	10
+241013	Pattensen,Stadt	103	3	15	29	39	15	2
+241014	Ronnenberg,Stadt	194	1	30	63	63	32	5
+241015	Seelze,Stadt	255	10	52	79	60	41	13
+241016	Sehnde,Stadt	176	4	16	44	70	38	4
+241017	Springe,Stadt	218	8	34	65	63	36	12
+241018	Uetze	179	5	29	53	54	34	4
+241019	Wedemark	228	5	22	53	77	54	17
+241020	Wennigsen (Deister)	106	4	10	26	28	30	8
+241021	Wunstorf,Stadt	329	8	45	90	108	64	14
+251	Diepholz	1654	53	225	471	538	297	70
+251007	Bassum,Stadt	101	2	22	24	34	16	3
+251012	Diepholz,Stadt	154	4	37	54	39	15	5
+251037	Stuhr	248	4	14	60	99	59	12
+251040	Sulingen,Stadt	112	10	14	40	30	11	7
+251041	Syke,Stadt	194	6	25	64	65	23	11
+251042	Twistringen,Stadt	108	1	12	31	36	27	1
+251044	Wagenfeld	53	1	8	19	13	12	-
+251047	Weyhe	203	5	17	54	70	44	13
+251401	Altes Amt Lemförde	59	6	8	15	16	10	4
+251402	Barnstorf	101	7	26	17	28	20	3
+251403	Bruchhausen-Vilsen	134	3	19	41	46	23	2
+251404	Kirchdorf	44	-	4	10	14	12	4
+251405	Rehden	39	.	.	.	.	.	.
+251406	Schwaförden	53	1	9	13	16	10	4
+251407	Siedenburg	51	.	.	.	.	.	.
+252	Hameln-Pyrmont	1182	59	190	330	335	221	47
+252001	Aerzen,Flecken	82	5	12	27	20	15	3
+252002	Bad Münder a.Deister,S	132	8	22	35	37	24	6
+252003	Bad Pyrmont,Stadt	122	3	21	27	43	26	2
+252004	Coppenbrügge,Flecken	51	1	8	15	14	11	2
+252005	Emmerthal	85	4	11	27	21	18	4
+252006	Hameln,Stadt	483	32	84	128	137	80	22
+252007	Hessisch Oldendorf,Sta	163	4	20	53	46	35	5
+252008	Salzhemmendorf,Flecken	64	2	12	18	17	12	3
+254	Hildesheim	2182	79	292	628	668	438	77
+254002	Alfeld (Leine),Stadt	139	7	22	36	49	23	2
+254003	Algermissen	54	2	7	14	21	10	-
+254005	Bad Salzdetfurth,Stadt	111	3	13	40	33	19	3
+254008	Bockenem,Stadt	73	4	10	22	17	15	5
+254011	Diekholzen	54	-	6	17	19	9	3
+254014	Elze,Stadt	70	1	5	13	23	23	5
+254017	Giesen	85	-	9	24	23	26	3
+254020	Harsum	92	4	6	22	32	22	6
+254021	Hildesheim,Stadt	855	40	133	255	232	173	22
+254022	Holle	62	1	3	21	21	14	2
+254026	Nordstemmen	79	1	13	22	24	17	2
+254028	Sarstedt,Stadt	130	4	18	45	37	22	4
+254029	Schellerten	66	2	7	17	20	19	1
+254032	Söhlde	62	1	9	16	22	7	7
+254042	Freden (Leine)	32	.	.	.	.	.	.
+254044	Lamspringe	40	2	2	10	17	4	5
+254045	Sibbesse	43	1	8	9	14	9	2
+254406	Leinebergland	135	.	.	.	.	.	.
+255	Holzminden	509	23	98	148	140	79	21
+255008	Delligsen,Flecken	50	2	5	21	15	6	1
+255023	Holzminden,Stadt	140	8	32	38	39	15	8
+255401	Bevern	38	-	5	8	12	13	-
+255403	Boffzen	45	4	11	15	7	8	-
+255408	Bodenwerder-Polle	116	5	21	35	33	16	6
+255409	Eschershausen-Stadtold	120	4	24	31	34	21	6
+256	Nienburg (Weser)	1008	55	188	308	250	171	36
+256022	Nienburg (Weser),Stadt	291	18	77	81	66	36	13
+256025	Rehburg-Loccum,Stadt	79	4	18	27	20	8	2
+256030	Steyerberg,Flecken	40	2	6	10	13	6	3
+256402	Heemsen	51	3	9	19	12	7	1
+256407	Steimbke	53	3	7	14	15	10	4
+256408	Uchte	112	1	14	40	35	20	2
+256409	Grafschaft Hoya	130	6	20	38	33	31	2
+256410	Mittelweser	135	8	27	43	25	27	5
+256411	Weser-Aue, SG	117	10	10	36	31	26	4
+257	Schaumburg	1199	36	183	367	352	206	55
+257003	Auetal	43	2	7	16	14	3	1
+257009	Bückeburg,Stadt	163	6	22	43	55	30	7
+257028	Obernkirchen,Stadt	58	1	9	21	15	10	2
+257031	Rinteln,Stadt	201	6	30	66	60	30	9
+257035	Stadthagen,Stadt	175	7	51	51	37	23	6
+257401	Eilsen	49	1	9	14	17	6	2
+257402	Lindhorst	57	-	6	20	12	14	5
+257403	Nenndorf	126	2	14	36	36	30	8
+257404	Niedernwöhren	48	3	4	12	20	5	4
+257405	Nienstädt	90	1	8	39	23	16	3
+257406	Rodenberg	130	4	16	30	44	29	7
+257407	Sachsenhagen	59	3	7	19	19	10	1
+3	Lüneburg	13811	500	2012	4038	4151	2583	527
+351	Celle	1473	89	249	464	400	214	57
+351004	Bergen,Stadt	124	11	16	53	31	12	1
+351006	Celle,Stadt	601	41	116	187	153	79	25
+351010	Faßberg	44	-	11	13	11	8	1
+351012	Hambühren	84	6	15	25	21	16	1
+351023	Wietze	60	4	13	14	13	14	2
+351024	Winsen (Aller)	98	4	8	38	31	15	2
+351025	Eschede	51	.	.	.	.	.	.
+351026	Südheide	96	.	.	.	.	.	.
+351402	Flotwedel	84	1	10	21	33	16	3
+351403	Lachendorf	111	8	13	34	29	18	9
+351404	Wathlingen	111	5	15	37	31	19	4
+351501	Lohheide	9	.	.	.	.	.	.
+352	Cuxhaven	1506	68	256	461	429	241	51
+352011	Cuxhaven,Stadt	366	24	82	113	92	47	8
+352032	Loxstedt	125	1	20	36	37	26	5
+352050	Schiffdorf	112	-	16	33	41	19	3
+352059	Beverstedt	98	-	19	33	26	18	2
+352060	Hagen im Bremischen	98	1	8	23	43	18	5
+352061	Wurster Nordseeküste	141	6	16	50	39	24	6
+352062	Geestland, Stadt	188	12	24	56	56	32	8
+352404	Börde Lamstedt	50	3	8	15	16	6	2
+352407	Hemmoor	120	9	29	38	32	11	1
+352411	Land Hadeln	208	12	34	64	47	40	11
+353	Harburg	2015	42	215	511	676	476	95
+353005	Buchholz i.d.Nordheide	334	10	34	72	110	90	18
+353026	Neu Wulmstorf	161	1	15	54	56	27	8
+353029	Rosengarten	95	1	9	16	34	29	6
+353031	Seevetal	305	6	24	76	103	80	16
+353032	Stelle	76	-	8	21	26	18	3
+353040	Winsen (Luhe),Stadt	331	10	52	93	108	56	12
+353401	Elbmarsch	93	3	8	20	37	19	6
+353402	Hanstedt	123	2	12	28	49	27	5
+353403	Hollenstedt	84	1	6	21	32	22	2
+353404	Jesteburg	73	-	5	17	19	30	2
+353405	Salzhausen	116	1	13	24	47	26	5
+353406	Tostedt	224	7	29	69	55	52	12
+354	Lüchow-Dannenberg	347	19	54	114	78	63	19
+354403	Gartow	21	.	.	.	.	.	.
+354406	Elbtalaue	147	.	.	.	.	.	.
+354407	Lüchow (Wendland)	179	9	30	60	38	29	13
+355	Lüneburg	1512	34	176	419	467	349	67
+355001	Adendorf	73	-	10	17	23	18	5
+355009	Bleckede,Stadt	68	4	14	23	17	8	2
+355022	Lüneburg,Hansestadt	665	22	86	196	195	136	30
+355049	Amt Neuhaus	37	.	.	.	.	.	.
+355401	Amelinghausen	72	-	7	16	32	15	2
+355402	Bardowick	123	-	9	38	37	34	5
+355403	Dahlenburg	44	.	.	.	.	.	.
+355404	Gellersen	125	1	9	32	45	35	3
+355405	Ilmenau	90	-	12	23	28	22	5
+355406	Ostheide	85	2	9	17	32	23	2
+355407	Scharnebeck	130	1	7	30	39	45	8
+356	Osterholz	853	26	108	232	274	173	40
+356002	Grasberg	52	1	10	15	15	9	2
+356005	Lilienthal	147	2	14	37	53	39	2
+356007	Osterholz-Scharmbeck,S	256	9	44	59	82	53	9
+356008	Ritterhude	125	4	11	40	46	19	5
+356009	Schwanewede	152	4	17	48	46	21	16
+356011	Worpswede	47	2	6	11	16	9	3
+356401	Hambergen	74	4	6	22	16	23	3
+357	Rotenburg (Wümme)	1456	54	200	465	435	262	40
+357008	Bremervörde,Stadt	167	5	32	68	39	18	5
+357016	Gnarrenburg	76	1	13	16	25	20	1
+357039	Rotenburg (Wümme),Stad	189	13	37	54	50	32	3
+357041	Scheeßel	97	1	15	28	37	14	2
+357051	Visselhövede,Stadt	95	9	18	23	19	25	1
+357401	Bothel	68	4	3	23	25	11	2
+357402	Fintel	51	1	4	13	11	19	3
+357403	Geestequelle	76	3	11	27	24	9	2
+357404	Selsingen	88	-	8	32	26	17	5
+357405	Sittensen	94	6	7	23	35	19	4
+357406	Sottrum	146	4	15	55	45	23	4
+357407	Tarmstedt	99	1	14	33	32	16	3
+357408	Zeven	210	6	23	70	67	39	5
+358	Heidekreis	1143	47	200	366	314	178	38
+358002	Bispingen	43	-	6	15	10	11	1
+358008	Bad Fallingbostel,Stad	119	6	26	40	21	23	3
+358016	Munster,Stadt	120	5	22	41	34	14	4
+358017	Neuenkirchen	39	-	4	15	9	10	1
+358019	Schneverdingen,Stadt	149	9	31	42	39	20	8
+358021	Soltau,Stadt	166	11	39	49	46	19	2
+358023	Wietzendorf	37	.	.	.	.	.	.
+358024	Walsrode,Stadt	242	11	34	80	65	46	6
+358401	Ahlden	67	1	13	17	26	7	3
+358402	Rethem/Aller	40	.	.	.	.	.	.
+358403	Schwarmstedt	115	4	12	39	36	18	6
+358501	Osterheide	6	.	.	.	.	.	.
+359	Stade	1653	47	248	478	524	300	56
+359010	Buxtehude,Hansestadt	312	9	46	85	92	64	16
+359013	Drochtersen	98	4	17	23	42	12	-
+359028	Jork	106	-	12	27	30	34	3
+359038	Stade,Hansestadt	419	16	78	124	121	62	18
+359401	Apensen	81	2	11	24	28	14	2
+359402	Fredenbeck	99	1	15	27	32	22	2
+359403	Harsefeld	162	3	15	57	59	24	4
+359405	Horneburg	98	2	12	28	25	28	3
+359406	Lühe	67	1	6	19	28	11	2
+359407	Nordkehdingen	47	3	9	12	14	7	2
+359409	Oldendorf-Himmelpforte	164	6	27	52	53	22	4
+360	Uelzen	705	24	105	200	218	138	20
+360004	Bienenbüttel	67	2	10	15	23	15	2
+360025	Uelzen,Hansestadt	263	10	52	68	87	40	6
+360404	Rosche	42	2	6	10	11	12	1
+360405	Suderburg	39	1	4	16	12	5	1
+360407	Bevensen-Ebstorf	196	6	17	64	59	43	7
+360408	Aue	98	3	16	27	26	23	3
+361	Verden	1148	50	201	328	336	189	44
+361001	Achim,Stadt	239	9	47	64	75	36	8
+361003	Dörverden	89	4	19	31	24	9	2
+361005	Kirchlinteln	88	5	14	26	26	14	3
+361006	Langwedel,Flecken	121	4	13	35	40	26	3
+361008	Ottersberg,Flecken	98	4	16	26	31	16	5
+361009	Oyten	129	4	22	39	42	17	5
+361012	Verden (Aller),Stadt	244	16	54	74	52	36	12
+361401	Thedinghausen	140	4	16	33	46	35	6
+4	Weser-Ems	21246	812	3561	6181	6438	3569	685
+401	Delmenhorst,Stadt	602	18	132	194	159	82	17
+402	Emden,Stadt	414	32	98	129	98	46	11
+403	Oldenburg(Oldb),Stadt	1359	50	220	370	404	262	53
+404	Osnabrück,Stadt	1464	39	237	423	445	257	63
+405	Wilhelmshaven,Stadt	586	43	145	174	126	80	18
+451	Ammerland	892	25	129	261	273	171	33
+451001	Apen	88	3	10	26	32	15	2
+451002	Bad Zwischenahn	199	4	26	51	70	40	8
+451004	Edewecht	161	3	32	42	43	35	6
+451005	Rastede	142	4	14	42	41	34	7
+451007	Westerstede,Stadt	186	8	35	58	49	30	6
+451008	Wiefelstede	116	3	12	42	38	17	4
+452	Aurich	1639	91	335	490	423	260	40
+452001	Aurich,Stadt	371	17	79	101	101	63	10
+452002	Baltrum	3	.	.	.	.	.	.
+452006	Großefehn	131	6	20	45	36	19	5
+452007	Großheide	94	4	22	33	22	12	1
+452011	Hinte	47	3	6	10	18	8	2
+452012	Ihlow	107	6	21	34	22	23	1
+452013	Juist,Inselgemeinde	14	.	.	.	.	.	.
+452014	Krummhörn	102	7	20	31	28	13	3
+452019	Norden,Stadt	203	13	55	52	45	33	5
+452020	Norderney,Stadt	40	3	8	14	9	6	-
+452023	Südbrookmerland	176	12	41	52	45	24	2
+452025	Wiesmoor,Stadt	128	7	20	41	39	17	4
+452027	Dornum	29	.	.	.	.	.	.
+452401	Brookmerland	112	9	21	40	29	11	2
+452403	Hage	82	3	17	23	15	21	3
+453	Cloppenburg	1647	68	333	490	477	239	40
+453001	Barßel	147	11	33	42	37	23	1
+453002	Bösel	84	2	10	27	31	13	1
+453003	Cappeln (Oldenburg)	74	.	.	.	.	.	.
+453004	Cloppenburg,Stadt	358	12	91	113	86	45	11
+453005	Emstek	107	2	24	38	28	10	5
+453006	Essen (Oldenburg)	74	1	7	24	25	15	2
+453007	Friesoythe,Stadt	197	8	44	50	66	25	4
+453008	Garrel	149	8	26	35	53	24	3
+453009	Lastrup	66	5	10	18	24	8	1
+453010	Lindern (Oldenburg)	37	.	.	.	.	.	.
+453011	Löningen,Stadt	118	4	16	34	36	26	2
+453012	Molbergen	99	1	26	24	25	19	4
+453013	Saterland	137	11	27	50	28	18	3
+454	Emsland	2845	96	428	826	938	478	79
+454010	Emsbüren	105	-	11	31	37	22	4
+454014	Geeste	97	3	13	25	42	11	3
+454018	Haren (Ems),Stadt	193	2	29	62	65	32	3
+454019	Haselünne,Stadt	107	4	10	28	34	24	7
+454032	Lingen (Ems),Stadt	443	16	80	120	147	66	14
+454035	Meppen,Stadt	328	15	49	94	94	59	17
+454041	Papenburg,Stadt	312	12	67	83	81	65	4
+454044	Rhede (Ems)	28	.	.	.	.	.	.
+454045	Salzbergen	79	.	.	.	.	.	.
+454054	Twist	59	1	9	15	20	13	1
+454401	Dörpen	133	1	14	45	51	20	2
+454402	Freren	105	4	12	25	40	18	6
+454403	Herzlake	102	5	10	35	30	18	4
+454404	Lathen	90	3	11	37	26	11	2
+454405	Lengerich	94	4	7	35	33	14	1
+454406	Nordhümmling	126	12	23	35	36	19	1
+454407	Sögel	131	4	19	29	55	22	2
+454408	Spelle	121	2	17	32	47	19	4
+454409	Werlte	192	8	36	62	61	23	2
+455	Friesland	748	23	114	228	228	122	33
+455007	Jever,Stadt	134	4	29	41	31	21	8
+455014	Sande	48	-	8	13	18	8	1
+455015	Schortens,Stadt	155	5	18	58	45	23	6
+455020	Wangerland	74	4	14	21	22	12	1
+455021	Wangerooge,Nordseebad	6	.	.	.	.	.	.
+455025	Bockhorn	55	.	.	.	.	.	.
+455026	Varel,Stadt	191	8	27	50	65	30	11
+455027	Zetel	85	1	10	30	29	11	4
+456	Grafschaft Bentheim	1136	44	163	308	392	194	35
+456001	Bad Bentheim,Stadt	108	4	13	33	36	20	2
+456015	Nordhorn,Stadt	429	15	81	119	137	61	16
+456025	Wietmarschen	120	1	8	36	49	22	4
+456401	Emlichheim	109	4	14	27	39	20	5
+456402	Neuenhaus	113	6	17	28	40	19	3
+456403	Schüttorf	142	7	21	36	50	25	3
+456404	Uelsen	115	7	9	29	41	27	2
+457	Leer	1404	58	256	384	410	254	42
+457002	Borkum,Stadt	31	.	.	.	.	.	.
+457012	Jemgum	38	.	.	.	.	.	.
+457013	Leer (Ostfr.),Stadt	282	11	54	75	78	57	7
+457014	Moormerland	204	11	29	48	77	32	7
+457017	Ostrhauderfehn	81	4	16	20	21	17	3
+457018	Rhauderfehn	139	5	29	38	38	25	4
+457020	Uplengen	115	2	21	29	33	25	5
+457021	Weener,Stadt	141	11	27	44	37	17	5
+457022	Westoverledingen	165	4	28	52	47	30	4
+457024	Bunde	60	2	16	18	16	7	1
+457402	Hesel	99	4	11	30	34	20	-
+457403	Jümme	49	-	13	14	9	10	3
+458	Oldenburg	961	24	135	278	314	178	32
+458003	Dötlingen	54	1	7	9	19	16	2
+458005	Ganderkesee	203	5	27	67	66	30	8
+458007	Großenkneten	132	3	27	38	41	20	3
+458009	Hatten	107	2	7	27	48	20	3
+458010	Hude (Oldenburg)	116	-	12	35	36	28	5
+458013	Wardenburg	115	2	18	30	37	23	5
+458014	Wildeshausen,Stadt	175	10	32	51	47	30	5
+458401	Harpstedt	59	1	5	21	20	11	1
+459	Osnabrück	3018	104	421	888	970	523	112
+459003	Bad Essen	152	6	21	54	36	30	5
+459004	Bad Iburg,Stadt	71	2	6	22	29	12	-
+459005	Bad Laer	95	5	13	23	33	19	2
+459006	Bad Rothenfelde	41	-	7	13	9	9	3
+459008	Belm	122	6	25	41	25	18	7
+459012	Bissendorf	105	2	7	33	42	16	5
+459013	Bohmte	108	3	11	41	34	15	4
+459014	Bramsche,Stadt	270	12	39	79	70	52	18
+459015	Dissen a.Teutob.Wald,S	90	5	18	22	31	12	2
+459019	Georgsmarienhütte,Stad	269	7	36	81	94	41	10
+459020	Hagen am Teutoburger W	99	4	9	30	40	13	3
+459021	Hasbergen	90	2	16	25	26	18	3
+459022	Hilter am Teutob. Wald	80	3	8	27	26	14	2
+459024	Melle,Stadt	389	13	40	95	143	84	14
+459029	Ostercappeln	79	-	10	22	32	13	2
+459033	Wallenhorst	187	3	19	57	66	35	7
+459034	Glandorf	64	1	2	19	26	14	2
+459401	Artland	191	11	56	48	38	31	7
+459402	Bersenbrück	299	11	47	98	89	46	8
+459403	Fürstenau	141	7	23	34	47	23	7
+459404	Neuenkirchen	76	1	8	24	34	8	1
+460	Vechta	1367	45	198	412	450	228	34
+460001	Bakum	59	3	9	11	25	7	4
+460002	Damme,Stadt	186	3	20	63	60	35	5
+460003	Dinklage,Stadt	143	3	28	42	48	20	2
+460004	Goldenstedt	91	2	14	23	32	16	4
+460005	Holdorf	61	6	8	20	20	7	-
+460006	Lohne (Oldenburg),Stad	258	7	43	85	86	33	4
+460007	Neuenkirchen-Vörden	77	2	8	20	30	13	4
+460008	Steinfeld (Oldenburg)	96	2	11	33	29	20	1
+460009	Vechta,Stadt	325	15	44	93	104	60	9
+460010	Visbek	71	2	13	22	16	17	1
+461	Wesermarsch	713	30	134	195	203	125	26
+461001	Berne	64	-	10	22	17	13	2
+461002	Brake (Unterweser),Sta	134	7	30	40	37	17	3
+461003	Butjadingen	37	1	4	6	12	11	3
+461004	Elsfleth,Stadt	86	2	18	26	21	15	4
+461005	Jade	47	1	2	14	11	16	3
+461006	Lemwerder	40	3	7	8	11	10	1
+461007	Nordenham,Stadt	216	14	52	52	64	28	6
+461008	Ovelgönne	41	-	4	10	14	11	2
+461009	Stadland	48	2	7	17	16	4	2
+462	Wittmund	451	22	83	131	128	70	17
+462005	Friedeburg	81	1	18	18	23	20	1
+462007	Langeoog	9	.	.	.	.	.	.
+462014	Spiekeroog	6	.	.	.	.	.	.
+462019	Wittmund,Stadt	163	8	35	41	53	22	4
+462401	Esens	112	5	14	45	27	13	8
+462402	Holtriem	80	8	16	21	20	11	4

@@ -4,7 +4,10 @@
  *   pnpm lsn katalog                         Tabellenverzeichnis nach data/lsn/katalog.tsv
  *   pnpm lsn abruf --tabelle K9200002        eine oder mehrere Tabellen (Komma-getrennt)
  *   pnpm lsn abruf --alle                    alle Tabellen des Katalogs (dauert Tage)
- *   Optionen: --pause 3000 (ms zwischen Anfragen), --max-zeiten 5 (nur die neuesten n)
+ *   Optionen: --parallel 6 (Sitzungen gleichzeitig, je eine Tabelle), --pause 500 (ms zwischen
+ *   Anfragen je Sitzung), --max-zeiten 5 (nur die neuesten n)
+ *   Lasttest 18.12.2026: bis 8 parallele Sitzungen ohne Fehler und ohne längere Antwortzeiten,
+ *   ab 16 steigen die Antwortzeiten deutlich. Kein Rate-Limit beobachtet.
  *
  * Ablage als Text in Git (src/lsn/tsv.ts): data/lsn/<CODE>/<ZEIT>.tsv und meta.json.
  * Fortsetzbar: Bereits abgerufene Tabelle/Zeitpunkt-Paare werden übersprungen.
@@ -32,7 +35,8 @@ import { DATEN, WURZEL, argument, leseJson, schalter, schreibeJson } from "./pfa
 
 const LSN = join(DATEN, "lsn");
 
-const pause = Number(argument("pause") ?? "3000");
+const pause = Number(argument("pause") ?? "500");
+const parallel = Number(argument("parallel") ?? "6");
 const maxZeiten = Number(argument("max-zeiten") ?? "1000");
 const existiert = (p: string) => access(p).then(() => true, () => false);
 
@@ -130,14 +134,22 @@ if (befehl === "katalog") {
   const wahl = argument("tabelle")?.split(",");
   const liste = schalter("alle") ? kat : kat.filter((t) => wahl?.includes(t.code));
   if (liste.length === 0) throw new Error("Keine Tabelle gewählt (--tabelle CODE oder --alle)");
-  for (const [i, t] of liste.entries()) {
-    console.log(`[${i + 1}/${liste.length}] ${t.code} ${t.titel}`);
-    try {
-      await abrufTabelle(s, t);
-    } catch (e) {
-      console.error(`  Fehler: ${(e as Error).message}`);
-    }
-  }
+  const sitzungen = [s, ...(await Promise.all(Array.from({ length: Math.max(0, parallel - 1) }, () => neueSitzung(pause))))];
+  let naechste = 0;
+  await Promise.all(
+    sitzungen.map(async (sitzung) => {
+      while (naechste < liste.length) {
+        const i = naechste++;
+        const t = liste[i]!;
+        console.log(`[${i + 1}/${liste.length}] ${t.code} ${t.titel}`);
+        try {
+          await abrufTabelle(sitzung, t);
+        } catch (e) {
+          console.error(`  ${t.code} Fehler: ${(e as Error).message}`);
+        }
+      }
+    }),
+  );
 } else {
   console.log("Befehle: katalog | abruf --tabelle CODE[,CODE] | abruf --alle");
 }

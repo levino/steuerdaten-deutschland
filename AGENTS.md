@@ -45,8 +45,8 @@ bedient die ASP-Formulare mit Sitzungscookie (Ablauf in `src/lsn/sitzung.ts` und
   Spaltennamen gebildet; für wichtige Tabellen gepflegte Schlüssel in `data/lsn/merkmale.json`.
 - `pnpm lsn katalog`, `pnpm lsn abruf --tabelle K9200002`, `pnpm lsn abruf --alle` (Tage).
 - Rohantworten gzip-komprimiert in `archiv/lsn/` mit SHA-256.
-- Fortsetzbar: vorhandene Dateien werden übersprungen. Standardpause 3 s zwischen Anfragen (`--pause`);
-  nicht verkürzen, der Server ist alt.
+- Fortsetzbar: vorhandene Dateien werden übersprungen. Standard: 6 parallele Sitzungen (`--parallel`), 0,5 s Pause je Sitzung (`--pause`).
+  Lasttest 18.12.2026: bis 8 parallel ohne Fehler, ab 16 deutlich langsamer. Nicht über 8 gehen.
 - Der Daueranlauf läuft auf dem Mac Studio (tmux). Ablauf Schritt für Schritt: `docs/MAC-STUDIO.md`.
 
 ## Wenn etwas nicht gefunden wird
