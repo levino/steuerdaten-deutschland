@@ -57,3 +57,20 @@ describe("GENESIS ffcsv", () => {
     expect(agsAusSchluessel("GEMEIN", "03254026")).toBe("03254026");
   });
 });
+
+import { readFileSync } from "node:fs";
+import { entpacke, istZip } from "../src/genesis/zip.ts";
+
+describe("GENESIS-Antwort als ZIP (echter Abruf 18.12.2026, Landkreis Hildesheim, 2024)", () => {
+  const zip = new Uint8Array(readFileSync(new URL("./fixtures/genesis-71231-01-03-5-03254-2024.zip", import.meta.url)));
+  it("entpackt und liest das ffcsv", () => {
+    expect(istZip(zip)).toBe(true);
+    const [d] = entpacke(zip);
+    expect(d!.name).toMatch(/71231-01-03-5_.*_flat\.csv$/);
+    const w = werteAusFfcsv(new TextDecoder().decode(d!.daten));
+    expect(w).toHaveLength(690);
+    expect(w.find((x) => x.region === "03254026" && x.merkmal === "STNW08")).toMatchObject({
+      zeit: "2024", ebene: "GEMEIN", name: "Nordstemmen", bezeichnung: "Grundsteuer B Hebesatz", einheit: "Prozent", wert: "420",
+    });
+  });
+});
