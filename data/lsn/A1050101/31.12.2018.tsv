@@ -1,1 +1,3711 @@
-region	name
+region	name	kategorie	s0	s1	s2	s3	s4	s5	s6
+0	Niedersachsen	Albanien	5310	810	2690	1000	160	65	585
+0	Niedersachsen	Belgien	1275	70	195	115	90	55	750
+0	Niedersachsen	Bosnien und Herzegowina	7520	560	1280	480	295	135	4775
+0	Niedersachsen	Bulgarien	25990	3545	10505	5190	2820	1595	2330
+0	Niedersachsen	Dänemark	1455	65	130	85	50	35	1090
+0	Niedersachsen	Finnland	1050	65	145	80	45	30	690
+0	Niedersachsen	Frankreich	4760	270	790	375	280	210	2835
+0	Niedersachsen	Griechenland	18790	890	2675	1665	1250	320	11990
+0	Niedersachsen	Italien	28535	1375	3915	2345	945	465	19485
+0	Niedersachsen	Kosovo (ab 2008)	15795	665	2450	1500	705	635	9835
+0	Niedersachsen	Kroatien	11405	1185	3320	890	135	100	5770
+0	Niedersachsen	Lettland	5410	615	1525	1000	1040	415	810
+0	Niedersachsen	Litauen	7260	860	2035	1110	1085	375	1795
+0	Niedersachsen	Nordmazedonien	5540	515	1485	665	305	170	2405
+0	Niedersachsen	Moldau, Republik	2170	745	650	100	45	45	585
+0	Niedersachsen	Montenegro (ab 2006)	4310	200	1170	560	210	105	2060
+0	Niedersachsen	Niederlande	29910	830	3005	1800	1760	2100	20415
+0	Niedersachsen	Österreich	6575	210	575	340	255	220	4970
+0	Niedersachsen	Polen	97145	7730	24955	17990	12945	5125	28395
+0	Niedersachsen	Portugal	8725	260	920	885	540	215	5905
+0	Niedersachsen	Rumänien	52635	10670	23250	8785	4400	2130	3400
+0	Niedersachsen	Russische Föderation	21820	865	2905	2010	1345	945	13755
+0	Niedersachsen	Schweden	1520	115	270	140	80	60	860
+0	Niedersachsen	Schweiz	2355	130	290	155	105	110	1565
+0	Niedersachsen	Serbien und Montenegro (nur 2004, 2005)	1735	-	15	10	10	5	1695
+0	Niedersachsen	Serbien (nur 2006, 2007)	495	-	10	15	5	15	445
+0	Niedersachsen	Serbien (ohne Kosovo ab 2008)	18830	795	2315	1485	920	700	12620
+0	Niedersachsen	Spanien	11845	695	1990	1575	785	280	6520
+0	Niedersachsen	Tschechische Republik	2190	200	500	315	220	105	850
+0	Niedersachsen	Türkei	89275	1500	3720	1520	1595	1355	79580
+0	Niedersachsen	Ukraine	11030	735	1650	930	545	405	6765
+0	Niedersachsen	Ungarn	9430	1100	3095	1995	1205	470	1570
+0	Niedersachsen	Vereinigtes Königreich 1)	8915	325	920	505	415	260	6485
+0	Niedersachsen	Weißrußland	2000	115	330	165	160	110	1125
+0	Niedersachsen	Zypern	115	5	25	40	15	-	25
+0	Niedersachsen	übrige europäische Staaten	5785	465	1320	820	635	250	2295
+0	Niedersachsen	Europa insgesamt	528900	39180	107015	58645	37405	19625	267025
+0	Niedersachsen	Ghana	2785	165	845	550	295	130	800
+0	Niedersachsen	Kamerun	1655	520	360	280	140	95	260
+0	Niedersachsen	Marokko	2175	250	880	305	140	85	515
+0	Niedersachsen	Tunesien	3445	245	1165	590	280	120	1045
+0	Niedersachsen	übrige afrikanische Staaten	29000	3340	13925	5385	1495	930	3925
+0	Niedersachsen	Afrika insgesamt	39055	4525	17170	7115	2345	1355	6550
+0	Niedersachsen	Brasilien	3025	460	795	310	300	190	970
+0	Niedersachsen	Vereinigte Staaten	5300	600	990	470	440	285	2520
+0	Niedersachsen	übrige amerikanische Staaten	8190	1255	1975	955	800	465	2740
+0	Niedersachsen	Amerika insgesamt	16515	2315	3760	1735	1540	940	6230
+0	Niedersachsen	Afghanistan	20695	925	15805	1235	1000	560	1170
+0	Niedersachsen	Armenien	1485	110	285	130	95	65	805
+0	Niedersachsen	Aserbaidschan	1570	85	245	135	105	40	955
+0	Niedersachsen	China	10150	1175	3840	1455	930	605	2145
+0	Niedersachsen	Georgien	2545	430	865	370	180	115	580
+0	Niedersachsen	Indien	6030	1245	2090	870	570	320	940
+0	Niedersachsen	Irak	39155	3010	26910	1765	1335	2370	3760
+0	Niedersachsen	Iran, Islamische Republik	10145	1760	4435	1060	785	310	1795
+0	Niedersachsen	Japan	1415	185	335	135	135	80	540
+0	Niedersachsen	Kasachstan	4785	145	420	225	120	125	3755
+0	Niedersachsen	Libanon	6765	250	1790	460	275	205	3790
+0	Niedersachsen	Pakistan	4160	375	2005	620	345	115	705
+0	Niedersachsen	Philippinen	1620	145	340	130	115	85	810
+0	Niedersachsen	Sri Lanka	1255	10	95	70	55	50	970
+0	Niedersachsen	Syrien, Arabische Republik	79930	5990	56990	10025	2075	695	4150
+0	Niedersachsen	Thailand	4215	160	440	200	220	230	2965
+0	Niedersachsen	Vietnam	8655	440	1425	570	350	335	5535
+0	Niedersachsen	übrige asiatische Staaten	11135	1335	3245	1540	915	540	3555
+0	Niedersachsen	Asien insgesamt	215705	17780	121555	20995	9600	6845	38930
+0	Niedersachsen	Australien und Ozeanien	1015	95	220	105	120	105	375
+0	Niedersachsen	staatenlos	3290	300	1320	340	70	70	1185
+0	Niedersachsen	ungeklärt und ohne Angabe 2)	8600	510	3490	1030	350	245	2980
+0	Niedersachsen	Ausländer insgesamt	813080	64700	254530	89960	51435	29180	323270
+1	Braunschweig	Albanien	1055	165	560	205	30	10	80
+1	Braunschweig	Belgien	245	15	35	20	20	15	145
+1	Braunschweig	Bosnien und Herzegowina	1805	190	365	135	75	25	1020
+1	Braunschweig	Bulgarien	3495	530	1570	705	290	115	280
+1	Braunschweig	Dänemark	270	20	30	20	10	5	185
+1	Braunschweig	Finnland	200	5	30	20	10	10	120
+1	Braunschweig	Frankreich	1095	60	195	95	70	45	630
+1	Braunschweig	Griechenland	3310	95	430	230	170	55	2335
+1	Braunschweig	Italien	11360	355	1210	835	305	130	8525
+1	Braunschweig	Kosovo (ab 2008)	3630	140	520	400	150	130	2290
+1	Braunschweig	Kroatien	2385	210	660	220	35	20	1240
+1	Braunschweig	Lettland	390	45	130	65	65	30	60
+1	Braunschweig	Litauen	910	100	270	105	145	45	245
+1	Braunschweig	Nordmazedonien	1470	165	380	160	85	45	635
+1	Braunschweig	Moldau, Republik	405	180	95	15	15	10	90
+1	Braunschweig	Montenegro (ab 2006)	885	50	280	150	55	15	335
+1	Braunschweig	Niederlande	1255	60	220	110	60	45	760
+1	Braunschweig	Österreich	1470	45	140	85	50	40	1110
+1	Braunschweig	Polen	14160	940	3415	2375	1645	710	5075
+1	Braunschweig	Portugal	1135	40	160	165	80	45	645
+1	Braunschweig	Rumänien	5650	1040	2495	980	445	190	495
+1	Braunschweig	Russische Föderation	4000	240	725	410	260	170	2195
+1	Braunschweig	Schweden	245	20	40	15	10	5	155
+1	Braunschweig	Schweiz	590	35	65	40	15	25	405
+1	Braunschweig	Serbien und Montenegro (nur 2004, 2005)	365	-	5	-	5	-	355
+1	Braunschweig	Serbien (nur 2006, 2007)	110	-	-	-	-	-	105
+1	Braunschweig	Serbien (ohne Kosovo ab 2008)	3655	225	470	285	200	170	2300
+1	Braunschweig	Spanien	2105	145	410	325	180	75	970
+1	Braunschweig	Tschechische Republik	705	80	155	90	70	45	265
+1	Braunschweig	Türkei	21895	400	920	375	410	270	19525
+1	Braunschweig	Ukraine	1705	140	330	180	120	90	850
+1	Braunschweig	Ungarn	1555	185	565	345	135	60	270
+1	Braunschweig	Vereinigtes Königreich 1)	1170	45	145	80	55	25	820
+1	Braunschweig	Weißrußland	405	30	80	35	40	20	205
+1	Braunschweig	Zypern	40	-	5	20	5	-	5
+1	Braunschweig	übrige europäische Staaten	1210	80	285	205	125	55	460
+1	Braunschweig	Europa insgesamt	96345	6070	17390	9510	5435	2740	55200
+1	Braunschweig	Ghana	200	20	80	25	20	5	55
+1	Braunschweig	Kamerun	905	440	155	105	60	45	100
+1	Braunschweig	Marokko	400	80	185	55	25	10	50
+1	Braunschweig	Tunesien	1485	85	455	195	115	55	580
+1	Braunschweig	übrige afrikanische Staaten	6535	1000	3260	990	310	220	760
+1	Braunschweig	Afrika insgesamt	9530	1625	4130	1370	525	335	1545
+1	Braunschweig	Brasilien	890	150	255	90	100	55	240
+1	Braunschweig	Vereinigte Staaten	1370	185	305	115	115	70	575
+1	Braunschweig	übrige amerikanische Staaten	2300	440	550	265	260	170	620
+1	Braunschweig	Amerika insgesamt	4555	775	1110	470	475	295	1435
+1	Braunschweig	Afghanistan	3295	180	2645	160	120	70	125
+1	Braunschweig	Armenien	410	55	90	35	20	20	190
+1	Braunschweig	Aserbaidschan	355	20	55	30	20	5	220
+1	Braunschweig	China	4450	520	1780	725	435	255	735
+1	Braunschweig	Georgien	590	125	220	75	40	30	100
+1	Braunschweig	Indien	2100	410	870	350	195	85	190
+1	Braunschweig	Irak	4675	490	3225	165	100	220	480
+1	Braunschweig	Iran, Islamische Republik	2205	495	1015	255	145	45	250
+1	Braunschweig	Japan	420	70	130	35	40	25	115
+1	Braunschweig	Kasachstan	860	35	90	50	30	30	625
+1	Braunschweig	Libanon	1440	60	445	95	65	35	735
+1	Braunschweig	Pakistan	715	90	370	120	50	20	70
+1	Braunschweig	Philippinen	330	30	90	25	20	20	145
+1	Braunschweig	Sri Lanka	195	5	25	15	10	5	140
+1	Braunschweig	Syrien, Arabische Republik	16830	1465	12155	2090	335	115	670
+1	Braunschweig	Thailand	1050	40	105	50	50	65	740
+1	Braunschweig	Vietnam	1630	75	480	145	65	65	795
+1	Braunschweig	übrige asiatische Staaten	3245	525	1100	475	265	140	745
+1	Braunschweig	Asien insgesamt	44790	4695	24880	4890	2000	1255	7070
+1	Braunschweig	Australien und Ozeanien	205	25	55	25	15	15	70
+1	Braunschweig	staatenlos	740	90	355	45	10	20	220
+1	Braunschweig	ungeklärt und ohne Angabe 2)	2010	165	1030	205	50	45	505
+1	Braunschweig	Ausländer insgesamt	158180	13440	48955	16515	8510	4710	66045
+101	Braunschweig,Stadt	Albanien	160	30	90	20	-	-	20
+101	Braunschweig,Stadt	Belgien	50	5	5	5	5	-	35
+101	Braunschweig,Stadt	Bosnien und Herzegowina	350	30	75	30	15	5	200
+101	Braunschweig,Stadt	Bulgarien	450	50	145	110	45	30	70
+101	Braunschweig,Stadt	Dänemark	65	10	10	5	5	-	35
+101	Braunschweig,Stadt	Finnland	50	-	5	5	5	-	30
+101	Braunschweig,Stadt	Frankreich	300	20	55	30	30	15	150
+101	Braunschweig,Stadt	Griechenland	500	20	55	40	25	10	350
+101	Braunschweig,Stadt	Italien	1340	60	130	105	70	20	955
+101	Braunschweig,Stadt	Kosovo (ab 2008)	485	40	90	40	20	20	275
+101	Braunschweig,Stadt	Kroatien	270	25	80	20	5	5	140
+101	Braunschweig,Stadt	Lettland	65	5	10	10	10	5	20
+101	Braunschweig,Stadt	Litauen	135	10	30	15	20	5	55
+101	Braunschweig,Stadt	Nordmazedonien	220	20	45	25	15	5	115
+101	Braunschweig,Stadt	Moldau, Republik	120	80	15	-	-	-	25
+101	Braunschweig,Stadt	Montenegro (ab 2006)	210	10	75	35	20	5	60
+101	Braunschweig,Stadt	Niederlande	180	-	30	10	5	10	125
+101	Braunschweig,Stadt	Österreich	260	5	40	15	10	10	180
+101	Braunschweig,Stadt	Polen	3785	180	720	620	485	215	1560
+101	Braunschweig,Stadt	Portugal	180	10	35	25	25	10	75
+101	Braunschweig,Stadt	Rumänien	560	80	240	85	55	25	75
+101	Braunschweig,Stadt	Russische Föderation	820	60	145	75	50	45	445
+101	Braunschweig,Stadt	Schweden	75	5	20	5	5	-	40
+101	Braunschweig,Stadt	Schweiz	105	5	15	5	5	5	70
+101	Braunschweig,Stadt	Serbien und Montenegro (nur 2004, 2005)	35	-	-	-	-	-	35
+101	Braunschweig,Stadt	Serbien (nur 2006, 2007)	5	-	-	-	-	-	5
+101	Braunschweig,Stadt	Serbien (ohne Kosovo ab 2008)	470	15	85	60	30	15	260
+101	Braunschweig,Stadt	Spanien	745	80	155	130	90	35	255
+101	Braunschweig,Stadt	Tschechische Republik	120	10	35	15	10	10	40
+101	Braunschweig,Stadt	Türkei	5085	100	180	95	100	50	4555
+101	Braunschweig,Stadt	Ukraine	395	25	55	40	35	25	215
+101	Braunschweig,Stadt	Ungarn	245	15	95	50	20	10	55
+101	Braunschweig,Stadt	Vereinigtes Königreich 1)	260	15	45	15	15	5	160
+101	Braunschweig,Stadt	Weißrußland	100	10	10	10	10	5	50
+101	Braunschweig,Stadt	Zypern	10	-	-	-	-	-	5
+101	Braunschweig,Stadt	übrige europäische Staaten	205	15	40	25	15	10	95
+101	Braunschweig,Stadt	Europa insgesamt	18405	1055	2875	1780	1260	605	10830
+101	Braunschweig,Stadt	Ghana	50	10	10	5	5	5	15
+101	Braunschweig,Stadt	Kamerun	150	15	30	35	20	15	35
+101	Braunschweig,Stadt	Marokko	100	20	35	20	10	-	15
+101	Braunschweig,Stadt	Tunesien	530	25	190	65	30	20	200
+101	Braunschweig,Stadt	übrige afrikanische Staaten	1315	265	445	180	100	70	255
+101	Braunschweig,Stadt	Afrika insgesamt	2145	330	715	305	160	110	525
+101	Braunschweig,Stadt	Brasilien	215	50	65	20	15	10	50
+101	Braunschweig,Stadt	Vereinigte Staaten	285	45	70	25	25	15	100
+101	Braunschweig,Stadt	übrige amerikanische Staaten	550	105	120	65	70	40	155
+101	Braunschweig,Stadt	Amerika insgesamt	1050	195	255	115	115	65	305
+101	Braunschweig,Stadt	Afghanistan	275	45	185	10	10	5	15
+101	Braunschweig,Stadt	Armenien	50	25	10	-	5	-	10
+101	Braunschweig,Stadt	Aserbaidschan	55	5	10	5	5	-	30
+101	Braunschweig,Stadt	China	1525	110	670	305	145	85	215
+101	Braunschweig,Stadt	Georgien	105	45	30	5	10	5	15
+101	Braunschweig,Stadt	Indien	550	85	235	100	60	25	45
+101	Braunschweig,Stadt	Irak	565	135	275	15	15	25	95
+101	Braunschweig,Stadt	Iran, Islamische Republik	465	115	175	75	40	5	55
+101	Braunschweig,Stadt	Japan	170	30	75	10	10	10	40
+101	Braunschweig,Stadt	Kasachstan	155	5	5	15	5	5	115
+101	Braunschweig,Stadt	Libanon	85	10	20	5	5	-	40
+101	Braunschweig,Stadt	Pakistan	105	25	40	20	10	5	5
+101	Braunschweig,Stadt	Philippinen	50	-	10	5	-	-	30
+101	Braunschweig,Stadt	Sri Lanka	25	-	5	-	-	-	20
+101	Braunschweig,Stadt	Syrien, Arabische Republik	2345	260	1545	370	70	20	85
+101	Braunschweig,Stadt	Thailand	205	5	15	10	15	15	150
+101	Braunschweig,Stadt	Vietnam	385	15	50	30	20	35	240
+101	Braunschweig,Stadt	übrige asiatische Staaten	690	70	215	95	75	45	185
+101	Braunschweig,Stadt	Asien insgesamt	7810	985	3570	1080	500	290	1390
+101	Braunschweig,Stadt	Australien und Ozeanien	50	5	15	5	-	5	20
+101	Braunschweig,Stadt	staatenlos	110	15	45	10	5	5	30
+101	Braunschweig,Stadt	ungeklärt und ohne Angabe 2)	155	20	60	15	5	10	45
+101	Braunschweig,Stadt	Ausländer insgesamt	29730	2610	7540	3305	2040	1090	13150
+102	Salzgitter,Stadt	Albanien	40	5	25	-	-	-	10
+102	Salzgitter,Stadt	Belgien	15	5	-	-	-	-	5
+102	Salzgitter,Stadt	Bosnien und Herzegowina	280	50	60	15	30	10	125
+102	Salzgitter,Stadt	Bulgarien	810	190	445	110	30	15	20
+102	Salzgitter,Stadt	Dänemark	10	-	5	-	-	-	5
+102	Salzgitter,Stadt	Finnland	-	-	-	-	-	-	-
+102	Salzgitter,Stadt	Frankreich	30	-	-	-	-	5	25
+102	Salzgitter,Stadt	Griechenland	180	5	25	15	10	-	125
+102	Salzgitter,Stadt	Italien	505	20	80	35	10	10	355
+102	Salzgitter,Stadt	Kosovo (ab 2008)	240	15	25	20	10	10	165
+102	Salzgitter,Stadt	Kroatien	210	30	65	35	5	-	75
+102	Salzgitter,Stadt	Lettland	80	10	35	15	10	-	5
+102	Salzgitter,Stadt	Litauen	160	20	55	15	30	10	35
+102	Salzgitter,Stadt	Nordmazedonien	90	10	40	5	5	-	30
+102	Salzgitter,Stadt	Moldau, Republik	30	15	10	-	-	-	-
+102	Salzgitter,Stadt	Montenegro (ab 2006)	60	5	25	10	-	-	20
+102	Salzgitter,Stadt	Niederlande	45	-	10	10	-	-	25
+102	Salzgitter,Stadt	Österreich	100	5	10	5	-	5	75
+102	Salzgitter,Stadt	Polen	1775	160	580	345	170	80	440
+102	Salzgitter,Stadt	Portugal	60	5	10	5	5	-	40
+102	Salzgitter,Stadt	Rumänien	1625	465	720	215	80	50	95
+102	Salzgitter,Stadt	Russische Föderation	225	10	35	20	10	10	140
+102	Salzgitter,Stadt	Schweden	10	-	-	-	-	-	10
+102	Salzgitter,Stadt	Schweiz	10	-	-	-	-	-	10
+102	Salzgitter,Stadt	Serbien und Montenegro (nur 2004, 2005)	20	-	-	-	-	-	20
+102	Salzgitter,Stadt	Serbien (nur 2006, 2007)	5	-	-	-	-	-	5
+102	Salzgitter,Stadt	Serbien (ohne Kosovo ab 2008)	325	60	30	5	10	5	210
+102	Salzgitter,Stadt	Spanien	50	5	10	-	5	-	35
+102	Salzgitter,Stadt	Tschechische Republik	55	5	15	5	15	-	15
+102	Salzgitter,Stadt	Türkei	5180	35	120	55	70	60	4840
+102	Salzgitter,Stadt	Ukraine	100	5	30	10	5	5	45
+102	Salzgitter,Stadt	Ungarn	300	60	120	65	20	5	30
+102	Salzgitter,Stadt	Vereinigtes Königreich 1)	60	-	5	5	5	-	45
+102	Salzgitter,Stadt	Weißrußland	15	-	5	-	-	-	5
+102	Salzgitter,Stadt	Zypern	-	-	-	-	-	-	-
+102	Salzgitter,Stadt	übrige europäische Staaten	60	-	20	10	-	5	25
+102	Salzgitter,Stadt	Europa insgesamt	12775	1200	2605	1030	540	280	7120
+102	Salzgitter,Stadt	Ghana	10	-	-	5	-	-	-
+102	Salzgitter,Stadt	Kamerun	15	-	10	-	-	-	-
+102	Salzgitter,Stadt	Marokko	20	5	10	-	-	-	5
+102	Salzgitter,Stadt	Tunesien	115	10	30	5	10	10	55
+102	Salzgitter,Stadt	übrige afrikanische Staaten	320	25	120	65	35	25	50
+102	Salzgitter,Stadt	Afrika insgesamt	480	40	165	75	45	40	115
+102	Salzgitter,Stadt	Brasilien	15	-	-	-	5	-	10
+102	Salzgitter,Stadt	Vereinigte Staaten	35	5	5	-	5	-	25
+102	Salzgitter,Stadt	übrige amerikanische Staaten	60	5	15	10	5	10	20
+102	Salzgitter,Stadt	Amerika insgesamt	115	10	20	10	15	10	50
+102	Salzgitter,Stadt	Afghanistan	250	5	210	10	10	10	5
+102	Salzgitter,Stadt	Armenien	15	-	5	5	-	-	10
+102	Salzgitter,Stadt	Aserbaidschan	15	-	5	-	-	-	10
+102	Salzgitter,Stadt	China	50	5	10	5	5	5	15
+102	Salzgitter,Stadt	Georgien	10	-	-	5	-	-	5
+102	Salzgitter,Stadt	Indien	30	5	15	-	-	-	5
+102	Salzgitter,Stadt	Irak	310	15	210	15	5	20	45
+102	Salzgitter,Stadt	Iran, Islamische Republik	60	5	50	-	-	-	5
+102	Salzgitter,Stadt	Japan	5	5	-	-	-	-	-
+102	Salzgitter,Stadt	Kasachstan	75	-	15	5	-	5	50
+102	Salzgitter,Stadt	Libanon	215	5	65	15	15	10	110
+102	Salzgitter,Stadt	Pakistan	30	-	20	-	-	-	5
+102	Salzgitter,Stadt	Philippinen	20	-	-	5	-	-	10
+102	Salzgitter,Stadt	Sri Lanka	15	-	-	-	-	-	10
+102	Salzgitter,Stadt	Syrien, Arabische Republik	4090	225	3220	485	85	15	60
+102	Salzgitter,Stadt	Thailand	55	-	5	5	5	-	35
+102	Salzgitter,Stadt	Vietnam	80	-	5	5	5	5	65
+102	Salzgitter,Stadt	übrige asiatische Staaten	400	20	250	75	5	5	45
+102	Salzgitter,Stadt	Asien insgesamt	5720	295	4085	635	145	70	495
+102	Salzgitter,Stadt	Australien und Ozeanien	5	-	-	-	-	-	-
+102	Salzgitter,Stadt	staatenlos	340	50	215	15	-	5	50
+102	Salzgitter,Stadt	ungeklärt und ohne Angabe 2)	420	30	280	55	-	5	50
+102	Salzgitter,Stadt	Ausländer insgesamt	19850	1620	7370	1820	745	410	7880
+103	Wolfsburg,Stadt	Albanien	65	10	25	10	-	-	15
+103	Wolfsburg,Stadt	Belgien	30	-	5	5	5	5	15
+103	Wolfsburg,Stadt	Bosnien und Herzegowina	145	5	40	5	-	-	95
+103	Wolfsburg,Stadt	Bulgarien	160	20	50	45	20	5	20
+103	Wolfsburg,Stadt	Dänemark	30	-	-	-	-	-	25
+103	Wolfsburg,Stadt	Finnland	25	5	5	-	-	5	15
+103	Wolfsburg,Stadt	Frankreich	120	15	40	5	5	5	50
+103	Wolfsburg,Stadt	Griechenland	205	5	30	25	15	5	130
+103	Wolfsburg,Stadt	Italien	5595	160	485	400	130	40	4380
+103	Wolfsburg,Stadt	Kosovo (ab 2008)	395	20	75	45	15	15	225
+103	Wolfsburg,Stadt	Kroatien	175	15	60	25	5	-	70
+103	Wolfsburg,Stadt	Lettland	20	-	5	5	5	-	5
+103	Wolfsburg,Stadt	Litauen	70	5	20	10	15	5	20
+103	Wolfsburg,Stadt	Nordmazedonien	80	5	10	5	10	10	40
+103	Wolfsburg,Stadt	Moldau, Republik	45	10	10	5	5	5	15
+103	Wolfsburg,Stadt	Montenegro (ab 2006)	35	5	5	5	-	5	15
+103	Wolfsburg,Stadt	Niederlande	125	10	20	10	10	5	70
+103	Wolfsburg,Stadt	Österreich	180	15	25	10	5	5	120
+103	Wolfsburg,Stadt	Polen	1360	110	295	245	155	75	480
+103	Wolfsburg,Stadt	Portugal	280	10	55	55	20	10	130
+103	Wolfsburg,Stadt	Rumänien	450	60	185	100	50	15	35
+103	Wolfsburg,Stadt	Russische Föderation	480	35	85	35	35	20	275
+103	Wolfsburg,Stadt	Schweden	40	5	5	5	5	-	15
+103	Wolfsburg,Stadt	Schweiz	40	10	-	5	-	5	25
+103	Wolfsburg,Stadt	Serbien und Montenegro (nur 2004, 2005)	20	-	-	-	-	-	20
+103	Wolfsburg,Stadt	Serbien (nur 2006, 2007)	5	-	-	-	-	-	5
+103	Wolfsburg,Stadt	Serbien (ohne Kosovo ab 2008)	335	5	40	20	20	20	235
+103	Wolfsburg,Stadt	Spanien	265	25	65	50	25	10	90
+103	Wolfsburg,Stadt	Tschechische Republik	205	40	55	25	10	10	60
+103	Wolfsburg,Stadt	Türkei	700	35	70	20	20	10	540
+103	Wolfsburg,Stadt	Ukraine	165	20	30	30	15	10	60
+103	Wolfsburg,Stadt	Ungarn	230	20	75	55	35	15	30
+103	Wolfsburg,Stadt	Vereinigtes Königreich 1)	60	10	15	10	5	-	20
+103	Wolfsburg,Stadt	Weißrußland	50	-	10	5	-	5	30
+103	Wolfsburg,Stadt	Zypern	-	-	-	-	-	-	-
+103	Wolfsburg,Stadt	übrige europäische Staaten	265	25	85	50	40	10	60
+103	Wolfsburg,Stadt	Europa insgesamt	12450	720	1985	1325	680	325	7420
+103	Wolfsburg,Stadt	Ghana	15	-	5	5	-	-	10
+103	Wolfsburg,Stadt	Kamerun	35	-	10	5	10	5	5
+103	Wolfsburg,Stadt	Marokko	85	15	45	10	5	-	10
+103	Wolfsburg,Stadt	Tunesien	470	25	105	75	40	20	205
+103	Wolfsburg,Stadt	übrige afrikanische Staaten	700	110	280	145	20	25	115
+103	Wolfsburg,Stadt	Afrika insgesamt	1310	150	445	240	80	50	340
+103	Wolfsburg,Stadt	Brasilien	255	40	80	25	30	15	70
+103	Wolfsburg,Stadt	Vereinigte Staaten	165	55	50	10	10	5	35
+103	Wolfsburg,Stadt	übrige amerikanische Staaten	480	120	105	50	75	30	105
+103	Wolfsburg,Stadt	Amerika insgesamt	900	215	235	80	110	50	205
+103	Wolfsburg,Stadt	Afghanistan	320	20	255	20	10	5	10
+103	Wolfsburg,Stadt	Armenien	60	10	10	5	5	5	30
+103	Wolfsburg,Stadt	Aserbaidschan	25	-	5	-	5	-	15
+103	Wolfsburg,Stadt	China	450	95	70	50	60	35	130
+103	Wolfsburg,Stadt	Georgien	70	15	15	15	10	-	10
+103	Wolfsburg,Stadt	Indien	595	125	270	105	50	10	35
+103	Wolfsburg,Stadt	Irak	515	40	315	15	15	35	95
+103	Wolfsburg,Stadt	Iran, Islamische Republik	140	30	75	15	5	5	10
+103	Wolfsburg,Stadt	Japan	70	5	30	10	5	-	15
+103	Wolfsburg,Stadt	Kasachstan	90	-	5	5	5	5	65
+103	Wolfsburg,Stadt	Libanon	90	5	20	20	5	-	45
+103	Wolfsburg,Stadt	Pakistan	45	5	20	5	10	-	5
+103	Wolfsburg,Stadt	Philippinen	40	5	10	5	-	5	15
+103	Wolfsburg,Stadt	Sri Lanka	-	-	-	-	-	-	-
+103	Wolfsburg,Stadt	Syrien, Arabische Republik	1475	50	940	320	40	25	95
+103	Wolfsburg,Stadt	Thailand	120	10	10	5	5	5	85
+103	Wolfsburg,Stadt	Vietnam	160	15	40	15	10	5	70
+103	Wolfsburg,Stadt	übrige asiatische Staaten	190	20	40	25	20	10	80
+103	Wolfsburg,Stadt	Asien insgesamt	4455	460	2135	645	260	145	815
+103	Wolfsburg,Stadt	Australien und Ozeanien	15	-	5	-	-	-	5
+103	Wolfsburg,Stadt	staatenlos	20	-	10	-	-	-	10
+103	Wolfsburg,Stadt	ungeklärt und ohne Angabe 2)	170	30	75	15	10	5	40
+103	Wolfsburg,Stadt	Ausländer insgesamt	19325	1575	4895	2305	1140	570	8835
+151	Gifhorn	Albanien	105	25	40	35	-	-	-
+151	Gifhorn	Belgien	40	-	5	5	5	5	20
+151	Gifhorn	Bosnien und Herzegowina	50	5	5	5	5	-	30
+151	Gifhorn	Bulgarien	175	10	70	35	25	5	25
+151	Gifhorn	Dänemark	40	-	-	-	-	-	35
+151	Gifhorn	Finnland	10	-	-	-	-	-	10
+151	Gifhorn	Frankreich	85	-	5	5	5	5	60
+151	Gifhorn	Griechenland	740	5	50	30	30	15	615
+151	Gifhorn	Italien	695	10	35	45	15	10	580
+151	Gifhorn	Kosovo (ab 2008)	330	15	55	30	15	10	200
+151	Gifhorn	Kroatien	70	10	20	5	-	-	30
+151	Gifhorn	Lettland	65	-	15	15	15	5	15
+151	Gifhorn	Litauen	80	-	20	30	10	5	20
+151	Gifhorn	Nordmazedonien	410	55	125	35	30	10	155
+151	Gifhorn	Moldau, Republik	75	40	15	5	-	-	10
+151	Gifhorn	Montenegro (ab 2006)	50	-	20	10	-	-	15
+151	Gifhorn	Niederlande	110	-	10	5	5	5	95
+151	Gifhorn	Österreich	130	-	10	-	10	-	105
+151	Gifhorn	Polen	1020	15	165	180	160	60	440
+151	Gifhorn	Portugal	110	5	10	35	10	5	45
+151	Gifhorn	Rumänien	475	45	220	110	45	15	40
+151	Gifhorn	Russische Föderation	410	30	70	35	20	20	235
+151	Gifhorn	Schweden	20	-	-	-	-	-	20
+151	Gifhorn	Schweiz	55	-	5	10	-	-	35
+151	Gifhorn	Serbien und Montenegro (nur 2004, 2005)	60	-	-	-	-	-	60
+151	Gifhorn	Serbien (nur 2006, 2007)	5	-	-	-	-	-	5
+151	Gifhorn	Serbien (ohne Kosovo ab 2008)	155	5	15	15	10	15	95
+151	Gifhorn	Spanien	105	-	15	10	10	5	65
+151	Gifhorn	Tschechische Republik	65	-	10	15	10	10	25
+151	Gifhorn	Türkei	1670	45	85	35	45	45	1410
+151	Gifhorn	Ukraine	130	10	25	15	10	5	55
+151	Gifhorn	Ungarn	55	-	10	10	10	5	20
+151	Gifhorn	Vereinigtes Königreich 1)	105	-	5	5	5	5	85
+151	Gifhorn	Weißrußland	40	-	10	5	5	-	20
+151	Gifhorn	Zypern	-	-	-	-	-	-	-
+151	Gifhorn	übrige europäische Staaten	85	-	15	15	15	5	35
+151	Gifhorn	Europa insgesamt	7815	340	1160	790	525	275	4720
+151	Gifhorn	Ghana	5	-	5	-	-	-	-
+151	Gifhorn	Kamerun	10	-	5	-	-	-	5
+151	Gifhorn	Marokko	10	-	5	-	-	-	-
+151	Gifhorn	Tunesien	30	5	10	5	-	-	10
+151	Gifhorn	übrige afrikanische Staaten	785	120	575	25	10	10	45
+151	Gifhorn	Afrika insgesamt	840	130	595	30	10	10	60
+151	Gifhorn	Brasilien	85	5	15	10	15	5	35
+151	Gifhorn	Vereinigte Staaten	75	-	5	10	5	-	55
+151	Gifhorn	übrige amerikanische Staaten	190	25	45	15	15	15	75
+151	Gifhorn	Amerika insgesamt	350	30	70	30	40	20	160
+151	Gifhorn	Afghanistan	260	20	225	-	-	-	10
+151	Gifhorn	Armenien	40	5	15	-	-	-	20
+151	Gifhorn	Aserbaidschan	15	-	-	-	-	-	10
+151	Gifhorn	China	170	10	35	25	20	20	60
+151	Gifhorn	Georgien	90	15	60	5	5	5	10
+151	Gifhorn	Indien	60	5	25	10	5	-	10
+151	Gifhorn	Irak	430	45	310	10	-	10	55
+151	Gifhorn	Iran, Islamische Republik	170	45	90	15	5	-	10
+151	Gifhorn	Japan	20	-	5	-	-	-	10
+151	Gifhorn	Kasachstan	80	5	5	5	-	5	65
+151	Gifhorn	Libanon	60	-	15	5	5	-	35
+151	Gifhorn	Pakistan	55	-	50	-	-	-	-
+151	Gifhorn	Philippinen	45	5	10	-	5	5	15
+151	Gifhorn	Sri Lanka	10	-	-	-	-	-	5
+151	Gifhorn	Syrien, Arabische Republik	835	80	595	95	10	10	45
+151	Gifhorn	Thailand	120	5	10	5	-	5	90
+151	Gifhorn	Vietnam	65	-	5	-	-	5	50
+151	Gifhorn	übrige asiatische Staaten	90	10	30	5	5	5	40
+151	Gifhorn	Asien insgesamt	2605	250	1485	190	70	70	545
+151	Gifhorn	Australien und Ozeanien	10	-	-	-	-	-	5
+151	Gifhorn	staatenlos	60	5	20	5	-	-	30
+151	Gifhorn	ungeklärt und ohne Angabe 2)	135	15	65	5	5	-	50
+151	Gifhorn	Ausländer insgesamt	11810	765	3395	1055	645	380	5570
+153	Goslar	Albanien	170	30	90	35	5	5	10
+153	Goslar	Belgien	10	-	-	-	-	-	5
+153	Goslar	Bosnien und Herzegowina	135	15	15	25	-	-	80
+153	Goslar	Bulgarien	350	70	160	70	20	10	20
+153	Goslar	Dänemark	35	-	5	-	-	5	20
+153	Goslar	Finnland	10	-	-	-	-	-	10
+153	Goslar	Frankreich	65	5	10	5	5	-	45
+153	Goslar	Griechenland	215	20	55	25	10	5	110
+153	Goslar	Italien	555	25	65	35	10	5	415
+153	Goslar	Kosovo (ab 2008)	290	5	30	55	5	10	185
+153	Goslar	Kroatien	150	20	55	15	5	5	45
+153	Goslar	Lettland	15	5	5	5	-	-	-
+153	Goslar	Litauen	35	-	5	5	15	-	10
+153	Goslar	Nordmazedonien	70	15	25	10	-	-	20
+153	Goslar	Moldau, Republik	25	5	10	-	-	-	5
+153	Goslar	Montenegro (ab 2006)	140	10	20	20	15	-	70
+153	Goslar	Niederlande	210	10	45	20	10	10	110
+153	Goslar	Österreich	130	-	10	10	-	5	110
+153	Goslar	Polen	880	100	245	135	100	40	260
+153	Goslar	Portugal	75	-	10	-	10	-	55
+153	Goslar	Rumänien	405	95	150	75	35	25	25
+153	Goslar	Russische Föderation	245	10	40	25	20	10	135
+153	Goslar	Schweden	20	-	-	-	-	-	15
+153	Goslar	Schweiz	55	-	10	5	-	-	35
+153	Goslar	Serbien und Montenegro (nur 2004, 2005)	5	-	-	-	-	-	5
+153	Goslar	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+153	Goslar	Serbien (ohne Kosovo ab 2008)	425	20	65	30	20	30	265
+153	Goslar	Spanien	195	5	15	10	-	-	160
+153	Goslar	Tschechische Republik	30	5	5	5	-	-	15
+153	Goslar	Türkei	1470	35	75	30	20	15	1290
+153	Goslar	Ukraine	120	10	35	15	5	10	50
+153	Goslar	Ungarn	115	10	50	25	5	5	15
+153	Goslar	Vereinigtes Königreich 1)	105	-	15	5	5	-	80
+153	Goslar	Weißrußland	30	-	10	-	5	-	15
+153	Goslar	Zypern	-	-	-	-	-	-	-
+153	Goslar	übrige europäische Staaten	55	5	10	5	5	-	20
+153	Goslar	Europa insgesamt	6855	540	1345	705	350	200	3715
+153	Goslar	Ghana	15	5	5	-	-	-	5
+153	Goslar	Kamerun	520	395	60	35	10	5	15
+153	Goslar	Marokko	40	25	15	5	-	-	-
+153	Goslar	Tunesien	55	10	15	5	10	-	15
+153	Goslar	übrige afrikanische Staaten	560	90	315	50	35	20	50
+153	Goslar	Afrika insgesamt	1190	520	410	90	60	25	85
+153	Goslar	Brasilien	35	10	10	-	5	5	5
+153	Goslar	Vereinigte Staaten	70	-	20	5	-	5	35
+153	Goslar	übrige amerikanische Staaten	80	20	20	5	5	5	20
+153	Goslar	Amerika insgesamt	185	30	50	10	15	15	60
+153	Goslar	Afghanistan	365	10	330	15	-	-	10
+153	Goslar	Armenien	45	-	5	-	-	5	30
+153	Goslar	Aserbaidschan	60	5	10	5	5	-	35
+153	Goslar	China	720	80	335	105	65	50	80
+153	Goslar	Georgien	50	-	25	5	-	5	15
+153	Goslar	Indien	180	65	75	15	10	5	10
+153	Goslar	Irak	335	20	280	10	-	15	15
+153	Goslar	Iran, Islamische Republik	515	175	250	40	30	5	15
+153	Goslar	Japan	10	5	-	-	-	-	5
+153	Goslar	Kasachstan	50	5	10	-	5	5	25
+153	Goslar	Libanon	95	10	25	10	-	5	45
+153	Goslar	Pakistan	50	15	20	5	5	-	5
+153	Goslar	Philippinen	35	10	10	-	-	-	10
+153	Goslar	Sri Lanka	25	-	-	-	-	-	25
+153	Goslar	Syrien, Arabische Republik	1515	125	1235	110	15	10	25
+153	Goslar	Thailand	75	5	5	-	-	5	55
+153	Goslar	Vietnam	130	20	20	10	5	5	70
+153	Goslar	übrige asiatische Staaten	540	200	155	75	35	20	50
+153	Goslar	Asien insgesamt	4790	750	2815	410	170	125	520
+153	Goslar	Australien und Ozeanien	5	-	5	-	-	-	-
+153	Goslar	staatenlos	40	-	15	-	-	-	25
+153	Goslar	ungeklärt und ohne Angabe 2)	385	30	290	30	5	5	25
+153	Goslar	Ausländer insgesamt	13455	1870	4925	1250	600	375	4430
+154	Helmstedt	Albanien	40	10	20	-	5	-	5
+154	Helmstedt	Belgien	5	-	-	-	-	-	-
+154	Helmstedt	Bosnien und Herzegowina	35	5	10	10	-	5	10
+154	Helmstedt	Bulgarien	405	75	200	85	25	10	15
+154	Helmstedt	Dänemark	15	-	-	5	-	-	10
+154	Helmstedt	Finnland	-	-	-	-	-	-	-
+154	Helmstedt	Frankreich	35	-	-	-	5	-	25
+154	Helmstedt	Griechenland	115	5	20	5	10	-	70
+154	Helmstedt	Italien	460	10	40	15	5	-	385
+154	Helmstedt	Kosovo (ab 2008)	180	-	25	15	5	5	125
+154	Helmstedt	Kroatien	60	5	25	15	-	-	20
+154	Helmstedt	Lettland	10	-	5	-	5	-	-
+154	Helmstedt	Litauen	20	-	-	-	5	5	10
+154	Helmstedt	Nordmazedonien	70	-	20	5	5	-	35
+154	Helmstedt	Moldau, Republik	10	-	5	-	-	-	-
+154	Helmstedt	Montenegro (ab 2006)	70	-	40	10	5	-	15
+154	Helmstedt	Niederlande	45	5	5	-	-	-	35
+154	Helmstedt	Österreich	60	-	-	10	5	-	45
+154	Helmstedt	Polen	825	55	205	100	100	45	315
+154	Helmstedt	Portugal	45	-	5	5	5	5	20
+154	Helmstedt	Rumänien	335	50	165	60	30	15	20
+154	Helmstedt	Russische Föderation	155	-	35	35	10	5	75
+154	Helmstedt	Schweden	5	-	-	-	-	-	-
+154	Helmstedt	Schweiz	10	-	-	-	-	-	10
+154	Helmstedt	Serbien und Montenegro (nur 2004, 2005)	5	-	-	-	-	-	5
+154	Helmstedt	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+154	Helmstedt	Serbien (ohne Kosovo ab 2008)	100	10	10	5	5	-	65
+154	Helmstedt	Spanien	65	-	10	5	5	-	40
+154	Helmstedt	Tschechische Republik	55	5	5	5	-	10	25
+154	Helmstedt	Türkei	880	-	30	15	10	10	810
+154	Helmstedt	Ukraine	55	5	10	10	-	5	20
+154	Helmstedt	Ungarn	75	10	25	20	5	5	10
+154	Helmstedt	Vereinigtes Königreich 1)	70	-	5	5	-	-	55
+154	Helmstedt	Weißrußland	15	-	-	-	5	-	5
+154	Helmstedt	Zypern	-	-	-	-	-	-	-
+154	Helmstedt	übrige europäische Staaten	40	-	10	5	5	-	15
+154	Helmstedt	Europa insgesamt	4370	270	940	455	270	130	2305
+154	Helmstedt	Ghana	5	-	-	-	-	-	-
+154	Helmstedt	Kamerun	5	-	-	5	-	-	-
+154	Helmstedt	Marokko	10	-	5	-	-	-	-
+154	Helmstedt	Tunesien	35	-	15	-	-	-	10
+154	Helmstedt	übrige afrikanische Staaten	425	30	215	150	10	5	20
+154	Helmstedt	Afrika insgesamt	475	30	240	155	15	5	30
+154	Helmstedt	Brasilien	20	5	-	5	-	-	5
+154	Helmstedt	Vereinigte Staaten	40	-	5	-	-	-	30
+154	Helmstedt	übrige amerikanische Staaten	40	5	5	10	-	5	15
+154	Helmstedt	Amerika insgesamt	100	10	10	15	5	10	45
+154	Helmstedt	Afghanistan	165	10	140	-	-	-	15
+154	Helmstedt	Armenien	20	-	-	5	-	-	15
+154	Helmstedt	Aserbaidschan	5	-	-	-	-	-	5
+154	Helmstedt	China	40	5	5	5	-	10	15
+154	Helmstedt	Georgien	20	-	10	5	-	-	5
+154	Helmstedt	Indien	30	15	10	5	-	-	-
+154	Helmstedt	Irak	415	40	330	10	5	10	25
+154	Helmstedt	Iran, Islamische Republik	55	5	35	10	-	-	5
+154	Helmstedt	Japan	-	-	-	-	-	-	-
+154	Helmstedt	Kasachstan	30	-	-	5	-	5	20
+154	Helmstedt	Libanon	45	5	10	-	-	-	25
+154	Helmstedt	Pakistan	20	-	15	-	-	-	-
+154	Helmstedt	Philippinen	20	-	5	-	-	-	10
+154	Helmstedt	Sri Lanka	-	-	-	-	-	-	-
+154	Helmstedt	Syrien, Arabische Republik	440	25	355	20	-	-	30
+154	Helmstedt	Thailand	55	-	5	5	-	-	35
+154	Helmstedt	Vietnam	35	-	-	-	5	5	25
+154	Helmstedt	übrige asiatische Staaten	75	5	25	10	5	5	30
+154	Helmstedt	Asien insgesamt	1485	115	955	90	25	40	260
+154	Helmstedt	Australien und Ozeanien	10	5	5	-	-	-	5
+154	Helmstedt	staatenlos	10	-	5	-	-	-	10
+154	Helmstedt	ungeklärt und ohne Angabe 2)	30	-	10	5	-	-	15
+154	Helmstedt	Ausländer insgesamt	6485	430	2165	720	315	180	2670
+155	Northeim	Albanien	90	5	55	20	5	-	5
+155	Northeim	Belgien	20	-	10	-	-	-	10
+155	Northeim	Bosnien und Herzegowina	100	5	20	10	-	-	65
+155	Northeim	Bulgarien	95	5	35	20	10	5	20
+155	Northeim	Dänemark	5	-	-	-	-	-	5
+155	Northeim	Finnland	15	-	-	5	-	-	10
+155	Northeim	Frankreich	45	5	5	5	5	-	25
+155	Northeim	Griechenland	325	5	55	20	5	5	235
+155	Northeim	Italien	330	20	85	20	10	5	190
+155	Northeim	Kosovo (ab 2008)	375	5	70	45	15	10	235
+155	Northeim	Kroatien	235	30	105	15	5	5	75
+155	Northeim	Lettland	10	-	5	-	-	5	5
+155	Northeim	Litauen	30	-	5	-	10	5	10
+155	Northeim	Nordmazedonien	165	10	30	25	5	10	85
+155	Northeim	Moldau, Republik	20	10	5	-	-	-	5
+155	Northeim	Montenegro (ab 2006)	60	10	10	5	5	-	30
+155	Northeim	Niederlande	95	-	15	5	5	5	65
+155	Northeim	Österreich	120	5	10	5	5	-	95
+155	Northeim	Polen	875	65	320	125	85	25	250
+155	Northeim	Portugal	160	-	5	10	-	-	145
+155	Northeim	Rumänien	395	40	185	60	40	15	50
+155	Northeim	Russische Föderation	285	10	70	50	20	10	125
+155	Northeim	Schweden	15	-	5	-	-	-	10
+155	Northeim	Schweiz	60	10	5	5	-	-	40
+155	Northeim	Serbien und Montenegro (nur 2004, 2005)	145	-	-	-	-	-	145
+155	Northeim	Serbien (nur 2006, 2007)	5	-	-	-	-	-	5
+155	Northeim	Serbien (ohne Kosovo ab 2008)	400	25	45	20	25	20	270
+155	Northeim	Spanien	70	-	20	10	5	-	35
+155	Northeim	Tschechische Republik	25	-	-	-	5	-	15
+155	Northeim	Türkei	700	20	50	15	15	15	585
+155	Northeim	Ukraine	105	10	25	10	10	5	45
+155	Northeim	Ungarn	80	5	25	20	5	5	20
+155	Northeim	Vereinigtes Königreich 1)	60	-	10	5	5	-	40
+155	Northeim	Weißrußland	35	5	10	5	5	-	10
+155	Northeim	Zypern	-	-	-	-	-	-	-
+155	Northeim	übrige europäische Staaten	55	-	5	15	-	-	35
+155	Northeim	Europa insgesamt	5610	310	1300	555	310	150	2980
+155	Northeim	Ghana	5	-	-	-	-	-	5
+155	Northeim	Kamerun	10	-	-	-	-	-	5
+155	Northeim	Marokko	15	-	10	5	-	-	5
+155	Northeim	Tunesien	10	-	5	-	-	-	5
+155	Northeim	übrige afrikanische Staaten	275	10	165	55	10	5	25
+155	Northeim	Afrika insgesamt	320	15	180	60	15	10	40
+155	Northeim	Brasilien	25	5	5	-	5	-	10
+155	Northeim	Vereinigte Staaten	65	-	10	5	5	5	35
+155	Northeim	übrige amerikanische Staaten	75	15	20	10	5	5	20
+155	Northeim	Amerika insgesamt	165	20	40	15	15	10	65
+155	Northeim	Afghanistan	325	10	260	10	25	5	15
+155	Northeim	Armenien	20	5	5	-	-	-	10
+155	Northeim	Aserbaidschan	20	-	-	5	-	-	15
+155	Northeim	China	55	10	15	5	5	-	20
+155	Northeim	Georgien	30	-	5	10	-	10	5
+155	Northeim	Indien	25	5	10	5	-	-	5
+155	Northeim	Irak	455	50	330	25	20	15	15
+155	Northeim	Iran, Islamische Republik	90	5	35	20	10	10	10
+155	Northeim	Japan	10	-	-	-	-	-	5
+155	Northeim	Kasachstan	75	-	5	5	-	-	65
+155	Northeim	Libanon	195	5	45	5	5	5	130
+155	Northeim	Pakistan	60	5	25	20	5	-	5
+155	Northeim	Philippinen	20	-	5	-	-	5	10
+155	Northeim	Sri Lanka	10	-	-	-	-	-	10
+155	Northeim	Syrien, Arabische Republik	980	65	710	105	25	5	70
+155	Northeim	Thailand	65	5	5	-	-	5	55
+155	Northeim	Vietnam	80	-	15	10	5	5	50
+155	Northeim	übrige asiatische Staaten	60	10	15	5	5	5	20
+155	Northeim	Asien insgesamt	2580	180	1485	235	105	60	515
+155	Northeim	Australien und Ozeanien	5	-	5	-	-	-	-
+155	Northeim	staatenlos	20	-	-	-	-	-	15
+155	Northeim	ungeklärt und ohne Angabe 2)	115	-	45	15	-	-	50
+155	Northeim	Ausländer insgesamt	8805	525	3050	880	445	235	3675
+157	Peine	Albanien	100	25	40	25	-	-	10
+157	Peine	Belgien	15	-	-	-	-	-	10
+157	Peine	Bosnien und Herzegowina	75	15	10	5	5	-	40
+157	Peine	Bulgarien	405	65	175	75	55	10	25
+157	Peine	Dänemark	10	-	-	-	-	-	10
+157	Peine	Finnland	5	-	-	-	-	-	5
+157	Peine	Frankreich	30	-	5	-	-	-	20
+157	Peine	Griechenland	120	15	25	10	15	-	55
+157	Peine	Italien	330	20	50	25	5	5	220
+157	Peine	Kosovo (ab 2008)	270	10	25	35	20	5	170
+157	Peine	Kroatien	145	10	40	10	-	-	85
+157	Peine	Lettland	10	-	-	-	-	-	-
+157	Peine	Litauen	140	25	55	5	20	5	25
+157	Peine	Nordmazedonien	125	15	30	10	5	10	55
+157	Peine	Moldau, Republik	35	10	15	-	5	-	5
+157	Peine	Montenegro (ab 2006)	80	-	30	20	5	-	25
+157	Peine	Niederlande	70	10	10	5	5	-	40
+157	Peine	Österreich	70	-	5	-	5	-	55
+157	Peine	Polen	1425	120	360	270	150	65	455
+157	Peine	Portugal	60	-	10	5	-	5	45
+157	Peine	Rumänien	465	100	230	80	20	5	30
+157	Peine	Russische Föderation	200	10	15	10	10	15	135
+157	Peine	Schweden	5	-	-	-	-	-	5
+157	Peine	Schweiz	30	5	-	-	-	5	20
+157	Peine	Serbien und Montenegro (nur 2004, 2005)	-	-	-	-	-	-	-
+157	Peine	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+157	Peine	Serbien (ohne Kosovo ab 2008)	250	20	15	40	15	5	155
+157	Peine	Spanien	75	5	15	5	5	-	45
+157	Peine	Tschechische Republik	40	-	10	5	10	5	10
+157	Peine	Türkei	2310	35	90	25	35	30	2095
+157	Peine	Ukraine	80	10	15	10	5	5	35
+157	Peine	Ungarn	90	25	35	15	5	-	10
+157	Peine	Vereinigtes Königreich 1)	70	-	5	-	-	5	55
+157	Peine	Weißrußland	15	-	-	-	-	-	10
+157	Peine	Zypern	-	-	-	-	-	-	-
+157	Peine	übrige europäische Staaten	145	25	40	35	15	5	25
+157	Peine	Europa insgesamt	7300	595	1365	735	415	195	3990
+157	Peine	Ghana	5	-	-	-	-	-	5
+157	Peine	Kamerun	10	-	-	-	-	-	5
+157	Peine	Marokko	25	5	15	-	5	-	-
+157	Peine	Tunesien	60	5	20	5	5	-	25
+157	Peine	übrige afrikanische Staaten	255	55	140	15	10	10	20
+157	Peine	Afrika insgesamt	355	65	175	25	20	15	55
+157	Peine	Brasilien	25	-	10	5	-	-	10
+157	Peine	Vereinigte Staaten	30	5	-	5	-	-	20
+157	Peine	übrige amerikanische Staaten	75	10	15	15	5	5	25
+157	Peine	Amerika insgesamt	130	15	25	20	10	10	50
+157	Peine	Afghanistan	235	5	195	5	20	5	5
+157	Peine	Armenien	30	5	10	5	-	5	10
+157	Peine	Aserbaidschan	30	-	5	5	-	-	20
+157	Peine	China	45	-	10	5	5	5	20
+157	Peine	Georgien	50	15	15	-	5	-	10
+157	Peine	Indien	25	5	-	-	-	-	15
+157	Peine	Irak	570	40	410	20	20	40	40
+157	Peine	Iran, Islamische Republik	80	10	50	10	-	-	10
+157	Peine	Japan	-	-	-	-	-	-	-
+157	Peine	Kasachstan	75	-	5	-	5	5	65
+157	Peine	Libanon	175	5	30	5	10	5	120
+157	Peine	Pakistan	15	-	5	-	5	-	5
+157	Peine	Philippinen	20	-	10	-	-	-	10
+157	Peine	Sri Lanka	15	-	-	-	-	-	15
+157	Peine	Syrien, Arabische Republik	1460	80	1025	210	35	15	95
+157	Peine	Thailand	80	-	10	5	5	10	50
+157	Peine	Vietnam	80	-	5	5	-	5	70
+157	Peine	übrige asiatische Staaten	50	5	15	5	5	-	25
+157	Peine	Asien insgesamt	3040	180	1795	280	120	90	575
+157	Peine	Australien und Ozeanien	-	-	-	-	-	-	-
+157	Peine	staatenlos	30	-	5	-	-	-	20
+157	Peine	ungeklärt und ohne Angabe 2)	180	15	65	5	15	5	75
+157	Peine	Ausländer insgesamt	11035	870	3435	1070	575	315	4765
+158	Wolfenbüttel	Albanien	25	-	10	5	-	-	-
+158	Wolfenbüttel	Belgien	15	5	-	-	-	-	10
+158	Wolfenbüttel	Bosnien und Herzegowina	140	20	55	10	5	5	50
+158	Wolfenbüttel	Bulgarien	190	20	85	60	10	5	10
+158	Wolfenbüttel	Dänemark	15	-	-	-	-	-	15
+158	Wolfenbüttel	Finnland	10	-	5	-	-	-	5
+158	Wolfenbüttel	Frankreich	55	5	10	5	-	-	35
+158	Wolfenbüttel	Griechenland	140	5	20	10	10	5	90
+158	Wolfenbüttel	Italien	305	15	50	20	5	5	220
+158	Wolfenbüttel	Kosovo (ab 2008)	190	5	20	25	10	5	125
+158	Wolfenbüttel	Kroatien	65	5	20	5	-	-	40
+158	Wolfenbüttel	Lettland	55	15	30	5	-	-	-
+158	Wolfenbüttel	Litauen	100	20	40	10	15	-	10
+158	Wolfenbüttel	Nordmazedonien	45	5	15	5	-	-	20
+158	Wolfenbüttel	Moldau, Republik	5	-	-	-	-	-	-
+158	Wolfenbüttel	Montenegro (ab 2006)	40	-	30	5	-	-	5
+158	Wolfenbüttel	Niederlande	75	5	-	10	-	-	60
+158	Wolfenbüttel	Österreich	80	-	5	5	5	-	65
+158	Wolfenbüttel	Polen	745	50	165	115	90	45	280
+158	Wolfenbüttel	Portugal	45	-	5	5	5	-	30
+158	Wolfenbüttel	Rumänien	130	15	45	20	20	5	20
+158	Wolfenbüttel	Russische Föderation	220	5	15	20	15	15	145
+158	Wolfenbüttel	Schweden	15	-	-	-	-	-	10
+158	Wolfenbüttel	Schweiz	55	-	-	-	-	-	50
+158	Wolfenbüttel	Serbien und Montenegro (nur 2004, 2005)	10	-	-	-	-	-	10
+158	Wolfenbüttel	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+158	Wolfenbüttel	Serbien (ohne Kosovo ab 2008)	110	5	10	5	10	5	75
+158	Wolfenbüttel	Spanien	110	5	15	20	-	5	65
+158	Wolfenbüttel	Tschechische Republik	20	-	5	-	-	-	10
+158	Wolfenbüttel	Türkei	905	20	40	15	5	10	815
+158	Wolfenbüttel	Ukraine	55	5	10	10	-	5	30
+158	Wolfenbüttel	Ungarn	55	5	20	15	5	-	10
+158	Wolfenbüttel	Vereinigtes Königreich 1)	130	5	5	5	5	-	115
+158	Wolfenbüttel	Weißrußland	25	-	5	5	-	-	15
+158	Wolfenbüttel	Zypern	-	-	-	-	-	-	-
+158	Wolfenbüttel	übrige europäische Staaten	55	-	15	10	5	-	25
+158	Wolfenbüttel	Europa insgesamt	4235	245	750	410	235	120	2470
+158	Wolfenbüttel	Ghana	10	-	5	-	-	-	-
+158	Wolfenbüttel	Kamerun	35	5	15	5	-	-	5
+158	Wolfenbüttel	Marokko	25	-	15	5	5	-	-
+158	Wolfenbüttel	Tunesien	65	-	20	10	5	5	30
+158	Wolfenbüttel	übrige afrikanische Staaten	490	65	275	85	20	10	40
+158	Wolfenbüttel	Afrika insgesamt	625	75	330	105	30	15	75
+158	Wolfenbüttel	Brasilien	40	-	15	5	-	-	20
+158	Wolfenbüttel	Vereinigte Staaten	75	5	15	5	5	5	45
+158	Wolfenbüttel	übrige amerikanische Staaten	95	15	25	-	10	5	35
+158	Wolfenbüttel	Amerika insgesamt	205	25	55	10	15	10	100
+158	Wolfenbüttel	Afghanistan	235	15	185	10	5	5	15
+158	Wolfenbüttel	Armenien	25	-	5	-	-	-	15
+158	Wolfenbüttel	Aserbaidschan	20	-	-	-	-	-	20
+158	Wolfenbüttel	China	175	25	65	25	15	5	35
+158	Wolfenbüttel	Georgien	10	-	5	5	-	-	-
+158	Wolfenbüttel	Indien	45	5	10	15	5	-	10
+158	Wolfenbüttel	Irak	245	20	200	5	-	5	15
+158	Wolfenbüttel	Iran, Islamische Republik	75	5	40	10	5	-	10
+158	Wolfenbüttel	Japan	5	-	-	-	-	-	5
+158	Wolfenbüttel	Kasachstan	50	5	5	-	-	-	40
+158	Wolfenbüttel	Libanon	90	5	35	10	-	5	35
+158	Wolfenbüttel	Pakistan	50	-	25	15	5	-	5
+158	Wolfenbüttel	Philippinen	20	-	5	-	-	-	10
+158	Wolfenbüttel	Sri Lanka	5	-	-	-	-	-	-
+158	Wolfenbüttel	Syrien, Arabische Republik	1000	70	655	135	25	15	95
+158	Wolfenbüttel	Thailand	80	5	10	5	5	5	55
+158	Wolfenbüttel	Vietnam	55	5	10	5	-	5	30
+158	Wolfenbüttel	übrige asiatische Staaten	105	5	55	15	10	5	15
+158	Wolfenbüttel	Asien insgesamt	2285	175	1315	255	70	55	410
+158	Wolfenbüttel	Australien und Ozeanien	10	-	-	-	5	-	5
+158	Wolfenbüttel	staatenlos	35	5	15	-	5	-	10
+158	Wolfenbüttel	ungeklärt und ohne Angabe 2)	120	10	45	15	5	-	45
+158	Wolfenbüttel	Ausländer insgesamt	7515	535	2505	795	365	210	3105
+159	Göttingen	Albanien	260	30	155	55	5	5	5
+159	Göttingen	Belgien	50	-	10	5	5	5	25
+159	Göttingen	Bosnien und Herzegowina	490	40	75	25	15	-	330
+159	Göttingen	Bulgarien	455	30	205	95	50	15	60
+159	Göttingen	Dänemark	45	-	5	10	-	-	30
+159	Göttingen	Finnland	70	-	15	10	-	-	35
+159	Göttingen	Frankreich	325	5	70	35	15	15	190
+159	Göttingen	Griechenland	765	15	100	50	30	10	555
+159	Göttingen	Italien	1240	20	185	130	45	30	835
+159	Göttingen	Kosovo (ab 2008)	880	15	110	90	35	40	585
+159	Göttingen	Kroatien	995	60	190	70	10	10	655
+159	Göttingen	Lettland	55	5	20	5	10	5	10
+159	Göttingen	Litauen	140	15	35	15	10	5	50
+159	Göttingen	Nordmazedonien	195	25	40	30	10	5	85
+159	Göttingen	Moldau, Republik	40	10	5	5	-	-	20
+159	Göttingen	Montenegro (ab 2006)	145	5	20	35	5	-	80
+159	Göttingen	Niederlande	300	10	75	30	20	15	145
+159	Göttingen	Österreich	345	10	25	25	10	10	260
+159	Göttingen	Polen	1480	80	355	240	150	55	600
+159	Göttingen	Portugal	120	5	15	25	10	5	65
+159	Göttingen	Rumänien	810	85	350	180	65	20	105
+159	Göttingen	Russische Föderation	960	70	215	100	65	30	485
+159	Göttingen	Schweden	45	5	5	-	-	-	30
+159	Göttingen	Schweiz	165	5	25	10	5	10	110
+159	Göttingen	Serbien und Montenegro (nur 2004, 2005)	65	-	5	-	-	-	60
+159	Göttingen	Serbien (nur 2006, 2007)	80	-	-	-	-	-	75
+159	Göttingen	Serbien (ohne Kosovo ab 2008)	1080	60	160	85	55	60	665
+159	Göttingen	Spanien	425	15	90	85	30	15	185
+159	Göttingen	Tschechische Republik	90	5	20	10	5	5	45
+159	Göttingen	Türkei	3005	70	180	70	75	30	2580
+159	Göttingen	Ukraine	495	35	90	35	25	15	295
+159	Göttingen	Ungarn	310	35	105	65	20	15	70
+159	Göttingen	Vereinigtes Königreich 1)	250	5	35	25	10	10	165
+159	Göttingen	Weißrußland	80	5	25	-	10	-	35
+159	Göttingen	Zypern	25	-	-	20	5	-	-
+159	Göttingen	übrige europäische Staaten	250	5	40	35	25	15	125
+159	Göttingen	Europa insgesamt	16525	790	3060	1720	845	460	9650
+159	Göttingen	Ghana	75	5	40	5	5	-	15
+159	Göttingen	Kamerun	120	20	25	20	15	10	25
+159	Göttingen	Marokko	70	10	35	10	-	-	10
+159	Göttingen	Tunesien	115	10	45	25	10	5	25
+159	Göttingen	übrige afrikanische Staaten	1415	225	725	220	65	35	140
+159	Göttingen	Afrika insgesamt	1795	270	870	280	95	55	225
+159	Göttingen	Brasilien	180	30	50	20	25	15	35
+159	Göttingen	Vereinigte Staaten	530	70	125	50	55	30	200
+159	Göttingen	übrige amerikanische Staaten	655	120	180	90	60	50	155
+159	Göttingen	Amerika insgesamt	1365	225	355	160	145	95	390
+159	Göttingen	Afghanistan	870	35	655	75	40	40	25
+159	Göttingen	Armenien	105	10	25	15	10	5	45
+159	Göttingen	Aserbaidschan	110	10	15	10	10	-	65
+159	Göttingen	China	1220	175	565	190	105	45	140
+159	Göttingen	Georgien	155	30	55	25	15	5	25
+159	Göttingen	Indien	560	100	215	95	65	35	55
+159	Göttingen	Irak	845	85	580	40	15	50	80
+159	Göttingen	Iran, Islamische Republik	550	95	210	60	50	20	120
+159	Göttingen	Japan	120	25	20	10	20	15	35
+159	Göttingen	Kasachstan	180	10	30	5	10	5	120
+159	Göttingen	Libanon	385	15	170	25	15	5	155
+159	Göttingen	Pakistan	285	35	145	50	15	5	35
+159	Göttingen	Philippinen	60	5	25	5	5	-	20
+159	Göttingen	Sri Lanka	85	5	15	5	5	-	55
+159	Göttingen	Syrien, Arabische Republik	2690	480	1880	240	30	5	60
+159	Göttingen	Thailand	190	5	25	10	10	15	125
+159	Göttingen	Vietnam	565	15	320	70	20	5	130
+159	Göttingen	übrige asiatische Staaten	1045	180	295	160	100	45	260
+159	Göttingen	Asien insgesamt	10020	1310	5245	1080	535	305	1545
+159	Göttingen	Australien und Ozeanien	95	15	25	15	5	10	30
+159	Göttingen	staatenlos	70	15	25	10	-	-	20
+159	Göttingen	ungeklärt und ohne Angabe 2)	300	20	100	45	10	15	110
+159	Göttingen	Ausländer insgesamt	30170	2640	9680	3310	1635	940	11970
+159016	Göttingen,Stadt	Albanien	70	10	35	20	5	-	-
+159016	Göttingen,Stadt	Belgien	25	-	10	5	-	-	15
+159016	Göttingen,Stadt	Bosnien und Herzegowina	300	20	40	20	15	-	210
+159016	Göttingen,Stadt	Bulgarien	285	5	145	55	30	5	40
+159016	Göttingen,Stadt	Dänemark	25	-	5	5	-	-	10
+159016	Göttingen,Stadt	Finnland	40	-	10	10	-	-	20
+159016	Göttingen,Stadt	Frankreich	215	-	55	30	10	10	105
+159016	Göttingen,Stadt	Griechenland	435	-	45	35	15	5	330
+159016	Göttingen,Stadt	Italien	525	5	95	85	25	20	295
+159016	Göttingen,Stadt	Kosovo (ab 2008)	565	10	55	60	25	25	395
+159016	Göttingen,Stadt	Kroatien	630	5	100	40	5	10	470
+159016	Göttingen,Stadt	Lettland	25	-	10	-	10	-	5
+159016	Göttingen,Stadt	Litauen	75	5	20	10	5	5	30
+159016	Göttingen,Stadt	Nordmazedonien	90	15	20	15	5	-	40
+159016	Göttingen,Stadt	Moldau, Republik	25	-	5	5	-	-	20
+159016	Göttingen,Stadt	Montenegro (ab 2006)	30	-	5	-	-	-	25
+159016	Göttingen,Stadt	Niederlande	110	-	15	20	5	5	65
+159016	Göttingen,Stadt	Österreich	175	5	20	20	5	5	120
+159016	Göttingen,Stadt	Polen	515	5	80	75	45	20	295
+159016	Göttingen,Stadt	Portugal	60	-	10	15	5	-	25
+159016	Göttingen,Stadt	Rumänien	440	35	190	115	40	10	55
+159016	Göttingen,Stadt	Russische Föderation	570	40	135	55	45	15	285
+159016	Göttingen,Stadt	Schweden	25	5	5	-	-	-	20
+159016	Göttingen,Stadt	Schweiz	95	5	15	10	5	5	55
+159016	Göttingen,Stadt	Serbien und Montenegro (nur 2004, 2005)	15	-	-	-	-	-	15
+159016	Göttingen,Stadt	Serbien (nur 2006, 2007)	40	-	-	-	-	-	40
+159016	Göttingen,Stadt	Serbien (ohne Kosovo ab 2008)	435	25	75	35	20	25	260
+159016	Göttingen,Stadt	Spanien	250	5	60	75	15	10	85
+159016	Göttingen,Stadt	Tschechische Republik	40	-	10	10	5	-	20
+159016	Göttingen,Stadt	Türkei	1410	45	115	45	45	15	1145
+159016	Göttingen,Stadt	Ukraine	315	15	60	15	15	10	200
+159016	Göttingen,Stadt	Ungarn	140	-	35	40	10	10	45
+159016	Göttingen,Stadt	Vereinigtes Königreich 1)	140	-	25	20	10	5	80
+159016	Göttingen,Stadt	Weißrußland	45	5	15	-	5	-	20
+159016	Göttingen,Stadt	Zypern	25	-	-	20	5	-	-
+159016	Göttingen,Stadt	übrige europäische Staaten	165	-	25	25	20	10	80
+159016	Göttingen,Stadt	Europa insgesamt	8380	260	1525	990	455	240	4910
+159016	Göttingen,Stadt	Ghana	75	5	40	5	5	-	15
+159016	Göttingen,Stadt	Kamerun	100	15	25	20	10	10	20
+159016	Göttingen,Stadt	Marokko	50	10	25	5	-	-	10
+159016	Göttingen,Stadt	Tunesien	75	-	30	15	5	5	10
+159016	Göttingen,Stadt	übrige afrikanische Staaten	1005	130	530	165	55	25	105
+159016	Göttingen,Stadt	Afrika insgesamt	1305	165	650	215	80	40	160
+159016	Göttingen,Stadt	Brasilien	125	25	35	15	20	10	20
+159016	Göttingen,Stadt	Vereinigte Staaten	435	60	115	40	55	30	135
+159016	Göttingen,Stadt	übrige amerikanische Staaten	535	100	155	75	50	40	115
+159016	Göttingen,Stadt	Amerika insgesamt	1095	180	305	135	125	75	275
+159016	Göttingen,Stadt	Afghanistan	430	15	295	55	25	30	15
+159016	Göttingen,Stadt	Armenien	50	5	20	5	5	5	10
+159016	Göttingen,Stadt	Aserbaidschan	55	5	10	5	5	-	30
+159016	Göttingen,Stadt	China	1095	155	525	175	100	35	100
+159016	Göttingen,Stadt	Georgien	80	15	35	10	10	5	10
+159016	Göttingen,Stadt	Indien	505	90	205	85	60	30	40
+159016	Göttingen,Stadt	Irak	405	30	260	25	5	25	55
+159016	Göttingen,Stadt	Iran, Islamische Republik	435	60	160	55	40	15	110
+159016	Göttingen,Stadt	Japan	110	25	20	10	20	10	30
+159016	Göttingen,Stadt	Kasachstan	90	5	15	5	5	-	60
+159016	Göttingen,Stadt	Libanon	200	10	80	10	10	5	90
+159016	Göttingen,Stadt	Pakistan	215	25	125	30	10	5	15
+159016	Göttingen,Stadt	Philippinen	35	5	20	5	5	-	5
+159016	Göttingen,Stadt	Sri Lanka	45	-	15	-	5	-	25
+159016	Göttingen,Stadt	Syrien, Arabische Republik	1010	55	785	115	15	5	40
+159016	Göttingen,Stadt	Thailand	75	5	15	5	10	10	40
+159016	Göttingen,Stadt	Vietnam	495	15	310	65	15	5	90
+159016	Göttingen,Stadt	übrige asiatische Staaten	890	155	255	145	90	40	205
+159016	Göttingen,Stadt	Asien insgesamt	6230	665	3135	800	430	220	975
+159016	Göttingen,Stadt	Australien und Ozeanien	75	15	20	10	5	5	20
+159016	Göttingen,Stadt	staatenlos	40	10	20	5	-	-	10
+159016	Göttingen,Stadt	ungeklärt und ohne Angabe 2)	140	10	50	20	-	5	50
+159016	Göttingen,Stadt	Ausländer insgesamt	17265	1300	5705	2175	1100	590	6395
+2	Hannover	Albanien	1660	225	805	275	75	20	260
+2	Hannover	Belgien	440	25	75	55	35	15	245
+2	Hannover	Bosnien und Herzegowina	2665	135	430	135	100	45	1815
+2	Hannover	Bulgarien	8085	775	3105	1655	975	590	985
+2	Hannover	Dänemark	385	25	40	25	10	10	275
+2	Hannover	Finnland	350	20	60	30	20	10	210
+2	Hannover	Frankreich	1830	95	345	165	110	75	1040
+2	Hannover	Griechenland	9190	315	1270	835	655	105	6010
+2	Hannover	Italien	9575	450	1470	810	320	145	6375
+2	Hannover	Kosovo (ab 2008)	4755	155	665	410	235	180	3110
+2	Hannover	Kroatien	4645	365	1195	305	45	20	2715
+2	Hannover	Lettland	950	75	245	175	190	60	205
+2	Hannover	Litauen	1835	175	465	245	280	110	560
+2	Hannover	Nordmazedonien	1535	100	330	185	65	55	795
+2	Hannover	Moldau, Republik	770	125	210	25	15	20	380
+2	Hannover	Montenegro (ab 2006)	1245	40	380	110	45	15	650
+2	Hannover	Niederlande	2225	85	255	165	90	70	1560
+2	Hannover	Österreich	2225	65	205	110	105	70	1675
+2	Hannover	Polen	28375	1725	6645	5285	3640	1410	9670
+2	Hannover	Portugal	1740	75	195	180	165	60	1065
+2	Hannover	Rumänien	12015	1830	5215	2530	1130	440	865
+2	Hannover	Russische Föderation	7525	265	985	615	445	310	4905
+2	Hannover	Schweden	615	35	140	75	35	30	305
+2	Hannover	Schweiz	770	30	80	55	40	30	530
+2	Hannover	Serbien und Montenegro (nur 2004, 2005)	965	-	-	5	-	-	960
+2	Hannover	Serbien (nur 2006, 2007)	205	-	10	10	-	5	180
+2	Hannover	Serbien (ohne Kosovo ab 2008)	6520	210	710	435	280	210	4675
+2	Hannover	Spanien	5605	260	850	715	325	130	3330
+2	Hannover	Tschechische Republik	720	55	185	120	70	25	270
+2	Hannover	Türkei	37905	540	1385	535	605	530	34310
+2	Hannover	Ukraine	5475	205	570	300	165	160	4075
+2	Hannover	Ungarn	2010	180	610	475	280	105	360
+2	Hannover	Vereinigtes Königreich 1)	3080	110	330	185	155	90	2210
+2	Hannover	Weißrußland	650	40	85	55	30	40	400
+2	Hannover	Zypern	50	5	10	15	5	-	15
+2	Hannover	übrige europäische Staaten	1765	120	365	250	215	70	745
+2	Hannover	Europa insgesamt	170355	8920	29930	17565	10960	5270	97710
+2	Hannover	Ghana	2035	105	615	450	220	95	550
+2	Hannover	Kamerun	350	40	95	80	35	30	75
+2	Hannover	Marokko	950	90	335	115	75	45	295
+2	Hannover	Tunesien	1285	100	475	285	100	40	290
+2	Hannover	übrige afrikanische Staaten	9500	940	4320	1695	625	320	1605
+2	Hannover	Afrika insgesamt	14125	1275	5840	2620	1055	525	2810
+2	Hannover	Brasilien	875	100	250	125	70	65	270
+2	Hannover	Vereinigte Staaten	1795	160	320	215	210	130	770
+2	Hannover	übrige amerikanische Staaten	2790	320	665	380	290	155	975
+2	Hannover	Amerika insgesamt	5460	580	1235	715	570	350	2015
+2	Hannover	Afghanistan	6725	315	4445	490	495	255	725
+2	Hannover	Armenien	410	20	80	35	30	20	225
+2	Hannover	Aserbaidschan	625	25	90	50	45	20	395
+2	Hannover	China	3850	405	1595	510	330	230	785
+2	Hannover	Georgien	1025	140	335	130	80	45	290
+2	Hannover	Indien	2355	555	785	320	235	135	330
+2	Hannover	Irak	16110	1165	10315	850	675	1075	2030
+2	Hannover	Iran, Islamische Republik	4430	670	1645	475	375	175	1090
+2	Hannover	Japan	655	70	155	85	75	45	230
+2	Hannover	Kasachstan	1425	40	120	65	35	40	1130
+2	Hannover	Libanon	2535	70	525	170	100	100	1570
+2	Hannover	Pakistan	1270	110	605	160	90	40	265
+2	Hannover	Philippinen	430	25	95	30	40	10	230
+2	Hannover	Sri Lanka	460	5	35	20	25	20	360
+2	Hannover	Syrien, Arabische Republik	23325	1540	15290	3505	895	330	1760
+2	Hannover	Thailand	1365	30	135	55	75	70	1005
+2	Hannover	Vietnam	2795	205	550	205	130	105	1605
+2	Hannover	übrige asiatische Staaten	4180	350	1150	610	375	225	1465
+2	Hannover	Asien insgesamt	73975	5740	37935	7760	4110	2940	15490
+2	Hannover	Australien und Ozeanien	355	25	80	45	45	45	115
+2	Hannover	staatenlos	1300	80	460	120	20	30	585
+2	Hannover	ungeklärt und ohne Angabe 2)	2925	105	855	350	175	105	1340
+2	Hannover	Ausländer insgesamt	268505	16725	76335	29170	16940	9265	120065
+241	Hannover,Region	Albanien	975	120	475	145	50	15	165
+241	Hannover,Region	Belgien	270	10	50	40	20	10	140
+241	Hannover,Region	Bosnien und Herzegowina	1870	90	275	90	80	35	1305
+241	Hannover,Region	Bulgarien	5760	505	2050	1210	735	480	775
+241	Hannover,Region	Dänemark	270	20	35	20	10	10	180
+241	Hannover,Region	Finnland	245	15	50	30	15	10	130
+241	Hannover,Region	Frankreich	1350	70	285	140	100	60	700
+241	Hannover,Region	Griechenland	7505	240	1040	720	540	80	4880
+241	Hannover,Region	Italien	6585	325	1130	635	245	105	4145
+241	Hannover,Region	Kosovo (ab 2008)	2770	70	370	195	140	110	1885
+241	Hannover,Region	Kroatien	3405	265	865	235	35	15	1985
+241	Hannover,Region	Lettland	705	60	180	120	150	45	150
+241	Hannover,Region	Litauen	1085	80	260	170	155	65	350
+241	Hannover,Region	Nordmazedonien	1035	70	225	90	35	35	585
+241	Hannover,Region	Moldau, Republik	580	65	140	20	10	15	335
+241	Hannover,Region	Montenegro (ab 2006)	750	25	225	60	30	10	405
+241	Hannover,Region	Niederlande	1205	60	175	120	55	40	760
+241	Hannover,Region	Österreich	1465	40	150	75	65	50	1085
+241	Hannover,Region	Polen	18495	1010	4195	3355	2375	945	6615
+241	Hannover,Region	Portugal	1030	60	145	145	125	35	520
+241	Hannover,Region	Rumänien	6465	845	2775	1395	675	215	560
+241	Hannover,Region	Russische Föderation	5120	145	545	395	275	215	3550
+241	Hannover,Region	Schweden	515	25	125	70	30	25	235
+241	Hannover,Region	Schweiz	460	20	60	40	25	25	280
+241	Hannover,Region	Serbien und Montenegro (nur 2004, 2005)	805	-	-	-	-	-	800
+241	Hannover,Region	Serbien (nur 2006, 2007)	110	-	5	10	-	-	90
+241	Hannover,Region	Serbien (ohne Kosovo ab 2008)	4305	135	435	255	140	110	3230
+241	Hannover,Region	Spanien	4755	175	705	620	280	100	2875
+241	Hannover,Region	Tschechische Republik	535	40	135	100	55	15	190
+241	Hannover,Region	Türkei	25975	300	880	380	440	375	23600
+241	Hannover,Region	Ukraine	4440	125	395	200	115	100	3505
+241	Hannover,Region	Ungarn	1220	110	370	290	155	65	225
+241	Hannover,Region	Vereinigtes Königreich 1)	1805	80	265	145	105	60	1150
+241	Hannover,Region	Weißrußland	425	20	45	40	15	25	275
+241	Hannover,Region	Zypern	40	5	5	15	5	-	10
+241	Hannover,Region	übrige europäische Staaten	1360	95	285	195	180	55	550
+241	Hannover,Region	Europa insgesamt	115685	5335	19345	11755	7470	3560	68220
+241	Hannover,Region	Ghana	1940	95	580	430	205	90	530
+241	Hannover,Region	Kamerun	275	35	80	65	20	20	50
+241	Hannover,Region	Marokko	765	70	245	90	60	35	260
+241	Hannover,Region	Tunesien	1140	85	420	265	95	35	240
+241	Hannover,Region	übrige afrikanische Staaten	5950	545	2325	1105	480	235	1255
+241	Hannover,Region	Afrika insgesamt	10065	825	3655	1955	865	420	2340
+241	Hannover,Region	Brasilien	665	75	190	110	55	50	185
+241	Hannover,Region	Vereinigte Staaten	1370	115	265	185	180	120	510
+241	Hannover,Region	übrige amerikanische Staaten	2185	235	535	315	240	115	750
+241	Hannover,Region	Amerika insgesamt	4220	420	990	605	475	285	1445
+241	Hannover,Region	Afghanistan	3785	185	2030	390	380	195	605
+241	Hannover,Region	Armenien	205	10	45	25	15	15	100
+241	Hannover,Region	Aserbaidschan	510	20	65	35	40	20	330
+241	Hannover,Region	China	3360	345	1445	470	290	195	615
+241	Hannover,Region	Georgien	710	90	215	95	60	30	215
+241	Hannover,Region	Indien	1865	445	635	270	175	100	245
+241	Hannover,Region	Irak	10505	610	6075	660	565	875	1715
+241	Hannover,Region	Iran, Islamische Republik	3520	455	1170	410	340	160	990
+241	Hannover,Region	Japan	570	50	135	80	65	40	195
+241	Hannover,Region	Kasachstan	900	20	60	40	20	30	730
+241	Hannover,Region	Libanon	1350	45	230	90	65	75	845
+241	Hannover,Region	Pakistan	780	75	355	95	70	25	165
+241	Hannover,Region	Philippinen	240	15	55	20	20	5	125
+241	Hannover,Region	Sri Lanka	335	5	25	15	20	10	260
+241	Hannover,Region	Syrien, Arabische Republik	13600	905	8925	2225	520	165	865
+241	Hannover,Region	Thailand	790	15	80	25	45	35	590
+241	Hannover,Region	Vietnam	2135	180	485	170	110	85	1110
+241	Hannover,Region	übrige asiatische Staaten	3540	290	975	530	335	200	1210
+241	Hannover,Region	Asien insgesamt	48710	3755	23010	5645	3125	2260	10915
+241	Hannover,Region	Australien und Ozeanien	265	20	70	30	30	25	90
+241	Hannover,Region	staatenlos	1015	60	375	100	15	20	445
+241	Hannover,Region	ungeklärt und ohne Angabe 2)	1615	50	425	195	110	60	765
+241	Hannover,Region	Ausländer insgesamt	181570	10470	47870	20285	12090	6635	84220
+241001	Hannover,Landeshauptstadt	Albanien	540	70	230	85	35	10	110
+241001	Hannover,Landeshauptstadt	Belgien	155	5	40	30	10	10	60
+241001	Hannover,Landeshauptstadt	Bosnien und Herzegowina	1190	45	160	50	65	25	845
+241001	Hannover,Landeshauptstadt	Bulgarien	4370	305	1490	920	605	430	625
+241001	Hannover,Landeshauptstadt	Dänemark	150	15	30	15	5	5	85
+241001	Hannover,Landeshauptstadt	Finnland	175	10	50	25	15	5	70
+241001	Hannover,Landeshauptstadt	Frankreich	975	60	250	120	80	45	415
+241001	Hannover,Landeshauptstadt	Griechenland	5050	150	705	520	365	70	3235
+241001	Hannover,Landeshauptstadt	Italien	3690	185	740	385	170	75	2135
+241001	Hannover,Landeshauptstadt	Kosovo (ab 2008)	1180	30	165	90	65	45	780
+241001	Hannover,Landeshauptstadt	Kroatien	2145	155	505	125	20	10	1325
+241001	Hannover,Landeshauptstadt	Lettland	445	35	95	85	95	25	105
+241001	Hannover,Landeshauptstadt	Litauen	655	45	165	105	100	45	200
+241001	Hannover,Landeshauptstadt	Nordmazedonien	515	40	115	50	20	15	270
+241001	Hannover,Landeshauptstadt	Moldau, Republik	350	30	45	5	5	5	260
+241001	Hannover,Landeshauptstadt	Montenegro (ab 2006)	300	5	50	20	15	5	205
+241001	Hannover,Landeshauptstadt	Niederlande	680	45	120	100	40	30	340
+241001	Hannover,Landeshauptstadt	Österreich	835	30	105	60	50	30	560
+241001	Hannover,Landeshauptstadt	Polen	9780	360	1985	1825	1310	570	3730
+241001	Hannover,Landeshauptstadt	Portugal	690	50	95	110	95	30	310
+241001	Hannover,Landeshauptstadt	Rumänien	3655	405	1465	880	415	145	350
+241001	Hannover,Landeshauptstadt	Russische Föderation	3305	80	300	210	145	130	2440
+241001	Hannover,Landeshauptstadt	Schweden	355	20	85	50	30	20	145
+241001	Hannover,Landeshauptstadt	Schweiz	280	15	55	30	20	20	140
+241001	Hannover,Landeshauptstadt	Serbien und Montenegro (nur 2004, 2005)	720	-	-	-	-	-	720
+241001	Hannover,Landeshauptstadt	Serbien (nur 2006, 2007)	85	-	5	10	-	-	65
+241001	Hannover,Landeshauptstadt	Serbien (ohne Kosovo ab 2008)	2325	60	205	125	70	50	1810
+241001	Hannover,Landeshauptstadt	Spanien	3265	135	565	495	230	85	1755
+241001	Hannover,Landeshauptstadt	Tschechische Republik	310	15	90	55	30	10	110
+241001	Hannover,Landeshauptstadt	Türkei	16430	175	530	255	315	260	14895
+241001	Hannover,Landeshauptstadt	Ukraine	3410	90	270	140	85	65	2760
+241001	Hannover,Landeshauptstadt	Ungarn	575	45	185	140	80	40	85
+241001	Hannover,Landeshauptstadt	Vereinigtes Königreich 1)	1065	60	225	110	90	40	545
+241001	Hannover,Landeshauptstadt	Weißrußland	255	10	30	30	10	15	160
+241001	Hannover,Landeshauptstadt	Zypern	30	5	5	10	5	-	10
+241001	Hannover,Landeshauptstadt	übrige europäische Staaten	885	70	195	135	140	45	300
+241001	Hannover,Landeshauptstadt	Europa insgesamt	70825	2865	11350	7400	4830	2420	41960
+241001	Hannover,Landeshauptstadt	Ghana	1790	85	550	415	195	80	460
+241001	Hannover,Landeshauptstadt	Kamerun	205	20	65	50	15	15	35
+241001	Hannover,Landeshauptstadt	Marokko	565	45	180	70	45	25	200
+241001	Hannover,Landeshauptstadt	Tunesien	880	55	335	230	80	25	155
+241001	Hannover,Landeshauptstadt	übrige afrikanische Staaten	4190	365	1540	760	385	170	970
+241001	Hannover,Landeshauptstadt	Afrika insgesamt	7625	570	2670	1525	715	320	1825
+241001	Hannover,Landeshauptstadt	Brasilien	500	60	140	90	50	35	125
+241001	Hannover,Landeshauptstadt	Vereinigte Staaten	980	80	210	155	155	100	280
+241001	Hannover,Landeshauptstadt	übrige amerikanische Staaten	1655	180	430	250	180	95	515
+241001	Hannover,Landeshauptstadt	Amerika insgesamt	3135	320	780	495	385	235	925
+241001	Hannover,Landeshauptstadt	Afghanistan	1995	80	850	235	265	150	420
+241001	Hannover,Landeshauptstadt	Armenien	110	5	30	15	5	10	40
+241001	Hannover,Landeshauptstadt	Aserbaidschan	370	10	50	25	25	15	245
+241001	Hannover,Landeshauptstadt	China	2915	290	1315	430	255	150	475
+241001	Hannover,Landeshauptstadt	Georgien	435	40	115	60	50	25	150
+241001	Hannover,Landeshauptstadt	Indien	1500	350	510	230	150	75	185
+241001	Hannover,Landeshauptstadt	Irak	4895	255	2375	355	325	500	1085
+241001	Hannover,Landeshauptstadt	Iran, Islamische Republik	2655	365	765	310	280	135	800
+241001	Hannover,Landeshauptstadt	Japan	485	45	125	75	65	40	135
+241001	Hannover,Landeshauptstadt	Kasachstan	485	10	35	20	10	15	390
+241001	Hannover,Landeshauptstadt	Libanon	815	30	105	60	50	65	510
+241001	Hannover,Landeshauptstadt	Pakistan	505	50	200	65	55	15	120
+241001	Hannover,Landeshauptstadt	Philippinen	140	10	35	10	10	5	70
+241001	Hannover,Landeshauptstadt	Sri Lanka	240	5	20	15	10	5	185
+241001	Hannover,Landeshauptstadt	Syrien, Arabische Republik	5865	390	3855	1045	195	70	315
+241001	Hannover,Landeshauptstadt	Thailand	460	5	45	10	30	20	345
+241001	Hannover,Landeshauptstadt	Vietnam	1475	135	385	140	85	65	665
+241001	Hannover,Landeshauptstadt	übrige asiatische Staaten	2980	230	845	475	305	180	945
+241001	Hannover,Landeshauptstadt	Asien insgesamt	28325	2300	11665	3575	2170	1540	7080
+241001	Hannover,Landeshauptstadt	Australien und Ozeanien	195	15	60	30	20	25	50
+241001	Hannover,Landeshauptstadt	staatenlos	375	10	110	30	5	10	210
+241001	Hannover,Landeshauptstadt	ungeklärt und ohne Angabe 2)	765	25	170	85	60	30	390
+241001	Hannover,Landeshauptstadt	Ausländer insgesamt	111255	6105	26805	13140	8190	4575	52440
+251	Diepholz	Albanien	135	20	50	55	-	-	15
+251	Diepholz	Belgien	40	-	5	5	-	-	30
+251	Diepholz	Bosnien und Herzegowina	90	5	25	15	5	-	40
+251	Diepholz	Bulgarien	755	70	390	135	85	30	40
+251	Diepholz	Dänemark	50	-	-	-	-	-	45
+251	Diepholz	Finnland	30	5	5	-	-	-	25
+251	Diepholz	Frankreich	80	5	-	5	5	5	60
+251	Diepholz	Griechenland	190	-	30	15	20	5	115
+251	Diepholz	Italien	360	15	70	25	15	15	225
+251	Diepholz	Kosovo (ab 2008)	360	25	45	35	15	15	225
+251	Diepholz	Kroatien	85	15	20	5	5	-	40
+251	Diepholz	Lettland	65	-	15	10	10	10	20
+251	Diepholz	Litauen	215	5	55	30	45	20	65
+251	Diepholz	Nordmazedonien	105	10	30	25	10	-	30
+251	Diepholz	Moldau, Republik	35	20	10	-	-	-	5
+251	Diepholz	Montenegro (ab 2006)	120	-	70	10	5	-	35
+251	Diepholz	Niederlande	260	-	25	10	5	5	215
+251	Diepholz	Österreich	170	5	20	5	15	5	125
+251	Diepholz	Polen	3160	120	700	870	495	165	810
+251	Diepholz	Portugal	170	5	10	10	10	5	130
+251	Diepholz	Rumänien	1350	115	550	420	140	50	75
+251	Diepholz	Russische Föderation	570	35	115	45	35	20	315
+251	Diepholz	Schweden	20	-	-	-	-	-	15
+251	Diepholz	Schweiz	40	-	5	5	-	-	30
+251	Diepholz	Serbien und Montenegro (nur 2004, 2005)	50	-	-	-	-	-	50
+251	Diepholz	Serbien (nur 2006, 2007)	45	-	-	-	-	-	45
+251	Diepholz	Serbien (ohne Kosovo ab 2008)	480	15	55	70	50	30	265
+251	Diepholz	Spanien	100	10	15	15	15	5	40
+251	Diepholz	Tschechische Republik	25	-	5	5	-	-	10
+251	Diepholz	Türkei	1530	45	115	25	20	25	1295
+251	Diepholz	Ukraine	165	15	20	15	10	15	85
+251	Diepholz	Ungarn	195	10	65	55	40	10	15
+251	Diepholz	Vereinigtes Königreich 1)	160	5	15	5	5	5	120
+251	Diepholz	Weißrußland	45	5	5	5	5	5	25
+251	Diepholz	Zypern	-	-	-	-	-	-	-
+251	Diepholz	übrige europäische Staaten	95	-	5	20	10	5	55
+251	Diepholz	Europa insgesamt	11335	580	2560	1945	1080	450	4720
+251	Diepholz	Ghana	35	-	20	5	-	-	5
+251	Diepholz	Kamerun	10	-	-	-	-	-	5
+251	Diepholz	Marokko	35	5	20	5	5	-	5
+251	Diepholz	Tunesien	10	-	5	-	-	-	5
+251	Diepholz	übrige afrikanische Staaten	810	115	505	85	20	10	75
+251	Diepholz	Afrika insgesamt	900	125	550	95	25	10	95
+251	Diepholz	Brasilien	50	10	10	-	5	-	20
+251	Diepholz	Vereinigte Staaten	95	5	10	5	5	5	70
+251	Diepholz	übrige amerikanische Staaten	115	20	30	5	10	5	45
+251	Diepholz	Amerika insgesamt	260	30	50	10	20	10	140
+251	Diepholz	Afghanistan	685	30	585	20	20	10	15
+251	Diepholz	Armenien	30	-	5	-	-	-	25
+251	Diepholz	Aserbaidschan	10	-	5	-	-	-	5
+251	Diepholz	China	65	10	10	5	5	5	30
+251	Diepholz	Georgien	65	15	35	5	-	-	10
+251	Diepholz	Indien	45	-	5	5	5	5	20
+251	Diepholz	Irak	905	85	735	15	10	15	45
+251	Diepholz	Iran, Islamische Republik	245	65	130	25	5	-	20
+251	Diepholz	Japan	15	-	-	-	-	-	10
+251	Diepholz	Kasachstan	120	5	10	10	-	5	95
+251	Diepholz	Libanon	315	5	50	20	10	5	225
+251	Diepholz	Pakistan	135	10	50	20	10	5	35
+251	Diepholz	Philippinen	55	-	15	-	5	-	30
+251	Diepholz	Sri Lanka	20	-	5	-	-	-	15
+251	Diepholz	Syrien, Arabische Republik	1720	130	1080	220	80	35	170
+251	Diepholz	Thailand	110	5	10	5	5	10	75
+251	Diepholz	Vietnam	110	5	10	5	5	5	85
+251	Diepholz	übrige asiatische Staaten	120	10	35	10	5	5	55
+251	Diepholz	Asien insgesamt	4770	365	2775	370	180	110	965
+251	Diepholz	Australien und Ozeanien	20	-	5	-	-	-	10
+251	Diepholz	staatenlos	50	5	20	5	-	10	15
+251	Diepholz	ungeklärt und ohne Angabe 2)	235	10	65	15	10	10	130
+251	Diepholz	Ausländer insgesamt	17565	1120	6020	2440	1310	605	6075
+252	Hameln-Pyrmont	Albanien	135	25	60	25	5	-	20
+252	Hameln-Pyrmont	Belgien	25	-	10	-	-	-	15
+252	Hameln-Pyrmont	Bosnien und Herzegowina	280	15	40	10	5	-	210
+252	Hameln-Pyrmont	Bulgarien	355	60	155	75	25	15	25
+252	Hameln-Pyrmont	Dänemark	15	-	-	-	-	-	15
+252	Hameln-Pyrmont	Finnland	15	-	-	-	-	-	15
+252	Hameln-Pyrmont	Frankreich	60	-	10	-	-	-	45
+252	Hameln-Pyrmont	Griechenland	330	10	40	15	20	-	250
+252	Hameln-Pyrmont	Italien	595	35	80	25	15	10	435
+252	Hameln-Pyrmont	Kosovo (ab 2008)	375	20	55	45	15	15	225
+252	Hameln-Pyrmont	Kroatien	590	45	120	30	5	5	390
+252	Hameln-Pyrmont	Lettland	40	5	10	5	10	-	10
+252	Hameln-Pyrmont	Litauen	150	35	45	10	25	10	25
+252	Hameln-Pyrmont	Nordmazedonien	65	-	5	20	5	-	30
+252	Hameln-Pyrmont	Moldau, Republik	50	15	20	-	-	-	15
+252	Hameln-Pyrmont	Montenegro (ab 2006)	135	5	45	15	5	-	65
+252	Hameln-Pyrmont	Niederlande	190	5	10	5	5	10	155
+252	Hameln-Pyrmont	Österreich	115	-	-	5	5	-	100
+252	Hameln-Pyrmont	Polen	1005	75	200	130	105	60	430
+252	Hameln-Pyrmont	Portugal	230	-	5	5	10	5	205
+252	Hameln-Pyrmont	Rumänien	1300	240	580	255	80	75	70
+252	Hameln-Pyrmont	Russische Föderation	455	20	75	35	35	20	270
+252	Hameln-Pyrmont	Schweden	15	-	-	-	-	-	10
+252	Hameln-Pyrmont	Schweiz	65	-	-	-	-	-	60
+252	Hameln-Pyrmont	Serbien und Montenegro (nur 2004, 2005)	50	-	-	-	-	-	50
+252	Hameln-Pyrmont	Serbien (nur 2006, 2007)	25	-	-	-	-	-	25
+252	Hameln-Pyrmont	Serbien (ohne Kosovo ab 2008)	425	20	75	30	25	20	255
+252	Hameln-Pyrmont	Spanien	120	10	20	30	5	5	55
+252	Hameln-Pyrmont	Tschechische Republik	40	-	5	5	5	-	20
+252	Hameln-Pyrmont	Türkei	2690	40	110	50	40	35	2410
+252	Hameln-Pyrmont	Ukraine	360	15	40	35	10	10	250
+252	Hameln-Pyrmont	Ungarn	100	10	30	15	5	10	30
+252	Hameln-Pyrmont	Vereinigtes Königreich 1)	375	15	15	15	15	10	310
+252	Hameln-Pyrmont	Weißrußland	50	-	10	5	-	-	35
+252	Hameln-Pyrmont	Zypern	-	-	-	-	-	-	-
+252	Hameln-Pyrmont	übrige europäische Staaten	55	-	10	10	-	5	25
+252	Hameln-Pyrmont	Europa insgesamt	10880	705	1885	920	480	335	6555
+252	Hameln-Pyrmont	Ghana	15	-	-	-	5	-	-
+252	Hameln-Pyrmont	Kamerun	15	-	5	5	-	-	-
+252	Hameln-Pyrmont	Marokko	40	10	20	5	-	5	5
+252	Hameln-Pyrmont	Tunesien	25	5	5	5	-	-	10
+252	Hameln-Pyrmont	übrige afrikanische Staaten	460	35	165	125	40	35	60
+252	Hameln-Pyrmont	Afrika insgesamt	555	50	195	145	50	40	75
+252	Hameln-Pyrmont	Brasilien	20	-	5	-	-	-	10
+252	Hameln-Pyrmont	Vereinigte Staaten	60	10	5	5	-	-	40
+252	Hameln-Pyrmont	übrige amerikanische Staaten	100	10	15	20	15	10	30
+252	Hameln-Pyrmont	Amerika insgesamt	185	20	25	25	20	10	85
+252	Hameln-Pyrmont	Afghanistan	425	15	325	25	30	10	20
+252	Hameln-Pyrmont	Armenien	20	-	5	5	-	-	10
+252	Hameln-Pyrmont	Aserbaidschan	15	-	-	5	-	-	10
+252	Hameln-Pyrmont	China	45	5	10	5	5	-	20
+252	Hameln-Pyrmont	Georgien	70	5	30	5	5	5	20
+252	Hameln-Pyrmont	Indien	60	5	20	5	10	5	15
+252	Hameln-Pyrmont	Irak	1040	105	865	30	10	15	15
+252	Hameln-Pyrmont	Iran, Islamische Republik	45	-	25	5	-	5	15
+252	Hameln-Pyrmont	Japan	5	-	-	-	5	-	5
+252	Hameln-Pyrmont	Kasachstan	120	10	25	5	5	-	80
+252	Hameln-Pyrmont	Libanon	245	10	75	15	10	5	135
+252	Hameln-Pyrmont	Pakistan	65	-	40	5	5	-	15
+252	Hameln-Pyrmont	Philippinen	35	-	5	-	5	-	20
+252	Hameln-Pyrmont	Sri Lanka	30	-	-	-	-	-	25
+252	Hameln-Pyrmont	Syrien, Arabische Republik	1975	135	1385	245	60	20	140
+252	Hameln-Pyrmont	Thailand	120	5	10	5	5	5	90
+252	Hameln-Pyrmont	Vietnam	175	5	20	10	5	5	125
+252	Hameln-Pyrmont	übrige asiatische Staaten	125	10	10	15	10	10	75
+252	Hameln-Pyrmont	Asien insgesamt	4630	305	2850	390	165	90	825
+252	Hameln-Pyrmont	Australien und Ozeanien	35	-	-	5	10	15	-
+252	Hameln-Pyrmont	staatenlos	45	-	10	5	-	-	30
+252	Hameln-Pyrmont	ungeklärt und ohne Angabe 2)	205	5	55	20	15	5	110
+252	Hameln-Pyrmont	Ausländer insgesamt	16535	1090	5020	1510	740	500	7675
+254	Hildesheim	Albanien	175	30	95	20	5	-	25
+254	Hildesheim	Belgien	55	5	10	5	5	5	25
+254	Hildesheim	Bosnien und Herzegowina	205	10	50	10	-	5	130
+254	Hildesheim	Bulgarien	895	95	385	175	85	40	110
+254	Hildesheim	Dänemark	30	-	-	-	-	-	25
+254	Hildesheim	Finnland	30	-	5	-	-	-	20
+254	Hildesheim	Frankreich	180	15	30	10	5	5	115
+254	Hildesheim	Griechenland	405	30	80	35	25	10	220
+254	Hildesheim	Italien	990	50	100	60	30	10	740
+254	Hildesheim	Kosovo (ab 2008)	655	30	115	45	35	25	405
+254	Hildesheim	Kroatien	210	15	95	20	-	-	80
+254	Hildesheim	Lettland	40	-	10	10	5	5	10
+254	Hildesheim	Litauen	135	-	30	20	20	5	55
+254	Hildesheim	Nordmazedonien	155	10	35	10	5	5	90
+254	Hildesheim	Moldau, Republik	75	15	35	5	5	-	20
+254	Hildesheim	Montenegro (ab 2006)	65	5	15	10	5	-	30
+254	Hildesheim	Niederlande	150	5	15	10	5	-	115
+254	Hildesheim	Österreich	255	10	25	25	15	5	175
+254	Hildesheim	Polen	2190	150	535	370	290	95	745
+254	Hildesheim	Portugal	195	10	25	20	15	15	105
+254	Hildesheim	Rumänien	1020	195	480	155	85	40	70
+254	Hildesheim	Russische Föderation	570	30	75	55	45	20	345
+254	Hildesheim	Schweden	40	-	10	-	-	-	25
+254	Hildesheim	Schweiz	135	5	10	5	5	5	110
+254	Hildesheim	Serbien und Montenegro (nur 2004, 2005)	20	-	-	-	-	-	20
+254	Hildesheim	Serbien (nur 2006, 2007)	10	-	-	-	-	-	10
+254	Hildesheim	Serbien (ohne Kosovo ab 2008)	690	15	60	40	30	30	515
+254	Hildesheim	Spanien	450	55	80	40	20	15	240
+254	Hildesheim	Tschechische Republik	60	5	15	10	-	5	25
+254	Hildesheim	Türkei	3285	85	95	40	45	55	2965
+254	Hildesheim	Ukraine	285	35	75	20	15	20	120
+254	Hildesheim	Ungarn	275	40	65	70	45	15	40
+254	Hildesheim	Vereinigtes Königreich 1)	280	10	20	10	5	10	220
+254	Hildesheim	Weißrußland	30	-	5	-	-	5	15
+254	Hildesheim	Zypern	5	-	-	-	-	-	-
+254	Hildesheim	übrige europäische Staaten	140	10	45	15	15	-	55
+254	Hildesheim	Europa insgesamt	14365	975	2720	1330	875	445	8020
+254	Hildesheim	Ghana	30	-	5	10	5	-	5
+254	Hildesheim	Kamerun	40	-	5	5	5	5	15
+254	Hildesheim	Marokko	55	5	25	5	5	-	15
+254	Hildesheim	Tunesien	75	5	30	10	-	-	25
+254	Hildesheim	übrige afrikanische Staaten	1210	115	635	250	65	20	120
+254	Hildesheim	Afrika insgesamt	1405	130	700	285	80	30	185
+254	Hildesheim	Brasilien	75	15	25	5	5	5	15
+254	Hildesheim	Vereinigte Staaten	135	15	30	15	10	5	60
+254	Hildesheim	übrige amerikanische Staaten	215	35	55	25	15	15	75
+254	Hildesheim	Amerika insgesamt	425	60	110	45	30	25	150
+254	Hildesheim	Afghanistan	720	40	545	10	40	20	60
+254	Hildesheim	Armenien	75	5	10	-	-	5	50
+254	Hildesheim	Aserbaidschan	35	5	5	5	5	-	15
+254	Hildesheim	China	260	40	85	20	25	25	60
+254	Hildesheim	Georgien	80	15	25	5	5	-	30
+254	Hildesheim	Indien	330	95	105	35	40	15	40
+254	Hildesheim	Irak	1640	145	1070	90	55	125	150
+254	Hildesheim	Iran, Islamische Republik	310	75	145	25	15	5	40
+254	Hildesheim	Japan	60	20	15	-	5	5	15
+254	Hildesheim	Kasachstan	135	5	10	5	5	5	105
+254	Hildesheim	Libanon	340	10	60	15	10	5	235
+254	Hildesheim	Pakistan	200	15	105	35	10	10	30
+254	Hildesheim	Philippinen	50	-	10	5	5	-	30
+254	Hildesheim	Sri Lanka	40	-	-	-	-	-	35
+254	Hildesheim	Syrien, Arabische Republik	2475	175	1460	450	105	65	220
+254	Hildesheim	Thailand	160	5	15	10	10	5	120
+254	Hildesheim	Vietnam	210	10	25	10	10	5	155
+254	Hildesheim	übrige asiatische Staaten	245	35	90	25	15	10	70
+254	Hildesheim	Asien insgesamt	7360	695	3790	745	360	310	1460
+254	Hildesheim	Australien und Ozeanien	20	-	5	5	-	-	5
+254	Hildesheim	staatenlos	100	5	30	10	5	-	55
+254	Hildesheim	ungeklärt und ohne Angabe 2)	415	20	115	65	20	20	180
+254	Hildesheim	Ausländer insgesamt	24090	1885	7465	2480	1370	835	10055
+254021	Hildesheim,Stadt	Albanien	145	30	80	15	5	-	15
+254021	Hildesheim,Stadt	Belgien	20	5	5	-	-	5	10
+254021	Hildesheim,Stadt	Bosnien und Herzegowina	100	5	20	5	-	-	70
+254021	Hildesheim,Stadt	Bulgarien	570	65	230	125	60	25	65
+254021	Hildesheim,Stadt	Dänemark	20	-	-	-	-	-	15
+254021	Hildesheim,Stadt	Finnland	15	-	5	-	-	-	10
+254021	Hildesheim,Stadt	Frankreich	115	15	20	10	5	-	65
+254021	Hildesheim,Stadt	Griechenland	255	20	60	25	20	5	130
+254021	Hildesheim,Stadt	Italien	520	45	70	35	10	5	350
+254021	Hildesheim,Stadt	Kosovo (ab 2008)	375	20	80	25	20	15	215
+254021	Hildesheim,Stadt	Kroatien	80	5	40	5	-	-	30
+254021	Hildesheim,Stadt	Lettland	15	-	-	5	-	5	5
+254021	Hildesheim,Stadt	Litauen	85	-	20	10	15	-	35
+254021	Hildesheim,Stadt	Nordmazedonien	75	5	20	5	5	-	45
+254021	Hildesheim,Stadt	Moldau, Republik	55	10	20	5	5	-	15
+254021	Hildesheim,Stadt	Montenegro (ab 2006)	35	5	10	5	-	-	15
+254021	Hildesheim,Stadt	Niederlande	55	5	5	-	-	-	40
+254021	Hildesheim,Stadt	Österreich	140	10	20	20	10	5	80
+254021	Hildesheim,Stadt	Polen	1105	85	235	190	150	55	385
+254021	Hildesheim,Stadt	Portugal	100	5	10	15	5	10	55
+254021	Hildesheim,Stadt	Rumänien	575	140	260	75	55	15	30
+254021	Hildesheim,Stadt	Russische Föderation	310	20	40	30	20	10	190
+254021	Hildesheim,Stadt	Schweden	20	-	10	-	-	-	10
+254021	Hildesheim,Stadt	Schweiz	45	5	5	-	-	-	30
+254021	Hildesheim,Stadt	Serbien und Montenegro (nur 2004, 2005)	15	-	-	-	-	-	15
+254021	Hildesheim,Stadt	Serbien (nur 2006, 2007)	5	-	-	-	-	-	5
+254021	Hildesheim,Stadt	Serbien (ohne Kosovo ab 2008)	295	10	20	25	5	5	225
+254021	Hildesheim,Stadt	Spanien	295	55	55	25	15	10	135
+254021	Hildesheim,Stadt	Tschechische Republik	45	5	10	5	-	-	20
+254021	Hildesheim,Stadt	Türkei	2275	35	70	25	30	35	2075
+254021	Hildesheim,Stadt	Ukraine	190	20	50	15	10	10	85
+254021	Hildesheim,Stadt	Ungarn	150	25	30	35	25	10	20
+254021	Hildesheim,Stadt	Vereinigtes Königreich 1)	150	10	15	5	5	5	105
+254021	Hildesheim,Stadt	Weißrußland	20	-	-	-	-	5	10
+254021	Hildesheim,Stadt	Zypern	5	-	-	-	-	-	-
+254021	Hildesheim,Stadt	übrige europäische Staaten	75	10	25	10	10	-	20
+254021	Hildesheim,Stadt	Europa insgesamt	8345	665	1545	760	495	245	4635
+254021	Hildesheim,Stadt	Ghana	20	-	5	5	-	-	5
+254021	Hildesheim,Stadt	Kamerun	30	-	5	-	5	5	10
+254021	Hildesheim,Stadt	Marokko	35	5	15	5	-	-	10
+254021	Hildesheim,Stadt	Tunesien	50	5	25	5	-	-	15
+254021	Hildesheim,Stadt	übrige afrikanische Staaten	540	50	225	135	40	10	80
+254021	Hildesheim,Stadt	Afrika insgesamt	680	55	275	155	50	20	125
+254021	Hildesheim,Stadt	Brasilien	40	10	15	5	-	5	5
+254021	Hildesheim,Stadt	Vereinigte Staaten	85	15	20	5	5	-	40
+254021	Hildesheim,Stadt	übrige amerikanische Staaten	145	25	35	20	10	10	40
+254021	Hildesheim,Stadt	Amerika insgesamt	265	50	70	30	15	15	85
+254021	Hildesheim,Stadt	Afghanistan	380	25	270	10	30	15	40
+254021	Hildesheim,Stadt	Armenien	50	5	5	-	-	5	35
+254021	Hildesheim,Stadt	Aserbaidschan	20	-	5	5	5	-	10
+254021	Hildesheim,Stadt	China	185	25	60	20	20	15	45
+254021	Hildesheim,Stadt	Georgien	50	5	20	5	5	-	15
+254021	Hildesheim,Stadt	Indien	285	90	90	30	25	10	30
+254021	Hildesheim,Stadt	Irak	1240	75	790	85	55	120	115
+254021	Hildesheim,Stadt	Iran, Islamische Republik	190	30	85	20	15	-	35
+254021	Hildesheim,Stadt	Japan	45	15	15	-	5	-	10
+254021	Hildesheim,Stadt	Kasachstan	90	5	10	-	-	5	70
+254021	Hildesheim,Stadt	Libanon	240	5	25	15	10	5	180
+254021	Hildesheim,Stadt	Pakistan	110	10	40	10	5	5	30
+254021	Hildesheim,Stadt	Philippinen	20	-	5	-	-	-	10
+254021	Hildesheim,Stadt	Sri Lanka	35	-	-	-	-	-	30
+254021	Hildesheim,Stadt	Syrien, Arabische Republik	1505	80	865	285	80	55	145
+254021	Hildesheim,Stadt	Thailand	60	-	5	5	-	-	50
+254021	Hildesheim,Stadt	Vietnam	175	5	15	5	10	-	130
+254021	Hildesheim,Stadt	übrige asiatische Staaten	165	25	65	20	15	-	40
+254021	Hildesheim,Stadt	Asien insgesamt	4850	410	2365	525	285	255	1020
+254021	Hildesheim,Stadt	Australien und Ozeanien	15	-	5	5	-	-	5
+254021	Hildesheim,Stadt	staatenlos	85	5	20	5	5	-	50
+254021	Hildesheim,Stadt	ungeklärt und ohne Angabe 2)	185	5	20	35	10	10	100
+254021	Hildesheim,Stadt	Ausländer insgesamt	14425	1190	4305	1510	860	550	6010
+255	Holzminden	Albanien	30	10	10	-	-	-	5
+255	Holzminden	Belgien	15	-	-	-	-	-	10
+255	Holzminden	Bosnien und Herzegowina	45	-	10	5	-	-	25
+255	Holzminden	Bulgarien	30	-	5	5	10	-	10
+255	Holzminden	Dänemark	5	-	-	-	-	-	5
+255	Holzminden	Finnland	5	-	-	-	-	-	5
+255	Holzminden	Frankreich	35	-	-	-	-	-	30
+255	Holzminden	Griechenland	55	5	5	-	-	-	45
+255	Holzminden	Italien	140	-	-	-	10	-	125
+255	Holzminden	Kosovo (ab 2008)	100	-	5	10	5	5	75
+255	Holzminden	Kroatien	55	5	20	5	-	-	25
+255	Holzminden	Lettland	-	-	-	-	-	-	-
+255	Holzminden	Litauen	10	-	-	-	5	-	5
+255	Holzminden	Nordmazedonien	30	5	5	5	-	-	15
+255	Holzminden	Moldau, Republik	10	5	5	-	-	-	-
+255	Holzminden	Montenegro (ab 2006)	30	-	5	-	-	-	20
+255	Holzminden	Niederlande	60	-	-	-	10	-	50
+255	Holzminden	Österreich	70	-	-	-	5	-	60
+255	Holzminden	Polen	145	-	15	5	10	10	105
+255	Holzminden	Portugal	35	-	-	-	-	-	35
+255	Holzminden	Rumänien	50	5	10	20	10	-	5
+255	Holzminden	Russische Föderation	135	10	40	20	20	5	45
+255	Holzminden	Schweden	5	-	-	-	-	-	5
+255	Holzminden	Schweiz	20	-	-	-	-	-	15
+255	Holzminden	Serbien und Montenegro (nur 2004, 2005)	25	-	-	-	-	-	25
+255	Holzminden	Serbien (nur 2006, 2007)	5	-	-	-	-	-	5
+255	Holzminden	Serbien (ohne Kosovo ab 2008)	105	10	30	5	-	5	55
+255	Holzminden	Spanien	35	5	-	-	-	-	30
+255	Holzminden	Tschechische Republik	-	-	-	-	-	-	-
+255	Holzminden	Türkei	965	10	30	5	15	5	905
+255	Holzminden	Ukraine	50	5	10	10	-	5	20
+255	Holzminden	Ungarn	15	-	-	5	-	-	5
+255	Holzminden	Vereinigtes Königreich 1)	70	-	5	-	-	-	60
+255	Holzminden	Weißrußland	40	10	20	5	5	-	5
+255	Holzminden	Zypern	-	-	-	-	-	-	-
+255	Holzminden	übrige europäische Staaten	15	-	-	-	-	-	10
+255	Holzminden	Europa insgesamt	2435	90	235	115	110	45	1835
+255	Holzminden	Ghana	5	-	-	-	-	-	5
+255	Holzminden	Kamerun	-	-	-	-	-	-	-
+255	Holzminden	Marokko	20	-	15	-	-	-	5
+255	Holzminden	Tunesien	5	-	-	-	-	-	-
+255	Holzminden	übrige afrikanische Staaten	200	40	80	50	5	-	15
+255	Holzminden	Afrika insgesamt	230	45	95	55	10	5	25
+255	Holzminden	Brasilien	20	-	5	-	-	-	10
+255	Holzminden	Vereinigte Staaten	25	10	-	-	-	-	15
+255	Holzminden	übrige amerikanische Staaten	45	15	10	5	5	-	10
+255	Holzminden	Amerika insgesamt	90	25	15	5	10	5	35
+255	Holzminden	Afghanistan	180	-	165	5	-	5	-
+255	Holzminden	Armenien	5	-	-	-	-	-	5
+255	Holzminden	Aserbaidschan	10	-	5	-	-	-	5
+255	Holzminden	China	45	5	25	5	-	-	10
+255	Holzminden	Georgien	35	10	15	5	-	-	5
+255	Holzminden	Indien	15	-	5	-	-	-	5
+255	Holzminden	Irak	185	25	155	-	-	-	5
+255	Holzminden	Iran, Islamische Republik	110	20	70	-	5	5	10
+255	Holzminden	Japan	5	-	-	-	-	-	-
+255	Holzminden	Kasachstan	35	-	5	5	-	-	25
+255	Holzminden	Libanon	75	-	20	10	5	-	40
+255	Holzminden	Pakistan	25	-	15	-	-	-	5
+255	Holzminden	Philippinen	10	-	5	-	-	-	5
+255	Holzminden	Sri Lanka	-	-	-	-	-	-	-
+255	Holzminden	Syrien, Arabische Republik	675	35	525	35	25	-	50
+255	Holzminden	Thailand	50	-	5	5	10	5	30
+255	Holzminden	Vietnam	20	5	5	5	-	-	10
+255	Holzminden	übrige asiatische Staaten	35	-	15	5	5	-	10
+255	Holzminden	Asien insgesamt	1510	105	1020	75	50	25	230
+255	Holzminden	Australien und Ozeanien	10	-	-	-	-	-	5
+255	Holzminden	staatenlos	20	-	5	-	-	-	15
+255	Holzminden	ungeklärt und ohne Angabe 2)	35	-	15	-	-	-	15
+255	Holzminden	Ausländer insgesamt	4330	270	1390	255	185	80	2155
+256	Nienburg (Weser)	Albanien	80	5	60	5	5	-	10
+256	Nienburg (Weser)	Belgien	20	-	-	-	-	-	15
+256	Nienburg (Weser)	Bosnien und Herzegowina	35	10	10	-	-	-	15
+256	Nienburg (Weser)	Bulgarien	105	10	50	25	15	5	5
+256	Nienburg (Weser)	Dänemark	5	-	-	-	-	-	5
+256	Nienburg (Weser)	Finnland	10	-	-	-	-	-	5
+256	Nienburg (Weser)	Frankreich	35	-	5	5	-	-	25
+256	Nienburg (Weser)	Griechenland	195	10	25	20	10	-	130
+256	Nienburg (Weser)	Italien	165	5	35	20	-	5	100
+256	Nienburg (Weser)	Kosovo (ab 2008)	95	-	20	5	10	5	50
+256	Nienburg (Weser)	Kroatien	60	5	30	5	-	-	20
+256	Nienburg (Weser)	Lettland	30	5	10	-	10	-	5
+256	Nienburg (Weser)	Litauen	75	20	20	5	20	5	10
+256	Nienburg (Weser)	Nordmazedonien	30	-	5	10	-	5	10
+256	Nienburg (Weser)	Moldau, Republik	10	-	5	-	-	-	5
+256	Nienburg (Weser)	Montenegro (ab 2006)	20	-	10	-	-	-	10
+256	Nienburg (Weser)	Niederlande	225	15	25	5	5	5	170
+256	Nienburg (Weser)	Österreich	55	5	-	-	-	-	50
+256	Nienburg (Weser)	Polen	1725	190	525	295	185	70	465
+256	Nienburg (Weser)	Portugal	20	-	-	-	-	-	15
+256	Nienburg (Weser)	Rumänien	1285	330	590	190	90	45	40
+256	Nienburg (Weser)	Russische Föderation	315	15	70	30	15	10	170
+256	Nienburg (Weser)	Schweden	10	-	-	-	-	-	5
+256	Nienburg (Weser)	Schweiz	25	-	5	5	5	-	15
+256	Nienburg (Weser)	Serbien und Montenegro (nur 2004, 2005)	10	-	-	-	-	-	10
+256	Nienburg (Weser)	Serbien (nur 2006, 2007)	5	-	-	-	-	-	5
+256	Nienburg (Weser)	Serbien (ohne Kosovo ab 2008)	110	5	20	10	10	5	65
+256	Nienburg (Weser)	Spanien	30	-	5	-	5	-	20
+256	Nienburg (Weser)	Tschechische Republik	20	5	-	-	5	-	5
+256	Nienburg (Weser)	Türkei	1345	10	80	15	25	20	1195
+256	Nienburg (Weser)	Ukraine	75	10	20	10	5	5	30
+256	Nienburg (Weser)	Ungarn	30	-	5	5	10	-	10
+256	Nienburg (Weser)	Vereinigtes Königreich 1)	175	5	5	-	10	5	155
+256	Nienburg (Weser)	Weißrußland	25	-	5	5	-	-	15
+256	Nienburg (Weser)	Zypern	-	-	-	-	-	-	-
+256	Nienburg (Weser)	übrige europäische Staaten	45	5	10	5	-	-	20
+256	Nienburg (Weser)	Europa insgesamt	6505	665	1655	685	435	190	2880
+256	Nienburg (Weser)	Ghana	5	-	5	-	-	-	-
+256	Nienburg (Weser)	Kamerun	-	-	-	-	-	-	-
+256	Nienburg (Weser)	Marokko	10	-	-	-	-	-	-
+256	Nienburg (Weser)	Tunesien	5	-	5	-	-	-	-
+256	Nienburg (Weser)	übrige afrikanische Staaten	160	20	80	25	5	5	25
+256	Nienburg (Weser)	Afrika insgesamt	185	25	90	30	5	5	30
+256	Nienburg (Weser)	Brasilien	15	-	5	5	-	5	5
+256	Nienburg (Weser)	Vereinigte Staaten	45	-	5	-	-	-	35
+256	Nienburg (Weser)	übrige amerikanische Staaten	50	-	10	5	5	5	25
+256	Nienburg (Weser)	Amerika insgesamt	115	5	20	10	5	10	60
+256	Nienburg (Weser)	Afghanistan	450	15	385	25	15	5	5
+256	Nienburg (Weser)	Armenien	60	-	10	5	10	-	35
+256	Nienburg (Weser)	Aserbaidschan	15	-	5	-	-	-	10
+256	Nienburg (Weser)	China	15	-	5	-	-	-	5
+256	Nienburg (Weser)	Georgien	25	-	10	5	-	5	5
+256	Nienburg (Weser)	Indien	10	-	5	-	-	-	-
+256	Nienburg (Weser)	Irak	1010	100	790	35	25	25	40
+256	Nienburg (Weser)	Iran, Islamische Republik	45	-	40	-	-	-	5
+256	Nienburg (Weser)	Japan	-	-	-	-	-	-	-
+256	Nienburg (Weser)	Kasachstan	55	-	5	5	-	-	40
+256	Nienburg (Weser)	Libanon	105	5	50	15	-	-	30
+256	Nienburg (Weser)	Pakistan	25	-	25	-	-	-	5
+256	Nienburg (Weser)	Philippinen	15	5	-	-	-	-	10
+256	Nienburg (Weser)	Sri Lanka	15	-	-	-	-	-	10
+256	Nienburg (Weser)	Syrien, Arabische Republik	1360	45	790	175	85	40	220
+256	Nienburg (Weser)	Thailand	70	-	10	5	-	5	45
+256	Nienburg (Weser)	Vietnam	80	-	-	5	-	5	70
+256	Nienburg (Weser)	übrige asiatische Staaten	45	-	10	10	5	-	15
+256	Nienburg (Weser)	Asien insgesamt	3395	180	2140	285	145	85	555
+256	Nienburg (Weser)	Australien und Ozeanien	5	-	-	-	-	-	-
+256	Nienburg (Weser)	staatenlos	30	5	10	-	-	-	15
+256	Nienburg (Weser)	ungeklärt und ohne Angabe 2)	195	10	90	15	10	-	70
+256	Nienburg (Weser)	Ausländer insgesamt	10430	885	4005	1025	600	295	3615
+257	Schaumburg	Albanien	125	15	55	25	10	-	20
+257	Schaumburg	Belgien	20	5	-	-	5	-	10
+257	Schaumburg	Bosnien und Herzegowina	145	10	20	5	10	5	95
+257	Schaumburg	Bulgarien	190	30	65	35	20	15	25
+257	Schaumburg	Dänemark	15	-	-	-	-	-	10
+257	Schaumburg	Finnland	10	-	5	-	-	-	5
+257	Schaumburg	Frankreich	90	5	15	5	-	-	70
+257	Schaumburg	Griechenland	515	15	50	35	35	10	365
+257	Schaumburg	Italien	745	20	65	45	10	5	605
+257	Schaumburg	Kosovo (ab 2008)	405	10	50	70	15	15	245
+257	Schaumburg	Kroatien	250	15	50	5	-	-	175
+257	Schaumburg	Lettland	65	5	20	20	5	-	10
+257	Schaumburg	Litauen	160	30	55	10	10	5	45
+257	Schaumburg	Nordmazedonien	115	10	30	20	10	10	35
+257	Schaumburg	Moldau, Republik	10	5	-	-	-	-	5
+257	Schaumburg	Montenegro (ab 2006)	125	-	10	15	-	5	90
+257	Schaumburg	Niederlande	130	-	10	10	5	5	100
+257	Schaumburg	Österreich	95	-	10	-	-	5	75
+257	Schaumburg	Polen	1655	175	475	255	180	65	500
+257	Schaumburg	Portugal	65	-	5	-	10	-	50
+257	Schaumburg	Rumänien	545	100	235	95	55	10	45
+257	Schaumburg	Russische Föderation	360	20	70	30	20	20	205
+257	Schaumburg	Schweden	15	5	-	-	-	-	5
+257	Schaumburg	Schweiz	25	5	-	-	-	-	20
+257	Schaumburg	Serbien und Montenegro (nur 2004, 2005)	10	-	-	-	-	-	10
+257	Schaumburg	Serbien (nur 2006, 2007)	5	-	-	-	-	-	5
+257	Schaumburg	Serbien (ohne Kosovo ab 2008)	400	15	30	25	25	15	290
+257	Schaumburg	Spanien	115	5	20	10	5	5	70
+257	Schaumburg	Tschechische Republik	40	-	15	5	5	-	15
+257	Schaumburg	Türkei	2120	45	70	25	25	20	1935
+257	Schaumburg	Ukraine	95	5	10	10	5	-	60
+257	Schaumburg	Ungarn	180	10	70	45	20	5	35
+257	Schaumburg	Vereinigtes Königreich 1)	215	-	5	5	10	5	190
+257	Schaumburg	Weißrußland	35	-	-	-	-	-	30
+257	Schaumburg	Zypern	5	-	5	-	-	-	-
+257	Schaumburg	übrige europäische Staaten	65	5	10	5	15	5	30
+257	Schaumburg	Europa insgesamt	9155	565	1535	820	515	240	5480
+257	Schaumburg	Ghana	10	-	5	-	-	-	-
+257	Schaumburg	Kamerun	15	5	-	-	-	-	-
+257	Schaumburg	Marokko	30	-	15	5	-	-	5
+257	Schaumburg	Tunesien	25	5	10	-	-	-	5
+257	Schaumburg	übrige afrikanische Staaten	710	65	525	50	10	10	50
+257	Schaumburg	Afrika insgesamt	785	80	555	60	15	10	65
+257	Schaumburg	Brasilien	30	-	10	-	-	-	15
+257	Schaumburg	Vereinigte Staaten	65	10	5	5	5	-	40
+257	Schaumburg	übrige amerikanische Staaten	75	10	10	5	-	5	40
+257	Schaumburg	Amerika insgesamt	170	20	25	15	5	10	95
+257	Schaumburg	Afghanistan	475	25	405	10	10	5	20
+257	Schaumburg	Armenien	15	-	5	-	5	-	-
+257	Schaumburg	Aserbaidschan	30	-	5	-	-	-	20
+257	Schaumburg	China	60	-	10	5	5	5	35
+257	Schaumburg	Georgien	45	5	5	15	5	-	10
+257	Schaumburg	Indien	30	5	10	5	5	-	5
+257	Schaumburg	Irak	825	100	630	15	10	15	60
+257	Schaumburg	Iran, Islamische Republik	150	60	65	10	10	-	10
+257	Schaumburg	Japan	5	-	-	-	-	-	5
+257	Schaumburg	Kasachstan	60	-	5	-	-	-	50
+257	Schaumburg	Libanon	105	-	35	5	-	-	60
+257	Schaumburg	Pakistan	40	5	25	5	-	-	10
+257	Schaumburg	Philippinen	25	-	5	-	-	-	15
+257	Schaumburg	Sri Lanka	20	-	5	-	-	-	15
+257	Schaumburg	Syrien, Arabische Republik	1520	115	1125	155	25	10	90
+257	Schaumburg	Thailand	65	5	5	5	-	5	50
+257	Schaumburg	Vietnam	70	5	5	5	-	5	55
+257	Schaumburg	übrige asiatische Staaten	65	5	10	15	5	-	30
+257	Schaumburg	Asien insgesamt	3605	335	2350	245	85	50	540
+257	Schaumburg	Australien und Ozeanien	5	-	-	-	-	-	-
+257	Schaumburg	staatenlos	40	5	15	-	-	-	15
+257	Schaumburg	ungeklärt und ohne Angabe 2)	225	10	90	40	10	5	70
+257	Schaumburg	Ausländer insgesamt	13985	1015	4570	1180	635	315	6270
+3	Lüneburg	Albanien	970	165	440	210	25	20	110
+3	Lüneburg	Belgien	235	15	30	15	15	10	150
+3	Lüneburg	Bosnien und Herzegowina	1280	115	220	80	35	30	805
+3	Lüneburg	Bulgarien	3265	525	1345	625	315	180	280
+3	Lüneburg	Dänemark	510	10	30	20	20	5	430
+3	Lüneburg	Finnland	295	15	15	10	10	5	235
+3	Lüneburg	Frankreich	835	45	80	45	45	50	570
+3	Lüneburg	Griechenland	1835	130	270	180	110	30	1115
+3	Lüneburg	Italien	2890	205	420	265	125	65	1810
+3	Lüneburg	Kosovo (ab 2008)	2515	110	390	250	110	85	1570
+3	Lüneburg	Kroatien	1555	150	455	140	20	15	770
+3	Lüneburg	Lettland	795	100	250	120	95	75	150
+3	Lüneburg	Litauen	1060	155	275	150	95	50	335
+3	Lüneburg	Nordmazedonien	1140	120	335	140	55	30	460
+3	Lüneburg	Moldau, Republik	230	75	85	20	10	-	40
+3	Lüneburg	Montenegro (ab 2006)	1075	50	320	185	35	30	460
+3	Lüneburg	Niederlande	2985	45	190	85	100	75	2495
+3	Lüneburg	Österreich	1515	45	95	60	40	50	1225
+3	Lüneburg	Polen	18395	1650	4865	3170	2410	1015	5280
+3	Lüneburg	Portugal	2430	55	205	160	110	55	1845
+3	Lüneburg	Rumänien	6505	1350	2900	1045	475	235	500
+3	Lüneburg	Russische Föderation	3640	110	435	390	255	170	2280
+3	Lüneburg	Schweden	310	25	15	15	15	5	230
+3	Lüneburg	Schweiz	540	25	65	25	20	30	370
+3	Lüneburg	Serbien und Montenegro (nur 2004, 2005)	150	-	-	-	-	-	150
+3	Lüneburg	Serbien (nur 2006, 2007)	25	-	-	-	-	-	20
+3	Lüneburg	Serbien (ohne Kosovo ab 2008)	3775	150	505	310	185	160	2455
+3	Lüneburg	Spanien	1710	125	255	145	125	35	1030
+3	Lüneburg	Tschechische Republik	335	35	60	35	30	10	165
+3	Lüneburg	Türkei	10690	220	575	260	220	215	9205
+3	Lüneburg	Ukraine	1190	100	220	165	95	75	535
+3	Lüneburg	Ungarn	1350	130	450	320	135	75	250
+3	Lüneburg	Vereinigtes Königreich 1)	2525	85	260	140	120	70	1850
+3	Lüneburg	Weißrußland	330	10	45	25	40	20	195
+3	Lüneburg	Zypern	10	-	-	5	-	-	-
+3	Lüneburg	übrige europäische Staaten	985	65	170	90	85	50	520
+3	Lüneburg	Europa insgesamt	79865	6210	16275	8895	5575	3025	39885
+3	Lüneburg	Ghana	230	10	75	45	25	15	70
+3	Lüneburg	Kamerun	95	10	30	15	15	5	20
+3	Lüneburg	Marokko	270	20	115	45	15	10	65
+3	Lüneburg	Tunesien	240	20	60	40	40	10	70
+3	Lüneburg	übrige afrikanische Staaten	5430	405	2650	1330	260	160	625
+3	Lüneburg	Afrika insgesamt	6265	465	2925	1480	345	200	850
+3	Lüneburg	Brasilien	575	75	140	30	60	30	235
+3	Lüneburg	Vereinigte Staaten	1090	135	160	65	50	40	635
+3	Lüneburg	übrige amerikanische Staaten	1450	205	290	130	115	70	640
+3	Lüneburg	Amerika insgesamt	3110	415	590	225	230	140	1510
+3	Lüneburg	Afghanistan	4610	150	3655	290	175	130	205
+3	Lüneburg	Armenien	255	10	30	25	20	10	165
+3	Lüneburg	Aserbaidschan	225	5	30	25	20	5	140
+3	Lüneburg	China	670	60	145	80	75	45	275
+3	Lüneburg	Georgien	445	75	170	100	25	10	65
+3	Lüneburg	Indien	595	120	175	75	45	40	140
+3	Lüneburg	Irak	5775	400	4555	175	115	205	325
+3	Lüneburg	Iran, Islamische Republik	1450	200	790	135	105	30	190
+3	Lüneburg	Japan	150	10	10	10	15	10	100
+3	Lüneburg	Kasachstan	800	20	60	25	15	20	655
+3	Lüneburg	Libanon	945	40	260	55	35	20	535
+3	Lüneburg	Pakistan	815	65	470	120	55	15	95
+3	Lüneburg	Philippinen	410	40	70	30	25	35	210
+3	Lüneburg	Sri Lanka	270	-	15	15	5	10	225
+3	Lüneburg	Syrien, Arabische Republik	13460	955	10035	1300	320	100	750
+3	Lüneburg	Thailand	925	40	100	55	45	45	640
+3	Lüneburg	Vietnam	1275	45	140	65	55	55	915
+3	Lüneburg	übrige asiatische Staaten	1445	175	405	205	110	75	480
+3	Lüneburg	Asien insgesamt	34520	2410	21120	2790	1250	850	6105
+3	Lüneburg	Australien und Ozeanien	265	20	40	20	40	30	115
+3	Lüneburg	staatenlos	710	80	325	120	15	5	170
+3	Lüneburg	ungeklärt und ohne Angabe 2)	1455	105	605	260	40	30	415
+3	Lüneburg	Ausländer insgesamt	126195	9700	41880	13790	7495	4275	49050
+351	Celle	Albanien	75	5	35	30	-	-	5
+351	Celle	Belgien	25	-	5	-	-	-	15
+351	Celle	Bosnien und Herzegowina	145	15	30	5	-	5	85
+351	Celle	Bulgarien	250	25	115	50	30	10	15
+351	Celle	Dänemark	35	-	-	-	-	-	30
+351	Celle	Finnland	20	-	-	-	-	-	20
+351	Celle	Frankreich	85	5	10	5	5	5	60
+351	Celle	Griechenland	235	15	25	10	15	-	165
+351	Celle	Italien	320	25	30	30	15	5	215
+351	Celle	Kosovo (ab 2008)	205	5	25	15	15	5	145
+351	Celle	Kroatien	205	20	75	30	-	-	80
+351	Celle	Lettland	65	5	15	15	10	10	10
+351	Celle	Litauen	135	20	45	20	5	5	45
+351	Celle	Nordmazedonien	70	5	25	5	5	-	30
+351	Celle	Moldau, Republik	25	5	15	-	-	-	5
+351	Celle	Montenegro (ab 2006)	65	5	25	10	-	5	20
+351	Celle	Niederlande	330	5	45	10	5	10	255
+351	Celle	Österreich	195	10	15	5	5	5	155
+351	Celle	Polen	1555	185	480	295	165	60	365
+351	Celle	Portugal	40	-	5	10	5	-	25
+351	Celle	Rumänien	780	220	265	165	55	25	45
+351	Celle	Russische Föderation	460	15	60	35	45	25	275
+351	Celle	Schweden	20	-	-	-	-	-	15
+351	Celle	Schweiz	40	-	5	-	-	-	30
+351	Celle	Serbien und Montenegro (nur 2004, 2005)	5	-	-	-	-	-	5
+351	Celle	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+351	Celle	Serbien (ohne Kosovo ab 2008)	225	10	30	30	20	10	125
+351	Celle	Spanien	90	10	20	5	10	-	40
+351	Celle	Tschechische Republik	30	-	5	10	-	-	15
+351	Celle	Türkei	1420	20	35	10	20	15	1320
+351	Celle	Ukraine	135	10	15	15	10	5	80
+351	Celle	Ungarn	140	15	30	50	30	5	20
+351	Celle	Vereinigtes Königreich 1)	720	20	70	35	40	20	540
+351	Celle	Weißrußland	30	-	5	5	5	-	15
+351	Celle	Zypern	-	-	-	-	-	-	-
+351	Celle	übrige europäische Staaten	80	10	10	10	5	-	50
+351	Celle	Europa insgesamt	8260	695	1565	915	525	235	4330
+351	Celle	Ghana	45	-	10	15	5	5	15
+351	Celle	Kamerun	5	-	-	-	-	-	-
+351	Celle	Marokko	25	5	5	-	-	-	10
+351	Celle	Tunesien	30	-	10	5	5	-	10
+351	Celle	übrige afrikanische Staaten	455	50	190	90	25	10	85
+351	Celle	Afrika insgesamt	560	55	220	115	30	15	120
+351	Celle	Brasilien	60	15	15	5	10	5	10
+351	Celle	Vereinigte Staaten	110	15	30	-	5	10	45
+351	Celle	übrige amerikanische Staaten	105	15	15	10	15	5	40
+351	Celle	Amerika insgesamt	275	45	60	15	35	20	95
+351	Celle	Afghanistan	395	5	375	5	5	-	5
+351	Celle	Armenien	60	-	5	5	10	5	35
+351	Celle	Aserbaidschan	35	-	5	5	5	-	20
+351	Celle	China	45	5	10	5	5	5	15
+351	Celle	Georgien	60	10	25	-	5	-	20
+351	Celle	Indien	90	30	20	25	5	5	10
+351	Celle	Irak	1905	90	1525	75	40	90	85
+351	Celle	Iran, Islamische Republik	90	10	45	5	15	-	10
+351	Celle	Japan	20	-	-	-	-	-	15
+351	Celle	Kasachstan	105	-	10	10	-	-	85
+351	Celle	Libanon	40	-	15	-	5	-	15
+351	Celle	Pakistan	80	5	45	15	5	-	5
+351	Celle	Philippinen	30	5	5	-	-	-	15
+351	Celle	Sri Lanka	5	-	-	-	-	-	5
+351	Celle	Syrien, Arabische Republik	1640	75	1030	265	65	20	185
+351	Celle	Thailand	70	5	5	5	5	5	50
+351	Celle	Vietnam	115	15	10	5	5	5	75
+351	Celle	übrige asiatische Staaten	95	15	20	10	-	10	35
+351	Celle	Asien insgesamt	4880	275	3150	445	170	155	690
+351	Celle	Australien und Ozeanien	20	5	5	-	-	-	10
+351	Celle	staatenlos	40	-	10	-	5	-	25
+351	Celle	ungeklärt und ohne Angabe 2)	90	-	30	5	5	5	45
+351	Celle	Ausländer insgesamt	14130	1080	5030	1495	775	430	5320
+352	Cuxhaven	Albanien	120	35	50	20	5	-	10
+352	Cuxhaven	Belgien	20	-	-	-	-	-	15
+352	Cuxhaven	Bosnien und Herzegowina	125	5	15	5	-	-	100
+352	Cuxhaven	Bulgarien	355	75	105	70	35	35	35
+352	Cuxhaven	Dänemark	45	-	5	5	-	-	30
+352	Cuxhaven	Finnland	25	-	-	-	-	-	20
+352	Cuxhaven	Frankreich	45	5	5	5	-	-	30
+352	Cuxhaven	Griechenland	200	20	40	30	10	5	85
+352	Cuxhaven	Italien	300	15	30	35	20	5	195
+352	Cuxhaven	Kosovo (ab 2008)	330	5	30	20	15	5	255
+352	Cuxhaven	Kroatien	135	10	15	10	-	5	95
+352	Cuxhaven	Lettland	50	5	15	15	10	-	5
+352	Cuxhaven	Litauen	70	5	15	15	10	-	25
+352	Cuxhaven	Nordmazedonien	75	-	15	20	-	-	35
+352	Cuxhaven	Moldau, Republik	5	-	-	-	-	-	-
+352	Cuxhaven	Montenegro (ab 2006)	155	10	25	30	5	10	75
+352	Cuxhaven	Niederlande	355	5	20	10	30	20	270
+352	Cuxhaven	Österreich	150	-	10	10	-	5	120
+352	Cuxhaven	Polen	1435	150	340	255	215	75	400
+352	Cuxhaven	Portugal	1490	20	90	75	45	20	1240
+352	Cuxhaven	Rumänien	580	120	265	75	45	30	45
+352	Cuxhaven	Russische Föderation	230	5	20	30	20	10	145
+352	Cuxhaven	Schweden	25	-	-	-	-	-	20
+352	Cuxhaven	Schweiz	60	5	5	-	5	5	35
+352	Cuxhaven	Serbien und Montenegro (nur 2004, 2005)	10	-	-	-	-	-	10
+352	Cuxhaven	Serbien (nur 2006, 2007)	5	-	-	-	-	-	5
+352	Cuxhaven	Serbien (ohne Kosovo ab 2008)	475	15	55	45	30	20	310
+352	Cuxhaven	Spanien	500	10	35	25	15	5	415
+352	Cuxhaven	Tschechische Republik	35	10	5	5	5	-	15
+352	Cuxhaven	Türkei	810	15	50	25	15	15	685
+352	Cuxhaven	Ukraine	125	15	35	20	10	5	40
+352	Cuxhaven	Ungarn	130	20	40	25	10	10	30
+352	Cuxhaven	Vereinigtes Königreich 1)	125	5	20	5	5	5	80
+352	Cuxhaven	Weißrußland	35	-	5	-	5	5	20
+352	Cuxhaven	Zypern	5	-	-	-	-	-	-
+352	Cuxhaven	übrige europäische Staaten	105	5	25	15	5	-	60
+352	Cuxhaven	Europa insgesamt	8735	595	1405	905	585	305	4945
+352	Cuxhaven	Ghana	5	-	-	-	-	-	5
+352	Cuxhaven	Kamerun	-	-	-	-	-	-	-
+352	Cuxhaven	Marokko	30	-	10	5	5	-	5
+352	Cuxhaven	Tunesien	10	-	5	5	-	-	5
+352	Cuxhaven	übrige afrikanische Staaten	525	25	255	120	25	20	80
+352	Cuxhaven	Afrika insgesamt	570	25	270	130	30	20	95
+352	Cuxhaven	Brasilien	35	5	10	-	5	5	10
+352	Cuxhaven	Vereinigte Staaten	135	5	15	5	5	5	100
+352	Cuxhaven	übrige amerikanische Staaten	140	25	25	15	15	5	60
+352	Cuxhaven	Amerika insgesamt	310	30	50	20	30	15	170
+352	Cuxhaven	Afghanistan	555	25	475	25	5	25	5
+352	Cuxhaven	Armenien	15	-	-	-	-	-	15
+352	Cuxhaven	Aserbaidschan	10	-	-	-	-	-	5
+352	Cuxhaven	China	65	-	10	10	5	-	35
+352	Cuxhaven	Georgien	30	-	10	20	-	-	-
+352	Cuxhaven	Indien	55	15	20	5	-	-	10
+352	Cuxhaven	Irak	380	20	320	10	5	-	25
+352	Cuxhaven	Iran, Islamische Republik	160	15	95	30	10	-	10
+352	Cuxhaven	Japan	15	-	-	-	-	-	10
+352	Cuxhaven	Kasachstan	60	-	10	5	-	-	45
+352	Cuxhaven	Libanon	110	-	25	-	5	-	75
+352	Cuxhaven	Pakistan	25	-	15	10	-	-	-
+352	Cuxhaven	Philippinen	55	10	15	5	-	-	20
+352	Cuxhaven	Sri Lanka	20	-	5	-	-	5	10
+352	Cuxhaven	Syrien, Arabische Republik	1585	110	1315	80	20	15	50
+352	Cuxhaven	Thailand	120	-	5	5	5	5	95
+352	Cuxhaven	Vietnam	100	5	15	10	5	-	70
+352	Cuxhaven	übrige asiatische Staaten	160	20	45	15	15	10	55
+352	Cuxhaven	Asien insgesamt	3520	225	2380	230	70	70	545
+352	Cuxhaven	Australien und Ozeanien	15	5	5	-	-	-	10
+352	Cuxhaven	staatenlos	40	5	20	-	-	-	15
+352	Cuxhaven	ungeklärt und ohne Angabe 2)	140	10	70	20	-	5	35
+352	Cuxhaven	Ausländer insgesamt	13335	900	4195	1305	715	420	5800
+353	Harburg	Albanien	150	30	65	20	-	5	30
+353	Harburg	Belgien	40	-	5	-	-	-	30
+353	Harburg	Bosnien und Herzegowina	270	30	45	10	5	5	180
+353	Harburg	Bulgarien	435	45	145	100	55	30	60
+353	Harburg	Dänemark	120	-	-	-	-	-	115
+353	Harburg	Finnland	70	-	5	-	-	-	60
+353	Harburg	Frankreich	150	5	5	-	-	10	130
+353	Harburg	Griechenland	285	5	25	15	10	5	225
+353	Harburg	Italien	365	10	30	15	15	10	275
+353	Harburg	Kosovo (ab 2008)	425	20	65	45	15	20	265
+353	Harburg	Kroatien	320	30	90	20	5	5	170
+353	Harburg	Lettland	110	5	5	20	20	25	30
+353	Harburg	Litauen	185	30	50	30	20	15	35
+353	Harburg	Nordmazedonien	365	55	125	30	20	10	125
+353	Harburg	Moldau, Republik	70	30	25	5	5	-	10
+353	Harburg	Montenegro (ab 2006)	125	5	15	10	5	5	90
+353	Harburg	Niederlande	270	-	-	5	-	5	250
+353	Harburg	Österreich	290	5	5	5	10	5	265
+353	Harburg	Polen	2635	170	495	370	310	220	1070
+353	Harburg	Portugal	320	5	10	15	15	15	260
+353	Harburg	Rumänien	1020	190	445	145	85	55	100
+353	Harburg	Russische Föderation	535	20	50	35	20	30	380
+353	Harburg	Schweden	75	-	-	-	-	5	65
+353	Harburg	Schweiz	95	5	5	5	5	10	70
+353	Harburg	Serbien und Montenegro (nur 2004, 2005)	50	-	-	-	-	-	50
+353	Harburg	Serbien (nur 2006, 2007)	5	-	-	-	-	-	5
+353	Harburg	Serbien (ohne Kosovo ab 2008)	620	40	85	25	20	25	420
+353	Harburg	Spanien	225	5	20	15	25	5	155
+353	Harburg	Tschechische Republik	30	-	-	5	-	-	25
+353	Harburg	Türkei	1500	50	95	40	40	35	1235
+353	Harburg	Ukraine	205	25	35	25	20	15	85
+353	Harburg	Ungarn	180	15	35	40	15	20	55
+353	Harburg	Vereinigtes Königreich 1)	200	-	10	5	5	5	170
+353	Harburg	Weißrußland	60	5	5	5	10	5	30
+353	Harburg	Zypern	-	-	-	-	-	-	-
+353	Harburg	übrige europäische Staaten	175	5	25	10	15	10	110
+353	Harburg	Europa insgesamt	11965	840	2020	1075	775	615	6640
+353	Harburg	Ghana	55	-	20	15	10	-	10
+353	Harburg	Kamerun	20	5	5	-	5	-	5
+353	Harburg	Marokko	55	5	25	10	-	-	15
+353	Harburg	Tunesien	45	5	10	5	5	5	10
+353	Harburg	übrige afrikanische Staaten	1465	135	680	430	50	20	150
+353	Harburg	Afrika insgesamt	1640	150	745	460	75	25	190
+353	Harburg	Brasilien	125	10	25	10	15	10	65
+353	Harburg	Vereinigte Staaten	195	15	30	20	10	10	110
+353	Harburg	übrige amerikanische Staaten	305	40	60	30	15	20	140
+353	Harburg	Amerika insgesamt	630	65	115	60	40	35	315
+353	Harburg	Afghanistan	635	30	420	60	25	15	85
+353	Harburg	Armenien	45	5	5	5	5	-	30
+353	Harburg	Aserbaidschan	30	-	5	-	5	-	20
+353	Harburg	China	160	15	30	15	20	15	70
+353	Harburg	Georgien	70	10	30	10	5	5	10
+353	Harburg	Indien	80	10	25	5	5	5	25
+353	Harburg	Irak	390	30	315	15	5	10	20
+353	Harburg	Iran, Islamische Republik	230	45	105	25	20	10	35
+353	Harburg	Japan	30	-	-	-	5	5	20
+353	Harburg	Kasachstan	115	-	-	-	-	5	105
+353	Harburg	Libanon	180	10	60	10	10	5	90
+353	Harburg	Pakistan	320	30	220	25	10	5	30
+353	Harburg	Philippinen	55	5	10	-	-	10	20
+353	Harburg	Sri Lanka	50	-	-	5	-	5	40
+353	Harburg	Syrien, Arabische Republik	1140	75	860	130	20	5	55
+353	Harburg	Thailand	185	10	20	15	10	10	125
+353	Harburg	Vietnam	465	5	35	25	20	25	345
+353	Harburg	übrige asiatische Staaten	215	20	55	15	10	15	100
+353	Harburg	Asien insgesamt	4400	290	2195	365	170	145	1230
+353	Harburg	Australien und Ozeanien	55	-	10	5	10	5	25
+353	Harburg	staatenlos	45	-	15	-	-	-	25
+353	Harburg	ungeklärt und ohne Angabe 2)	205	25	110	25	5	-	35
+353	Harburg	Ausländer insgesamt	18930	1375	5200	1995	1075	830	8465
+354	Lüchow-Dannenberg	Albanien	20	-	5	10	-	-	-
+354	Lüchow-Dannenberg	Belgien	-	-	-	-	-	-	-
+354	Lüchow-Dannenberg	Bosnien und Herzegowina	20	-	-	5	-	-	15
+354	Lüchow-Dannenberg	Bulgarien	45	5	20	5	5	5	5
+354	Lüchow-Dannenberg	Dänemark	10	-	-	-	-	-	5
+354	Lüchow-Dannenberg	Finnland	-	-	-	-	-	-	-
+354	Lüchow-Dannenberg	Frankreich	15	-	5	-	-	-	10
+354	Lüchow-Dannenberg	Griechenland	25	5	-	5	-	-	20
+354	Lüchow-Dannenberg	Italien	85	5	10	20	5	-	45
+354	Lüchow-Dannenberg	Kosovo (ab 2008)	65	-	5	5	-	-	55
+354	Lüchow-Dannenberg	Kroatien	25	5	-	5	-	-	15
+354	Lüchow-Dannenberg	Lettland	10	-	5	-	5	-	-
+354	Lüchow-Dannenberg	Litauen	25	-	10	5	-	-	5
+354	Lüchow-Dannenberg	Nordmazedonien	25	-	5	10	-	-	10
+354	Lüchow-Dannenberg	Moldau, Republik	5	-	-	5	-	-	-
+354	Lüchow-Dannenberg	Montenegro (ab 2006)	30	-	5	20	-	-	5
+354	Lüchow-Dannenberg	Niederlande	65	-	5	-	-	-	55
+354	Lüchow-Dannenberg	Österreich	35	-	5	-	-	-	30
+354	Lüchow-Dannenberg	Polen	635	65	225	120	65	20	135
+354	Lüchow-Dannenberg	Portugal	5	-	-	-	-	-	-
+354	Lüchow-Dannenberg	Rumänien	130	35	50	15	15	5	10
+354	Lüchow-Dannenberg	Russische Föderation	80	-	10	10	5	-	50
+354	Lüchow-Dannenberg	Schweden	15	-	-	-	5	-	5
+354	Lüchow-Dannenberg	Schweiz	35	-	5	5	-	5	20
+354	Lüchow-Dannenberg	Serbien und Montenegro (nur 2004, 2005)	10	-	-	-	-	-	10
+354	Lüchow-Dannenberg	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+354	Lüchow-Dannenberg	Serbien (ohne Kosovo ab 2008)	80	5	10	5	-	-	55
+354	Lüchow-Dannenberg	Spanien	20	-	5	5	-	-	10
+354	Lüchow-Dannenberg	Tschechische Republik	10	-	5	-	-	-	10
+354	Lüchow-Dannenberg	Türkei	105	5	10	5	5	5	75
+354	Lüchow-Dannenberg	Ukraine	35	-	10	5	-	5	10
+354	Lüchow-Dannenberg	Ungarn	65	5	30	15	5	5	5
+354	Lüchow-Dannenberg	Vereinigtes Königreich 1)	55	5	5	-	-	-	40
+354	Lüchow-Dannenberg	Weißrußland	10	-	5	-	-	-	5
+354	Lüchow-Dannenberg	Zypern	-	-	-	-	-	-	-
+354	Lüchow-Dannenberg	übrige europäische Staaten	20	-	-	-	5	5	10
+354	Lüchow-Dannenberg	Europa insgesamt	1825	160	450	285	140	60	725
+354	Lüchow-Dannenberg	Ghana	-	-	-	-	-	-	-
+354	Lüchow-Dannenberg	Kamerun	-	-	-	-	-	-	-
+354	Lüchow-Dannenberg	Marokko	5	-	-	5	-	-	-
+354	Lüchow-Dannenberg	Tunesien	5	-	-	-	-	-	-
+354	Lüchow-Dannenberg	übrige afrikanische Staaten	65	15	20	15	-	5	10
+354	Lüchow-Dannenberg	Afrika insgesamt	80	15	20	25	5	5	10
+354	Lüchow-Dannenberg	Brasilien	15	5	5	-	-	-	5
+354	Lüchow-Dannenberg	Vereinigte Staaten	35	-	15	-	-	-	15
+354	Lüchow-Dannenberg	übrige amerikanische Staaten	30	5	5	-	5	-	15
+354	Lüchow-Dannenberg	Amerika insgesamt	80	10	20	5	5	-	40
+354	Lüchow-Dannenberg	Afghanistan	150	-	105	20	15	5	5
+354	Lüchow-Dannenberg	Armenien	5	-	5	-	-	-	-
+354	Lüchow-Dannenberg	Aserbaidschan	-	-	-	-	-	-	-
+354	Lüchow-Dannenberg	China	10	-	-	-	-	-	5
+354	Lüchow-Dannenberg	Georgien	20	-	10	5	5	-	5
+354	Lüchow-Dannenberg	Indien	10	-	-	-	-	-	-
+354	Lüchow-Dannenberg	Irak	35	-	35	-	-	-	-
+354	Lüchow-Dannenberg	Iran, Islamische Republik	20	5	10	5	-	-	-
+354	Lüchow-Dannenberg	Japan	-	-	-	-	-	-	-
+354	Lüchow-Dannenberg	Kasachstan	25	-	-	-	-	-	20
+354	Lüchow-Dannenberg	Libanon	5	-	-	-	-	-	5
+354	Lüchow-Dannenberg	Pakistan	20	5	10	-	5	-	-
+354	Lüchow-Dannenberg	Philippinen	5	-	-	-	-	-	-
+354	Lüchow-Dannenberg	Sri Lanka	5	-	-	-	-	-	5
+354	Lüchow-Dannenberg	Syrien, Arabische Republik	265	45	170	35	5	-	5
+354	Lüchow-Dannenberg	Thailand	15	-	-	-	-	-	10
+354	Lüchow-Dannenberg	Vietnam	15	-	-	-	-	-	10
+354	Lüchow-Dannenberg	übrige asiatische Staaten	40	5	5	10	-	-	10
+354	Lüchow-Dannenberg	Asien insgesamt	640	70	355	85	35	10	90
+354	Lüchow-Dannenberg	Australien und Ozeanien	10	-	5	-	-	-	-
+354	Lüchow-Dannenberg	staatenlos	5	-	-	-	-	-	5
+354	Lüchow-Dannenberg	ungeklärt und ohne Angabe 2)	15	-	15	-	-	-	5
+354	Lüchow-Dannenberg	Ausländer insgesamt	2665	260	870	400	185	75	875
+355	Lüneburg	Albanien	65	10	30	15	-	-	10
+355	Lüneburg	Belgien	35	5	5	-	5	-	15
+355	Lüneburg	Bosnien und Herzegowina	155	-	20	20	5	-	105
+355	Lüneburg	Bulgarien	195	35	85	30	10	5	25
+355	Lüneburg	Dänemark	55	-	5	5	5	-	45
+355	Lüneburg	Finnland	15	-	-	-	-	-	10
+355	Lüneburg	Frankreich	90	10	5	5	5	5	60
+355	Lüneburg	Griechenland	155	10	25	15	5	-	105
+355	Lüneburg	Italien	390	40	80	40	15	10	200
+355	Lüneburg	Kosovo (ab 2008)	275	10	20	20	15	5	205
+355	Lüneburg	Kroatien	175	10	40	15	5	-	100
+355	Lüneburg	Lettland	25	-	5	-	5	-	10
+355	Lüneburg	Litauen	40	-	10	5	-	-	20
+355	Lüneburg	Nordmazedonien	70	5	15	5	-	5	35
+355	Lüneburg	Moldau, Republik	15	-	5	5	-	-	5
+355	Lüneburg	Montenegro (ab 2006)	115	-	45	5	5	5	55
+355	Lüneburg	Niederlande	165	-	20	10	10	-	120
+355	Lüneburg	Österreich	165	5	15	15	-	-	125
+355	Lüneburg	Polen	1460	120	365	210	185	75	500
+355	Lüneburg	Portugal	85	-	20	20	10	10	30
+355	Lüneburg	Rumänien	490	105	220	65	40	20	45
+355	Lüneburg	Russische Föderation	450	15	75	45	30	20	265
+355	Lüneburg	Schweden	40	5	-	-	-	-	30
+355	Lüneburg	Schweiz	70	5	10	5	5	5	50
+355	Lüneburg	Serbien und Montenegro (nur 2004, 2005)	15	-	-	-	-	-	15
+355	Lüneburg	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+355	Lüneburg	Serbien (ohne Kosovo ab 2008)	315	10	30	30	15	10	225
+355	Lüneburg	Spanien	190	15	40	30	15	5	80
+355	Lüneburg	Tschechische Republik	35	5	5	5	5	-	20
+355	Lüneburg	Türkei	775	25	60	30	20	25	620
+355	Lüneburg	Ukraine	110	5	20	10	10	15	50
+355	Lüneburg	Ungarn	70	10	25	15	5	-	15
+355	Lüneburg	Vereinigtes Königreich 1)	200	10	30	15	5	10	130
+355	Lüneburg	Weißrußland	20	-	-	-	5	-	15
+355	Lüneburg	Zypern	-	-	-	-	-	-	-
+355	Lüneburg	übrige europäische Staaten	95	5	20	5	5	5	55
+355	Lüneburg	Europa insgesamt	6615	480	1340	690	450	250	3405
+355	Lüneburg	Ghana	20	-	5	5	5	-	5
+355	Lüneburg	Kamerun	10	-	-	-	-	-	-
+355	Lüneburg	Marokko	40	-	20	5	5	-	10
+355	Lüneburg	Tunesien	35	-	5	10	5	-	10
+355	Lüneburg	übrige afrikanische Staaten	430	30	190	115	35	15	50
+355	Lüneburg	Afrika insgesamt	530	35	220	130	50	15	80
+355	Lüneburg	Brasilien	45	10	5	5	5	-	20
+355	Lüneburg	Vereinigte Staaten	195	60	40	15	10	5	75
+355	Lüneburg	übrige amerikanische Staaten	190	30	50	20	15	5	70
+355	Lüneburg	Amerika insgesamt	430	95	95	35	30	10	165
+355	Lüneburg	Afghanistan	595	15	430	75	35	25	15
+355	Lüneburg	Armenien	20	-	-	-	-	-	15
+355	Lüneburg	Aserbaidschan	35	-	-	-	5	-	30
+355	Lüneburg	China	115	25	30	15	5	5	35
+355	Lüneburg	Georgien	70	10	35	15	5	-	5
+355	Lüneburg	Indien	75	10	20	15	5	5	15
+355	Lüneburg	Irak	755	40	585	50	25	15	45
+355	Lüneburg	Iran, Islamische Republik	230	10	165	20	5	5	20
+355	Lüneburg	Japan	30	5	-	-	5	-	15
+355	Lüneburg	Kasachstan	105	5	10	-	5	-	85
+355	Lüneburg	Libanon	140	5	40	15	5	5	65
+355	Lüneburg	Pakistan	65	-	30	20	-	5	10
+355	Lüneburg	Philippinen	25	5	5	-	-	-	10
+355	Lüneburg	Sri Lanka	45	-	5	5	-	-	35
+355	Lüneburg	Syrien, Arabische Republik	1825	90	1430	235	20	5	40
+355	Lüneburg	Thailand	90	5	5	10	5	10	55
+355	Lüneburg	Vietnam	115	-	20	10	5	5	75
+355	Lüneburg	übrige asiatische Staaten	235	35	70	45	15	5	60
+355	Lüneburg	Asien insgesamt	4560	275	2890	530	150	90	625
+355	Lüneburg	Australien und Ozeanien	25	-	5	-	-	-	15
+355	Lüneburg	staatenlos	365	35	190	110	5	-	25
+355	Lüneburg	ungeklärt und ohne Angabe 2)	230	15	120	70	5	-	20
+355	Lüneburg	Ausländer insgesamt	12760	935	4865	1565	690	370	4335
+356	Osterholz	Albanien	75	10	40	10	-	5	5
+356	Osterholz	Belgien	20	-	-	-	-	-	10
+356	Osterholz	Bosnien und Herzegowina	55	10	10	5	-	-	25
+356	Osterholz	Bulgarien	220	40	100	40	25	5	10
+356	Osterholz	Dänemark	25	-	-	-	-	-	20
+356	Osterholz	Finnland	20	-	5	-	-	-	10
+356	Osterholz	Frankreich	50	5	5	5	-	5	30
+356	Osterholz	Griechenland	180	10	30	35	10	5	95
+356	Osterholz	Italien	150	5	25	5	5	5	105
+356	Osterholz	Kosovo (ab 2008)	155	5	30	25	10	5	80
+356	Osterholz	Kroatien	40	5	10	-	-	-	30
+356	Osterholz	Lettland	35	5	15	5	5	-	5
+356	Osterholz	Litauen	55	-	10	15	5	5	20
+356	Osterholz	Nordmazedonien	55	5	15	10	5	5	20
+356	Osterholz	Moldau, Republik	10	-	5	-	-	-	5
+356	Osterholz	Montenegro (ab 2006)	75	-	25	30	5	-	15
+356	Osterholz	Niederlande	160	5	15	10	5	-	130
+356	Osterholz	Österreich	85	-	5	-	-	5	75
+356	Osterholz	Polen	685	60	135	100	95	40	255
+356	Osterholz	Portugal	50	-	5	5	5	-	35
+356	Osterholz	Rumänien	195	30	70	50	20	5	20
+356	Osterholz	Russische Föderation	265	5	25	45	20	10	155
+356	Osterholz	Schweden	20	5	-	-	-	-	10
+356	Osterholz	Schweiz	25	-	-	-	-	-	20
+356	Osterholz	Serbien und Montenegro (nur 2004, 2005)	5	-	-	-	-	-	5
+356	Osterholz	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+356	Osterholz	Serbien (ohne Kosovo ab 2008)	345	5	30	45	20	20	225
+356	Osterholz	Spanien	60	5	5	10	10	-	35
+356	Osterholz	Tschechische Republik	25	5	-	-	-	-	20
+356	Osterholz	Türkei	745	10	50	15	15	15	640
+356	Osterholz	Ukraine	60	5	10	10	5	-	30
+356	Osterholz	Ungarn	60	5	10	15	5	5	20
+356	Osterholz	Vereinigtes Königreich 1)	90	5	10	5	5	-	65
+356	Osterholz	Weißrußland	25	-	-	-	-	5	15
+356	Osterholz	Zypern	-	-	-	-	-	-	-
+356	Osterholz	übrige europäische Staaten	45	-	5	5	-	-	40
+356	Osterholz	Europa insgesamt	4160	245	700	495	280	155	2285
+356	Osterholz	Ghana	15	-	5	5	-	-	5
+356	Osterholz	Kamerun	5	-	5	-	-	-	-
+356	Osterholz	Marokko	15	-	5	5	-	-	5
+356	Osterholz	Tunesien	10	-	-	-	-	-	5
+356	Osterholz	übrige afrikanische Staaten	200	10	95	45	15	5	25
+356	Osterholz	Afrika insgesamt	240	10	110	50	20	5	40
+356	Osterholz	Brasilien	25	5	5	-	5	-	10
+356	Osterholz	Vereinigte Staaten	100	10	5	-	-	-	80
+356	Osterholz	übrige amerikanische Staaten	80	5	10	10	5	-	50
+356	Osterholz	Amerika insgesamt	205	20	20	10	10	5	140
+356	Osterholz	Afghanistan	255	15	220	5	10	5	5
+356	Osterholz	Armenien	5	-	-	-	-	-	5
+356	Osterholz	Aserbaidschan	5	-	-	-	-	-	5
+356	Osterholz	China	55	-	10	5	5	5	30
+356	Osterholz	Georgien	20	5	5	10	-	-	-
+356	Osterholz	Indien	40	20	5	5	-	-	5
+356	Osterholz	Irak	265	10	235	-	5	15	10
+356	Osterholz	Iran, Islamische Republik	75	10	35	5	5	5	10
+356	Osterholz	Japan	5	-	-	-	-	-	5
+356	Osterholz	Kasachstan	55	-	5	-	-	-	40
+356	Osterholz	Libanon	105	-	15	10	-	5	75
+356	Osterholz	Pakistan	5	5	-	-	-	-	-
+356	Osterholz	Philippinen	30	5	-	-	-	5	25
+356	Osterholz	Sri Lanka	20	-	-	-	-	-	15
+356	Osterholz	Syrien, Arabische Republik	700	30	520	55	20	5	70
+356	Osterholz	Thailand	90	5	10	5	5	5	65
+356	Osterholz	Vietnam	5	-	-	-	-	-	5
+356	Osterholz	übrige asiatische Staaten	60	5	10	5	10	5	25
+356	Osterholz	Asien insgesamt	1795	115	1075	105	65	45	390
+356	Osterholz	Australien und Ozeanien	15	-	-	-	-	-	10
+356	Osterholz	staatenlos	15	-	10	-	-	-	5
+356	Osterholz	ungeklärt und ohne Angabe 2)	125	-	35	30	5	5	55
+356	Osterholz	Ausländer insgesamt	6560	390	1955	695	380	210	2930
+357	Rotenburg (Wümme)	Albanien	70	15	30	15	5	-	5
+357	Rotenburg (Wümme)	Belgien	15	-	-	5	-	-	10
+357	Rotenburg (Wümme)	Bosnien und Herzegowina	65	5	20	5	-	-	30
+357	Rotenburg (Wümme)	Bulgarien	310	55	135	50	30	20	20
+357	Rotenburg (Wümme)	Dänemark	45	-	5	-	5	-	35
+357	Rotenburg (Wümme)	Finnland	35	5	5	5	-	-	20
+357	Rotenburg (Wümme)	Frankreich	45	5	-	5	-	-	35
+357	Rotenburg (Wümme)	Griechenland	130	5	20	5	15	-	85
+357	Rotenburg (Wümme)	Italien	255	20	45	15	10	-	160
+357	Rotenburg (Wümme)	Kosovo (ab 2008)	200	10	35	20	5	5	120
+357	Rotenburg (Wümme)	Kroatien	100	15	35	10	-	5	35
+357	Rotenburg (Wümme)	Lettland	245	50	100	30	15	15	35
+357	Rotenburg (Wümme)	Litauen	95	15	20	5	10	5	40
+357	Rotenburg (Wümme)	Nordmazedonien	65	5	15	10	5	-	25
+357	Rotenburg (Wümme)	Moldau, Republik	30	10	10	5	-	-	5
+357	Rotenburg (Wümme)	Montenegro (ab 2006)	90	-	30	15	-	-	45
+357	Rotenburg (Wümme)	Niederlande	840	10	25	10	15	25	755
+357	Rotenburg (Wümme)	Österreich	115	-	5	5	5	5	95
+357	Rotenburg (Wümme)	Polen	1775	175	425	330	215	95	535
+357	Rotenburg (Wümme)	Portugal	55	5	10	5	10	-	30
+357	Rotenburg (Wümme)	Rumänien	610	145	285	60	40	20	55
+357	Rotenburg (Wümme)	Russische Föderation	380	15	45	30	30	25	235
+357	Rotenburg (Wümme)	Schweden	20	-	-	-	-	-	15
+357	Rotenburg (Wümme)	Schweiz	40	-	10	-	-	5	30
+357	Rotenburg (Wümme)	Serbien und Montenegro (nur 2004, 2005)	20	-	-	-	-	-	20
+357	Rotenburg (Wümme)	Serbien (nur 2006, 2007)	5	-	-	-	-	-	5
+357	Rotenburg (Wümme)	Serbien (ohne Kosovo ab 2008)	355	10	55	25	20	15	225
+357	Rotenburg (Wümme)	Spanien	65	10	15	5	-	5	25
+357	Rotenburg (Wümme)	Tschechische Republik	45	-	10	5	10	-	20
+357	Rotenburg (Wümme)	Türkei	740	25	55	25	10	15	610
+357	Rotenburg (Wümme)	Ukraine	100	5	15	20	5	5	45
+357	Rotenburg (Wümme)	Ungarn	160	20	60	30	15	10	25
+357	Rotenburg (Wümme)	Vereinigtes Königreich 1)	120	5	20	10	-	-	90
+357	Rotenburg (Wümme)	Weißrußland	35	-	10	-	5	-	20
+357	Rotenburg (Wümme)	Zypern	-	-	-	-	-	-	-
+357	Rotenburg (Wümme)	übrige europäische Staaten	90	10	10	5	15	5	45
+357	Rotenburg (Wümme)	Europa insgesamt	7365	655	1565	760	510	285	3590
+357	Rotenburg (Wümme)	Ghana	15	-	10	-	-	-	-
+357	Rotenburg (Wümme)	Kamerun	5	-	5	-	-	-	-
+357	Rotenburg (Wümme)	Marokko	10	-	5	-	-	-	-
+357	Rotenburg (Wümme)	Tunesien	15	-	5	-	-	-	5
+357	Rotenburg (Wümme)	übrige afrikanische Staaten	505	20	240	170	25	10	40
+357	Rotenburg (Wümme)	Afrika insgesamt	545	25	260	170	30	10	50
+357	Rotenburg (Wümme)	Brasilien	95	10	30	5	5	5	40
+357	Rotenburg (Wümme)	Vereinigte Staaten	70	10	5	5	5	5	40
+357	Rotenburg (Wümme)	übrige amerikanische Staaten	100	15	25	10	5	-	50
+357	Rotenburg (Wümme)	Amerika insgesamt	260	30	60	15	10	10	130
+357	Rotenburg (Wümme)	Afghanistan	420	10	365	20	5	5	20
+357	Rotenburg (Wümme)	Armenien	20	-	5	-	-	-	15
+357	Rotenburg (Wümme)	Aserbaidschan	30	-	-	5	-	-	20
+357	Rotenburg (Wümme)	China	40	5	10	5	5	-	15
+357	Rotenburg (Wümme)	Georgien	35	5	10	10	5	-	-
+357	Rotenburg (Wümme)	Indien	60	5	30	10	5	-	10
+357	Rotenburg (Wümme)	Irak	310	30	260	5	-	5	10
+357	Rotenburg (Wümme)	Iran, Islamische Republik	100	25	45	10	10	-	10
+357	Rotenburg (Wümme)	Japan	10	-	-	-	-	-	5
+357	Rotenburg (Wümme)	Kasachstan	85	-	5	-	-	5	70
+357	Rotenburg (Wümme)	Libanon	80	5	25	5	-	-	45
+357	Rotenburg (Wümme)	Pakistan	10	-	-	-	-	-	5
+357	Rotenburg (Wümme)	Philippinen	30	-	5	-	5	-	20
+357	Rotenburg (Wümme)	Sri Lanka	55	-	-	-	-	-	50
+357	Rotenburg (Wümme)	Syrien, Arabische Republik	1095	90	905	45	15	5	35
+357	Rotenburg (Wümme)	Thailand	90	5	5	5	10	5	60
+357	Rotenburg (Wümme)	Vietnam	180	5	20	5	5	-	145
+357	Rotenburg (Wümme)	übrige asiatische Staaten	110	20	35	5	10	5	35
+357	Rotenburg (Wümme)	Asien insgesamt	2755	205	1725	135	75	35	575
+357	Rotenburg (Wümme)	Australien und Ozeanien	20	-	5	-	5	-	10
+357	Rotenburg (Wümme)	staatenlos	40	15	5	-	-	-	15
+357	Rotenburg (Wümme)	ungeklärt und ohne Angabe 2)	155	10	50	30	5	5	55
+357	Rotenburg (Wümme)	Ausländer insgesamt	11145	945	3670	1115	630	345	4435
+358	Heidekreis	Albanien	100	15	55	20	-	-	15
+358	Heidekreis	Belgien	25	-	-	-	5	-	15
+358	Heidekreis	Bosnien und Herzegowina	180	30	40	5	-	5	100
+358	Heidekreis	Bulgarien	300	55	125	50	20	15	30
+358	Heidekreis	Dänemark	45	-	5	-	-	-	35
+358	Heidekreis	Finnland	15	-	-	-	-	-	15
+358	Heidekreis	Frankreich	55	-	10	5	-	-	40
+358	Heidekreis	Griechenland	135	5	20	20	5	5	85
+358	Heidekreis	Italien	300	15	55	35	10	10	175
+358	Heidekreis	Kosovo (ab 2008)	310	35	95	25	15	10	130
+358	Heidekreis	Kroatien	135	15	50	10	-	-	60
+358	Heidekreis	Lettland	70	5	20	15	10	10	10
+358	Heidekreis	Litauen	145	15	40	20	10	5	50
+358	Heidekreis	Nordmazedonien	105	5	15	20	10	-	55
+358	Heidekreis	Moldau, Republik	25	15	5	5	-	-	-
+358	Heidekreis	Montenegro (ab 2006)	140	10	55	20	5	5	50
+358	Heidekreis	Niederlande	210	-	15	10	10	5	170
+358	Heidekreis	Österreich	125	-	10	5	-	5	100
+358	Heidekreis	Polen	2145	175	690	400	280	120	480
+358	Heidekreis	Portugal	85	5	20	10	5	5	40
+358	Heidekreis	Rumänien	615	105	325	85	45	25	30
+358	Heidekreis	Russische Föderation	305	10	45	35	25	15	180
+358	Heidekreis	Schweden	15	-	-	-	-	-	10
+358	Heidekreis	Schweiz	40	5	10	5	-	-	25
+358	Heidekreis	Serbien und Montenegro (nur 2004, 2005)	10	-	-	-	-	-	10
+358	Heidekreis	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+358	Heidekreis	Serbien (ohne Kosovo ab 2008)	385	15	80	30	10	20	225
+358	Heidekreis	Spanien	190	15	30	20	5	-	120
+358	Heidekreis	Tschechische Republik	40	-	10	5	5	-	20
+358	Heidekreis	Türkei	870	20	40	20	10	10	770
+358	Heidekreis	Ukraine	135	10	30	20	15	5	60
+358	Heidekreis	Ungarn	170	10	80	45	10	5	15
+358	Heidekreis	Vereinigtes Königreich 1)	510	10	55	35	25	20	365
+358	Heidekreis	Weißrußland	30	-	5	5	-	-	20
+358	Heidekreis	Zypern	-	-	-	-	-	-	-
+358	Heidekreis	übrige europäische Staaten	115	15	35	15	5	10	30
+358	Heidekreis	Europa insgesamt	8075	620	2075	985	555	305	3540
+358	Heidekreis	Ghana	25	-	5	10	5	5	5
+358	Heidekreis	Kamerun	15	-	-	5	-	-	5
+358	Heidekreis	Marokko	25	5	15	5	-	-	-
+358	Heidekreis	Tunesien	25	5	10	-	5	-	5
+358	Heidekreis	übrige afrikanische Staaten	345	30	150	80	20	30	40
+358	Heidekreis	Afrika insgesamt	435	40	185	95	30	35	50
+358	Heidekreis	Brasilien	55	5	20	-	5	-	25
+358	Heidekreis	Vereinigte Staaten	40	10	10	5	-	-	20
+358	Heidekreis	übrige amerikanische Staaten	135	10	30	15	10	10	55
+358	Heidekreis	Amerika insgesamt	230	25	55	20	15	15	100
+358	Heidekreis	Afghanistan	210	15	140	10	15	10	15
+358	Heidekreis	Armenien	45	-	5	5	5	5	25
+358	Heidekreis	Aserbaidschan	25	-	5	-	-	-	15
+358	Heidekreis	China	50	5	15	5	5	5	20
+358	Heidekreis	Georgien	65	20	30	15	-	-	-
+358	Heidekreis	Indien	30	5	10	-	5	-	10
+358	Heidekreis	Irak	425	55	310	5	10	20	30
+358	Heidekreis	Iran, Islamische Republik	105	15	50	10	10	-	20
+358	Heidekreis	Japan	5	-	-	-	-	-	5
+358	Heidekreis	Kasachstan	45	5	5	-	-	5	30
+358	Heidekreis	Libanon	35	-	10	5	-	-	15
+358	Heidekreis	Pakistan	70	5	40	10	10	-	5
+358	Heidekreis	Philippinen	40	-	5	10	-	-	20
+358	Heidekreis	Sri Lanka	5	-	-	-	-	-	-
+358	Heidekreis	Syrien, Arabische Republik	1090	90	635	155	70	20	115
+358	Heidekreis	Thailand	55	5	5	5	5	-	40
+358	Heidekreis	Vietnam	85	-	10	5	5	5	55
+358	Heidekreis	übrige asiatische Staaten	170	20	40	30	25	10	45
+358	Heidekreis	Asien insgesamt	2550	235	1320	270	165	85	475
+358	Heidekreis	Australien und Ozeanien	80	5	5	5	20	25	20
+358	Heidekreis	staatenlos	25	-	5	5	-	-	10
+358	Heidekreis	ungeklärt und ohne Angabe 2)	145	10	70	15	5	5	45
+358	Heidekreis	Ausländer insgesamt	11545	935	3715	1395	790	465	4245
+359	Stade	Albanien	155	20	70	45	5	-	20
+359	Stade	Belgien	25	-	5	-	5	-	15
+359	Stade	Bosnien und Herzegowina	75	5	5	5	5	5	45
+359	Stade	Bulgarien	835	140	370	170	75	40	45
+359	Stade	Dänemark	85	-	5	-	5	-	70
+359	Stade	Finnland	45	-	-	-	-	-	40
+359	Stade	Frankreich	165	10	20	15	10	10	95
+359	Stade	Griechenland	250	30	45	30	25	5	110
+359	Stade	Italien	350	35	50	35	20	5	200
+359	Stade	Kosovo (ab 2008)	270	10	45	35	15	15	145
+359	Stade	Kroatien	160	15	50	10	-	-	80
+359	Stade	Lettland	95	10	35	15	10	10	20
+359	Stade	Litauen	210	55	50	20	25	5	55
+359	Stade	Nordmazedonien	130	20	65	5	5	-	35
+359	Stade	Moldau, Republik	20	5	10	-	-	-	5
+359	Stade	Montenegro (ab 2006)	80	-	30	15	-	-	30
+359	Stade	Niederlande	345	5	30	15	10	5	285
+359	Stade	Österreich	180	5	15	10	5	5	140
+359	Stade	Polen	3675	305	1105	665	625	170	805
+359	Stade	Portugal	215	15	40	20	10	5	125
+359	Stade	Rumänien	1275	250	625	225	70	20	85
+359	Stade	Russische Föderation	425	15	40	85	20	20	245
+359	Stade	Schweden	40	-	5	5	-	-	30
+359	Stade	Schweiz	45	-	10	-	5	-	35
+359	Stade	Serbien und Montenegro (nur 2004, 2005)	5	-	-	-	-	-	5
+359	Stade	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+359	Stade	Serbien (ohne Kosovo ab 2008)	350	20	65	30	15	20	205
+359	Stade	Spanien	255	40	65	25	25	5	95
+359	Stade	Tschechische Republik	55	10	15	5	5	-	20
+359	Stade	Türkei	1765	25	95	50	50	55	1495
+359	Stade	Ukraine	145	15	25	15	10	15	65
+359	Stade	Ungarn	260	20	100	60	20	10	50
+359	Stade	Vereinigtes Königreich 1)	230	10	20	15	20	10	155
+359	Stade	Weißrußland	30	5	5	-	-	-	20
+359	Stade	Zypern	-	-	-	-	-	-	-
+359	Stade	übrige europäische Staaten	145	10	20	15	20	10	75
+359	Stade	Europa insgesamt	12395	1105	3125	1645	1110	455	4945
+359	Stade	Ghana	40	-	10	-	-	5	20
+359	Stade	Kamerun	15	-	5	-	-	-	5
+359	Stade	Marokko	20	-	5	-	5	-	10
+359	Stade	Tunesien	40	-	5	5	5	-	20
+359	Stade	übrige afrikanische Staaten	535	25	235	110	45	35	90
+359	Stade	Afrika insgesamt	645	30	260	120	55	40	140
+359	Stade	Brasilien	60	10	15	5	5	5	25
+359	Stade	Vereinigte Staaten	105	5	5	5	5	-	75
+359	Stade	übrige amerikanische Staaten	180	35	35	10	15	5	80
+359	Stade	Amerika insgesamt	345	50	55	25	25	10	180
+359	Stade	Afghanistan	800	25	670	30	30	15	30
+359	Stade	Armenien	25	-	5	-	5	-	15
+359	Stade	Aserbaidschan	10	-	-	-	-	-	5
+359	Stade	China	65	-	15	5	15	5	20
+359	Stade	Georgien	40	10	10	10	-	-	5
+359	Stade	Indien	95	10	20	10	10	15	25
+359	Stade	Irak	390	45	300	5	5	5	30
+359	Stade	Iran, Islamische Republik	285	40	165	10	25	5	35
+359	Stade	Japan	10	-	-	-	-	-	5
+359	Stade	Kasachstan	65	-	5	-	5	-	55
+359	Stade	Libanon	115	10	25	5	5	5	65
+359	Stade	Pakistan	165	10	75	30	20	5	30
+359	Stade	Philippinen	120	-	15	10	15	15	65
+359	Stade	Sri Lanka	50	-	-	-	-	-	50
+359	Stade	Syrien, Arabische Republik	2340	250	1930	110	5	10	40
+359	Stade	Thailand	105	-	20	5	5	5	75
+359	Stade	Vietnam	90	5	5	-	5	5	65
+359	Stade	übrige asiatische Staaten	210	20	75	50	15	5	50
+359	Stade	Asien insgesamt	4980	435	3340	285	155	95	670
+359	Stade	Australien und Ozeanien	15	-	-	5	-	-	10
+359	Stade	staatenlos	40	5	15	-	-	-	20
+359	Stade	ungeklärt und ohne Angabe 2)	130	10	50	25	5	-	35
+359	Stade	Ausländer insgesamt	18555	1640	6845	2105	1355	605	6005
+360	Uelzen	Albanien	60	10	30	10	5	5	5
+360	Uelzen	Belgien	10	-	-	-	-	-	5
+360	Uelzen	Bosnien und Herzegowina	70	10	15	5	-	5	35
+360	Uelzen	Bulgarien	180	25	85	35	20	5	15
+360	Uelzen	Dänemark	15	-	-	-	-	-	10
+360	Uelzen	Finnland	10	-	-	-	-	-	10
+360	Uelzen	Frankreich	35	-	5	-	5	-	20
+360	Uelzen	Griechenland	80	5	15	5	5	-	50
+360	Uelzen	Italien	110	10	15	5	5	-	80
+360	Uelzen	Kosovo (ab 2008)	90	-	10	5	5	5	65
+360	Uelzen	Kroatien	115	30	55	15	-	-	20
+360	Uelzen	Lettland	30	5	10	-	-	-	15
+360	Uelzen	Litauen	40	5	10	15	-	-	10
+360	Uelzen	Nordmazedonien	60	5	25	20	-	5	5
+360	Uelzen	Moldau, Republik	5	-	-	-	-	-	-
+360	Uelzen	Montenegro (ab 2006)	70	-	30	15	-	-	25
+360	Uelzen	Niederlande	60	-	5	-	-	-	50
+360	Uelzen	Österreich	60	5	-	5	5	5	40
+360	Uelzen	Polen	965	105	245	165	85	45	315
+360	Uelzen	Portugal	25	-	5	-	5	-	15
+360	Uelzen	Rumänien	325	75	125	65	30	15	20
+360	Uelzen	Russische Föderation	215	10	40	15	15	-	135
+360	Uelzen	Schweden	10	-	-	-	-	-	10
+360	Uelzen	Schweiz	35	-	-	-	-	-	30
+360	Uelzen	Serbien und Montenegro (nur 2004, 2005)	-	-	-	-	-	-	-
+360	Uelzen	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+360	Uelzen	Serbien (ohne Kosovo ab 2008)	190	10	35	30	10	10	95
+360	Uelzen	Spanien	35	-	10	-	5	-	15
+360	Uelzen	Tschechische Republik	5	-	5	-	-	-	5
+360	Uelzen	Türkei	280	5	25	5	10	5	230
+360	Uelzen	Ukraine	55	5	10	15	-	5	20
+360	Uelzen	Ungarn	45	5	15	10	5	-	10
+360	Uelzen	Vereinigtes Königreich 1)	80	5	10	10	5	-	50
+360	Uelzen	Weißrußland	30	-	-	5	5	-	15
+360	Uelzen	Zypern	-	-	-	-	-	-	-
+360	Uelzen	übrige europäische Staaten	45	-	10	5	5	-	20
+360	Uelzen	Europa insgesamt	3450	330	845	465	235	115	1455
+360	Uelzen	Ghana	5	-	5	-	-	-	-
+360	Uelzen	Kamerun	10	-	5	5	-	-	-
+360	Uelzen	Marokko	25	-	10	5	-	-	-
+360	Uelzen	Tunesien	25	5	5	5	5	-	5
+360	Uelzen	übrige afrikanische Staaten	200	25	110	35	10	5	20
+360	Uelzen	Afrika insgesamt	270	30	135	55	15	5	30
+360	Uelzen	Brasilien	15	-	5	-	-	-	5
+360	Uelzen	Vereinigte Staaten	30	5	5	-	-	-	15
+360	Uelzen	übrige amerikanische Staaten	55	5	10	5	5	5	30
+360	Uelzen	Amerika insgesamt	100	10	20	5	5	5	55
+360	Uelzen	Afghanistan	230	10	155	30	25	5	10
+360	Uelzen	Armenien	5	-	-	-	-	-	5
+360	Uelzen	Aserbaidschan	25	-	5	5	-	-	15
+360	Uelzen	China	25	-	5	-	-	5	10
+360	Uelzen	Georgien	15	-	-	5	-	-	5
+360	Uelzen	Indien	30	5	10	-	5	-	10
+360	Uelzen	Irak	220	25	165	-	-	15	5
+360	Uelzen	Iran, Islamische Republik	70	20	25	10	5	-	10
+360	Uelzen	Japan	5	-	-	-	-	-	5
+360	Uelzen	Kasachstan	50	-	5	-	-	-	45
+360	Uelzen	Libanon	80	-	15	5	5	-	55
+360	Uelzen	Pakistan	30	10	15	5	-	-	5
+360	Uelzen	Philippinen	15	-	5	-	-	-	5
+360	Uelzen	Sri Lanka	5	-	-	-	-	-	5
+360	Uelzen	Syrien, Arabische Republik	675	45	440	125	20	5	35
+360	Uelzen	Thailand	20	-	-	-	-	-	15
+360	Uelzen	Vietnam	60	-	10	5	-	-	40
+360	Uelzen	übrige asiatische Staaten	65	5	20	10	5	5	25
+360	Uelzen	Asien insgesamt	1620	125	885	200	70	45	300
+360	Uelzen	Australien und Ozeanien	-	-	-	-	-	-	-
+360	Uelzen	staatenlos	60	-	40	-	-	-	15
+360	Uelzen	ungeklärt und ohne Angabe 2)	100	15	45	20	-	-	20
+360	Uelzen	Ausländer insgesamt	5605	510	1965	750	330	175	1875
+361	Verden	Albanien	80	20	30	20	5	-	5
+361	Verden	Belgien	20	-	5	-	-	5	10
+361	Verden	Bosnien und Herzegowina	125	5	15	5	10	5	90
+361	Verden	Bulgarien	140	20	60	25	15	10	10
+361	Verden	Dänemark	40	-	5	5	-	-	30
+361	Verden	Finnland	35	-	-	-	5	-	30
+361	Verden	Frankreich	100	5	10	5	10	10	60
+361	Verden	Griechenland	160	15	25	10	15	-	95
+361	Verden	Italien	270	20	50	30	5	10	155
+361	Verden	Kosovo (ab 2008)	190	15	30	30	5	5	110
+361	Verden	Kroatien	140	5	40	10	-	5	85
+361	Verden	Lettland	55	10	25	10	5	5	5
+361	Verden	Litauen	65	5	15	10	5	5	25
+361	Verden	Nordmazedonien	125	15	20	5	5	5	80
+361	Verden	Moldau, Republik	15	5	5	-	-	-	5
+361	Verden	Montenegro (ab 2006)	115	10	30	10	15	5	45
+361	Verden	Niederlande	185	5	10	5	10	-	155
+361	Verden	Österreich	110	5	10	5	5	10	75
+361	Verden	Polen	1430	140	360	255	165	90	420
+361	Verden	Portugal	55	-	5	5	-	-	45
+361	Verden	Rumänien	480	85	230	85	30	15	35
+361	Verden	Russische Föderation	300	5	25	25	20	10	210
+361	Verden	Schweden	35	10	-	-	5	-	20
+361	Verden	Schweiz	45	-	10	-	-	-	25
+361	Verden	Serbien und Montenegro (nur 2004, 2005)	20	-	-	-	-	-	20
+361	Verden	Serbien (nur 2006, 2007)	5	-	-	-	-	-	5
+361	Verden	Serbien (ohne Kosovo ab 2008)	440	10	35	20	20	15	340
+361	Verden	Spanien	80	20	15	5	10	-	35
+361	Verden	Tschechische Republik	20	-	5	5	-	-	5
+361	Verden	Türkei	1685	30	55	35	20	25	1520
+361	Verden	Ukraine	85	10	15	10	10	-	40
+361	Verden	Ungarn	70	5	20	15	10	-	15
+361	Verden	Vereinigtes Königreich 1)	200	10	15	5	10	5	160
+361	Verden	Weißrußland	30	-	5	-	5	-	20
+361	Verden	Zypern	-	-	-	-	-	-	-
+361	Verden	übrige europäische Staaten	60	5	10	10	5	5	30
+361	Verden	Europa insgesamt	7015	485	1185	670	405	250	4015
+361	Verden	Ghana	10	-	-	-	-	-	5
+361	Verden	Kamerun	10	-	5	-	-	-	5
+361	Verden	Marokko	15	-	5	5	-	-	5
+361	Verden	Tunesien	10	-	-	5	5	-	5
+361	Verden	übrige afrikanische Staaten	710	40	490	125	5	10	35
+361	Verden	Afrika insgesamt	750	45	500	135	10	15	45
+361	Verden	Brasilien	40	5	10	5	5	-	15
+361	Verden	Vereinigte Staaten	75	5	5	5	5	5	55
+361	Verden	übrige amerikanische Staaten	120	20	25	5	15	5	55
+361	Verden	Amerika insgesamt	240	30	40	15	20	10	125
+361	Verden	Afghanistan	360	5	300	15	10	15	15
+361	Verden	Armenien	10	-	-	-	-	-	5
+361	Verden	Aserbaidschan	20	-	5	-	-	-	10
+361	Verden	China	45	-	10	5	10	-	15
+361	Verden	Georgien	15	-	5	-	-	-	5
+361	Verden	Indien	40	5	10	-	5	-	20
+361	Verden	Irak	695	55	510	10	25	30	65
+361	Verden	Iran, Islamische Republik	95	15	45	10	5	-	20
+361	Verden	Japan	15	-	-	-	-	-	10
+361	Verden	Kasachstan	90	5	10	5	-	-	70
+361	Verden	Libanon	60	5	20	-	-	-	30
+361	Verden	Pakistan	30	-	20	-	-	-	10
+361	Verden	Philippinen	20	-	5	-	-	-	10
+361	Verden	Sri Lanka	5	-	-	-	-	-	-
+361	Verden	Syrien, Arabische Republik	1100	50	800	65	60	10	120
+361	Verden	Thailand	80	5	15	5	-	5	50
+361	Verden	Vietnam	45	5	10	-	-	-	25
+361	Verden	übrige asiatische Staaten	90	5	30	10	10	5	35
+361	Verden	Asien insgesamt	2815	155	1800	135	130	80	515
+361	Verden	Australien und Ozeanien	5	-	-	-	5	-	-
+361	Verden	staatenlos	35	10	20	-	-	-	10
+361	Verden	ungeklärt und ohne Angabe 2)	115	10	25	10	-	5	60
+361	Verden	Ausländer insgesamt	10975	735	3575	970	575	355	4770
+4	Weser-Ems	Albanien	1630	255	890	310	30	10	135
+4	Weser-Ems	Belgien	355	20	55	25	25	15	210
+4	Weser-Ems	Bosnien und Herzegowina	1765	120	260	130	85	35	1135
+4	Weser-Ems	Bulgarien	11145	1715	4490	2205	1240	710	785
+4	Weser-Ems	Dänemark	290	15	30	20	15	10	200
+4	Weser-Ems	Finnland	210	30	35	10	5	5	125
+4	Weser-Ems	Frankreich	1000	70	170	75	50	40	595
+4	Weser-Ems	Griechenland	4455	355	700	425	315	130	2535
+4	Weser-Ems	Italien	4710	365	815	440	190	125	2775
+4	Weser-Ems	Kosovo (ab 2008)	4890	260	875	445	210	240	2865
+4	Weser-Ems	Kroatien	2820	460	1005	230	40	40	1045
+4	Weser-Ems	Lettland	3275	395	900	645	690	255	390
+4	Weser-Ems	Litauen	3460	430	1025	605	565	170	660
+4	Weser-Ems	Nordmazedonien	1400	135	435	175	100	40	515
+4	Weser-Ems	Moldau, Republik	760	365	255	40	10	15	80
+4	Weser-Ems	Montenegro (ab 2006)	1100	65	190	115	70	45	615
+4	Weser-Ems	Niederlande	23445	640	2340	1445	1510	1910	15600
+4	Weser-Ems	Österreich	1365	55	135	85	60	65	965
+4	Weser-Ems	Polen	36215	3415	10035	7155	5245	1990	8365
+4	Weser-Ems	Portugal	3420	95	360	380	180	60	2350
+4	Weser-Ems	Rumänien	28465	6450	12635	4230	2350	1260	1540
+4	Weser-Ems	Russische Föderation	6655	250	755	590	390	295	4375
+4	Weser-Ems	Schweden	350	35	70	35	15	20	170
+4	Weser-Ems	Schweiz	455	35	75	35	30	25	260
+4	Weser-Ems	Serbien und Montenegro (nur 2004, 2005)	255	-	10	5	-	5	235
+4	Weser-Ems	Serbien (nur 2006, 2007)	155	-	-	-	5	10	135
+4	Weser-Ems	Serbien (ohne Kosovo ab 2008)	4880	205	625	450	255	160	3190
+4	Weser-Ems	Spanien	2420	165	475	385	160	45	1195
+4	Weser-Ems	Tschechische Republik	430	35	105	65	55	25	150
+4	Weser-Ems	Türkei	18785	340	840	350	365	340	16545
+4	Weser-Ems	Ukraine	2660	285	535	280	170	85	1305
+4	Weser-Ems	Ungarn	4510	605	1470	855	660	230	690
+4	Weser-Ems	Vereinigtes Königreich 1)	2140	85	185	105	90	70	1605
+4	Weser-Ems	Weißrußland	610	35	115	50	55	35	325
+4	Weser-Ems	Zypern	20	-	10	5	-	-	5
+4	Weser-Ems	übrige europäische Staaten	1825	200	500	280	205	75	565
+4	Weser-Ems	Europa insgesamt	182335	17975	43420	22675	15435	8590	74235
+4	Weser-Ems	Ghana	315	30	75	30	30	15	130
+4	Weser-Ems	Kamerun	300	30	80	80	35	15	65
+4	Weser-Ems	Marokko	550	65	245	90	25	20	105
+4	Weser-Ems	Tunesien	430	40	175	70	25	15	105
+4	Weser-Ems	übrige afrikanische Staaten	7535	995	3700	1370	300	230	940
+4	Weser-Ems	Afrika insgesamt	9135	1160	4270	1640	420	300	1345
+4	Weser-Ems	Brasilien	685	135	150	65	65	45	220
+4	Weser-Ems	Vereinigte Staaten	1045	120	205	75	65	40	540
+4	Weser-Ems	übrige amerikanische Staaten	1655	290	470	185	130	70	505
+4	Weser-Ems	Amerika insgesamt	3385	545	825	325	265	155	1270
+4	Weser-Ems	Afghanistan	6070	285	5060	295	210	105	115
+4	Weser-Ems	Armenien	420	25	90	35	25	15	230
+4	Weser-Ems	Aserbaidschan	365	30	70	30	20	10	205
+4	Weser-Ems	China	1175	190	325	140	90	75	355
+4	Weser-Ems	Georgien	480	90	140	65	35	25	125
+4	Weser-Ems	Indien	980	165	260	125	95	60	275
+4	Weser-Ems	Irak	12585	955	8815	580	445	870	925
+4	Weser-Ems	Iran, Islamische Republik	2055	395	985	195	160	60	265
+4	Weser-Ems	Japan	185	30	35	10	10	5	100
+4	Weser-Ems	Kasachstan	1700	50	145	90	40	35	1345
+4	Weser-Ems	Libanon	1845	75	555	135	70	50	955
+4	Weser-Ems	Pakistan	1355	110	555	225	150	40	275
+4	Weser-Ems	Philippinen	450	50	85	45	25	20	225
+4	Weser-Ems	Sri Lanka	335	5	25	20	20	15	250
+4	Weser-Ems	Syrien, Arabische Republik	26315	2025	19510	3130	525	150	975
+4	Weser-Ems	Thailand	875	55	110	35	50	50	580
+4	Weser-Ems	Vietnam	2955	110	260	155	100	110	2215
+4	Weser-Ems	übrige asiatische Staaten	2265	285	595	250	165	105	865
+4	Weser-Ems	Asien insgesamt	62420	4940	37620	5560	2235	1800	10265
+4	Weser-Ems	Australien und Ozeanien	185	25	40	15	20	10	75
+4	Weser-Ems	staatenlos	540	55	180	55	25	15	210
+4	Weser-Ems	ungeklärt und ohne Angabe 2)	2205	130	995	215	85	65	710
+4	Weser-Ems	Ausländer insgesamt	260205	24835	87355	30490	18490	10930	88110
+401	Delmenhorst,Stadt	Albanien	75	10	35	15	-	-	15
+401	Delmenhorst,Stadt	Belgien	5	5	-	-	-	-	-
+401	Delmenhorst,Stadt	Bosnien und Herzegowina	25	-	5	-	-	-	20
+401	Delmenhorst,Stadt	Bulgarien	1265	195	530	280	145	65	50
+401	Delmenhorst,Stadt	Dänemark	15	-	-	-	-	-	15
+401	Delmenhorst,Stadt	Finnland	5	-	-	-	-	-	5
+401	Delmenhorst,Stadt	Frankreich	55	-	-	5	5	5	40
+401	Delmenhorst,Stadt	Griechenland	330	20	75	30	15	5	185
+401	Delmenhorst,Stadt	Italien	115	5	25	5	-	-	75
+401	Delmenhorst,Stadt	Kosovo (ab 2008)	190	5	25	20	20	10	110
+401	Delmenhorst,Stadt	Kroatien	60	5	25	5	5	-	15
+401	Delmenhorst,Stadt	Lettland	140	20	30	40	25	10	20
+401	Delmenhorst,Stadt	Litauen	100	15	35	20	10	5	20
+401	Delmenhorst,Stadt	Nordmazedonien	60	5	15	10	5	-	25
+401	Delmenhorst,Stadt	Moldau, Republik	90	40	40	5	-	-	5
+401	Delmenhorst,Stadt	Montenegro (ab 2006)	25	-	5	5	-	-	15
+401	Delmenhorst,Stadt	Niederlande	100	-	10	5	10	-	70
+401	Delmenhorst,Stadt	Österreich	45	-	5	-	-	-	35
+401	Delmenhorst,Stadt	Polen	1485	105	355	305	175	80	470
+401	Delmenhorst,Stadt	Portugal	45	-	10	5	-	-	30
+401	Delmenhorst,Stadt	Rumänien	1075	225	655	105	35	15	40
+401	Delmenhorst,Stadt	Russische Föderation	265	5	30	20	5	15	190
+401	Delmenhorst,Stadt	Schweden	35	-	5	5	-	-	25
+401	Delmenhorst,Stadt	Schweiz	15	-	5	-	5	-	5
+401	Delmenhorst,Stadt	Serbien und Montenegro (nur 2004, 2005)	10	-	-	-	-	-	10
+401	Delmenhorst,Stadt	Serbien (nur 2006, 2007)	10	-	-	-	-	-	10
+401	Delmenhorst,Stadt	Serbien (ohne Kosovo ab 2008)	185	5	20	30	20	15	105
+401	Delmenhorst,Stadt	Spanien	50	-	5	5	-	5	30
+401	Delmenhorst,Stadt	Tschechische Republik	10	-	-	-	-	-	5
+401	Delmenhorst,Stadt	Türkei	2355	20	60	35	40	45	2155
+401	Delmenhorst,Stadt	Ukraine	205	5	25	5	10	10	145
+401	Delmenhorst,Stadt	Ungarn	105	15	40	35	5	5	10
+401	Delmenhorst,Stadt	Vereinigtes Königreich 1)	50	-	-	5	5	-	35
+401	Delmenhorst,Stadt	Weißrußland	45	-	15	5	5	-	20
+401	Delmenhorst,Stadt	Zypern	-	-	-	-	-	-	-
+401	Delmenhorst,Stadt	übrige europäische Staaten	45	-	10	15	-	-	20
+401	Delmenhorst,Stadt	Europa insgesamt	8690	705	2100	1000	560	295	4025
+401	Delmenhorst,Stadt	Ghana	25	-	5	5	5	-	10
+401	Delmenhorst,Stadt	Kamerun	5	-	-	-	-	-	-
+401	Delmenhorst,Stadt	Marokko	20	-	10	5	-	-	5
+401	Delmenhorst,Stadt	Tunesien	20	-	5	5	-	-	5
+401	Delmenhorst,Stadt	übrige afrikanische Staaten	270	15	120	45	20	10	55
+401	Delmenhorst,Stadt	Afrika insgesamt	335	20	140	55	30	15	75
+401	Delmenhorst,Stadt	Brasilien	15	-	5	-	-	-	5
+401	Delmenhorst,Stadt	Vereinigte Staaten	40	10	-	-	-	-	30
+401	Delmenhorst,Stadt	übrige amerikanische Staaten	50	5	10	-	5	-	30
+401	Delmenhorst,Stadt	Amerika insgesamt	105	15	15	-	5	5	60
+401	Delmenhorst,Stadt	Afghanistan	335	5	285	25	5	5	10
+401	Delmenhorst,Stadt	Armenien	15	-	5	-	-	-	5
+401	Delmenhorst,Stadt	Aserbaidschan	15	-	-	-	-	5	10
+401	Delmenhorst,Stadt	China	35	-	-	-	5	5	25
+401	Delmenhorst,Stadt	Georgien	5	-	-	-	-	-	-
+401	Delmenhorst,Stadt	Indien	60	10	15	5	10	-	20
+401	Delmenhorst,Stadt	Irak	985	60	685	40	40	115	55
+401	Delmenhorst,Stadt	Iran, Islamische Republik	90	5	45	5	10	5	20
+401	Delmenhorst,Stadt	Japan	5	-	-	-	-	-	-
+401	Delmenhorst,Stadt	Kasachstan	60	-	5	-	-	-	50
+401	Delmenhorst,Stadt	Libanon	80	5	15	5	-	5	55
+401	Delmenhorst,Stadt	Pakistan	95	5	35	15	5	5	25
+401	Delmenhorst,Stadt	Philippinen	15	-	-	-	-	-	10
+401	Delmenhorst,Stadt	Sri Lanka	15	-	-	-	-	-	10
+401	Delmenhorst,Stadt	Syrien, Arabische Republik	1685	115	1270	180	50	10	65
+401	Delmenhorst,Stadt	Thailand	60	5	5	-	5	5	40
+401	Delmenhorst,Stadt	Vietnam	60	-	10	10	5	-	35
+401	Delmenhorst,Stadt	übrige asiatische Staaten	75	5	20	15	5	5	25
+401	Delmenhorst,Stadt	Asien insgesamt	3690	205	2405	305	140	175	460
+401	Delmenhorst,Stadt	Australien und Ozeanien	10	-	-	5	-	-	5
+401	Delmenhorst,Stadt	staatenlos	35	-	15	5	-	-	10
+401	Delmenhorst,Stadt	ungeklärt und ohne Angabe 2)	105	5	40	15	-	5	40
+401	Delmenhorst,Stadt	Ausländer insgesamt	12970	960	4715	1390	735	495	4675
+402	Emden,Stadt	Albanien	50	5	35	5	-	-	5
+402	Emden,Stadt	Belgien	5	-	-	-	-	-	5
+402	Emden,Stadt	Bosnien und Herzegowina	40	-	5	10	5	5	15
+402	Emden,Stadt	Bulgarien	60	5	25	10	10	5	5
+402	Emden,Stadt	Dänemark	5	-	-	-	-	-	5
+402	Emden,Stadt	Finnland	5	-	-	-	-	-	-
+402	Emden,Stadt	Frankreich	55	5	25	10	5	-	10
+402	Emden,Stadt	Griechenland	75	5	10	5	5	-	40
+402	Emden,Stadt	Italien	130	10	25	15	5	5	70
+402	Emden,Stadt	Kosovo (ab 2008)	105	-	15	15	5	5	65
+402	Emden,Stadt	Kroatien	125	20	45	10	-	-	50
+402	Emden,Stadt	Lettland	15	5	5	-	-	-	5
+402	Emden,Stadt	Litauen	20	5	5	5	-	-	5
+402	Emden,Stadt	Nordmazedonien	60	5	10	30	5	-	10
+402	Emden,Stadt	Moldau, Republik	5	-	-	-	-	-	-
+402	Emden,Stadt	Montenegro (ab 2006)	25	-	-	5	5	-	10
+402	Emden,Stadt	Niederlande	170	10	15	5	5	10	125
+402	Emden,Stadt	Österreich	45	-	5	-	-	5	35
+402	Emden,Stadt	Polen	880	50	290	260	140	30	115
+402	Emden,Stadt	Portugal	155	-	25	25	20	-	80
+402	Emden,Stadt	Rumänien	545	90	260	130	35	10	20
+402	Emden,Stadt	Russische Föderation	130	10	20	5	10	5	80
+402	Emden,Stadt	Schweden	5	-	-	-	-	-	5
+402	Emden,Stadt	Schweiz	5	-	-	-	-	-	-
+402	Emden,Stadt	Serbien und Montenegro (nur 2004, 2005)	5	-	-	-	-	-	5
+402	Emden,Stadt	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+402	Emden,Stadt	Serbien (ohne Kosovo ab 2008)	125	5	20	30	5	-	60
+402	Emden,Stadt	Spanien	85	5	25	15	10	5	25
+402	Emden,Stadt	Tschechische Republik	5	-	-	-	-	-	-
+402	Emden,Stadt	Türkei	275	5	15	10	15	5	225
+402	Emden,Stadt	Ukraine	50	10	10	5	5	-	20
+402	Emden,Stadt	Ungarn	35	5	15	5	5	-	5
+402	Emden,Stadt	Vereinigtes Königreich 1)	25	-	5	-	-	-	20
+402	Emden,Stadt	Weißrußland	10	-	-	-	-	-	5
+402	Emden,Stadt	Zypern	-	-	-	-	-	-	-
+402	Emden,Stadt	übrige europäische Staaten	50	5	10	10	10	5	10
+402	Emden,Stadt	Europa insgesamt	3385	265	935	635	300	110	1145
+402	Emden,Stadt	Ghana	20	-	5	-	-	-	15
+402	Emden,Stadt	Kamerun	10	-	5	5	-	-	-
+402	Emden,Stadt	Marokko	15	-	10	-	-	-	5
+402	Emden,Stadt	Tunesien	35	-	25	5	-	-	-
+402	Emden,Stadt	übrige afrikanische Staaten	230	10	105	50	20	15	30
+402	Emden,Stadt	Afrika insgesamt	315	15	145	65	25	15	45
+402	Emden,Stadt	Brasilien	25	-	10	-	-	-	5
+402	Emden,Stadt	Vereinigte Staaten	20	-	-	-	5	5	10
+402	Emden,Stadt	übrige amerikanische Staaten	35	5	10	5	5	-	10
+402	Emden,Stadt	Amerika insgesamt	80	10	20	5	10	5	25
+402	Emden,Stadt	Afghanistan	185	10	165	10	5	-	-
+402	Emden,Stadt	Armenien	10	-	-	5	-	-	5
+402	Emden,Stadt	Aserbaidschan	15	-	5	-	-	-	10
+402	Emden,Stadt	China	80	15	35	10	5	-	15
+402	Emden,Stadt	Georgien	10	-	5	-	-	-	5
+402	Emden,Stadt	Indien	65	45	5	5	-	5	5
+402	Emden,Stadt	Irak	165	20	110	10	5	5	20
+402	Emden,Stadt	Iran, Islamische Republik	70	5	40	5	-	5	15
+402	Emden,Stadt	Japan	-	-	-	-	-	-	-
+402	Emden,Stadt	Kasachstan	30	-	5	-	-	-	20
+402	Emden,Stadt	Libanon	35	5	10	5	5	-	15
+402	Emden,Stadt	Pakistan	10	-	10	-	-	-	-
+402	Emden,Stadt	Philippinen	10	-	-	-	-	-	5
+402	Emden,Stadt	Sri Lanka	-	-	-	-	-	-	-
+402	Emden,Stadt	Syrien, Arabische Republik	840	60	655	95	15	10	5
+402	Emden,Stadt	Thailand	15	-	5	-	-	-	10
+402	Emden,Stadt	Vietnam	115	5	20	20	10	5	50
+402	Emden,Stadt	übrige asiatische Staaten	50	10	15	5	10	-	10
+402	Emden,Stadt	Asien insgesamt	1705	180	1085	160	55	35	190
+402	Emden,Stadt	Australien und Ozeanien	5	-	-	-	-	-	5
+402	Emden,Stadt	staatenlos	5	-	-	-	-	-	5
+402	Emden,Stadt	ungeklärt und ohne Angabe 2)	35	-	10	5	5	-	10
+402	Emden,Stadt	Ausländer insgesamt	5530	470	2200	875	390	170	1425
+403	Oldenburg(Oldb),Stadt	Albanien	115	35	50	15	-	-	15
+403	Oldenburg(Oldb),Stadt	Belgien	25	-	5	-	-	-	15
+403	Oldenburg(Oldb),Stadt	Bosnien und Herzegowina	125	10	20	15	5	-	75
+403	Oldenburg(Oldb),Stadt	Bulgarien	280	35	110	70	30	10	30
+403	Oldenburg(Oldb),Stadt	Dänemark	35	-	5	-	5	-	25
+403	Oldenburg(Oldb),Stadt	Finnland	30	-	5	5	-	-	15
+403	Oldenburg(Oldb),Stadt	Frankreich	140	5	25	10	5	5	85
+403	Oldenburg(Oldb),Stadt	Griechenland	205	15	40	20	10	5	115
+403	Oldenburg(Oldb),Stadt	Italien	420	30	75	35	25	15	235
+403	Oldenburg(Oldb),Stadt	Kosovo (ab 2008)	150	5	20	15	10	5	95
+403	Oldenburg(Oldb),Stadt	Kroatien	135	10	50	15	-	-	60
+403	Oldenburg(Oldb),Stadt	Lettland	150	20	25	25	30	10	35
+403	Oldenburg(Oldb),Stadt	Litauen	105	10	15	15	15	5	45
+403	Oldenburg(Oldb),Stadt	Nordmazedonien	75	5	25	5	-	-	35
+403	Oldenburg(Oldb),Stadt	Moldau, Republik	40	20	15	-	-	-	5
+403	Oldenburg(Oldb),Stadt	Montenegro (ab 2006)	135	20	35	10	10	10	60
+403	Oldenburg(Oldb),Stadt	Niederlande	340	30	65	25	20	10	195
+403	Oldenburg(Oldb),Stadt	Österreich	115	5	15	15	5	5	75
+403	Oldenburg(Oldb),Stadt	Polen	1275	80	295	280	125	55	440
+403	Oldenburg(Oldb),Stadt	Portugal	65	5	10	10	5	-	35
+403	Oldenburg(Oldb),Stadt	Rumänien	790	185	385	105	45	30	45
+403	Oldenburg(Oldb),Stadt	Russische Föderation	565	35	45	50	30	15	395
+403	Oldenburg(Oldb),Stadt	Schweden	40	5	15	5	-	5	15
+403	Oldenburg(Oldb),Stadt	Schweiz	35	-	-	5	5	-	25
+403	Oldenburg(Oldb),Stadt	Serbien und Montenegro (nur 2004, 2005)	5	-	-	-	-	-	5
+403	Oldenburg(Oldb),Stadt	Serbien (nur 2006, 2007)	5	-	-	-	-	-	5
+403	Oldenburg(Oldb),Stadt	Serbien (ohne Kosovo ab 2008)	270	10	55	25	10	5	165
+403	Oldenburg(Oldb),Stadt	Spanien	300	25	90	50	35	15	85
+403	Oldenburg(Oldb),Stadt	Tschechische Republik	20	-	-	5	5	-	10
+403	Oldenburg(Oldb),Stadt	Türkei	1485	25	65	25	35	25	1315
+403	Oldenburg(Oldb),Stadt	Ukraine	215	10	40	20	20	5	120
+403	Oldenburg(Oldb),Stadt	Ungarn	205	30	65	45	40	5	15
+403	Oldenburg(Oldb),Stadt	Vereinigtes Königreich 1)	135	10	20	10	10	5	80
+403	Oldenburg(Oldb),Stadt	Weißrußland	40	5	5	5	5	5	20
+403	Oldenburg(Oldb),Stadt	Zypern	5	-	-	-	-	-	-
+403	Oldenburg(Oldb),Stadt	übrige europäische Staaten	270	45	70	55	40	5	65
+403	Oldenburg(Oldb),Stadt	Europa insgesamt	8345	720	1745	985	580	260	4055
+403	Oldenburg(Oldb),Stadt	Ghana	55	5	10	5	5	-	30
+403	Oldenburg(Oldb),Stadt	Kamerun	85	15	20	25	15	5	15
+403	Oldenburg(Oldb),Stadt	Marokko	80	10	30	10	10	5	20
+403	Oldenburg(Oldb),Stadt	Tunesien	60	5	20	10	5	-	20
+403	Oldenburg(Oldb),Stadt	übrige afrikanische Staaten	760	85	280	160	45	40	150
+403	Oldenburg(Oldb),Stadt	Afrika insgesamt	1040	120	360	205	75	50	235
+403	Oldenburg(Oldb),Stadt	Brasilien	85	30	20	10	5	5	20
+403	Oldenburg(Oldb),Stadt	Vereinigte Staaten	160	20	40	15	10	5	70
+403	Oldenburg(Oldb),Stadt	übrige amerikanische Staaten	260	50	80	45	25	10	55
+403	Oldenburg(Oldb),Stadt	Amerika insgesamt	505	95	135	70	40	20	145
+403	Oldenburg(Oldb),Stadt	Afghanistan	240	10	135	35	45	10	10
+403	Oldenburg(Oldb),Stadt	Armenien	55	5	15	10	5	5	15
+403	Oldenburg(Oldb),Stadt	Aserbaidschan	50	10	10	5	-	-	25
+403	Oldenburg(Oldb),Stadt	China	160	20	40	25	10	20	50
+403	Oldenburg(Oldb),Stadt	Georgien	70	5	10	20	5	5	20
+403	Oldenburg(Oldb),Stadt	Indien	125	20	40	20	5	15	25
+403	Oldenburg(Oldb),Stadt	Irak	3130	220	2090	180	140	260	240
+403	Oldenburg(Oldb),Stadt	Iran, Islamische Republik	400	45	160	55	80	5	50
+403	Oldenburg(Oldb),Stadt	Japan	50	10	5	-	5	-	25
+403	Oldenburg(Oldb),Stadt	Kasachstan	115	10	10	10	10	5	75
+403	Oldenburg(Oldb),Stadt	Libanon	200	5	45	20	15	5	105
+403	Oldenburg(Oldb),Stadt	Pakistan	120	10	20	25	10	5	45
+403	Oldenburg(Oldb),Stadt	Philippinen	45	10	10	5	-	-	20
+403	Oldenburg(Oldb),Stadt	Sri Lanka	10	-	5	-	-	-	5
+403	Oldenburg(Oldb),Stadt	Syrien, Arabische Republik	1870	125	1325	250	100	10	65
+403	Oldenburg(Oldb),Stadt	Thailand	75	5	5	5	5	5	50
+403	Oldenburg(Oldb),Stadt	Vietnam	200	20	15	10	5	5	140
+403	Oldenburg(Oldb),Stadt	übrige asiatische Staaten	285	30	80	50	35	10	85
+403	Oldenburg(Oldb),Stadt	Asien insgesamt	7195	560	4020	715	480	365	1060
+403	Oldenburg(Oldb),Stadt	Australien und Ozeanien	20	5	5	-	-	-	5
+403	Oldenburg(Oldb),Stadt	staatenlos	50	5	10	5	-	5	30
+403	Oldenburg(Oldb),Stadt	ungeklärt und ohne Angabe 2)	200	30	60	40	10	10	55
+403	Oldenburg(Oldb),Stadt	Ausländer insgesamt	17365	1535	6330	2020	1185	705	5590
+404	Osnabrück,Stadt	Albanien	145	40	75	20	5	-	10
+404	Osnabrück,Stadt	Belgien	25	-	5	5	-	-	15
+404	Osnabrück,Stadt	Bosnien und Herzegowina	475	20	40	15	10	5	385
+404	Osnabrück,Stadt	Bulgarien	2155	205	745	510	275	170	250
+404	Osnabrück,Stadt	Dänemark	20	-	5	-	-	5	10
+404	Osnabrück,Stadt	Finnland	25	-	5	5	-	-	10
+404	Osnabrück,Stadt	Frankreich	170	25	40	10	10	5	75
+404	Osnabrück,Stadt	Griechenland	270	25	50	25	10	10	155
+404	Osnabrück,Stadt	Italien	775	75	135	75	25	15	445
+404	Osnabrück,Stadt	Kosovo (ab 2008)	680	25	120	50	40	45	400
+404	Osnabrück,Stadt	Kroatien	220	15	80	10	5	-	110
+404	Osnabrück,Stadt	Lettland	200	15	75	30	25	15	35
+404	Osnabrück,Stadt	Litauen	230	30	75	15	20	10	75
+404	Osnabrück,Stadt	Nordmazedonien	180	30	30	5	10	5	105
+404	Osnabrück,Stadt	Moldau, Republik	50	10	10	-	-	-	25
+404	Osnabrück,Stadt	Montenegro (ab 2006)	170	10	20	5	10	10	120
+404	Osnabrück,Stadt	Niederlande	255	15	35	10	5	10	175
+404	Osnabrück,Stadt	Österreich	120	5	15	10	10	5	80
+404	Osnabrück,Stadt	Polen	1585	90	395	295	230	70	505
+404	Osnabrück,Stadt	Portugal	1005	25	80	70	55	15	755
+404	Osnabrück,Stadt	Rumänien	860	110	385	180	90	35	60
+404	Osnabrück,Stadt	Russische Föderation	675	30	70	40	45	35	460
+404	Osnabrück,Stadt	Schweden	25	5	5	-	-	-	10
+404	Osnabrück,Stadt	Schweiz	40	5	5	5	-	-	25
+404	Osnabrück,Stadt	Serbien und Montenegro (nur 2004, 2005)	30	-	-	-	-	-	30
+404	Osnabrück,Stadt	Serbien (nur 2006, 2007)	10	-	-	-	-	-	10
+404	Osnabrück,Stadt	Serbien (ohne Kosovo ab 2008)	610	50	75	45	20	10	405
+404	Osnabrück,Stadt	Spanien	640	25	105	65	30	5	405
+404	Osnabrück,Stadt	Tschechische Republik	30	-	10	-	-	-	10
+404	Osnabrück,Stadt	Türkei	2650	30	130	35	50	50	2355
+404	Osnabrück,Stadt	Ukraine	560	15	70	25	35	15	400
+404	Osnabrück,Stadt	Ungarn	215	25	80	40	25	15	30
+404	Osnabrück,Stadt	Vereinigtes Königreich 1)	430	15	40	20	10	10	335
+404	Osnabrück,Stadt	Weißrußland	110	-	10	5	10	5	80
+404	Osnabrück,Stadt	Zypern	5	-	-	-	-	-	-
+404	Osnabrück,Stadt	übrige europäische Staaten	140	15	35	20	15	5	45
+404	Osnabrück,Stadt	Europa insgesamt	15770	1000	3055	1645	1085	585	8405
+404	Osnabrück,Stadt	Ghana	65	10	20	5	5	5	20
+404	Osnabrück,Stadt	Kamerun	30	5	10	5	5	-	10
+404	Osnabrück,Stadt	Marokko	95	15	40	10	-	-	30
+404	Osnabrück,Stadt	Tunesien	80	10	20	15	10	-	25
+404	Osnabrück,Stadt	übrige afrikanische Staaten	1330	170	670	240	40	35	170
+404	Osnabrück,Stadt	Afrika insgesamt	1600	205	760	275	60	45	255
+404	Osnabrück,Stadt	Brasilien	120	30	25	15	10	5	35
+404	Osnabrück,Stadt	Vereinigte Staaten	150	20	55	10	10	5	45
+404	Osnabrück,Stadt	übrige amerikanische Staaten	280	55	100	35	15	10	65
+404	Osnabrück,Stadt	Amerika insgesamt	545	105	180	60	35	20	145
+404	Osnabrück,Stadt	Afghanistan	305	30	205	35	25	5	10
+404	Osnabrück,Stadt	Armenien	20	-	-	-	-	-	10
+404	Osnabrück,Stadt	Aserbaidschan	25	-	5	5	-	-	15
+404	Osnabrück,Stadt	China	225	60	50	30	15	10	60
+404	Osnabrück,Stadt	Georgien	95	15	20	10	15	5	35
+404	Osnabrück,Stadt	Indien	120	15	45	20	10	5	25
+404	Osnabrück,Stadt	Irak	535	55	390	25	15	30	25
+404	Osnabrück,Stadt	Iran, Islamische Republik	175	35	95	10	10	5	25
+404	Osnabrück,Stadt	Japan	40	10	10	5	-	-	10
+404	Osnabrück,Stadt	Kasachstan	175	10	15	15	5	10	120
+404	Osnabrück,Stadt	Libanon	280	20	100	15	10	15	120
+404	Osnabrück,Stadt	Pakistan	395	35	150	75	75	10	45
+404	Osnabrück,Stadt	Philippinen	30	5	5	-	-	5	15
+404	Osnabrück,Stadt	Sri Lanka	80	-	5	10	15	5	45
+404	Osnabrück,Stadt	Syrien, Arabische Republik	3025	210	2230	480	35	15	60
+404	Osnabrück,Stadt	Thailand	100	10	15	-	-	5	70
+404	Osnabrück,Stadt	Vietnam	250	15	40	20	10	10	155
+404	Osnabrück,Stadt	übrige asiatische Staaten	395	60	110	30	30	20	145
+404	Osnabrück,Stadt	Asien insgesamt	6265	585	3490	780	270	150	990
+404	Osnabrück,Stadt	Australien und Ozeanien	15	5	5	5	-	-	5
+404	Osnabrück,Stadt	staatenlos	55	10	15	-	5	-	25
+404	Osnabrück,Stadt	ungeklärt und ohne Angabe 2)	215	20	120	25	10	5	45
+404	Osnabrück,Stadt	Ausländer insgesamt	24470	1925	7625	2790	1460	800	9870
+405	Wilhelmshaven,Stadt	Albanien	65	10	25	20	-	-	5
+405	Wilhelmshaven,Stadt	Belgien	15	-	-	-	-	5	5
+405	Wilhelmshaven,Stadt	Bosnien und Herzegowina	80	5	10	-	-	-	60
+405	Wilhelmshaven,Stadt	Bulgarien	235	40	105	55	20	5	10
+405	Wilhelmshaven,Stadt	Dänemark	10	-	-	-	-	-	10
+405	Wilhelmshaven,Stadt	Finnland	10	-	-	-	-	-	10
+405	Wilhelmshaven,Stadt	Frankreich	45	10	10	5	-	-	15
+405	Wilhelmshaven,Stadt	Griechenland	435	70	90	65	35	5	165
+405	Wilhelmshaven,Stadt	Italien	130	10	30	10	5	5	70
+405	Wilhelmshaven,Stadt	Kosovo (ab 2008)	150	-	20	15	5	5	105
+405	Wilhelmshaven,Stadt	Kroatien	165	40	40	5	-	5	80
+405	Wilhelmshaven,Stadt	Lettland	25	-	-	5	5	5	10
+405	Wilhelmshaven,Stadt	Litauen	15	-	-	-	-	-	10
+405	Wilhelmshaven,Stadt	Nordmazedonien	105	15	40	15	10	-	25
+405	Wilhelmshaven,Stadt	Moldau, Republik	30	10	20	5	-	-	-
+405	Wilhelmshaven,Stadt	Montenegro (ab 2006)	55	-	5	-	5	-	45
+405	Wilhelmshaven,Stadt	Niederlande	80	5	15	5	5	-	50
+405	Wilhelmshaven,Stadt	Österreich	55	5	-	5	5	5	40
+405	Wilhelmshaven,Stadt	Polen	645	65	175	115	80	35	175
+405	Wilhelmshaven,Stadt	Portugal	25	-	5	5	-	-	15
+405	Wilhelmshaven,Stadt	Rumänien	415	100	180	70	35	15	10
+405	Wilhelmshaven,Stadt	Russische Föderation	165	10	20	15	10	10	100
+405	Wilhelmshaven,Stadt	Schweden	5	-	-	-	-	-	5
+405	Wilhelmshaven,Stadt	Schweiz	15	-	-	-	-	-	10
+405	Wilhelmshaven,Stadt	Serbien und Montenegro (nur 2004, 2005)	5	-	-	-	-	-	5
+405	Wilhelmshaven,Stadt	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+405	Wilhelmshaven,Stadt	Serbien (ohne Kosovo ab 2008)	190	5	25	25	10	5	125
+405	Wilhelmshaven,Stadt	Spanien	85	15	20	10	5	-	35
+405	Wilhelmshaven,Stadt	Tschechische Republik	20	-	-	-	5	5	5
+405	Wilhelmshaven,Stadt	Türkei	480	10	15	10	5	10	435
+405	Wilhelmshaven,Stadt	Ukraine	55	5	15	5	5	-	20
+405	Wilhelmshaven,Stadt	Ungarn	75	5	15	10	15	10	15
+405	Wilhelmshaven,Stadt	Vereinigtes Königreich 1)	40	-	5	-	5	-	25
+405	Wilhelmshaven,Stadt	Weißrußland	10	-	-	5	-	-	5
+405	Wilhelmshaven,Stadt	Zypern	5	-	5	-	-	-	-
+405	Wilhelmshaven,Stadt	übrige europäische Staaten	35	-	5	10	5	-	15
+405	Wilhelmshaven,Stadt	Europa insgesamt	3980	440	910	500	280	140	1705
+405	Wilhelmshaven,Stadt	Ghana	20	-	5	-	5	-	10
+405	Wilhelmshaven,Stadt	Kamerun	70	-	25	35	5	-	5
+405	Wilhelmshaven,Stadt	Marokko	55	5	25	20	-	-	-
+405	Wilhelmshaven,Stadt	Tunesien	65	-	50	10	-	-	5
+405	Wilhelmshaven,Stadt	übrige afrikanische Staaten	285	20	100	95	15	10	40
+405	Wilhelmshaven,Stadt	Afrika insgesamt	490	30	200	165	25	15	60
+405	Wilhelmshaven,Stadt	Brasilien	30	15	-	-	-	-	10
+405	Wilhelmshaven,Stadt	Vereinigte Staaten	25	-	5	5	-	-	15
+405	Wilhelmshaven,Stadt	übrige amerikanische Staaten	60	10	15	5	5	5	20
+405	Wilhelmshaven,Stadt	Amerika insgesamt	115	25	25	10	10	10	40
+405	Wilhelmshaven,Stadt	Afghanistan	120	5	100	5	10	-	-
+405	Wilhelmshaven,Stadt	Armenien	30	-	-	-	-	-	25
+405	Wilhelmshaven,Stadt	Aserbaidschan	10	-	-	-	-	-	5
+405	Wilhelmshaven,Stadt	China	175	35	85	25	15	5	15
+405	Wilhelmshaven,Stadt	Georgien	15	-	5	5	-	-	-
+405	Wilhelmshaven,Stadt	Indien	20	-	10	-	5	-	5
+405	Wilhelmshaven,Stadt	Irak	640	25	485	40	30	30	30
+405	Wilhelmshaven,Stadt	Iran, Islamische Republik	55	5	30	5	5	-	10
+405	Wilhelmshaven,Stadt	Japan	-	-	-	-	-	-	-
+405	Wilhelmshaven,Stadt	Kasachstan	30	-	10	-	-	-	20
+405	Wilhelmshaven,Stadt	Libanon	85	5	15	10	5	5	55
+405	Wilhelmshaven,Stadt	Pakistan	20	-	5	-	5	-	10
+405	Wilhelmshaven,Stadt	Philippinen	15	-	-	-	-	-	10
+405	Wilhelmshaven,Stadt	Sri Lanka	5	-	-	-	-	-	5
+405	Wilhelmshaven,Stadt	Syrien, Arabische Republik	1925	140	1605	140	5	5	30
+405	Wilhelmshaven,Stadt	Thailand	30	-	-	-	-	5	20
+405	Wilhelmshaven,Stadt	Vietnam	145	5	10	5	10	10	105
+405	Wilhelmshaven,Stadt	übrige asiatische Staaten	115	10	40	25	10	5	25
+405	Wilhelmshaven,Stadt	Asien insgesamt	3430	230	2405	265	105	55	370
+405	Wilhelmshaven,Stadt	Australien und Ozeanien	5	-	-	-	-	-	-
+405	Wilhelmshaven,Stadt	staatenlos	20	-	5	-	-	-	10
+405	Wilhelmshaven,Stadt	ungeklärt und ohne Angabe 2)	370	10	295	30	5	-	30
+405	Wilhelmshaven,Stadt	Ausländer insgesamt	8410	735	3840	965	430	220	2220
+451	Ammerland	Albanien	70	10	45	10	-	-	5
+451	Ammerland	Belgien	10	-	-	-	-	-	10
+451	Ammerland	Bosnien und Herzegowina	25	5	10	5	-	-	10
+451	Ammerland	Bulgarien	170	30	55	30	25	10	15
+451	Ammerland	Dänemark	10	-	-	-	-	-	5
+451	Ammerland	Finnland	5	-	-	-	-	-	5
+451	Ammerland	Frankreich	30	-	5	-	-	-	25
+451	Ammerland	Griechenland	100	5	25	5	5	-	60
+451	Ammerland	Italien	145	15	25	10	10	-	85
+451	Ammerland	Kosovo (ab 2008)	115	5	25	5	5	-	75
+451	Ammerland	Kroatien	80	10	45	5	-	-	20
+451	Ammerland	Lettland	40	5	10	5	10	5	5
+451	Ammerland	Litauen	60	5	10	5	5	10	25
+451	Ammerland	Nordmazedonien	40	5	15	5	-	-	15
+451	Ammerland	Moldau, Republik	20	5	10	-	-	-	-
+451	Ammerland	Montenegro (ab 2006)	45	5	10	5	10	5	10
+451	Ammerland	Niederlande	300	15	25	5	25	15	220
+451	Ammerland	Österreich	55	-	-	-	5	5	40
+451	Ammerland	Polen	1570	125	420	280	360	110	275
+451	Ammerland	Portugal	30	5	10	-	-	-	15
+451	Ammerland	Rumänien	690	185	280	95	55	25	50
+451	Ammerland	Russische Föderation	220	5	20	25	15	10	145
+451	Ammerland	Schweden	10	-	-	-	-	-	10
+451	Ammerland	Schweiz	20	-	-	-	-	5	15
+451	Ammerland	Serbien und Montenegro (nur 2004, 2005)	-	-	-	-	-	-	-
+451	Ammerland	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+451	Ammerland	Serbien (ohne Kosovo ab 2008)	150	10	20	15	10	10	90
+451	Ammerland	Spanien	55	-	20	15	5	-	15
+451	Ammerland	Tschechische Republik	15	-	5	5	-	-	5
+451	Ammerland	Türkei	500	15	30	5	5	5	435
+451	Ammerland	Ukraine	65	10	20	10	-	-	20
+451	Ammerland	Ungarn	40	5	15	10	5	-	5
+451	Ammerland	Vereinigtes Königreich 1)	55	5	5	-	-	-	45
+451	Ammerland	Weißrußland	35	-	10	5	5	-	15
+451	Ammerland	Zypern	-	-	-	-	-	-	-
+451	Ammerland	übrige europäische Staaten	45	5	15	10	5	-	15
+451	Ammerland	Europa insgesamt	4825	495	1180	575	565	215	1790
+451	Ammerland	Ghana	10	-	-	-	5	-	5
+451	Ammerland	Kamerun	15	-	-	-	-	-	10
+451	Ammerland	Marokko	15	5	5	-	-	-	5
+451	Ammerland	Tunesien	5	-	-	-	-	-	5
+451	Ammerland	übrige afrikanische Staaten	200	35	85	50	10	5	15
+451	Ammerland	Afrika insgesamt	240	40	95	55	10	10	30
+451	Ammerland	Brasilien	20	5	-	-	5	-	10
+451	Ammerland	Vereinigte Staaten	50	5	5	-	5	-	40
+451	Ammerland	übrige amerikanische Staaten	50	10	10	-	5	-	25
+451	Ammerland	Amerika insgesamt	120	15	15	5	10	5	70
+451	Ammerland	Afghanistan	510	15	455	20	10	5	-
+451	Ammerland	Armenien	40	-	10	5	-	-	20
+451	Ammerland	Aserbaidschan	30	-	-	-	-	-	20
+451	Ammerland	China	30	-	10	5	-	-	10
+451	Ammerland	Georgien	15	5	5	5	-	-	-
+451	Ammerland	Indien	25	5	-	-	-	-	15
+451	Ammerland	Irak	595	45	455	25	10	20	40
+451	Ammerland	Iran, Islamische Republik	65	5	40	5	-	-	10
+451	Ammerland	Japan	5	-	-	-	-	-	5
+451	Ammerland	Kasachstan	60	5	5	5	-	-	45
+451	Ammerland	Libanon	70	5	30	5	-	-	30
+451	Ammerland	Pakistan	40	5	15	10	5	-	10
+451	Ammerland	Philippinen	20	-	5	-	-	-	10
+451	Ammerland	Sri Lanka	5	-	-	-	-	-	5
+451	Ammerland	Syrien, Arabische Republik	1060	90	745	130	25	10	60
+451	Ammerland	Thailand	35	5	-	-	5	5	20
+451	Ammerland	Vietnam	70	5	5	5	-	5	55
+451	Ammerland	übrige asiatische Staaten	115	20	35	15	5	-	40
+451	Ammerland	Asien insgesamt	2785	210	1820	235	70	50	400
+451	Ammerland	Australien und Ozeanien	10	-	5	-	5	-	-
+451	Ammerland	staatenlos	25	-	10	-	-	-	15
+451	Ammerland	ungeklärt und ohne Angabe 2)	70	-	15	-	-	-	50
+451	Ammerland	Ausländer insgesamt	8075	765	3135	870	660	280	2365
+452	Aurich	Albanien	160	25	85	30	5	-	15
+452	Aurich	Belgien	25	-	-	-	-	-	25
+452	Aurich	Bosnien und Herzegowina	80	5	20	5	5	-	50
+452	Aurich	Bulgarien	175	25	70	25	30	15	10
+452	Aurich	Dänemark	15	-	5	5	-	-	5
+452	Aurich	Finnland	5	-	-	-	-	-	5
+452	Aurich	Frankreich	45	-	5	5	-	-	30
+452	Aurich	Griechenland	160	30	20	25	15	5	70
+452	Aurich	Italien	350	35	60	55	25	15	160
+452	Aurich	Kosovo (ab 2008)	365	20	60	35	10	35	205
+452	Aurich	Kroatien	195	25	105	5	5	-	55
+452	Aurich	Lettland	75	10	35	15	5	5	5
+452	Aurich	Litauen	55	5	10	10	5	5	20
+452	Aurich	Nordmazedonien	90	5	30	20	10	5	25
+452	Aurich	Moldau, Republik	10	-	5	-	-	-	-
+452	Aurich	Montenegro (ab 2006)	60	5	10	10	5	-	30
+452	Aurich	Niederlande	750	10	50	30	35	45	580
+452	Aurich	Österreich	115	5	20	5	5	5	80
+452	Aurich	Polen	1655	190	515	345	265	75	260
+452	Aurich	Portugal	170	5	45	85	10	-	25
+452	Aurich	Rumänien	955	185	485	165	55	30	40
+452	Aurich	Russische Föderation	270	5	35	20	20	25	160
+452	Aurich	Schweden	5	-	-	-	-	-	5
+452	Aurich	Schweiz	50	10	15	5	-	-	20
+452	Aurich	Serbien und Montenegro (nur 2004, 2005)	15	-	-	-	-	-	15
+452	Aurich	Serbien (nur 2006, 2007)	15	-	-	-	-	-	10
+452	Aurich	Serbien (ohne Kosovo ab 2008)	400	15	45	35	15	20	275
+452	Aurich	Spanien	55	5	15	10	-	5	20
+452	Aurich	Tschechische Republik	25	-	5	10	-	-	5
+452	Aurich	Türkei	410	25	60	35	10	15	270
+452	Aurich	Ukraine	70	5	15	10	5	5	30
+452	Aurich	Ungarn	105	25	25	15	15	10	15
+452	Aurich	Vereinigtes Königreich 1)	95	5	20	5	5	5	60
+452	Aurich	Weißrußland	20	-	5	-	-	5	10
+452	Aurich	Zypern	-	-	-	-	-	-	-
+452	Aurich	übrige europäische Staaten	165	15	50	30	15	10	45
+452	Aurich	Europa insgesamt	7215	690	1925	1055	575	330	2635
+452	Aurich	Ghana	10	-	-	-	-	-	5
+452	Aurich	Kamerun	10	5	5	-	-	-	-
+452	Aurich	Marokko	30	-	15	5	-	-	5
+452	Aurich	Tunesien	15	-	5	5	-	5	5
+452	Aurich	übrige afrikanische Staaten	780	80	500	155	5	5	40
+452	Aurich	Afrika insgesamt	850	85	520	165	10	10	60
+452	Aurich	Brasilien	40	5	10	5	5	-	15
+452	Aurich	Vereinigte Staaten	60	5	5	10	-	5	35
+452	Aurich	übrige amerikanische Staaten	70	5	15	10	10	-	35
+452	Aurich	Amerika insgesamt	170	15	30	20	15	5	80
+452	Aurich	Afghanistan	255	20	180	20	20	10	5
+452	Aurich	Armenien	45	-	15	5	5	-	20
+452	Aurich	Aserbaidschan	20	5	-	-	-	-	10
+452	Aurich	China	15	-	-	-	5	-	5
+452	Aurich	Georgien	25	-	5	5	-	5	10
+452	Aurich	Indien	25	-	5	5	5	-	10
+452	Aurich	Irak	275	15	220	10	5	10	20
+452	Aurich	Iran, Islamische Republik	100	25	45	10	5	-	15
+452	Aurich	Japan	5	-	-	-	-	-	5
+452	Aurich	Kasachstan	30	-	-	-	-	-	25
+452	Aurich	Libanon	105	-	40	15	-	-	45
+452	Aurich	Pakistan	50	10	25	10	5	-	5
+452	Aurich	Philippinen	20	-	5	5	-	-	10
+452	Aurich	Sri Lanka	5	-	-	-	-	-	5
+452	Aurich	Syrien, Arabische Republik	1690	135	1200	280	20	10	40
+452	Aurich	Thailand	50	10	10	5	-	-	25
+452	Aurich	Vietnam	395	10	35	10	15	15	310
+452	Aurich	übrige asiatische Staaten	70	20	20	5	5	5	15
+452	Aurich	Asien insgesamt	3190	255	1810	390	90	60	585
+452	Aurich	Australien und Ozeanien	5	-	-	-	-	-	-
+452	Aurich	staatenlos	35	-	15	-	-	-	20
+452	Aurich	ungeklärt und ohne Angabe 2)	50	5	20	10	-	-	20
+452	Aurich	Ausländer insgesamt	11515	1055	4320	1640	685	410	3400
+453	Cloppenburg	Albanien	70	15	30	20	-	-	5
+453	Cloppenburg	Belgien	15	-	-	-	-	-	15
+453	Cloppenburg	Bosnien und Herzegowina	80	5	10	-	10	5	50
+453	Cloppenburg	Bulgarien	335	50	155	70	35	10	15
+453	Cloppenburg	Dänemark	30	-	-	-	-	-	25
+453	Cloppenburg	Finnland	5	-	-	-	-	-	5
+453	Cloppenburg	Frankreich	35	5	5	5	-	-	20
+453	Cloppenburg	Griechenland	115	10	15	5	5	5	75
+453	Cloppenburg	Italien	240	15	35	35	15	5	135
+453	Cloppenburg	Kosovo (ab 2008)	230	5	40	15	5	15	150
+453	Cloppenburg	Kroatien	75	5	20	10	-	-	45
+453	Cloppenburg	Lettland	345	35	80	80	75	30	40
+453	Cloppenburg	Litauen	430	35	130	105	70	25	60
+453	Cloppenburg	Nordmazedonien	45	5	10	5	-	-	20
+453	Cloppenburg	Moldau, Republik	65	25	30	5	-	-	5
+453	Cloppenburg	Montenegro (ab 2006)	115	5	25	10	5	5	70
+453	Cloppenburg	Niederlande	445	5	35	20	15	35	335
+453	Cloppenburg	Österreich	40	-	5	5	-	-	30
+453	Cloppenburg	Polen	3435	265	1005	780	490	175	715
+453	Cloppenburg	Portugal	50	5	10	10	5	5	25
+453	Cloppenburg	Rumänien	4670	805	2105	725	465	320	245
+453	Cloppenburg	Russische Föderation	820	25	80	50	50	35	580
+453	Cloppenburg	Schweden	45	15	10	5	-	-	10
+453	Cloppenburg	Schweiz	25	-	10	5	-	-	10
+453	Cloppenburg	Serbien und Montenegro (nur 2004, 2005)	-	-	-	-	-	-	-
+453	Cloppenburg	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+453	Cloppenburg	Serbien (ohne Kosovo ab 2008)	265	5	30	20	15	10	185
+453	Cloppenburg	Spanien	75	10	15	25	5	-	20
+453	Cloppenburg	Tschechische Republik	15	-	10	-	-	-	5
+453	Cloppenburg	Türkei	755	10	35	20	15	20	650
+453	Cloppenburg	Ukraine	275	70	80	25	10	10	85
+453	Cloppenburg	Ungarn	1075	115	340	190	185	70	175
+453	Cloppenburg	Vereinigtes Königreich 1)	45	-	-	-	-	-	40
+453	Cloppenburg	Weißrußland	50	10	10	5	5	-	20
+453	Cloppenburg	Zypern	-	-	-	-	-	-	-
+453	Cloppenburg	übrige europäische Staaten	100	5	30	15	15	5	30
+453	Cloppenburg	Europa insgesamt	14410	1565	4395	2260	1510	790	3885
+453	Cloppenburg	Ghana	-	-	-	-	-	-	-
+453	Cloppenburg	Kamerun	15	-	-	-	-	5	5
+453	Cloppenburg	Marokko	15	5	5	-	-	5	-
+453	Cloppenburg	Tunesien	10	-	10	-	-	-	-
+453	Cloppenburg	übrige afrikanische Staaten	295	30	145	45	15	10	45
+453	Cloppenburg	Afrika insgesamt	335	30	160	50	20	20	55
+453	Cloppenburg	Brasilien	25	5	5	-	-	-	10
+453	Cloppenburg	Vereinigte Staaten	30	-	5	-	-	-	20
+453	Cloppenburg	übrige amerikanische Staaten	35	5	10	5	-	-	15
+453	Cloppenburg	Amerika insgesamt	90	15	20	10	5	5	40
+453	Cloppenburg	Afghanistan	570	15	530	10	5	10	-
+453	Cloppenburg	Armenien	15	-	-	-	-	-	10
+453	Cloppenburg	Aserbaidschan	10	-	-	-	-	-	5
+453	Cloppenburg	China	25	-	-	-	5	5	10
+453	Cloppenburg	Georgien	25	-	10	5	5	5	5
+453	Cloppenburg	Indien	55	5	15	10	10	-	15
+453	Cloppenburg	Irak	1095	60	695	55	50	110	120
+453	Cloppenburg	Iran, Islamische Republik	55	10	25	5	-	-	10
+453	Cloppenburg	Japan	5	-	-	-	-	-	5
+453	Cloppenburg	Kasachstan	225	5	15	5	5	5	190
+453	Cloppenburg	Libanon	55	-	30	5	-	-	20
+453	Cloppenburg	Pakistan	40	-	10	10	-	-	10
+453	Cloppenburg	Philippinen	20	-	5	-	-	-	10
+453	Cloppenburg	Sri Lanka	5	-	-	-	-	-	5
+453	Cloppenburg	Syrien, Arabische Republik	1415	100	1020	120	40	10	120
+453	Cloppenburg	Thailand	30	-	5	5	5	-	15
+453	Cloppenburg	Vietnam	240	5	15	10	5	10	195
+453	Cloppenburg	übrige asiatische Staaten	100	20	15	5	10	5	50
+453	Cloppenburg	Asien insgesamt	3980	230	2390	250	140	170	800
+453	Cloppenburg	Australien und Ozeanien	10	-	-	-	5	-	5
+453	Cloppenburg	staatenlos	25	-	10	-	-	-	15
+453	Cloppenburg	ungeklärt und ohne Angabe 2)	65	5	25	5	5	5	20
+453	Cloppenburg	Ausländer insgesamt	18915	1845	7000	2580	1685	985	4820
+454	Emsland	Albanien	240	30	155	45	5	-	5
+454	Emsland	Belgien	50	5	15	5	5	-	25
+454	Emsland	Bosnien und Herzegowina	155	5	25	25	20	10	70
+454	Emsland	Bulgarien	1485	335	730	210	110	35	60
+454	Emsland	Dänemark	15	-	-	-	-	-	15
+454	Emsland	Finnland	45	15	15	-	-	-	15
+454	Emsland	Frankreich	70	5	10	5	5	5	40
+454	Emsland	Griechenland	545	65	115	70	65	25	200
+454	Emsland	Italien	480	55	125	55	35	15	195
+454	Emsland	Kosovo (ab 2008)	690	25	90	50	25	25	480
+454	Emsland	Kroatien	650	140	210	55	10	10	220
+454	Emsland	Lettland	620	105	185	125	120	50	30
+454	Emsland	Litauen	520	75	175	85	80	30	80
+454	Emsland	Nordmazedonien	160	15	80	15	10	10	30
+454	Emsland	Moldau, Republik	105	60	30	10	-	-	10
+454	Emsland	Montenegro (ab 2006)	90	5	10	20	5	-	45
+454	Emsland	Niederlande	6020	175	630	395	450	660	3710
+454	Emsland	Österreich	130	5	20	5	5	10	85
+454	Emsland	Polen	7445	1080	2305	1230	940	385	1500
+454	Emsland	Portugal	175	15	20	35	15	5	90
+454	Emsland	Rumänien	6065	1800	2415	775	530	260	290
+454	Emsland	Russische Föderation	790	20	65	100	50	25	525
+454	Emsland	Schweden	30	-	5	5	-	-	20
+454	Emsland	Schweiz	45	5	5	5	5	5	20
+454	Emsland	Serbien und Montenegro (nur 2004, 2005)	25	-	-	-	-	-	20
+454	Emsland	Serbien (nur 2006, 2007)	5	-	-	-	-	-	5
+454	Emsland	Serbien (ohne Kosovo ab 2008)	630	25	40	50	30	10	470
+454	Emsland	Spanien	170	10	45	55	25	-	35
+454	Emsland	Tschechische Republik	65	10	15	10	10	5	15
+454	Emsland	Türkei	870	25	40	25	25	20	740
+454	Emsland	Ukraine	220	30	60	35	10	5	75
+454	Emsland	Ungarn	1510	245	485	270	225	65	225
+454	Emsland	Vereinigtes Königreich 1)	145	20	15	15	10	5	75
+454	Emsland	Weißrußland	60	-	15	5	5	-	30
+454	Emsland	Zypern	-	-	-	-	-	-	-
+454	Emsland	übrige europäische Staaten	305	45	130	35	20	10	55
+454	Emsland	Europa insgesamt	30635	4470	8285	3825	2865	1680	9510
+454	Emsland	Ghana	20	-	10	5	5	-	-
+454	Emsland	Kamerun	10	-	-	5	-	-	5
+454	Emsland	Marokko	70	5	25	15	5	5	10
+454	Emsland	Tunesien	40	10	15	10	-	-	5
+454	Emsland	übrige afrikanische Staaten	810	60	490	145	35	20	60
+454	Emsland	Afrika insgesamt	950	75	545	180	40	25	85
+454	Emsland	Brasilien	70	10	20	10	5	-	25
+454	Emsland	Vereinigte Staaten	85	10	15	10	5	-	45
+454	Emsland	übrige amerikanische Staaten	220	50	75	30	15	10	50
+454	Emsland	Amerika insgesamt	375	70	110	50	20	10	115
+454	Emsland	Afghanistan	1045	55	920	20	30	5	15
+454	Emsland	Armenien	40	5	10	5	-	-	20
+454	Emsland	Aserbaidschan	45	5	10	5	-	-	20
+454	Emsland	China	70	5	20	10	5	5	30
+454	Emsland	Georgien	30	5	5	-	-	-	15
+454	Emsland	Indien	150	30	30	20	15	10	45
+454	Emsland	Irak	1020	75	820	25	20	30	55
+454	Emsland	Iran, Islamische Republik	295	30	190	25	5	15	25
+454	Emsland	Japan	10	-	5	-	-	-	5
+454	Emsland	Kasachstan	225	5	15	10	5	5	185
+454	Emsland	Libanon	155	5	25	15	5	-	105
+454	Emsland	Pakistan	105	10	50	15	5	5	15
+454	Emsland	Philippinen	65	5	15	15	10	-	20
+454	Emsland	Sri Lanka	30	-	5	-	-	-	20
+454	Emsland	Syrien, Arabische Republik	2750	190	2180	270	35	5	70
+454	Emsland	Thailand	80	5	15	-	5	5	45
+454	Emsland	Vietnam	290	5	25	10	5	10	240
+454	Emsland	übrige asiatische Staaten	210	20	60	15	15	5	90
+454	Emsland	Asien insgesamt	6615	460	4405	460	170	110	1010
+454	Emsland	Australien und Ozeanien	15	-	-	-	-	5	5
+454	Emsland	staatenlos	70	-	30	20	5	5	15
+454	Emsland	ungeklärt und ohne Angabe 2)	165	10	65	15	5	-	70
+454	Emsland	Ausländer insgesamt	38825	5085	13440	4545	3100	1840	10810
+455	Friesland	Albanien	105	5	60	35	5	-	-
+455	Friesland	Belgien	5	-	-	-	-	-	5
+455	Friesland	Bosnien und Herzegowina	45	-	5	5	-	5	30
+455	Friesland	Bulgarien	15	5	-	5	5	-	-
+455	Friesland	Dänemark	10	-	-	-	-	-	5
+455	Friesland	Finnland	10	-	-	-	-	-	10
+455	Friesland	Frankreich	30	-	5	-	-	-	25
+455	Friesland	Griechenland	125	10	10	5	10	-	90
+455	Friesland	Italien	175	10	25	5	5	5	125
+455	Friesland	Kosovo (ab 2008)	140	-	45	15	5	5	65
+455	Friesland	Kroatien	70	5	20	5	-	-	35
+455	Friesland	Lettland	20	5	5	5	-	-	10
+455	Friesland	Litauen	35	10	-	-	5	-	10
+455	Friesland	Nordmazedonien	70	-	30	15	5	-	15
+455	Friesland	Moldau, Republik	-	-	-	-	-	-	-
+455	Friesland	Montenegro (ab 2006)	30	-	5	15	-	-	10
+455	Friesland	Niederlande	220	-	5	5	5	5	195
+455	Friesland	Österreich	55	5	-	5	-	5	40
+455	Friesland	Polen	450	40	115	75	55	25	135
+455	Friesland	Portugal	15	5	-	-	-	-	10
+455	Friesland	Rumänien	215	35	95	35	25	15	10
+455	Friesland	Russische Föderation	130	5	30	10	10	-	75
+455	Friesland	Schweden	10	-	-	-	-	-	5
+455	Friesland	Schweiz	15	-	-	-	5	-	10
+455	Friesland	Serbien und Montenegro (nur 2004, 2005)	10	-	-	-	-	-	10
+455	Friesland	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+455	Friesland	Serbien (ohne Kosovo ab 2008)	185	-	30	20	15	10	110
+455	Friesland	Spanien	30	-	5	5	-	-	15
+455	Friesland	Tschechische Republik	5	-	-	-	-	-	5
+455	Friesland	Türkei	215	15	5	10	10	5	175
+455	Friesland	Ukraine	30	-	5	5	-	-	20
+455	Friesland	Ungarn	25	5	10	5	-	-	5
+455	Friesland	Vereinigtes Königreich 1)	65	-	5	-	-	5	55
+455	Friesland	Weißrußland	15	-	5	-	-	-	5
+455	Friesland	Zypern	-	-	-	-	-	-	-
+455	Friesland	übrige europäische Staaten	40	-	5	-	5	-	30
+455	Friesland	Europa insgesamt	2615	165	540	295	170	90	1355
+455	Friesland	Ghana	-	-	-	-	-	-	-
+455	Friesland	Kamerun	5	-	-	-	-	-	-
+455	Friesland	Marokko	5	-	5	-	-	-	-
+455	Friesland	Tunesien	15	-	5	5	-	-	5
+455	Friesland	übrige afrikanische Staaten	140	15	60	30	5	-	25
+455	Friesland	Afrika insgesamt	165	20	70	35	5	5	30
+455	Friesland	Brasilien	20	5	5	-	-	-	5
+455	Friesland	Vereinigte Staaten	50	5	5	-	-	-	40
+455	Friesland	übrige amerikanische Staaten	40	-	10	-	5	-	20
+455	Friesland	Amerika insgesamt	105	10	20	5	10	-	65
+455	Friesland	Afghanistan	375	10	305	40	15	5	-
+455	Friesland	Armenien	15	-	-	-	-	-	10
+455	Friesland	Aserbaidschan	10	-	-	-	-	-	5
+455	Friesland	China	20	-	-	5	-	-	15
+455	Friesland	Georgien	5	-	5	-	-	-	-
+455	Friesland	Indien	20	-	10	5	-	-	5
+455	Friesland	Irak	175	5	145	5	-	5	10
+455	Friesland	Iran, Islamische Republik	75	-	30	15	15	5	10
+455	Friesland	Japan	-	-	-	-	-	-	-
+455	Friesland	Kasachstan	30	-	-	-	-	-	25
+455	Friesland	Libanon	140	5	35	10	5	5	80
+455	Friesland	Pakistan	25	-	15	5	-	-	-
+455	Friesland	Philippinen	15	-	5	-	-	-	10
+455	Friesland	Sri Lanka	5	-	-	-	-	-	5
+455	Friesland	Syrien, Arabische Republik	800	50	670	45	5	5	25
+455	Friesland	Thailand	35	-	5	-	5	-	30
+455	Friesland	Vietnam	30	5	-	5	-	-	20
+455	Friesland	übrige asiatische Staaten	75	5	30	20	5	5	10
+455	Friesland	Asien insgesamt	1850	85	1250	155	55	35	270
+455	Friesland	Australien und Ozeanien	5	-	-	-	-	-	-
+455	Friesland	staatenlos	5	-	-	-	-	-	-
+455	Friesland	ungeklärt und ohne Angabe 2)	80	5	15	10	10	-	45
+455	Friesland	Ausländer insgesamt	4830	280	1895	500	255	130	1765
+456	Grafschaft Bentheim	Albanien	120	10	80	20	5	-	5
+456	Grafschaft Bentheim	Belgien	35	-	5	5	5	5	20
+456	Grafschaft Bentheim	Bosnien und Herzegowina	50	-	15	-	-	-	30
+456	Grafschaft Bentheim	Bulgarien	80	5	30	10	20	5	15
+456	Grafschaft Bentheim	Dänemark	15	5	-	-	-	-	10
+456	Grafschaft Bentheim	Finnland	10	-	-	-	-	5	5
+456	Grafschaft Bentheim	Frankreich	40	-	5	5	-	-	35
+456	Grafschaft Bentheim	Griechenland	75	5	25	15	10	-	25
+456	Grafschaft Bentheim	Italien	255	5	65	25	-	5	155
+456	Grafschaft Bentheim	Kosovo (ab 2008)	235	5	35	30	5	10	155
+456	Grafschaft Bentheim	Kroatien	85	5	30	10	-	-	35
+456	Grafschaft Bentheim	Lettland	650	60	170	110	175	50	85
+456	Grafschaft Bentheim	Litauen	110	20	40	20	10	5	20
+456	Grafschaft Bentheim	Nordmazedonien	45	-	25	-	-	-	15
+456	Grafschaft Bentheim	Moldau, Republik	45	20	20	-	-	-	5
+456	Grafschaft Bentheim	Montenegro (ab 2006)	75	5	5	5	10	5	50
+456	Grafschaft Bentheim	Niederlande	9900	255	1005	635	605	730	6670
+456	Grafschaft Bentheim	Österreich	75	-	5	-	5	-	65
+456	Grafschaft Bentheim	Polen	2515	205	760	575	485	130	355
+456	Grafschaft Bentheim	Portugal	555	5	20	15	15	5	495
+456	Grafschaft Bentheim	Rumänien	625	80	355	75	45	35	40
+456	Grafschaft Bentheim	Russische Föderation	360	15	45	60	15	15	215
+456	Grafschaft Bentheim	Schweden	30	-	5	-	-	-	20
+456	Grafschaft Bentheim	Schweiz	20	-	-	-	-	-	15
+456	Grafschaft Bentheim	Serbien und Montenegro (nur 2004, 2005)	15	-	5	-	-	-	5
+456	Grafschaft Bentheim	Serbien (nur 2006, 2007)	5	-	-	-	-	-	5
+456	Grafschaft Bentheim	Serbien (ohne Kosovo ab 2008)	370	15	55	30	30	10	225
+456	Grafschaft Bentheim	Spanien	80	5	15	25	10	-	25
+456	Grafschaft Bentheim	Tschechische Republik	20	5	-	-	-	-	10
+456	Grafschaft Bentheim	Türkei	1230	15	45	20	10	15	1125
+456	Grafschaft Bentheim	Ukraine	100	5	25	20	10	5	35
+456	Grafschaft Bentheim	Ungarn	235	15	110	45	25	10	35
+456	Grafschaft Bentheim	Vereinigtes Königreich 1)	75	-	10	5	10	5	50
+456	Grafschaft Bentheim	Weißrußland	20	-	10	5	-	-	5
+456	Grafschaft Bentheim	Zypern	-	-	-	-	-	-	-
+456	Grafschaft Bentheim	übrige europäische Staaten	75	10	15	10	5	5	35
+456	Grafschaft Bentheim	Europa insgesamt	18240	775	3030	1765	1510	1065	10095
+456	Grafschaft Bentheim	Ghana	5	-	-	-	-	-	-
+456	Grafschaft Bentheim	Kamerun	-	-	-	-	-	-	-
+456	Grafschaft Bentheim	Marokko	10	-	5	-	-	-	-
+456	Grafschaft Bentheim	Tunesien	10	-	5	-	-	-	5
+456	Grafschaft Bentheim	übrige afrikanische Staaten	305	55	145	50	5	10	35
+456	Grafschaft Bentheim	Afrika insgesamt	335	55	160	50	10	10	45
+456	Grafschaft Bentheim	Brasilien	45	5	10	5	5	5	20
+456	Grafschaft Bentheim	Vereinigte Staaten	50	10	10	5	5	-	20
+456	Grafschaft Bentheim	übrige amerikanische Staaten	90	5	25	10	10	5	35
+456	Grafschaft Bentheim	Amerika insgesamt	185	20	45	20	25	10	75
+456	Grafschaft Bentheim	Afghanistan	315	25	245	10	20	10	5
+456	Grafschaft Bentheim	Armenien	30	-	5	-	5	-	20
+456	Grafschaft Bentheim	Aserbaidschan	65	5	15	10	10	-	25
+456	Grafschaft Bentheim	China	60	15	10	5	5	5	25
+456	Grafschaft Bentheim	Georgien	20	10	5	-	-	-	-
+456	Grafschaft Bentheim	Indien	35	10	10	-	-	-	10
+456	Grafschaft Bentheim	Irak	330	35	235	10	10	15	25
+456	Grafschaft Bentheim	Iran, Islamische Republik	125	60	40	15	5	-	5
+456	Grafschaft Bentheim	Japan	5	-	-	-	-	-	-
+456	Grafschaft Bentheim	Kasachstan	85	5	5	5	-	5	70
+456	Grafschaft Bentheim	Libanon	140	10	40	10	-	5	75
+456	Grafschaft Bentheim	Pakistan	65	-	45	5	5	-	5
+456	Grafschaft Bentheim	Philippinen	10	-	-	-	-	-	5
+456	Grafschaft Bentheim	Sri Lanka	10	-	-	-	-	-	10
+456	Grafschaft Bentheim	Syrien, Arabische Republik	1130	115	835	125	15	5	35
+456	Grafschaft Bentheim	Thailand	50	5	5	5	5	-	30
+456	Grafschaft Bentheim	Vietnam	90	5	15	5	5	5	55
+456	Grafschaft Bentheim	übrige asiatische Staaten	100	10	25	15	5	-	40
+456	Grafschaft Bentheim	Asien insgesamt	2660	315	1535	225	90	50	445
+456	Grafschaft Bentheim	Australien und Ozeanien	5	-	-	-	-	-	5
+456	Grafschaft Bentheim	staatenlos	55	15	25	5	5	-	10
+456	Grafschaft Bentheim	ungeklärt und ohne Angabe 2)	65	-	20	10	5	5	25
+456	Grafschaft Bentheim	Ausländer insgesamt	21550	1185	4810	2075	1645	1145	10690
+457	Leer	Albanien	100	10	55	25	-	-	15
+457	Leer	Belgien	35	-	15	5	-	-	10
+457	Leer	Bosnien und Herzegowina	80	15	15	5	5	-	45
+457	Leer	Bulgarien	365	60	150	85	25	20	20
+457	Leer	Dänemark	20	-	5	-	-	-	15
+457	Leer	Finnland	10	-	-	-	-	-	10
+457	Leer	Frankreich	30	-	5	5	-	-	15
+457	Leer	Griechenland	95	10	10	5	5	5	55
+457	Leer	Italien	230	20	50	15	15	10	120
+457	Leer	Kosovo (ab 2008)	230	10	65	20	10	15	110
+457	Leer	Kroatien	360	115	110	35	5	10	85
+457	Leer	Lettland	50	10	15	5	10	-	5
+457	Leer	Litauen	110	30	40	15	10	5	10
+457	Leer	Nordmazedonien	55	5	20	10	5	-	10
+457	Leer	Moldau, Republik	35	20	5	5	-	5	-
+457	Leer	Montenegro (ab 2006)	35	-	5	5	-	5	20
+457	Leer	Niederlande	3110	90	345	235	265	305	1880
+457	Leer	Österreich	90	-	10	10	5	5	65
+457	Leer	Polen	1140	80	285	215	185	55	315
+457	Leer	Portugal	35	-	5	5	5	-	25
+457	Leer	Rumänien	1395	295	600	270	120	30	75
+457	Leer	Russische Föderation	330	5	55	40	25	10	195
+457	Leer	Schweden	10	-	-	-	-	-	5
+457	Leer	Schweiz	35	-	5	-	-	5	25
+457	Leer	Serbien und Montenegro (nur 2004, 2005)	45	-	-	5	-	-	35
+457	Leer	Serbien (nur 2006, 2007)	80	-	-	-	5	5	70
+457	Leer	Serbien (ohne Kosovo ab 2008)	220	5	30	20	15	10	145
+457	Leer	Spanien	45	5	10	10	5	5	15
+457	Leer	Tschechische Republik	20	-	5	5	-	-	5
+457	Leer	Türkei	475	25	60	25	20	10	340
+457	Leer	Ukraine	85	5	10	15	10	5	35
+457	Leer	Ungarn	105	20	25	15	10	5	25
+457	Leer	Vereinigtes Königreich 1)	90	5	15	10	5	-	60
+457	Leer	Weißrußland	20	-	-	-	5	-	15
+457	Leer	Zypern	5	-	5	-	-	-	-
+457	Leer	übrige europäische Staaten	110	10	35	10	10	10	35
+457	Leer	Europa insgesamt	9295	860	2060	1125	780	555	3920
+457	Leer	Ghana	20	-	5	-	-	-	10
+457	Leer	Kamerun	10	5	-	-	-	-	-
+457	Leer	Marokko	25	5	15	5	-	-	5
+457	Leer	Tunesien	5	-	-	-	-	-	-
+457	Leer	übrige afrikanische Staaten	775	105	440	120	35	15	55
+457	Leer	Afrika insgesamt	835	115	460	125	40	20	70
+457	Leer	Brasilien	40	-	5	5	5	5	10
+457	Leer	Vereinigte Staaten	50	5	20	5	-	5	20
+457	Leer	übrige amerikanische Staaten	70	5	25	10	10	5	20
+457	Leer	Amerika insgesamt	160	15	45	20	15	15	50
+457	Leer	Afghanistan	475	25	380	40	10	15	5
+457	Leer	Armenien	10	-	5	-	-	-	-
+457	Leer	Aserbaidschan	15	-	-	-	-	-	10
+457	Leer	China	45	-	15	5	5	5	15
+457	Leer	Georgien	25	5	10	5	-	-	-
+457	Leer	Indien	50	5	10	5	5	5	20
+457	Leer	Irak	435	50	305	15	10	25	35
+457	Leer	Iran, Islamische Republik	80	20	30	15	5	5	10
+457	Leer	Japan	5	5	-	-	-	-	5
+457	Leer	Kasachstan	40	-	5	-	-	-	35
+457	Leer	Libanon	115	-	30	10	5	-	65
+457	Leer	Pakistan	45	5	15	5	5	-	15
+457	Leer	Philippinen	60	5	10	5	5	5	35
+457	Leer	Sri Lanka	10	-	-	-	-	-	10
+457	Leer	Syrien, Arabische Republik	1495	115	1075	180	40	20	65
+457	Leer	Thailand	40	-	10	5	-	5	15
+457	Leer	Vietnam	85	5	10	10	5	5	55
+457	Leer	übrige asiatische Staaten	75	15	25	10	5	5	20
+457	Leer	Asien insgesamt	3100	255	1935	315	95	85	415
+457	Leer	Australien und Ozeanien	10	-	5	-	-	-	5
+457	Leer	staatenlos	20	5	10	-	-	-	-
+457	Leer	ungeklärt und ohne Angabe 2)	185	5	75	15	10	5	75
+457	Leer	Ausländer insgesamt	13610	1255	4590	1605	940	685	4535
+458	Oldenburg	Albanien	20	-	15	-	-	-	5
+458	Oldenburg	Belgien	20	-	-	-	5	-	10
+458	Oldenburg	Bosnien und Herzegowina	25	-	-	-	-	-	15
+458	Oldenburg	Bulgarien	1570	205	615	340	180	155	80
+458	Oldenburg	Dänemark	20	-	-	-	-	-	20
+458	Oldenburg	Finnland	15	-	-	-	-	-	10
+458	Oldenburg	Frankreich	50	-	5	-	-	5	45
+458	Oldenburg	Griechenland	70	-	10	-	-	-	50
+458	Oldenburg	Italien	145	5	25	15	5	-	95
+458	Oldenburg	Kosovo (ab 2008)	110	-	10	10	10	5	80
+458	Oldenburg	Kroatien	60	-	25	10	-	5	20
+458	Oldenburg	Lettland	85	10	25	15	20	5	15
+458	Oldenburg	Litauen	245	10	75	60	50	5	45
+458	Oldenburg	Nordmazedonien	25	-	10	-	5	-	10
+458	Oldenburg	Moldau, Republik	40	20	15	-	-	5	-
+458	Oldenburg	Montenegro (ab 2006)	25	-	5	-	5	-	15
+458	Oldenburg	Niederlande	230	-	10	5	5	15	195
+458	Oldenburg	Österreich	95	-	5	5	-	5	75
+458	Oldenburg	Polen	1805	115	485	375	265	90	475
+458	Oldenburg	Portugal	50	-	5	-	5	5	35
+458	Oldenburg	Rumänien	1735	470	810	220	130	50	55
+458	Oldenburg	Russische Föderation	250	5	30	25	15	10	170
+458	Oldenburg	Schweden	30	-	5	5	-	-	15
+458	Oldenburg	Schweiz	25	-	10	-	-	-	15
+458	Oldenburg	Serbien und Montenegro (nur 2004, 2005)	5	-	-	-	-	-	5
+458	Oldenburg	Serbien (nur 2006, 2007)	10	-	-	-	-	-	10
+458	Oldenburg	Serbien (ohne Kosovo ab 2008)	125	5	15	30	5	-	70
+458	Oldenburg	Spanien	65	-	10	10	-	-	45
+458	Oldenburg	Tschechische Republik	15	-	-	-	5	-	10
+458	Oldenburg	Türkei	390	10	10	10	10	10	345
+458	Oldenburg	Ukraine	120	35	30	20	10	5	20
+458	Oldenburg	Ungarn	95	10	25	15	20	10	15
+458	Oldenburg	Vereinigtes Königreich 1)	95	5	5	-	5	5	70
+458	Oldenburg	Weißrußland	35	5	5	-	5	5	20
+458	Oldenburg	Zypern	-	-	-	-	-	-	-
+458	Oldenburg	übrige europäische Staaten	75	-	15	5	10	5	35
+458	Oldenburg	Europa insgesamt	7775	920	2310	1185	770	405	2180
+458	Oldenburg	Ghana	-	-	-	-	-	-	-
+458	Oldenburg	Kamerun	5	-	-	-	-	-	-
+458	Oldenburg	Marokko	15	-	10	5	-	-	-
+458	Oldenburg	Tunesien	10	-	5	-	-	-	-
+458	Oldenburg	übrige afrikanische Staaten	175	25	70	40	5	10	25
+458	Oldenburg	Afrika insgesamt	210	25	85	45	5	10	30
+458	Oldenburg	Brasilien	15	-	-	-	-	-	15
+458	Oldenburg	Vereinigte Staaten	60	5	5	5	5	-	40
+458	Oldenburg	übrige amerikanische Staaten	70	15	15	5	5	5	20
+458	Oldenburg	Amerika insgesamt	145	25	20	5	15	5	75
+458	Oldenburg	Afghanistan	300	5	270	20	-	-	5
+458	Oldenburg	Armenien	5	-	-	-	-	-	5
+458	Oldenburg	Aserbaidschan	5	-	-	-	-	-	5
+458	Oldenburg	China	55	5	10	5	5	10	20
+458	Oldenburg	Georgien	5	-	-	-	-	-	-
+458	Oldenburg	Indien	20	5	5	-	-	-	5
+458	Oldenburg	Irak	1285	75	810	75	55	155	120
+458	Oldenburg	Iran, Islamische Republik	65	5	50	5	-	-	10
+458	Oldenburg	Japan	5	-	-	-	-	-	5
+458	Oldenburg	Kasachstan	50	-	5	-	-	-	45
+458	Oldenburg	Libanon	80	-	25	5	5	5	35
+458	Oldenburg	Pakistan	60	-	25	10	10	5	10
+458	Oldenburg	Philippinen	20	-	5	-	-	-	10
+458	Oldenburg	Sri Lanka	-	-	-	-	-	-	-
+458	Oldenburg	Syrien, Arabische Republik	930	55	690	100	20	5	60
+458	Oldenburg	Thailand	50	-	10	-	-	-	35
+458	Oldenburg	Vietnam	315	5	20	20	10	10	255
+458	Oldenburg	übrige asiatische Staaten	80	20	10	5	5	-	40
+458	Oldenburg	Asien insgesamt	3345	185	1930	245	115	195	675
+458	Oldenburg	Australien und Ozeanien	10	-	-	-	-	-	5
+458	Oldenburg	staatenlos	20	5	5	-	5	-	10
+458	Oldenburg	ungeklärt und ohne Angabe 2)	95	5	25	10	-	5	50
+458	Oldenburg	Ausländer insgesamt	11595	1160	4380	1495	910	620	3025
+459	Osnabrück	Albanien	150	35	55	30	-	5	25
+459	Osnabrück	Belgien	45	5	-	5	5	5	30
+459	Osnabrück	Bosnien und Herzegowina	280	15	35	10	20	-	195
+459	Osnabrück	Bulgarien	1240	190	545	235	105	70	100
+459	Osnabrück	Dänemark	25	-	-	5	-	-	15
+459	Osnabrück	Finnland	15	-	5	-	-	-	10
+459	Osnabrück	Frankreich	115	5	15	5	-	5	85
+459	Osnabrück	Griechenland	1360	60	115	90	85	45	970
+459	Osnabrück	Italien	750	35	65	40	15	15	575
+459	Osnabrück	Kosovo (ab 2008)	715	35	125	50	25	25	450
+459	Osnabrück	Kroatien	335	40	145	20	-	5	120
+459	Osnabrück	Lettland	655	65	195	150	135	55	60
+459	Osnabrück	Litauen	715	85	235	125	150	15	105
+459	Osnabrück	Nordmazedonien	260	20	70	30	20	5	120
+459	Osnabrück	Moldau, Republik	190	115	50	5	5	-	15
+459	Osnabrück	Montenegro (ab 2006)	100	5	20	5	-	-	65
+459	Osnabrück	Niederlande	755	15	55	35	20	35	600
+459	Osnabrück	Österreich	170	10	15	15	5	5	115
+459	Osnabrück	Polen	5005	430	1185	935	700	310	1445
+459	Osnabrück	Portugal	840	15	90	85	35	15	600
+459	Osnabrück	Rumänien	5185	1160	2370	765	415	200	270
+459	Osnabrück	Russische Föderation	970	35	115	60	40	50	670
+459	Osnabrück	Schweden	35	-	5	10	-	5	10
+459	Osnabrück	Schweiz	60	5	10	5	5	5	35
+459	Osnabrück	Serbien und Montenegro (nur 2004, 2005)	25	-	-	-	-	-	20
+459	Osnabrück	Serbien (nur 2006, 2007)	5	-	-	-	-	-	5
+459	Osnabrück	Serbien (ohne Kosovo ab 2008)	715	25	120	45	25	20	475
+459	Osnabrück	Spanien	455	35	65	45	15	-	295
+459	Osnabrück	Tschechische Republik	85	10	25	10	10	5	20
+459	Osnabrück	Türkei	3065	80	130	30	50	40	2735
+459	Osnabrück	Ukraine	365	45	65	50	20	10	175
+459	Osnabrück	Ungarn	350	45	120	70	35	15	65
+459	Osnabrück	Vereinigtes Königreich 1)	610	5	25	25	15	15	520
+459	Osnabrück	Weißrußland	90	5	20	10	5	5	45
+459	Osnabrück	Zypern	-	-	-	-	-	-	-
+459	Osnabrück	übrige europäische Staaten	185	20	35	30	20	5	70
+459	Osnabrück	Europa insgesamt	25910	2650	6140	3035	1985	990	11105
+459	Osnabrück	Ghana	40	10	5	5	-	5	15
+459	Osnabrück	Kamerun	20	-	5	5	-	-	5
+459	Osnabrück	Marokko	45	5	25	5	-	5	5
+459	Osnabrück	Tunesien	30	5	10	5	-	-	15
+459	Osnabrück	übrige afrikanische Staaten	675	225	280	45	15	15	95
+459	Osnabrück	Afrika insgesamt	805	245	320	65	20	25	130
+459	Osnabrück	Brasilien	105	15	25	5	15	15	30
+459	Osnabrück	Vereinigte Staaten	110	10	15	5	5	5	70
+459	Osnabrück	übrige amerikanische Staaten	170	30	40	15	10	10	60
+459	Osnabrück	Amerika insgesamt	385	60	80	25	30	30	160
+459	Osnabrück	Afghanistan	440	40	360	5	5	5	25
+459	Osnabrück	Armenien	70	5	5	-	5	5	50
+459	Osnabrück	Aserbaidschan	35	-	10	-	-	-	25
+459	Osnabrück	China	85	-	25	5	5	-	40
+459	Osnabrück	Georgien	85	35	25	5	5	-	20
+459	Osnabrück	Indien	115	10	30	15	10	5	40
+459	Osnabrück	Irak	695	140	475	15	15	5	45
+459	Osnabrück	Iran, Islamische Republik	225	120	60	10	5	-	35
+459	Osnabrück	Japan	25	5	5	-	-	-	15
+459	Osnabrück	Kasachstan	325	10	20	20	5	5	265
+459	Osnabrück	Libanon	155	10	70	5	5	-	65
+459	Osnabrück	Pakistan	70	15	20	10	5	5	15
+459	Osnabrück	Philippinen	50	10	5	5	-	-	25
+459	Osnabrück	Sri Lanka	80	-	5	5	5	5	60
+459	Osnabrück	Syrien, Arabische Republik	2165	290	1480	285	20	5	85
+459	Osnabrück	Thailand	110	5	15	5	5	5	75
+459	Osnabrück	Vietnam	240	5	20	10	-	5	195
+459	Osnabrück	übrige asiatische Staaten	220	15	40	20	15	20	115
+459	Osnabrück	Asien insgesamt	5185	710	2670	430	105	80	1185
+459	Osnabrück	Australien und Ozeanien	25	5	5	-	5	-	10
+459	Osnabrück	staatenlos	60	5	10	10	-	-	35
+459	Osnabrück	ungeklärt und ohne Angabe 2)	255	25	120	15	10	10	70
+459	Osnabrück	Ausländer insgesamt	32625	3705	9345	3585	2155	1135	12700
+460	Vechta	Albanien	75	10	40	5	-	-	10
+460	Vechta	Belgien	15	5	-	-	-	-	5
+460	Vechta	Bosnien und Herzegowina	105	20	20	15	5	5	35
+460	Vechta	Bulgarien	1455	280	515	235	185	120	115
+460	Vechta	Dänemark	15	-	-	5	-	-	5
+460	Vechta	Finnland	10	-	-	-	-	-	5
+460	Vechta	Frankreich	60	5	10	-	10	5	30
+460	Vechta	Griechenland	260	15	35	20	20	10	160
+460	Vechta	Italien	195	15	20	20	5	10	130
+460	Vechta	Kosovo (ab 2008)	505	105	140	75	25	15	145
+460	Vechta	Kroatien	75	20	15	10	-	-	35
+460	Vechta	Lettland	125	10	35	20	35	10	15
+460	Vechta	Litauen	645	95	160	120	125	50	95
+460	Vechta	Nordmazedonien	95	20	10	5	10	5	40
+460	Vechta	Moldau, Republik	15	-	5	5	-	-	-
+460	Vechta	Montenegro (ab 2006)	40	-	10	-	-	-	30
+460	Vechta	Niederlande	170	-	15	10	10	5	130
+460	Vechta	Österreich	65	5	10	10	5	5	40
+460	Vechta	Polen	3870	345	1010	780	605	300	830
+460	Vechta	Portugal	135	-	20	20	10	5	80
+460	Vechta	Rumänien	2715	640	1030	445	230	160	210
+460	Vechta	Russische Föderation	440	20	40	45	25	25	285
+460	Vechta	Schweden	20	5	-	-	5	-	10
+460	Vechta	Schweiz	15	-	5	-	-	-	10
+460	Vechta	Serbien und Montenegro (nur 2004, 2005)	20	-	-	-	-	-	20
+460	Vechta	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+460	Vechta	Serbien (ohne Kosovo ab 2008)	195	25	30	20	10	5	110
+460	Vechta	Spanien	165	10	15	20	15	-	100
+460	Vechta	Tschechische Republik	30	5	5	10	-	-	15
+460	Vechta	Türkei	2430	25	75	30	60	45	2200
+460	Vechta	Ukraine	170	20	45	15	15	5	70
+460	Vechta	Ungarn	100	5	25	35	15	5	15
+460	Vechta	Vereinigtes Königreich 1)	100	5	5	5	5	10	75
+460	Vechta	Weißrußland	35	-	5	-	5	5	20
+460	Vechta	Zypern	-	-	-	-	-	-	-
+460	Vechta	übrige europäische Staaten	120	15	25	20	20	5	35
+460	Vechta	Europa insgesamt	14490	1735	3370	2000	1455	810	5125
+460	Vechta	Ghana	10	-	-	-	5	-	5
+460	Vechta	Kamerun	10	-	5	-	-	-	5
+460	Vechta	Marokko	35	-	15	5	5	-	10
+460	Vechta	Tunesien	10	-	5	5	-	-	-
+460	Vechta	übrige afrikanische Staaten	260	25	100	45	25	20	50
+460	Vechta	Afrika insgesamt	320	25	125	50	30	20	70
+460	Vechta	Brasilien	20	-	5	5	5	-	5
+460	Vechta	Vereinigte Staaten	60	5	15	5	10	5	25
+460	Vechta	übrige amerikanische Staaten	85	20	20	5	5	5	30
+460	Vechta	Amerika insgesamt	165	30	40	10	20	5	60
+460	Vechta	Afghanistan	245	-	220	5	5	5	10
+460	Vechta	Armenien	10	-	-	-	5	-	5
+460	Vechta	Aserbaidschan	10	-	5	-	-	-	-
+460	Vechta	China	75	25	10	5	5	5	20
+460	Vechta	Georgien	5	-	-	-	-	-	5
+460	Vechta	Indien	45	-	10	10	5	5	15
+460	Vechta	Irak	820	30	580	40	40	60	65
+460	Vechta	Iran, Islamische Republik	85	5	65	-	-	5	5
+460	Vechta	Japan	15	-	5	5	-	-	10
+460	Vechta	Kasachstan	160	-	20	10	5	-	125
+460	Vechta	Libanon	50	-	30	-	-	-	15
+460	Vechta	Pakistan	155	5	75	10	10	-	50
+460	Vechta	Philippinen	20	5	5	-	-	-	5
+460	Vechta	Sri Lanka	25	-	5	-	-	-	20
+460	Vechta	Syrien, Arabische Republik	2525	165	1735	360	80	25	155
+460	Vechta	Thailand	35	-	-	5	5	-	25
+460	Vechta	Vietnam	260	5	5	-	-	5	240
+460	Vechta	übrige asiatische Staaten	105	15	30	10	5	10	40
+460	Vechta	Asien insgesamt	4645	265	2795	470	170	125	815
+460	Vechta	Australien und Ozeanien	10	-	5	-	-	-	5
+460	Vechta	staatenlos	35	-	15	-	5	-	15
+460	Vechta	ungeklärt und ohne Angabe 2)	125	5	40	5	10	10	60
+460	Vechta	Ausländer insgesamt	19790	2065	6385	2540	1685	970	6150
+461	Wesermarsch	Albanien	55	5	40	5	-	-	-
+461	Wesermarsch	Belgien	15	-	-	-	-	-	10
+461	Wesermarsch	Bosnien und Herzegowina	65	5	20	5	-	-	35
+461	Wesermarsch	Bulgarien	210	40	95	35	15	10	15
+461	Wesermarsch	Dänemark	20	-	5	-	-	-	10
+461	Wesermarsch	Finnland	5	-	-	-	-	-	5
+461	Wesermarsch	Frankreich	25	-	5	-	-	-	15
+461	Wesermarsch	Griechenland	195	10	45	30	15	10	95
+461	Wesermarsch	Italien	110	10	20	5	5	5	65
+461	Wesermarsch	Kosovo (ab 2008)	195	5	35	35	10	5	110
+461	Wesermarsch	Kroatien	75	5	30	5	-	-	35
+461	Wesermarsch	Lettland	70	10	15	15	20	5	5
+461	Wesermarsch	Litauen	55	5	10	5	10	5	25
+461	Wesermarsch	Nordmazedonien	25	-	10	5	-	-	10
+461	Wesermarsch	Moldau, Republik	20	15	5	-	-	-	-
+461	Wesermarsch	Montenegro (ab 2006)	30	5	10	-	-	-	15
+461	Wesermarsch	Niederlande	420	5	30	10	20	15	340
+461	Wesermarsch	Österreich	55	-	5	5	-	-	45
+461	Wesermarsch	Polen	1060	115	305	210	100	40	285
+461	Wesermarsch	Portugal	60	-	10	10	5	-	35
+461	Wesermarsch	Rumänien	330	40	135	45	30	20	60
+461	Wesermarsch	Russische Föderation	185	20	40	10	10	10	95
+461	Wesermarsch	Schweden	15	-	5	-	-	-	5
+461	Wesermarsch	Schweiz	15	-	5	-	-	-	10
+461	Wesermarsch	Serbien und Montenegro (nur 2004, 2005)	35	-	-	-	-	-	35
+461	Wesermarsch	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+461	Wesermarsch	Serbien (ohne Kosovo ab 2008)	110	-	5	5	-	10	90
+461	Wesermarsch	Spanien	45	-	5	10	-	-	25
+461	Wesermarsch	Tschechische Republik	45	-	10	5	5	5	25
+461	Wesermarsch	Türkei	1125	15	60	30	10	25	990
+461	Wesermarsch	Ukraine	55	10	5	5	5	-	35
+461	Wesermarsch	Ungarn	200	40	65	40	20	5	30
+461	Wesermarsch	Vereinigtes Königreich 1)	65	-	5	-	5	-	55
+461	Wesermarsch	Weißrußland	10	-	-	-	-	-	5
+461	Wesermarsch	Zypern	-	-	-	-	-	-	-
+461	Wesermarsch	übrige europäische Staaten	30	-	5	-	-	-	25
+461	Wesermarsch	Europa insgesamt	5050	365	1045	535	295	180	2630
+461	Wesermarsch	Ghana	10	-	-	-	-	-	5
+461	Wesermarsch	Kamerun	10	-	5	-	-	-	5
+461	Wesermarsch	Marokko	10	-	5	-	-	-	-
+461	Wesermarsch	Tunesien	10	-	-	-	-	-	5
+461	Wesermarsch	übrige afrikanische Staaten	165	15	55	45	10	5	40
+461	Wesermarsch	Afrika insgesamt	200	20	65	45	10	5	55
+461	Wesermarsch	Brasilien	20	5	5	-	-	-	10
+461	Wesermarsch	Vereinigte Staaten	30	5	5	-	-	-	15
+461	Wesermarsch	übrige amerikanische Staaten	50	10	10	5	-	5	25
+461	Wesermarsch	Amerika insgesamt	95	15	20	5	-	5	50
+461	Wesermarsch	Afghanistan	225	10	210	-	-	-	5
+461	Wesermarsch	Armenien	10	-	5	-	-	-	5
+461	Wesermarsch	Aserbaidschan	15	-	-	-	-	-	10
+461	Wesermarsch	China	10	-	5	-	-	-	-
+461	Wesermarsch	Georgien	40	10	25	-	-	-	5
+461	Wesermarsch	Indien	50	-	10	10	10	-	15
+461	Wesermarsch	Irak	290	25	235	10	5	-	20
+461	Wesermarsch	Iran, Islamische Republik	70	10	50	-	5	5	5
+461	Wesermarsch	Japan	5	-	-	-	-	-	5
+461	Wesermarsch	Kasachstan	45	-	5	5	-	-	30
+461	Wesermarsch	Libanon	65	-	10	5	-	-	45
+461	Wesermarsch	Pakistan	45	-	30	10	-	-	-
+461	Wesermarsch	Philippinen	35	-	5	5	5	-	20
+461	Wesermarsch	Sri Lanka	45	-	-	-	-	5	40
+461	Wesermarsch	Syrien, Arabische Republik	720	50	560	75	10	5	25
+461	Wesermarsch	Thailand	70	-	5	5	5	5	55
+461	Wesermarsch	Vietnam	70	5	10	5	5	-	45
+461	Wesermarsch	übrige asiatische Staaten	175	5	45	5	10	5	110
+461	Wesermarsch	Asien insgesamt	1980	120	1210	135	50	30	435
+461	Wesermarsch	Australien und Ozeanien	20	5	5	-	-	-	5
+461	Wesermarsch	staatenlos	10	-	5	-	5	-	5
+461	Wesermarsch	ungeklärt und ohne Angabe 2)	95	-	50	10	-	-	35
+461	Wesermarsch	Ausländer insgesamt	7455	525	2400	735	365	220	3210
+462	Wittmund	Albanien	20	5	10	5	-	-	-
+462	Wittmund	Belgien	5	-	-	-	-	-	5
+462	Wittmund	Bosnien und Herzegowina	40	-	10	10	-	-	20
+462	Wittmund	Bulgarien	50	15	15	5	10	5	-
+462	Wittmund	Dänemark	5	-	-	-	-	-	5
+462	Wittmund	Finnland	-	-	-	-	-	-	-
+462	Wittmund	Frankreich	10	-	-	-	-	-	10
+462	Wittmund	Griechenland	35	-	5	5	5	-	20
+462	Wittmund	Italien	65	5	5	5	-	5	40
+462	Wittmund	Kosovo (ab 2008)	80	5	-	5	5	10	60
+462	Wittmund	Kroatien	55	-	15	10	5	-	25
+462	Wittmund	Lettland	10	-	-	-	5	-	-
+462	Wittmund	Litauen	10	-	-	-	-	-	10
+462	Wittmund	Nordmazedonien	15	5	5	-	-	-	-
+462	Wittmund	Moldau, Republik	5	5	-	-	-	-	-
+462	Wittmund	Montenegro (ab 2006)	40	-	10	5	5	-	15
+462	Wittmund	Niederlande	170	10	5	10	5	10	135
+462	Wittmund	Österreich	30	5	-	5	-	-	20
+462	Wittmund	Polen	400	35	135	105	35	20	65
+462	Wittmund	Portugal	5	-	-	-	-	-	5
+462	Wittmund	Rumänien	195	40	90	30	15	10	10
+462	Wittmund	Russische Föderation	85	5	15	10	15	5	35
+462	Wittmund	Schweden	-	-	-	-	-	-	-
+462	Wittmund	Schweiz	15	-	5	-	-	-	5
+462	Wittmund	Serbien und Montenegro (nur 2004, 2005)	5	-	-	-	-	-	5
+462	Wittmund	Serbien (nur 2006, 2007)	-	-	-	-	-	-	-
+462	Wittmund	Serbien (ohne Kosovo ab 2008)	130	-	10	10	20	10	80
+462	Wittmund	Spanien	20	5	5	5	-	-	5
+462	Wittmund	Tschechische Republik	5	-	-	-	5	-	-
+462	Wittmund	Türkei	75	5	5	5	-	-	60
+462	Wittmund	Ukraine	15	5	5	-	-	-	5
+462	Wittmund	Ungarn	35	-	10	5	10	-	5
+462	Wittmund	Vereinigtes Königreich 1)	15	5	-	5	-	-	10
+462	Wittmund	Weißrußland	5	-	-	-	-	-	5
+462	Wittmund	Zypern	-	-	-	-	-	-	-
+462	Wittmund	übrige europäische Staaten	40	5	5	5	10	5	10
+462	Wittmund	Europa insgesamt	1695	150	390	245	150	85	675
+462	Wittmund	Ghana	10	5	5	-	-	-	-
+462	Wittmund	Kamerun	-	-	-	-	-	-	-
+462	Wittmund	Marokko	10	5	-	-	-	-	-
+462	Wittmund	Tunesien	5	-	5	-	-	-	-
+462	Wittmund	übrige afrikanische Staaten	80	20	50	5	5	-	5
+462	Wittmund	Afrika insgesamt	110	25	65	5	5	-	10
+462	Wittmund	Brasilien	-	-	-	-	-	-	-
+462	Wittmund	Vereinigte Staaten	10	5	5	-	-	-	5
+462	Wittmund	übrige amerikanische Staaten	20	5	5	-	5	-	5
+462	Wittmund	Amerika insgesamt	35	10	10	-	5	-	10
+462	Wittmund	Afghanistan	120	5	100	-	10	5	-
+462	Wittmund	Armenien	5	-	-	-	-	-	5
+462	Wittmund	Aserbaidschan	-	-	-	-	-	-	-
+462	Wittmund	China	10	-	5	-	-	-	5
+462	Wittmund	Georgien	-	-	-	-	-	-	-
+462	Wittmund	Indien	5	-	-	-	-	-	-
+462	Wittmund	Irak	115	25	85	-	-	-	5
+462	Wittmund	Iran, Islamische Republik	20	10	-	-	-	-	5
+462	Wittmund	Japan	-	-	-	-	-	-	-
+462	Wittmund	Kasachstan	25	-	5	5	-	-	20
+462	Wittmund	Libanon	40	-	15	-	-	-	20
+462	Wittmund	Pakistan	15	-	5	5	5	-	5
+462	Wittmund	Philippinen	5	-	5	-	-	-	-
+462	Wittmund	Sri Lanka	-	-	-	-	-	-	-
+462	Wittmund	Syrien, Arabische Republik	295	25	235	15	10	-	5
+462	Wittmund	Thailand	15	-	-	-	-	-	10
+462	Wittmund	Vietnam	100	5	5	-	10	10	65
+462	Wittmund	übrige asiatische Staaten	30	10	5	-	5	5	5
+462	Wittmund	Asien insgesamt	805	90	475	30	35	20	155
+462	Wittmund	Australien und Ozeanien	-	-	-	-	-	-	-
+462	Wittmund	staatenlos	10	5	5	-	-	-	-
+462	Wittmund	ungeklärt und ohne Angabe 2)	15	-	5	-	5	-	5
+462	Wittmund	Ausländer insgesamt	2675	280	945	285	200	110	855

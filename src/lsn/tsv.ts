@@ -2,13 +2,15 @@
  * Ablage der LSN-Tabellen als Text in Git. Reine Funktionen.
  *
  *   data/lsn/katalog.tsv              code, titel
- *   data/lsn/<CODE>/<ZEIT>.tsv        eine Zeile je Region: region, name, s0, s1, … (Rohtext wie veröffentlicht)
+ *   data/lsn/<CODE>/<ZEIT>.tsv        eine Zeile je Region: region, name, s0, s1, … (Rohtext wie veröffentlicht);
+ *                                     bei Tabellen mit Kategorien je Region eine Zeile je Region und Kategorie:
+ *                                     region, name, kategorie, s0, s1, …
  *   data/lsn/<CODE>/meta.json         je Stichtag: Quelle (URL, Abrufzeit, SHA-256, Archivpfad), Kopfzeilen, Fußnoten
  *
  * Was die Spalten s0, s1, … bedeuten, steht in meta.json unter `spalten` (Name, Einheit).
  * `pnpm db` baut daraus eine SQLite (Tabelle lsn_werte im Langformat).
  */
-import type { Ergebnistabelle, Spalte, Tabelle } from "./parse.ts";
+import type { Ergebnistabelle, Ergebniszeile, Spalte, Tabelle } from "./parse.ts";
 
 const zelle = (s: string): string => s.replace(/[\t\r\n]+/g, " ").trim();
 
@@ -27,19 +29,21 @@ export const katalogAusTsv = (text: string): Tabelle[] => lies(text).zeilen.map(
 
 export const ergebnisTsv = (e: Ergebnistabelle): string => {
   const breite = Math.max(0, ...e.zeilen.map((z) => z.werte.length));
-  const kopf = ["region", "name", ...Array.from({ length: breite }, (_, i) => `s${i}`)];
+  const mitKategorie = e.zeilen.some((z) => z.kategorie !== undefined);
+  const kopf = ["region", "name", ...(mitKategorie ? ["kategorie"] : []), ...Array.from({ length: breite }, (_, i) => `s${i}`)];
+  // stabil sortiert: die Reihenfolge der Kategorien innerhalb einer Region bleibt wie veröffentlicht
   const sortiert = [...e.zeilen].sort((a, b) => a.region.trim().localeCompare(b.region.trim()));
-  return tsv(kopf, sortiert.map((z) => [z.region, z.name, ...z.werte]));
+  return tsv(kopf, sortiert.map((z) => [z.region, z.name, ...(mitKategorie ? [z.kategorie ?? ""] : []), ...z.werte]));
 };
 
-export interface LsnZeile {
-  readonly region: string;
-  readonly name: string;
-  readonly werte: readonly string[];
-}
+export type LsnZeile = Ergebniszeile;
 
-export const zeilenAusTsv = (text: string): LsnZeile[] =>
-  lies(text).zeilen.map(([region = "", name = "", ...werte]) => ({ region, name, werte }));
+export const zeilenAusTsv = (text: string): LsnZeile[] => {
+  const { kopf, zeilen } = lies(text);
+  return kopf[2] === "kategorie"
+    ? zeilen.map(([region = "", name = "", kategorie = "", ...werte]) => ({ region, name, kategorie, werte }))
+    : zeilen.map(([region = "", name = "", ...werte]) => ({ region, name, werte }));
+};
 
 export interface Abrufmeta {
   readonly abgerufen: string;

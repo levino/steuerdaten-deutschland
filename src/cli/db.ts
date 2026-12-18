@@ -8,7 +8,7 @@
  * Inhalt: Satzungsbelege (gemeinden, dokumente, belege, abgleich) und LSN-Online, normalisiert:
  *   lsn_regionen  (region, ags, name, typ, kreis)
  *   lsn_merkmale  (tabelle, spalte, schluessel, bezeichnung, einheit)
- *   lsn_werte     (tabelle, zeit, region, spalte, wert = Rohtext, zahl)
+ *   lsn_werte     (tabelle, zeit, region, kategorie, spalte, wert = Rohtext, zahl)
  *   lsn_daten     Sicht: ags, name, typ, kreis, tabelle, merkmal, einheit, jahr, stichtag, zahl, zeichen
  * dazu lsn_katalog, lsn_abrufe (Quellen) und die Sicht lsn_hebesaetze.
  */
@@ -38,12 +38,12 @@ CREATE TABLE lsn_abrufe (tabelle TEXT, zeit TEXT, abgerufen TEXT, url TEXT, sha2
 CREATE TABLE lsn_regionen (region TEXT PRIMARY KEY, ags TEXT, name TEXT, typ TEXT, kreis TEXT);
 CREATE TABLE lsn_merkmale (tabelle TEXT, spalte INTEGER, schluessel TEXT, bezeichnung TEXT, einheit TEXT,
   PRIMARY KEY (tabelle, spalte), UNIQUE (tabelle, schluessel));
-CREATE TABLE lsn_werte (tabelle TEXT, zeit TEXT, region TEXT, spalte INTEGER, wert TEXT, zahl REAL,
-  PRIMARY KEY (tabelle, zeit, region, spalte));
+CREATE TABLE lsn_werte (tabelle TEXT, zeit TEXT, region TEXT, kategorie TEXT NOT NULL DEFAULT '', spalte INTEGER, wert TEXT, zahl REAL,
+  PRIMARY KEY (tabelle, zeit, region, kategorie, spalte));
 CREATE INDEX lsn_werte_merkmal ON lsn_werte (tabelle, spalte, zeit);
 CREATE INDEX lsn_werte_region ON lsn_werte (region);
 CREATE VIEW lsn_daten AS
-  SELECT r.ags, r.name, r.typ, r.kreis, w.tabelle, m.schluessel AS merkmal, m.einheit,
+  SELECT r.ags, r.name, r.typ, r.kreis, w.tabelle, NULLIF(w.kategorie, '') AS kategorie, m.schluessel AS merkmal, m.einheit,
     CAST(substr(w.zeit, 1, 4) AS INTEGER) AS jahr, w.zeit AS stichtag, w.zahl,
     CASE WHEN w.zahl IS NULL THEN w.wert END AS zeichen
   FROM lsn_werte w JOIN lsn_regionen r ON r.region = w.region
@@ -90,7 +90,7 @@ if (existsSync(join(lsn, "katalog.tsv"))) {
   const gepflegt = existsSync(join(lsn, "merkmale.json"))
     ? (await leseJson<{ tabellen: Record<string, string[]> }>(join(lsn, "merkmale.json"))).tabellen
     : {};
-  const insW = db.prepare("INSERT INTO lsn_werte VALUES (?, ?, ?, ?, ?, ?)");
+  const insW = db.prepare("INSERT OR REPLACE INTO lsn_werte VALUES (?, ?, ?, ?, ?, ?, ?)");
   for (const code of (await readdir(lsn, { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name).sort()) {
     const meta = await leseJson<Tabellenmeta>(join(lsn, code, "meta.json"));
     // Merkmale aus dem jüngsten Stichtag mit Spaltennamen
@@ -105,7 +105,7 @@ if (existsSync(join(lsn, "katalog.tsv"))) {
         const r = regionAus(z.region);
         insR.run(r.region, r.ags, z.name.trim(), r.typ, r.kreis);
         z.werte.forEach((w, i) => {
-          insW.run(code, zeit, z.region, i, w, zahl(w));
+          insW.run(code, zeit, z.region, z.kategorie ?? "", i, w, zahl(w));
           zellen++;
         });
       }

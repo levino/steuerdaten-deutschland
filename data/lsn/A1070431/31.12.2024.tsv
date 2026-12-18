@@ -1,1 +1,955 @@
-region	name
+region	name	kategorie	s0	s1	s2	s3	s4	s5	s6	s7	s8	s9	s10
+0	Niedersachsen	Insgesamt	345415	46870	282205	34640	247565	125825	121735	16340	13430	990	1915
+0	Niedersachsen	Europa	141190	12185	123605	14375	109230	3190	106040	5400	4165	425	810
+0	Niedersachsen	Afrika	25500	8660	13735	1575	12160	9890	2270	3100	2675	105	320
+0	Niedersachsen	Nordafrika	1535	345	725	80	645	330	315	465	375	20	75
+0	Niedersachsen	Westafrika	8210	3475	2850	305	2540	1455	1085	1890	1675	55	160
+0	Niedersachsen	Zentralafrika	4445	755	3400	385	3015	2575	445	290	240	15	35
+0	Niedersachsen	Ostafrika	10205	3500	6360	710	5650	5325	325	345	290	10	45
+0	Niedersachsen	Südliches Afrika	1100	585	400	95	305	210	100	110	95	5	10
+0	Niedersachsen	Amerika	7370	5885	450	60	390	175	215	1040	810	35	190
+0	Niedersachsen	Nordamerika	25	-	25	5	15	5	15	-	-	-	-
+0	Niedersachsen	Mittelamerika und Karibik	130	65	50	10	40	30	10	15	10	5	-
+0	Niedersachsen	Südamerika	7215	5820	375	40	335	145	190	1020	795	35	190
+0	Niedersachsen	Asien	163260	19375	137590	17210	120380	107740	12645	6290	5315	405	570
+0	Niedersachsen	Vorderasien	130415	14935	110280	12825	97455	90085	7370	5200	4600	140	460
+0	Niedersachsen	Süd- und Südostasien	4720	730	3605	2080	1525	605	920	385	310	20	55
+0	Niedersachsen	Ost- und Zentralasien	28125	3710	23705	2305	21400	17050	4350	710	410	245	55
+0	Niedersachsen	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+0	Niedersachsen	Sonstige Ausprägungen	8095	765	6825	1420	5400	4830	570	510	465	15	25
+1	Braunschweig	Insgesamt	66465	9325	53685	5035	48650	23780	24870	3455	2730	215	510
+1	Braunschweig	Europa	28080	2580	24270	2110	22160	815	21345	1230	865	110	250
+1	Braunschweig	Afrika	5585	1985	2845	245	2600	2135	470	755	650	25	80
+1	Braunschweig	Nordafrika	350	90	135	15	120	60	60	125	105	5	20
+1	Braunschweig	Westafrika	1855	765	615	35	575	370	205	475	425	10	40
+1	Braunschweig	Zentralafrika	885	180	650	50	600	465	135	55	45	5	10
+1	Braunschweig	Ostafrika	2270	815	1370	125	1245	1195	55	85	70	-	15
+1	Braunschweig	Südliches Afrika	220	130	75	15	60	45	15	15	10	-	-
+1	Braunschweig	Amerika	1595	1205	155	15	145	55	90	235	205	10	20
+1	Braunschweig	Nordamerika	5	-	5	-	5	-	5	-	-	-	-
+1	Braunschweig	Mittelamerika und Karibik	30	15	10	5	5	-	-	10	5	-	-
+1	Braunschweig	Südamerika	1560	1190	140	10	135	50	85	225	195	10	20
+1	Braunschweig	Asien	28905	3350	24420	2395	22030	19180	2850	1135	920	65	150
+1	Braunschweig	Vorderasien	23620	2550	20105	1885	18215	16495	1720	965	810	25	130
+1	Braunschweig	Süd- und Südostasien	760	135	570	255	315	140	175	60	50	5	5
+1	Braunschweig	Ost- und Zentralasien	4525	665	3750	250	3500	2545	955	110	60	35	15
+1	Braunschweig	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+1	Braunschweig	Sonstige Ausprägungen	2295	205	1995	280	1715	1595	120	95	90	5	5
+101	Braunschweig,Stadt	Insgesamt	8335	1275	6590	595	5995	2615	3380	470	320	45	105
+101	Braunschweig,Stadt	Europa	3955	360	3380	220	3160	150	3015	215	115	25	75
+101	Braunschweig,Stadt	Afrika	860	360	385	35	350	275	75	115	100	5	10
+101	Braunschweig,Stadt	Nordafrika	75	25	30	5	30	10	20	25	15	-	5
+101	Braunschweig,Stadt	Westafrika	335	170	95	5	85	50	35	70	70	-	5
+101	Braunschweig,Stadt	Zentralafrika	105	30	65	10	55	40	15	10	5	5	-
+101	Braunschweig,Stadt	Ostafrika	310	110	190	15	175	175	-	10	5	-	-
+101	Braunschweig,Stadt	Südliches Afrika	30	20	5	-	5	-	5	5	5	-	-
+101	Braunschweig,Stadt	Amerika	125	105	15	5	10	5	10	10	10	-	-
+101	Braunschweig,Stadt	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+101	Braunschweig,Stadt	Mittelamerika und Karibik	5	-	-	-	-	-	-	-	-	-	-
+101	Braunschweig,Stadt	Südamerika	120	100	10	-	10	-	10	10	10	-	-
+101	Braunschweig,Stadt	Asien	3220	440	2655	305	2350	2075	275	120	85	15	20
+101	Braunschweig,Stadt	Vorderasien	2695	365	2235	235	1995	1835	160	95	75	-	15
+101	Braunschweig,Stadt	Süd- und Südostasien	95	15	70	35	35	5	25	5	5	-	-
+101	Braunschweig,Stadt	Ost- und Zentralasien	430	60	350	35	320	235	85	20	5	10	5
+101	Braunschweig,Stadt	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+101	Braunschweig,Stadt	Sonstige Ausprägungen	175	15	150	30	120	115	10	10	10	-	-
+102	Salzgitter,Stadt	Insgesamt	8135	655	7330	630	6700	5305	1395	145	115	10	20
+102	Salzgitter,Stadt	Europa	1655	170	1425	145	1275	45	1235	60	45	10	5
+102	Salzgitter,Stadt	Afrika	345	165	155	10	145	125	20	25	20	-	5
+102	Salzgitter,Stadt	Nordafrika	20	5	5	-	5	5	-	5	5	-	-
+102	Salzgitter,Stadt	Westafrika	85	45	35	5	30	20	10	5	5	-	-
+102	Salzgitter,Stadt	Zentralafrika	95	15	75	5	70	60	10	5	5	-	-
+102	Salzgitter,Stadt	Ostafrika	140	95	40	-	40	40	-	5	5	-	-
+102	Salzgitter,Stadt	Südliches Afrika	5	5	-	-	-	-	-	-	-	-	-
+102	Salzgitter,Stadt	Amerika	50	45	-	-	-	-	-	-	-	-	-
+102	Salzgitter,Stadt	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+102	Salzgitter,Stadt	Mittelamerika und Karibik	5	-	-	-	-	-	-	-	-	-	-
+102	Salzgitter,Stadt	Südamerika	45	45	-	-	-	-	-	-	-	-	-
+102	Salzgitter,Stadt	Asien	5095	235	4810	395	4420	4285	135	50	45	-	5
+102	Salzgitter,Stadt	Vorderasien	4775	185	4550	350	4200	4080	120	40	35	-	5
+102	Salzgitter,Stadt	Süd- und Südostasien	50	5	40	25	15	10	10	5	5	-	-
+102	Salzgitter,Stadt	Ost- und Zentralasien	270	45	220	20	200	195	5	5	5	-	-
+102	Salzgitter,Stadt	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+102	Salzgitter,Stadt	Sonstige Ausprägungen	985	40	940	80	860	850	5	10	5	-	-
+103	Wolfsburg,Stadt	Insgesamt	7705	1025	6200	540	5660	2950	2715	480	420	20	35
+103	Wolfsburg,Stadt	Europa	2770	255	2380	210	2170	80	2090	135	105	15	15
+103	Wolfsburg,Stadt	Afrika	895	225	530	40	495	430	65	140	130	-	10
+103	Wolfsburg,Stadt	Nordafrika	70	10	20	5	15	10	5	35	35	-	-
+103	Wolfsburg,Stadt	Westafrika	245	80	95	10	85	50	30	70	70	-	5
+103	Wolfsburg,Stadt	Zentralafrika	120	20	95	5	90	75	15	5	-	-	-
+103	Wolfsburg,Stadt	Ostafrika	435	105	305	15	290	285	10	25	20	-	-
+103	Wolfsburg,Stadt	Südliches Afrika	25	5	15	-	15	15	-	5	5	-	-
+103	Wolfsburg,Stadt	Amerika	215	145	15	-	15	5	10	55	50	-	5
+103	Wolfsburg,Stadt	Nordamerika	5	-	5	-	5	-	5	-	-	-	-
+103	Wolfsburg,Stadt	Mittelamerika und Karibik	5	-	-	-	-	-	-	-	-	-	-
+103	Wolfsburg,Stadt	Südamerika	210	145	10	-	10	5	10	50	50	-	5
+103	Wolfsburg,Stadt	Asien	3675	375	3160	270	2890	2345	540	135	125	5	10
+103	Wolfsburg,Stadt	Vorderasien	2880	305	2445	225	2220	1990	235	125	115	5	10
+103	Wolfsburg,Stadt	Süd- und Südostasien	70	10	55	25	35	10	25	5	-	-	-
+103	Wolfsburg,Stadt	Ost- und Zentralasien	725	60	660	25	630	350	285	10	5	-	-
+103	Wolfsburg,Stadt	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+103	Wolfsburg,Stadt	Sonstige Ausprägungen	155	25	115	20	95	85	10	15	15	-	-
+151	Gifhorn	Insgesamt	5940	1415	4050	350	3700	1780	1920	475	405	30	45
+151	Gifhorn	Europa	2510	430	1910	165	1745	105	1645	170	140	15	20
+151	Gifhorn	Afrika	760	375	230	15	215	165	50	155	140	5	10
+151	Gifhorn	Nordafrika	50	15	15	-	15	15	-	15	15	-	-
+151	Gifhorn	Westafrika	365	140	105	5	100	60	40	120	110	5	5
+151	Gifhorn	Zentralafrika	80	30	45	5	40	35	5	10	5	-	-
+151	Gifhorn	Ostafrika	225	160	55	5	50	50	5	10	10	-	-
+151	Gifhorn	Südliches Afrika	40	25	10	5	5	5	-	-	-	-	-
+151	Gifhorn	Amerika	185	160	10	-	10	5	5	15	10	-	-
+151	Gifhorn	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+151	Gifhorn	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+151	Gifhorn	Südamerika	180	160	10	-	10	5	5	15	10	-	-
+151	Gifhorn	Asien	2375	425	1825	150	1675	1455	215	125	110	5	15
+151	Gifhorn	Vorderasien	1895	310	1480	120	1360	1235	125	105	90	-	10
+151	Gifhorn	Süd- und Südostasien	75	20	40	20	20	15	5	15	10	-	-
+151	Gifhorn	Ost- und Zentralasien	405	95	300	10	290	205	85	10	5	5	-
+151	Gifhorn	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+151	Gifhorn	Sonstige Ausprägungen	110	25	80	20	55	50	5	5	5	-	-
+153	Goslar	Insgesamt	5025	565	4325	335	3995	1545	2450	130	95	15	20
+153	Goslar	Europa	2645	175	2395	165	2230	65	2170	75	60	10	10
+153	Goslar	Afrika	245	110	125	10	115	80	35	10	5	5	5
+153	Goslar	Nordafrika	15	5	10	-	10	5	5	-	-	-	-
+153	Goslar	Westafrika	80	40	35	-	35	15	20	10	-	5	5
+153	Goslar	Zentralafrika	50	5	40	5	40	40	-	-	-	-	-
+153	Goslar	Ostafrika	85	50	35	5	30	15	10	-	-	-	-
+153	Goslar	Südliches Afrika	15	10	5	-	5	5	-	-	-	-	-
+153	Goslar	Amerika	80	75	-	-	-	-	-	5	-	-	-
+153	Goslar	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+153	Goslar	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+153	Goslar	Südamerika	75	75	-	-	-	-	-	5	-	-	-
+153	Goslar	Asien	1775	185	1550	140	1410	1175	235	40	30	-	10
+153	Goslar	Vorderasien	1405	125	1245	100	1145	960	185	30	25	-	10
+153	Goslar	Süd- und Südostasien	45	5	35	25	10	5	10	-	-	-	-
+153	Goslar	Ost- und Zentralasien	325	55	265	15	250	210	40	5	5	-	-
+153	Goslar	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+153	Goslar	Sonstige Ausprägungen	285	20	260	20	235	225	10	5	5	-	-
+154	Helmstedt	Insgesamt	3490	520	2820	190	2630	1105	1525	150	130	5	15
+154	Helmstedt	Europa	1670	140	1485	75	1410	15	1395	45	35	-	5
+154	Helmstedt	Afrika	385	145	210	20	190	175	15	30	30	-	-
+154	Helmstedt	Nordafrika	15	10	5	-	5	-	-	-	-	-	-
+154	Helmstedt	Westafrika	115	60	35	-	35	25	5	20	15	-	-
+154	Helmstedt	Zentralafrika	50	10	35	-	35	30	-	5	5	-	-
+154	Helmstedt	Ostafrika	200	60	135	15	120	115	5	5	5	-	-
+154	Helmstedt	Südliches Afrika	5	5	-	-	-	-	-	-	-	-	-
+154	Helmstedt	Amerika	30	30	-	-	-	-	-	-	-	-	-
+154	Helmstedt	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+154	Helmstedt	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+154	Helmstedt	Südamerika	30	30	-	-	-	-	-	-	-	-	-
+154	Helmstedt	Asien	1380	205	1100	85	1015	905	110	75	60	-	10
+154	Helmstedt	Vorderasien	1110	155	885	70	820	760	60	65	55	-	10
+154	Helmstedt	Süd- und Südostasien	30	10	20	5	10	-	10	5	5	-	-
+154	Helmstedt	Ost- und Zentralasien	240	40	195	10	185	140	45	5	5	-	-
+154	Helmstedt	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+154	Helmstedt	Sonstige Ausprägungen	25	-	20	10	15	10	-	-	-	-	-
+155	Northeim	Insgesamt	5155	705	4140	500	3635	1215	2425	315	175	30	110
+155	Northeim	Europa	2890	235	2515	275	2240	60	2180	140	65	10	65
+155	Northeim	Afrika	335	125	175	15	160	130	30	35	20	-	15
+155	Northeim	Nordafrika	25	5	10	-	5	-	5	10	5	-	5
+155	Northeim	Westafrika	55	30	10	-	10	5	-	15	10	-	5
+155	Northeim	Zentralafrika	45	15	25	-	25	10	15	5	-	-	5
+155	Northeim	Ostafrika	190	60	125	10	115	110	5	5	-	-	5
+155	Northeim	Südliches Afrika	20	15	5	-	5	-	5	-	-	-	-
+155	Northeim	Amerika	125	90	15	-	15	-	10	20	10	5	5
+155	Northeim	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+155	Northeim	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+155	Northeim	Südamerika	125	90	15	-	15	-	10	20	10	5	5
+155	Northeim	Asien	1740	240	1395	195	1200	1005	190	110	70	10	30
+155	Northeim	Vorderasien	1350	155	1105	160	945	820	130	90	60	5	25
+155	Northeim	Süd- und Südostasien	65	15	40	25	20	10	10	5	5	5	-
+155	Northeim	Ost- und Zentralasien	325	70	245	10	235	180	55	15	10	5	-
+155	Northeim	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+155	Northeim	Sonstige Ausprägungen	65	15	40	15	25	15	10	10	10	-	-
+157	Peine	Insgesamt	6620	895	5470	490	4980	2625	2355	255	225	10	20
+157	Peine	Europa	2635	270	2270	210	2060	75	1985	95	90	5	5
+157	Peine	Afrika	330	160	125	5	120	105	15	45	40	-	-
+157	Peine	Nordafrika	25	5	10	-	10	5	5	10	10	-	-
+157	Peine	Westafrika	120	65	20	-	20	15	10	30	30	-	-
+157	Peine	Zentralafrika	95	20	75	5	70	65	5	5	-	-	-
+157	Peine	Ostafrika	85	60	20	-	20	20	-	-	-	-	-
+157	Peine	Südliches Afrika	5	5	-	-	-	-	-	-	-	-	-
+157	Peine	Amerika	135	120	5	-	5	-	5	5	5	-	-
+157	Peine	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+157	Peine	Mittelamerika und Karibik	5	5	-	-	-	-	-	-	-	-	-
+157	Peine	Südamerika	130	115	5	-	5	-	5	5	5	-	-
+157	Peine	Asien	3305	325	2890	240	2645	2335	310	95	75	5	15
+157	Peine	Vorderasien	2870	255	2530	190	2340	2140	200	85	70	5	10
+157	Peine	Süd- und Südostasien	80	20	60	45	15	5	10	-	-	-	-
+157	Peine	Ost- und Zentralasien	355	50	300	10	290	190	100	5	5	-	-
+157	Peine	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+157	Peine	Sonstige Ausprägungen	215	20	180	30	150	110	40	15	15	-	-
+158	Wolfenbüttel	Insgesamt	4560	895	3390	215	3175	1580	1595	280	215	15	50
+158	Wolfenbüttel	Europa	1745	200	1470	55	1420	35	1385	75	50	5	15
+158	Wolfenbüttel	Afrika	395	130	200	20	180	155	25	65	50	5	10
+158	Wolfenbüttel	Nordafrika	20	5	5	-	5	-	5	10	5	-	-
+158	Wolfenbüttel	Westafrika	140	45	45	-	45	30	15	50	40	-	10
+158	Wolfenbüttel	Zentralafrika	70	15	50	5	45	40	5	-	-	-	-
+158	Wolfenbüttel	Ostafrika	135	40	95	15	80	80	-	-	-	-	-
+158	Wolfenbüttel	Südliches Afrika	30	20	5	-	5	5	-	-	-	-	-
+158	Wolfenbüttel	Amerika	150	140	5	-	5	5	-	5	-	-	-
+158	Wolfenbüttel	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+158	Wolfenbüttel	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+158	Wolfenbüttel	Südamerika	150	140	5	-	5	5	-	5	-	-	-
+158	Wolfenbüttel	Asien	2150	395	1625	115	1505	1325	180	130	105	5	20
+158	Wolfenbüttel	Vorderasien	1730	295	1320	105	1215	1105	110	115	95	5	20
+158	Wolfenbüttel	Süd- und Südostasien	45	5	30	5	25	5	20	5	5	-	-
+158	Wolfenbüttel	Ost- und Zentralasien	380	95	275	5	270	215	55	5	5	-	-
+158	Wolfenbüttel	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+158	Wolfenbüttel	Sonstige Ausprägungen	125	25	90	25	65	60	-	10	10	-	-
+159	Göttingen	Insgesamt	11490	1370	9375	1195	8180	3065	5115	750	630	35	80
+159	Göttingen	Europa	5600	345	5035	590	4445	185	4255	220	165	15	40
+159	Göttingen	Afrika	1035	195	710	75	630	495	135	130	120	-	10
+159	Göttingen	Nordafrika	45	5	25	-	25	10	10	15	10	-	5
+159	Göttingen	Westafrika	310	90	140	10	130	90	40	80	75	-	5
+159	Göttingen	Zentralafrika	175	15	145	15	130	65	70	15	15	-	-
+159	Göttingen	Ostafrika	465	75	370	50	325	310	15	20	15	-	5
+159	Göttingen	Südliches Afrika	40	10	25	5	20	20	-	5	5	-	-
+159	Göttingen	Amerika	510	300	90	5	85	35	50	120	110	5	10
+159	Göttingen	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+159	Göttingen	Mittelamerika und Karibik	15	5	-	-	-	-	-	5	5	-	-
+159	Göttingen	Südamerika	495	290	90	5	80	35	45	115	105	-	10
+159	Göttingen	Asien	4190	515	3415	490	2925	2270	655	260	220	15	20
+159	Göttingen	Vorderasien	2910	395	2305	335	1965	1570	395	215	195	5	15
+159	Göttingen	Süd- und Südostasien	210	25	175	50	125	70	55	10	10	-	-
+159	Göttingen	Ost- und Zentralasien	1065	95	940	105	830	630	200	30	15	10	5
+159	Göttingen	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+159	Göttingen	Sonstige Ausprägungen	160	15	125	30	95	75	25	20	15	5	-
+159016	Göttingen,Stadt	Insgesamt	5985	825	4710	790	3915	1645	2270	450	405	15	35
+159016	Göttingen,Stadt	Europa	2565	205	2230	390	1840	95	1745	130	110	5	15
+159016	Göttingen,Stadt	Afrika	680	110	485	60	425	340	85	85	80	-	5
+159016	Göttingen,Stadt	Nordafrika	35	5	20	-	20	10	10	10	5	-	-
+159016	Göttingen,Stadt	Westafrika	215	55	110	5	105	70	35	50	50	-	-
+159016	Göttingen,Stadt	Zentralafrika	95	5	80	15	65	35	30	10	10	-	-
+159016	Göttingen,Stadt	Ostafrika	315	45	255	40	220	210	5	15	10	-	-
+159016	Göttingen,Stadt	Südliches Afrika	25	-	20	-	20	15	-	-	-	-	-
+159016	Göttingen,Stadt	Amerika	390	215	80	5	75	35	40	90	80	-	10
+159016	Göttingen,Stadt	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+159016	Göttingen,Stadt	Mittelamerika und Karibik	5	-	-	-	-	-	-	5	-	-	-
+159016	Göttingen,Stadt	Südamerika	380	215	80	5	75	35	40	85	80	-	10
+159016	Göttingen,Stadt	Asien	2280	285	1860	320	1540	1150	390	140	125	5	5
+159016	Göttingen,Stadt	Vorderasien	1555	215	1220	225	995	775	220	115	110	-	5
+159016	Göttingen,Stadt	Süd- und Südostasien	145	10	125	30	95	50	45	5	5	-	-
+159016	Göttingen,Stadt	Ost- und Zentralasien	585	55	510	65	450	325	120	15	10	5	-
+159016	Göttingen,Stadt	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+159016	Göttingen,Stadt	Sonstige Ausprägungen	75	10	55	15	40	30	10	10	10	-	-
+2	Hannover	Insgesamt	113980	13295	95770	16260	79510	44530	34975	4920	4095	265	560
+2	Hannover	Europa	44170	3920	38395	6955	31440	1085	30350	1855	1480	135	240
+2	Hannover	Afrika	7770	2000	4920	675	4245	3545	700	850	730	25	95
+2	Hannover	Nordafrika	515	105	275	30	245	145	100	135	105	5	25
+2	Hannover	Westafrika	2330	795	1030	165	860	485	380	505	440	15	50
+2	Hannover	Zentralafrika	1535	175	1280	180	1095	1000	100	85	75	5	10
+2	Hannover	Ostafrika	3135	820	2220	265	1955	1855	100	95	80	-	10
+2	Hannover	Südliches Afrika	255	105	115	30	85	65	25	35	30	-	5
+2	Hannover	Amerika	1450	1060	120	25	90	55	35	270	210	10	45
+2	Hannover	Nordamerika	10	-	10	5	5	-	-	-	-	-	-
+2	Hannover	Mittelamerika und Karibik	35	10	25	5	20	15	5	5	-	-	-
+2	Hannover	Südamerika	1405	1055	85	15	70	40	30	265	210	10	45
+2	Hannover	Asien	57850	6140	49955	7905	42055	38390	3665	1755	1505	90	160
+2	Hannover	Vorderasien	46815	4975	40375	6105	34270	32085	2185	1470	1300	40	125
+2	Hannover	Süd- und Südostasien	1380	160	1095	650	450	220	225	125	95	5	25
+2	Hannover	Ost- und Zentralasien	9655	1005	8485	1150	7335	6085	1250	160	110	45	10
+2	Hannover	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+2	Hannover	Sonstige Ausprägungen	2745	175	2380	700	1680	1450	230	190	170	5	15
+241	Hannover,Region	Insgesamt	67370	6855	57595	11950	45645	27470	18175	2925	2380	175	370
+241	Hannover,Region	Europa	24495	1815	21630	5295	16335	615	15720	1045	795	95	160
+241	Hannover,Region	Afrika	4495	970	2975	535	2445	2085	360	545	460	20	70
+241	Hannover,Region	Nordafrika	355	65	185	25	160	105	55	105	80	5	20
+241	Hannover,Region	Westafrika	1300	385	620	150	470	260	210	295	250	10	35
+241	Hannover,Region	Zentralafrika	950	90	790	155	635	590	40	70	60	-	5
+241	Hannover,Region	Ostafrika	1775	390	1325	190	1135	1095	40	60	55	-	5
+241	Hannover,Region	Südliches Afrika	115	40	60	15	45	35	10	15	15	-	-
+241	Hannover,Region	Amerika	750	515	80	25	55	40	15	155	115	5	35
+241	Hannover,Region	Nordamerika	10	-	5	5	5	-	-	-	-	-	-
+241	Hannover,Region	Mittelamerika und Karibik	30	5	20	5	15	15	-	-	-	-	-
+241	Hannover,Region	Südamerika	715	510	50	15	35	25	10	150	115	5	30
+241	Hannover,Region	Asien	35915	3450	31410	5635	25775	23815	1965	1050	905	50	95
+241	Hannover,Region	Vorderasien	29060	2770	25400	4310	21085	19945	1140	890	785	30	75
+241	Hannover,Region	Süd- und Südostasien	895	100	725	445	280	150	130	70	55	-	15
+241	Hannover,Region	Ost- und Zentralasien	5955	580	5285	875	4410	3715	695	90	65	20	5
+241	Hannover,Region	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+241	Hannover,Region	Sonstige Ausprägungen	1720	100	1495	460	1035	920	115	125	110	5	10
+241001	Hannover,Landeshauptstadt	Insgesamt	35390	2740	31005	7400	23605	13435	10170	1645	1275	120	250
+241001	Hannover,Landeshauptstadt	Europa	13705	605	12525	3280	9245	300	8945	575	385	65	120
+241001	Hannover,Landeshauptstadt	Afrika	3090	545	2145	435	1710	1485	225	400	340	15	45
+241001	Hannover,Landeshauptstadt	Nordafrika	245	40	125	20	105	65	40	75	60	5	15
+241001	Hannover,Landeshauptstadt	Westafrika	880	220	445	130	315	180	135	215	185	10	20
+241001	Hannover,Landeshauptstadt	Zentralafrika	630	35	545	120	425	415	10	50	45	-	5
+241001	Hannover,Landeshauptstadt	Ostafrika	1265	230	985	150	835	805	30	45	45	-	-
+241001	Hannover,Landeshauptstadt	Südliches Afrika	70	20	40	10	30	20	10	15	10	-	-
+241001	Hannover,Landeshauptstadt	Amerika	300	190	60	15	45	35	10	55	40	5	10
+241001	Hannover,Landeshauptstadt	Nordamerika	5	-	5	-	-	-	-	-	-	-	-
+241001	Hannover,Landeshauptstadt	Mittelamerika und Karibik	20	-	20	5	15	15	-	-	-	-	-
+241001	Hannover,Landeshauptstadt	Südamerika	275	190	35	10	30	20	10	50	35	5	10
+241001	Hannover,Landeshauptstadt	Asien	17495	1355	15590	3455	12135	11205	930	555	455	30	70
+241001	Hannover,Landeshauptstadt	Vorderasien	13700	1090	12150	2580	9570	9050	520	460	385	20	55
+241001	Hannover,Landeshauptstadt	Süd- und Südostasien	490	40	405	230	175	80	95	50	35	-	15
+241001	Hannover,Landeshauptstadt	Ost- und Zentralasien	3305	225	3035	645	2390	2075	315	45	35	10	5
+241001	Hannover,Landeshauptstadt	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+241001	Hannover,Landeshauptstadt	Sonstige Ausprägungen	795	40	690	215	475	410	65	65	55	5	5
+251	Diepholz	Insgesamt	9105	1185	7440	845	6600	2820	3780	475	405	25	45
+251	Diepholz	Europa	4030	350	3465	315	3145	115	3030	220	190	10	20
+251	Diepholz	Afrika	675	195	410	35	370	255	120	70	60	-	5
+251	Diepholz	Nordafrika	30	10	15	-	15	5	10	5	5	-	-
+251	Diepholz	Westafrika	225	65	115	5	110	70	45	45	40	-	5
+251	Diepholz	Zentralafrika	95	15	75	10	65	45	20	5	-	-	-
+251	Diepholz	Ostafrika	260	80	175	15	160	125	35	5	5	-	-
+251	Diepholz	Südliches Afrika	65	25	30	5	20	15	10	10	10	-	-
+251	Diepholz	Amerika	150	80	25	-	25	10	15	45	40	-	5
+251	Diepholz	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+251	Diepholz	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+251	Diepholz	Südamerika	150	80	25	-	25	10	15	45	40	-	5
+251	Diepholz	Asien	4100	550	3415	435	2980	2375	600	135	110	10	15
+251	Diepholz	Vorderasien	3130	480	2535	335	2200	1865	335	115	100	5	10
+251	Diepholz	Süd- und Südostasien	105	15	80	35	45	20	25	10	5	-	5
+251	Diepholz	Ost- und Zentralasien	865	50	800	65	735	495	245	10	5	5	-
+251	Diepholz	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+251	Diepholz	Sonstige Ausprägungen	150	10	130	55	80	65	15	5	5	-	-
+252	Hameln-Pyrmont	Insgesamt	8560	835	7460	1115	6340	3470	2875	265	230	10	25
+252	Hameln-Pyrmont	Europa	3620	325	3170	495	2675	75	2595	130	110	5	10
+252	Hameln-Pyrmont	Afrika	395	85	275	20	255	220	35	35	30	-	5
+252	Hameln-Pyrmont	Nordafrika	35	5	25	-	25	25	-	5	-	-	-
+252	Hameln-Pyrmont	Westafrika	90	30	35	5	35	20	10	20	20	-	-
+252	Hameln-Pyrmont	Zentralafrika	110	5	100	5	95	75	20	-	-	-	-
+252	Hameln-Pyrmont	Ostafrika	155	40	110	10	100	95	5	5	5	-	-
+252	Hameln-Pyrmont	Südliches Afrika	10	5	-	-	-	-	-	-	-	-	-
+252	Hameln-Pyrmont	Amerika	70	45	5	-	5	-	5	20	20	-	-
+252	Hameln-Pyrmont	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+252	Hameln-Pyrmont	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+252	Hameln-Pyrmont	Südamerika	65	45	5	-	5	-	5	20	20	-	-
+252	Hameln-Pyrmont	Asien	4315	375	3865	565	3300	3075	225	75	60	5	10
+252	Hameln-Pyrmont	Vorderasien	3700	300	3335	465	2870	2710	160	65	50	5	5
+252	Hameln-Pyrmont	Süd- und Südostasien	85	5	75	45	30	10	20	10	5	-	-
+252	Hameln-Pyrmont	Ost- und Zentralasien	530	70	455	55	400	355	45	5	5	-	-
+252	Hameln-Pyrmont	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+252	Hameln-Pyrmont	Sonstige Ausprägungen	155	10	140	35	105	95	10	5	5	-	-
+254	Hildesheim	Insgesamt	12510	1970	10010	1015	8995	5015	3980	530	460	30	45
+254	Hildesheim	Europa	4750	545	4040	395	3640	130	3510	165	140	10	15
+254	Hildesheim	Afrika	1090	335	675	35	640	575	65	80	75	-	5
+254	Hildesheim	Nordafrika	40	15	15	-	15	5	5	10	10	-	-
+254	Hildesheim	Westafrika	235	85	100	10	95	65	30	50	45	-	-
+254	Hildesheim	Zentralafrika	285	45	230	10	220	210	10	10	10	-	-
+254	Hildesheim	Ostafrika	510	175	320	15	305	295	10	10	10	-	-
+254	Hildesheim	Südliches Afrika	30	20	10	-	5	5	5	-	-	-	-
+254	Hildesheim	Amerika	215	200	5	-	5	5	-	10	5	5	5
+254	Hildesheim	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+254	Hildesheim	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+254	Hildesheim	Südamerika	215	200	5	-	5	5	-	10	5	5	5
+254	Hildesheim	Asien	6095	865	4990	510	4480	4115	365	245	210	15	20
+254	Hildesheim	Vorderasien	4950	690	4065	385	3685	3435	250	195	175	5	20
+254	Hildesheim	Süd- und Südostasien	150	20	110	65	45	20	25	20	20	-	-
+254	Hildesheim	Ost- und Zentralasien	995	155	815	65	750	660	90	25	20	5	-
+254	Hildesheim	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+254	Hildesheim	Sonstige Ausprägungen	360	25	305	75	230	195	35	30	25	-	-
+254021	Hildesheim,Stadt	Insgesamt	7170	770	6165	620	5545	3430	2115	230	205	10	15
+254021	Hildesheim,Stadt	Europa	2485	240	2170	235	1935	90	1845	75	60	5	5
+254021	Hildesheim,Stadt	Afrika	640	140	470	15	455	415	40	25	25	-	-
+254021	Hildesheim,Stadt	Nordafrika	25	10	15	-	10	5	5	5	5	-	-
+254021	Hildesheim,Stadt	Westafrika	105	45	50	5	45	35	10	10	10	-	-
+254021	Hildesheim,Stadt	Zentralafrika	165	20	140	5	140	130	10	5	5	-	-
+254021	Hildesheim,Stadt	Ostafrika	325	60	260	10	250	245	10	5	5	-	-
+254021	Hildesheim,Stadt	Südliches Afrika	10	5	5	-	5	-	5	-	-	-	-
+254021	Hildesheim,Stadt	Amerika	65	60	-	-	-	-	-	5	5	-	-
+254021	Hildesheim,Stadt	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+254021	Hildesheim,Stadt	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+254021	Hildesheim,Stadt	Südamerika	65	60	-	-	-	-	-	5	5	-	-
+254021	Hildesheim,Stadt	Asien	3785	325	3355	330	3025	2815	210	110	95	5	5
+254021	Hildesheim,Stadt	Vorderasien	3060	260	2710	235	2475	2330	140	90	85	-	5
+254021	Hildesheim,Stadt	Süd- und Südostasien	95	-	90	50	35	20	20	5	5	-	-
+254021	Hildesheim,Stadt	Ost- und Zentralasien	630	65	555	45	510	460	50	10	5	5	-
+254021	Hildesheim,Stadt	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+254021	Hildesheim,Stadt	Sonstige Ausprägungen	195	5	170	40	130	115	15	20	20	-	-
+255	Holzminden	Insgesamt	2875	330	2440	205	2240	680	1555	105	85	5	10
+255	Holzminden	Europa	1660	125	1505	50	1455	15	1440	30	20	5	5
+255	Holzminden	Afrika	215	70	120	15	105	75	30	25	20	-	5
+255	Holzminden	Nordafrika	15	-	10	-	10	-	5	5	-	-	-
+255	Holzminden	Westafrika	80	35	25	-	25	5	20	20	15	-	-
+255	Holzminden	Zentralafrika	20	-	15	5	15	10	-	-	-	-	-
+255	Holzminden	Ostafrika	100	30	70	10	60	55	5	-	-	-	-
+255	Holzminden	Südliches Afrika	5	5	-	-	-	-	-	-	-	-	-
+255	Holzminden	Amerika	50	30	-	-	-	-	-	15	15	-	-
+255	Holzminden	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+255	Holzminden	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+255	Holzminden	Südamerika	45	30	-	-	-	-	-	15	15	-	-
+255	Holzminden	Asien	910	95	780	130	650	575	75	35	30	-	-
+255	Holzminden	Vorderasien	745	85	640	105	535	480	55	25	20	-	-
+255	Holzminden	Süd- und Südostasien	20	-	10	5	5	-	5	5	5	-	-
+255	Holzminden	Ost- und Zentralasien	145	10	130	20	110	95	15	5	5	-	-
+255	Holzminden	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+255	Holzminden	Sonstige Ausprägungen	45	5	35	10	25	15	10	-	-	-	-
+256	Nienburg (Weser)	Insgesamt	6290	790	5285	535	4750	2460	2290	215	185	10	25
+256	Nienburg (Weser)	Europa	2675	345	2225	155	2075	55	2020	100	90	5	10
+256	Nienburg (Weser)	Afrika	170	55	100	10	95	70	25	15	10	-	5
+256	Nienburg (Weser)	Nordafrika	10	-	10	-	5	-	5	-	-	-	-
+256	Nienburg (Weser)	Westafrika	35	10	20	-	20	5	10	10	10	-	-
+256	Nienburg (Weser)	Zentralafrika	10	-	10	-	10	10	-	-	-	-	-
+256	Nienburg (Weser)	Ostafrika	105	40	60	5	55	50	5	5	-	-	5
+256	Nienburg (Weser)	Südliches Afrika	5	5	5	-	-	-	-	-	-	-	-
+256	Nienburg (Weser)	Amerika	70	60	-	-	-	-	-	10	5	-	-
+256	Nienburg (Weser)	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+256	Nienburg (Weser)	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+256	Nienburg (Weser)	Südamerika	70	60	-	-	-	-	-	10	5	-	-
+256	Nienburg (Weser)	Asien	3220	320	2810	340	2475	2250	220	90	75	-	10
+256	Nienburg (Weser)	Vorderasien	2655	250	2325	280	2050	1920	130	80	70	-	10
+256	Nienburg (Weser)	Süd- und Südostasien	50	-	45	35	15	5	5	-	-	-	-
+256	Nienburg (Weser)	Ost- und Zentralasien	515	70	440	25	410	325	85	5	5	-	-
+256	Nienburg (Weser)	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+256	Nienburg (Weser)	Sonstige Ausprägungen	155	5	145	35	110	85	25	5	-	-	5
+257	Schaumburg	Insgesamt	7270	1325	5540	595	4945	2615	2330	405	350	15	40
+257	Schaumburg	Europa	2940	410	2360	250	2115	80	2030	165	140	5	25
+257	Schaumburg	Afrika	730	280	365	25	335	265	70	85	70	5	10
+257	Schaumburg	Nordafrika	25	5	20	-	20	5	10	5	5	-	-
+257	Schaumburg	Westafrika	365	185	110	-	110	55	55	65	55	5	5
+257	Schaumburg	Zentralafrika	70	10	60	-	55	55	-	-	-	-	-
+257	Schaumburg	Ostafrika	235	70	165	20	140	140	-	5	5	-	-
+257	Schaumburg	Südliches Afrika	30	10	15	5	10	5	5	5	5	-	-
+257	Schaumburg	Amerika	145	130	-	-	-	-	-	15	10	-	5
+257	Schaumburg	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+257	Schaumburg	Mittelamerika und Karibik	5	-	-	-	-	-	-	-	-	-	-
+257	Schaumburg	Südamerika	140	125	-	-	-	-	-	15	10	-	5
+257	Schaumburg	Asien	3295	485	2685	290	2395	2185	210	125	110	5	5
+257	Schaumburg	Vorderasien	2570	400	2075	225	1845	1735	115	100	95	-	5
+257	Schaumburg	Süd- und Südostasien	80	15	55	20	30	15	20	10	5	-	-
+257	Schaumburg	Ost- und Zentralasien	650	70	560	40	520	440	80	15	10	5	-
+257	Schaumburg	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+257	Schaumburg	Sonstige Ausprägungen	160	20	125	30	95	80	15	15	15	-	-
+3	Lüneburg	Insgesamt	63660	10750	49155	4985	44170	20150	24020	3755	3240	180	335
+3	Lüneburg	Europa	27290	2230	23895	2230	21665	550	21115	1165	985	65	115
+3	Lüneburg	Afrika	5590	2440	2445	305	2140	1720	415	705	615	30	60
+3	Lüneburg	Nordafrika	365	80	150	15	135	65	70	135	115	5	15
+3	Lüneburg	Westafrika	1915	980	520	35	480	250	235	415	370	15	25
+3	Lüneburg	Zentralafrika	1090	280	745	80	665	605	60	60	55	-	5
+3	Lüneburg	Ostafrika	1980	935	975	160	810	770	45	70	55	5	10
+3	Lüneburg	Südliches Afrika	240	160	55	10	45	35	15	20	20	-	-
+3	Lüneburg	Amerika	2325	1840	115	10	105	45	60	365	285	10	70
+3	Lüneburg	Nordamerika	5	-	5	-	5	-	5	-	-	-	-
+3	Lüneburg	Mittelamerika und Karibik	40	25	10	-	10	5	5	5	-	-	-
+3	Lüneburg	Südamerika	2280	1815	105	10	95	40	55	360	285	10	70
+3	Lüneburg	Asien	26970	4025	21530	2245	19285	16970	2310	1420	1255	75	90
+3	Lüneburg	Vorderasien	19935	2855	15945	1490	14455	13285	1170	1140	1040	30	65
+3	Lüneburg	Süd- und Südostasien	980	225	645	350	295	95	205	110	95	-	10
+3	Lüneburg	Ost- und Zentralasien	6055	945	4940	405	4535	3595	940	170	115	40	15
+3	Lüneburg	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+3	Lüneburg	Sonstige Ausprägungen	1485	215	1170	195	975	860	115	105	95	-	5
+351	Celle	Insgesamt	7575	915	6430	670	5760	3210	2555	230	195	15	20
+351	Celle	Europa	3105	205	2825	395	2430	80	2350	70	55	5	10
+351	Celle	Afrika	315	130	170	5	160	135	30	20	15	-	-
+351	Celle	Nordafrika	30	10	25	-	25	10	15	-	-	-	-
+351	Celle	Westafrika	80	45	25	-	20	10	10	15	15	-	-
+351	Celle	Zentralafrika	100	20	75	5	70	70	-	-	-	-	-
+351	Celle	Ostafrika	90	45	45	-	45	40	-	-	-	-	-
+351	Celle	Südliches Afrika	10	10	5	-	-	-	-	-	-	-	-
+351	Celle	Amerika	125	115	5	-	5	5	-	10	5	-	5
+351	Celle	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+351	Celle	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+351	Celle	Südamerika	125	115	5	-	5	5	-	10	5	-	5
+351	Celle	Asien	3885	450	3310	245	3065	2905	155	120	110	5	5
+351	Celle	Vorderasien	3300	325	2870	205	2665	2575	90	105	105	-	-
+351	Celle	Süd- und Südostasien	80	20	55	20	40	10	30	5	5	-	-
+351	Celle	Ost- und Zentralasien	500	110	385	25	360	325	35	10	-	5	-
+351	Celle	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+351	Celle	Sonstige Ausprägungen	145	15	120	20	105	85	15	10	10	-	-
+352	Cuxhaven	Insgesamt	6440	1115	4955	320	4635	1770	2865	370	330	20	20
+352	Cuxhaven	Europa	2970	245	2555	200	2350	40	2315	175	165	5	5
+352	Cuxhaven	Afrika	455	190	220	15	200	150	50	45	30	10	5
+352	Cuxhaven	Nordafrika	30	5	15	-	15	5	10	10	5	-	5
+352	Cuxhaven	Westafrika	130	80	30	-	30	15	15	25	20	5	-
+352	Cuxhaven	Zentralafrika	55	10	40	-	40	30	10	5	5	-	-
+352	Cuxhaven	Ostafrika	190	70	115	10	100	90	10	5	-	5	-
+352	Cuxhaven	Südliches Afrika	45	25	20	-	20	10	10	5	5	-	-
+352	Cuxhaven	Amerika	280	230	20	-	20	15	10	25	20	-	5
+352	Cuxhaven	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+352	Cuxhaven	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+352	Cuxhaven	Südamerika	275	230	20	-	20	15	5	25	20	-	5
+352	Cuxhaven	Asien	2615	435	2070	95	1975	1505	475	115	105	5	5
+352	Cuxhaven	Vorderasien	1805	305	1405	65	1340	1115	220	95	90	-	5
+352	Cuxhaven	Süd- und Südostasien	40	5	30	15	15	5	10	5	-	-	-
+352	Cuxhaven	Ost- und Zentralasien	770	120	635	15	620	380	240	15	10	5	-
+352	Cuxhaven	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+352	Cuxhaven	Sonstige Ausprägungen	120	20	95	10	85	65	20	10	10	-	-
+353	Harburg	Insgesamt	8975	2440	5590	675	4915	2190	2725	950	800	50	95
+353	Harburg	Europa	3380	465	2740	245	2495	70	2425	180	145	15	15
+353	Harburg	Afrika	1820	835	640	105	535	470	65	350	315	5	30
+353	Harburg	Nordafrika	130	30	25	-	25	15	10	75	65	-	10
+353	Harburg	Westafrika	705	380	125	10	115	65	45	200	190	5	10
+353	Harburg	Zentralafrika	325	110	195	30	170	160	5	20	15	-	-
+353	Harburg	Ostafrika	600	280	280	65	215	210	5	45	35	-	10
+353	Harburg	Südliches Afrika	55	30	15	-	15	15	-	10	10	-	-
+353	Harburg	Amerika	350	250	20	5	15	5	10	80	55	5	20
+353	Harburg	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+353	Harburg	Mittelamerika und Karibik	20	10	5	-	5	-	-	5	-	-	-
+353	Harburg	Südamerika	330	240	15	5	10	5	5	80	55	5	20
+353	Harburg	Asien	3260	815	2135	315	1820	1600	220	310	260	20	30
+353	Harburg	Vorderasien	1985	465	1335	110	1225	1145	80	190	165	10	20
+353	Harburg	Süd- und Südostasien	380	110	210	135	75	20	50	65	55	-	5
+353	Harburg	Ost- und Zentralasien	895	240	595	75	520	435	85	60	40	15	5
+353	Harburg	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+353	Harburg	Sonstige Ausprägungen	160	75	60	10	50	40	5	30	25	-	-
+354	Lüchow-Dannenberg	Insgesamt	1480	290	1070	85	985	255	730	115	95	5	15
+354	Lüchow-Dannenberg	Europa	800	40	720	35	685	15	670	35	30	-	5
+354	Lüchow-Dannenberg	Afrika	125	70	40	5	40	30	10	15	15	-	-
+354	Lüchow-Dannenberg	Nordafrika	10	-	5	-	5	5	5	-	-	-	-
+354	Lüchow-Dannenberg	Westafrika	45	30	5	-	5	5	-	10	10	-	-
+354	Lüchow-Dannenberg	Zentralafrika	30	10	15	-	15	5	5	5	5	-	-
+354	Lüchow-Dannenberg	Ostafrika	40	25	15	-	15	15	-	-	-	-	-
+354	Lüchow-Dannenberg	Südliches Afrika	5	5	-	-	-	-	-	-	-	-	-
+354	Lüchow-Dannenberg	Amerika	75	65	-	-	-	-	-	5	5	-	-
+354	Lüchow-Dannenberg	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+354	Lüchow-Dannenberg	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+354	Lüchow-Dannenberg	Südamerika	75	65	-	-	-	-	-	5	5	-	-
+354	Lüchow-Dannenberg	Asien	470	110	300	45	260	210	50	60	50	5	5
+354	Lüchow-Dannenberg	Vorderasien	310	75	180	20	160	130	30	50	45	5	5
+354	Lüchow-Dannenberg	Süd- und Südostasien	15	5	10	5	5	5	-	-	-	-	-
+354	Lüchow-Dannenberg	Ost- und Zentralasien	145	30	115	20	95	75	20	5	5	-	-
+354	Lüchow-Dannenberg	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+354	Lüchow-Dannenberg	Sonstige Ausprägungen	10	5	10	5	5	5	-	-	-	-	-
+355	Lüneburg	Insgesamt	7550	1565	5430	425	5005	2890	2120	555	495	25	35
+355	Lüneburg	Europa	2595	285	2120	185	1935	120	1815	190	165	10	15
+355	Lüneburg	Afrika	770	465	240	10	225	210	15	65	60	-	5
+355	Lüneburg	Nordafrika	40	5	15	-	15	10	5	15	15	-	-
+355	Lüneburg	Westafrika	285	210	40	5	35	25	10	35	35	-	-
+355	Lüneburg	Zentralafrika	165	40	115	5	115	110	-	10	10	-	-
+355	Lüneburg	Ostafrika	225	160	65	-	60	60	-	5	5	-	-
+355	Lüneburg	Südliches Afrika	55	50	-	-	-	-	-	-	-	-	-
+355	Lüneburg	Amerika	285	230	10	5	5	5	5	40	35	-	5
+355	Lüneburg	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+355	Lüneburg	Mittelamerika und Karibik	5	5	-	-	-	-	-	-	-	-	-
+355	Lüneburg	Südamerika	280	225	10	5	5	5	5	40	35	-	5
+355	Lüneburg	Asien	3500	540	2705	215	2495	2215	275	250	230	10	10
+355	Lüneburg	Vorderasien	2555	385	1945	115	1835	1675	155	220	205	5	10
+355	Lüneburg	Süd- und Südostasien	110	30	70	35	35	10	25	10	10	-	-
+355	Lüneburg	Ost- und Zentralasien	840	130	690	65	625	530	95	20	15	5	-
+355	Lüneburg	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+355	Lüneburg	Sonstige Ausprägungen	405	45	355	10	345	340	5	5	5	-	-
+356	Osterholz	Insgesamt	4115	595	3255	390	2865	1160	1705	265	235	10	20
+356	Osterholz	Europa	2095	195	1780	210	1570	45	1530	120	100	5	15
+356	Osterholz	Afrika	225	95	115	10	105	75	30	15	15	-	-
+356	Osterholz	Nordafrika	15	5	10	5	10	-	5	-	-	-	-
+356	Osterholz	Westafrika	65	25	25	-	25	5	20	15	15	-	-
+356	Osterholz	Zentralafrika	45	5	35	5	30	25	5	-	-	-	-
+356	Osterholz	Ostafrika	80	35	40	-	40	40	-	-	-	-	-
+356	Osterholz	Südliches Afrika	25	25	-	-	-	-	-	-	-	-	-
+356	Osterholz	Amerika	175	130	15	-	15	5	10	30	30	-	-
+356	Osterholz	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+356	Osterholz	Mittelamerika und Karibik	5	5	-	-	-	-	-	-	-	-	-
+356	Osterholz	Südamerika	170	125	15	-	15	5	10	30	30	-	-
+356	Osterholz	Asien	1540	175	1275	155	1120	995	130	90	80	-	5
+356	Osterholz	Vorderasien	1185	140	965	115	850	755	90	80	75	-	5
+356	Osterholz	Süd- und Südostasien	20	10	10	-	10	5	-	-	-	-	-
+356	Osterholz	Ost- und Zentralasien	335	30	300	35	265	230	35	5	5	-	-
+356	Osterholz	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+356	Osterholz	Sonstige Ausprägungen	80	5	70	15	50	40	15	10	5	-	-
+357	Rotenburg (Wümme)	Insgesamt	5975	1560	4055	535	3520	1490	2025	360	310	10	40
+357	Rotenburg (Wümme)	Europa	2335	240	1990	210	1775	35	1745	110	90	5	15
+357	Rotenburg (Wümme)	Afrika	625	340	225	25	195	150	45	60	55	-	5
+357	Rotenburg (Wümme)	Nordafrika	10	5	5	-	5	-	-	5	-	-	-
+357	Rotenburg (Wümme)	Westafrika	170	75	55	5	50	25	25	40	35	-	5
+357	Rotenburg (Wümme)	Zentralafrika	135	45	80	10	70	60	5	10	10	-	-
+357	Rotenburg (Wümme)	Ostafrika	290	205	85	10	75	60	10	-	-	-	-
+357	Rotenburg (Wümme)	Südliches Afrika	20	15	-	-	-	-	-	5	5	-	-
+357	Rotenburg (Wümme)	Amerika	530	460	5	-	5	-	5	65	50	-	15
+357	Rotenburg (Wümme)	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+357	Rotenburg (Wümme)	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+357	Rotenburg (Wümme)	Südamerika	525	455	5	-	5	-	5	65	50	-	15
+357	Rotenburg (Wümme)	Asien	2355	500	1745	270	1475	1255	220	115	105	-	5
+357	Rotenburg (Wümme)	Vorderasien	1720	415	1205	145	1060	965	100	100	95	-	5
+357	Rotenburg (Wümme)	Süd- und Südostasien	135	20	110	85	30	10	15	5	5	-	-
+357	Rotenburg (Wümme)	Ost- und Zentralasien	500	65	425	40	385	275	110	10	10	-	-
+357	Rotenburg (Wümme)	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+357	Rotenburg (Wümme)	Sonstige Ausprägungen	130	20	95	30	65	55	10	10	10	-	-
+358	Heidekreis	Insgesamt	4440	215	4090	635	3455	1015	2440	130	95	15	20
+358	Heidekreis	Europa	2760	65	2635	305	2330	25	2305	55	45	5	5
+358	Heidekreis	Afrika	155	30	110	20	90	75	15	15	10	-	5
+358	Heidekreis	Nordafrika	25	5	10	-	10	10	-	5	5	-	-
+358	Heidekreis	Westafrika	25	10	10	5	5	-	5	5	-	-	5
+358	Heidekreis	Zentralafrika	45	5	40	10	30	25	5	5	-	-	-
+358	Heidekreis	Ostafrika	60	10	50	10	40	35	5	5	-	-	-
+358	Heidekreis	Südliches Afrika	5	-	-	-	-	-	-	-	-	-	-
+358	Heidekreis	Amerika	15	10	5	-	5	-	5	-	-	-	-
+358	Heidekreis	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+358	Heidekreis	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+358	Heidekreis	Südamerika	15	10	5	-	5	-	5	-	-	-	-
+358	Heidekreis	Asien	1405	100	1255	275	980	870	110	50	30	10	10
+358	Heidekreis	Vorderasien	1225	80	1110	235	880	805	75	35	25	-	10
+358	Heidekreis	Süd- und Südostasien	50	-	45	15	25	10	20	5	-	-	-
+358	Heidekreis	Ost- und Zentralasien	130	20	100	25	75	60	15	10	-	10	-
+358	Heidekreis	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+358	Heidekreis	Sonstige Ausprägungen	105	10	85	35	50	40	5	10	10	-	-
+359	Stade	Insgesamt	9200	1165	7590	430	7160	3400	3760	445	385	20	45
+359	Stade	Europa	3880	245	3500	150	3345	65	3285	135	115	5	20
+359	Stade	Afrika	385	120	215	25	190	145	45	50	45	-	5
+359	Stade	Nordafrika	40	5	10	-	10	5	5	20	20	-	-
+359	Stade	Westafrika	125	55	45	5	40	15	25	25	20	-	5
+359	Stade	Zentralafrika	100	15	85	10	75	65	10	-	-	-	-
+359	Stade	Ostafrika	115	40	70	10	60	60	5	5	5	-	-
+359	Stade	Südliches Afrika	5	5	5	-	5	-	-	-	-	-	-
+359	Stade	Amerika	335	245	20	-	20	5	10	70	55	-	15
+359	Stade	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+359	Stade	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+359	Stade	Südamerika	335	245	20	-	20	5	10	70	55	-	15
+359	Stade	Asien	4480	540	3760	230	3530	3125	405	180	165	10	5
+359	Stade	Vorderasien	3090	385	2560	160	2400	2245	155	145	135	10	-
+359	Stade	Süd- und Südostasien	110	20	80	25	55	15	40	15	15	-	-
+359	Stade	Ost- und Zentralasien	1280	135	1125	45	1075	865	210	20	15	-	5
+359	Stade	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+359	Stade	Sonstige Ausprägungen	115	10	100	20	80	65	15	5	5	-	-
+360	Uelzen	Insgesamt	2470	270	2060	190	1865	825	1040	140	120	10	15
+360	Uelzen	Europa	1090	50	1015	75	940	40	905	20	15	-	5
+360	Uelzen	Afrika	175	75	70	10	60	40	20	25	20	5	-
+360	Uelzen	Nordafrika	25	5	15	5	10	-	10	5	5	-	-
+360	Uelzen	Westafrika	80	25	35	-	30	20	10	20	15	5	-
+360	Uelzen	Zentralafrika	10	-	5	-	5	5	-	-	-	-	-
+360	Uelzen	Ostafrika	60	45	15	-	15	15	-	-	-	-	-
+360	Uelzen	Südliches Afrika	-	-	-	-	-	-	-	-	-	-	-
+360	Uelzen	Amerika	45	15	5	-	5	-	5	25	20	-	5
+360	Uelzen	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+360	Uelzen	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+360	Uelzen	Südamerika	45	15	5	-	5	-	5	25	20	-	-
+360	Uelzen	Asien	1085	125	900	100	800	695	105	60	50	-	5
+360	Uelzen	Vorderasien	860	100	710	75	635	575	60	55	45	-	5
+360	Uelzen	Süd- und Südostasien	25	5	15	10	5	5	5	-	-	-	-
+360	Uelzen	Ost- und Zentralasien	200	20	175	15	160	120	40	5	5	-	-
+360	Uelzen	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+360	Uelzen	Sonstige Ausprägungen	75	5	65	10	55	50	5	10	10	-	-
+361	Verden	Insgesamt	5440	620	4630	630	4000	1955	2050	190	175	10	10
+361	Verden	Europa	2290	200	2020	215	1805	20	1785	70	60	5	5
+361	Verden	Afrika	535	90	410	75	335	250	85	35	35	-	-
+361	Verden	Nordafrika	20	-	15	-	10	-	10	-	-	-	-
+361	Verden	Westafrika	200	50	125	5	125	60	65	25	25	-	-
+361	Verden	Zentralafrika	80	20	60	10	50	45	5	5	5	-	-
+361	Verden	Ostafrika	225	20	200	55	145	140	5	5	5	-	-
+361	Verden	Südliches Afrika	10	-	10	5	5	5	-	-	-	-	-
+361	Verden	Amerika	105	85	10	-	10	5	5	10	5	-	-
+361	Verden	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+361	Verden	Mittelamerika und Karibik	5	-	5	-	5	5	-	-	-	-	-
+361	Verden	Südamerika	100	85	5	-	5	-	5	10	5	-	-
+361	Verden	Asien	2375	235	2075	310	1765	1600	165	70	65	5	-
+361	Verden	Vorderasien	1905	180	1665	255	1410	1305	105	60	55	-	-
+361	Verden	Süd- und Südostasien	20	5	15	5	5	-	5	-	-	-	-
+361	Verden	Ost- und Zentralasien	455	45	395	45	350	295	55	10	10	-	-
+361	Verden	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+361	Verden	Sonstige Ausprägungen	140	10	120	30	90	80	10	5	5	-	-
+4	Weser-Ems	Insgesamt	101310	13505	83590	8360	75235	37365	37870	4210	3370	330	515
+4	Weser-Ems	Europa	41650	3450	37050	3080	33965	735	33230	1150	835	115	200
+4	Weser-Ems	Afrika	6555	2240	3525	350	3175	2485	685	790	680	25	85
+4	Weser-Ems	Nordafrika	305	70	165	15	150	60	85	70	50	5	15
+4	Weser-Ems	Westafrika	2115	935	685	65	620	350	270	495	435	15	45
+4	Weser-Ems	Zentralafrika	935	125	725	70	655	505	150	85	70	5	15
+4	Weser-Ems	Ostafrika	2815	925	1795	160	1635	1505	130	100	85	5	10
+4	Weser-Ems	Südliches Afrika	385	190	150	40	110	65	50	40	40	-	5
+4	Weser-Ems	Amerika	2005	1775	55	10	50	20	30	170	110	5	55
+4	Weser-Ems	Nordamerika	5	-	5	-	5	-	5	-	-	-	-
+4	Weser-Ems	Mittelamerika und Karibik	25	15	10	-	10	5	5	-	-	-	-
+4	Weser-Ems	Südamerika	1970	1760	45	5	35	15	25	170	110	5	55
+4	Weser-Ems	Asien	49530	5865	41685	4670	37015	33200	3820	1980	1635	180	170
+4	Weser-Ems	Vorderasien	40045	4555	33860	3340	30515	28220	2295	1630	1445	40	140
+4	Weser-Ems	Süd- und Südostasien	1595	210	1295	825	470	155	315	90	70	5	15
+4	Weser-Ems	Ost- und Zentralasien	7890	1095	6530	500	6030	4825	1205	265	120	130	15
+4	Weser-Ems	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+4	Weser-Ems	Sonstige Ausprägungen	1570	170	1280	250	1030	920	105	120	110	5	5
+401	Delmenhorst,Stadt	Insgesamt	4985	595	4285	600	3685	2295	1390	105	80	10	15
+401	Delmenhorst,Stadt	Europa	1625	175	1425	215	1210	30	1175	25	20	-	5
+401	Delmenhorst,Stadt	Afrika	265	140	115	15	100	85	15	10	10	-	-
+401	Delmenhorst,Stadt	Nordafrika	10	-	5	-	5	5	-	-	-	-	-
+401	Delmenhorst,Stadt	Westafrika	80	55	15	-	15	10	5	10	10	-	-
+401	Delmenhorst,Stadt	Zentralafrika	15	5	15	-	10	10	-	-	-	-	-
+401	Delmenhorst,Stadt	Ostafrika	140	65	75	10	65	60	5	-	-	-	-
+401	Delmenhorst,Stadt	Südliches Afrika	20	15	5	-	5	5	-	-	-	-	-
+401	Delmenhorst,Stadt	Amerika	60	50	-	-	-	-	-	10	5	-	5
+401	Delmenhorst,Stadt	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+401	Delmenhorst,Stadt	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+401	Delmenhorst,Stadt	Südamerika	60	50	-	-	-	-	-	10	5	-	5
+401	Delmenhorst,Stadt	Asien	2965	230	2680	355	2325	2135	190	55	50	5	-
+401	Delmenhorst,Stadt	Vorderasien	2495	195	2255	290	1965	1845	120	50	45	-	-
+401	Delmenhorst,Stadt	Süd- und Südostasien	55	5	45	10	35	10	20	5	-	-	-
+401	Delmenhorst,Stadt	Ost- und Zentralasien	415	30	380	50	330	285	45	5	5	5	-
+401	Delmenhorst,Stadt	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+401	Delmenhorst,Stadt	Sonstige Ausprägungen	70	5	65	15	50	45	10	-	-	-	-
+402	Emden,Stadt	Insgesamt	2720	300	2340	160	2180	1015	1165	85	70	5	10
+402	Emden,Stadt	Europa	1120	90	1005	50	955	20	935	25	25	-	-
+402	Emden,Stadt	Afrika	215	40	160	20	140	95	45	20	15	-	-
+402	Emden,Stadt	Nordafrika	20	-	15	-	15	-	15	-	-	-	-
+402	Emden,Stadt	Westafrika	60	20	30	5	25	15	10	10	10	-	-
+402	Emden,Stadt	Zentralafrika	40	5	30	-	30	20	10	5	5	-	-
+402	Emden,Stadt	Ostafrika	95	15	80	10	70	55	15	-	-	-	-
+402	Emden,Stadt	Südliches Afrika	5	-	-	-	-	-	-	-	-	-	-
+402	Emden,Stadt	Amerika	20	20	-	-	-	-	-	-	-	-	-
+402	Emden,Stadt	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+402	Emden,Stadt	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+402	Emden,Stadt	Südamerika	20	20	-	-	-	-	-	-	-	-	-
+402	Emden,Stadt	Asien	1350	155	1155	85	1070	890	180	40	30	-	5
+402	Emden,Stadt	Vorderasien	1075	125	915	65	850	720	130	35	25	-	5
+402	Emden,Stadt	Süd- und Südostasien	30	-	25	15	10	5	5	-	-	-	-
+402	Emden,Stadt	Ost- und Zentralasien	245	25	215	5	210	160	50	5	-	-	-
+402	Emden,Stadt	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+402	Emden,Stadt	Sonstige Ausprägungen	15	-	15	5	15	10	-	-	-	-	-
+403	Oldenburg(Oldb),Stadt	Insgesamt	9265	420	8600	895	7705	5010	2695	240	175	25	45
+403	Oldenburg(Oldb),Stadt	Europa	2865	90	2710	295	2415	60	2360	60	30	10	25
+403	Oldenburg(Oldb),Stadt	Afrika	470	75	360	25	335	280	55	35	30	-	5
+403	Oldenburg(Oldb),Stadt	Nordafrika	25	-	15	-	15	5	10	5	5	-	-
+403	Oldenburg(Oldb),Stadt	Westafrika	120	25	75	10	60	35	30	20	20	-	-
+403	Oldenburg(Oldb),Stadt	Zentralafrika	55	10	45	5	40	35	5	-	-	-	-
+403	Oldenburg(Oldb),Stadt	Ostafrika	260	35	220	10	210	205	5	5	5	-	-
+403	Oldenburg(Oldb),Stadt	Südliches Afrika	15	5	10	-	10	5	5	-	-	-	-
+403	Oldenburg(Oldb),Stadt	Amerika	40	35	5	-	5	5	-	-	-	-	-
+403	Oldenburg(Oldb),Stadt	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+403	Oldenburg(Oldb),Stadt	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+403	Oldenburg(Oldb),Stadt	Südamerika	40	35	5	-	5	-	-	-	-	-	-
+403	Oldenburg(Oldb),Stadt	Asien	5765	220	5410	550	4860	4580	280	135	105	15	15
+403	Oldenburg(Oldb),Stadt	Vorderasien	5140	200	4815	450	4360	4125	240	125	100	5	15
+403	Oldenburg(Oldb),Stadt	Süd- und Südostasien	80	-	75	50	25	10	15	5	-	-	-
+403	Oldenburg(Oldb),Stadt	Ost- und Zentralasien	550	15	525	50	475	445	30	10	-	5	-
+403	Oldenburg(Oldb),Stadt	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+403	Oldenburg(Oldb),Stadt	Sonstige Ausprägungen	130	5	115	25	90	85	5	10	10	-	-
+404	Osnabrück,Stadt	Insgesamt	8830	550	7935	1075	6860	3795	3070	345	290	15	40
+404	Osnabrück,Stadt	Europa	3475	95	3330	520	2805	100	2710	55	30	10	15
+404	Osnabrück,Stadt	Afrika	765	75	610	80	535	475	55	80	70	-	10
+404	Osnabrück,Stadt	Nordafrika	15	-	10	-	10	5	-	5	-	-	5
+404	Osnabrück,Stadt	Westafrika	155	30	100	15	90	65	25	20	20	-	-
+404	Osnabrück,Stadt	Zentralafrika	255	10	220	25	195	180	10	25	20	-	-
+404	Osnabrück,Stadt	Ostafrika	310	25	265	35	230	215	15	20	15	-	5
+404	Osnabrück,Stadt	Südliches Afrika	30	10	15	5	10	10	5	10	10	-	-
+404	Osnabrück,Stadt	Amerika	30	25	-	-	-	-	-	-	-	-	-
+404	Osnabrück,Stadt	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+404	Osnabrück,Stadt	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+404	Osnabrück,Stadt	Südamerika	30	25	-	-	-	-	-	-	-	-	-
+404	Osnabrück,Stadt	Asien	4395	350	3850	450	3400	3110	290	195	175	5	15
+404	Osnabrück,Stadt	Vorderasien	3790	300	3320	335	2990	2840	145	170	150	5	15
+404	Osnabrück,Stadt	Süd- und Südostasien	170	30	130	60	70	50	20	10	10	-	-
+404	Osnabrück,Stadt	Ost- und Zentralasien	435	20	400	55	345	220	125	15	10	5	-
+404	Osnabrück,Stadt	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+404	Osnabrück,Stadt	Sonstige Ausprägungen	165	5	140	25	120	105	15	20	20	-	-
+405	Wilhelmshaven,Stadt	Insgesamt	4580	365	4110	270	3840	2355	1485	105	95	5	-
+405	Wilhelmshaven,Stadt	Europa	1585	75	1485	90	1395	20	1375	25	20	-	-
+405	Wilhelmshaven,Stadt	Afrika	205	70	115	10	110	80	30	20	20	-	-
+405	Wilhelmshaven,Stadt	Nordafrika	25	5	10	-	10	5	5	10	10	-	-
+405	Wilhelmshaven,Stadt	Westafrika	45	20	20	-	20	-	15	5	5	-	-
+405	Wilhelmshaven,Stadt	Zentralafrika	15	-	10	-	10	5	5	-	-	-	-
+405	Wilhelmshaven,Stadt	Ostafrika	115	40	75	5	70	65	-	5	5	-	-
+405	Wilhelmshaven,Stadt	Südliches Afrika	5	5	-	-	-	-	-	-	-	-	-
+405	Wilhelmshaven,Stadt	Amerika	50	45	-	-	-	-	-	5	5	-	-
+405	Wilhelmshaven,Stadt	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+405	Wilhelmshaven,Stadt	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+405	Wilhelmshaven,Stadt	Südamerika	50	45	-	-	-	-	-	-	-	-	-
+405	Wilhelmshaven,Stadt	Asien	2515	165	2300	160	2140	2070	75	45	40	5	-
+405	Wilhelmshaven,Stadt	Vorderasien	2335	140	2150	125	2025	1960	65	40	40	-	-
+405	Wilhelmshaven,Stadt	Süd- und Südostasien	30	-	30	25	5	-	5	-	-	-	-
+405	Wilhelmshaven,Stadt	Ost- und Zentralasien	145	25	120	10	110	110	5	5	-	5	-
+405	Wilhelmshaven,Stadt	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+405	Wilhelmshaven,Stadt	Sonstige Ausprägungen	225	10	205	15	190	185	5	10	10	-	-
+451	Ammerland	Insgesamt	4575	1055	3310	315	3000	1510	1485	205	165	25	15
+451	Ammerland	Europa	1585	180	1355	90	1265	5	1260	50	40	10	5
+451	Ammerland	Afrika	405	285	85	10	75	50	20	35	35	-	-
+451	Ammerland	Nordafrika	5	-	-	-	-	-	-	-	-	-	-
+451	Ammerland	Westafrika	95	55	20	-	20	10	10	25	20	-	-
+451	Ammerland	Zentralafrika	15	-	15	-	15	10	5	-	-	-	-
+451	Ammerland	Ostafrika	165	145	20	-	15	15	-	-	-	-	-
+451	Ammerland	Südliches Afrika	120	80	30	10	20	15	5	10	10	-	-
+451	Ammerland	Amerika	300	280	5	-	5	5	-	10	5	-	5
+451	Ammerland	Nordamerika	5	-	5	-	-	-	-	-	-	-	-
+451	Ammerland	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+451	Ammerland	Südamerika	295	280	5	-	-	-	-	10	5	-	5
+451	Ammerland	Asien	2215	305	1805	195	1610	1415	200	100	80	15	5
+451	Ammerland	Vorderasien	1605	225	1305	145	1160	1045	115	75	70	-	5
+451	Ammerland	Süd- und Südostasien	45	5	40	30	10	-	10	-	-	-	-
+451	Ammerland	Ost- und Zentralasien	570	80	465	20	445	370	75	25	15	10	-
+451	Ammerland	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+451	Ammerland	Sonstige Ausprägungen	70	5	60	15	45	35	5	5	5	-	-
+452	Aurich	Insgesamt	6210	1630	4150	415	3735	1585	2155	430	325	30	70
+452	Aurich	Europa	2555	480	1960	170	1785	50	1735	115	95	10	10
+452	Aurich	Afrika	860	410	330	25	305	235	70	120	95	5	25
+452	Aurich	Nordafrika	20	5	10	-	10	-	5	10	5	-	-
+452	Aurich	Westafrika	340	225	35	-	35	10	25	80	65	-	15
+452	Aurich	Zentralafrika	110	30	65	5	60	35	25	15	5	-	10
+452	Aurich	Ostafrika	370	135	220	15	205	190	15	15	15	-	-
+452	Aurich	Südliches Afrika	20	20	-	-	-	-	-	-	-	-	-
+452	Aurich	Amerika	245	230	-	-	-	-	-	10	5	-	5
+452	Aurich	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+452	Aurich	Mittelamerika und Karibik	10	10	-	-	-	-	-	-	-	-	-
+452	Aurich	Südamerika	235	220	-	-	-	-	-	10	5	-	5
+452	Aurich	Asien	2485	495	1815	205	1610	1265	345	175	130	20	25
+452	Aurich	Vorderasien	1805	330	1335	90	1245	1105	140	140	115	5	20
+452	Aurich	Süd- und Südostasien	190	45	135	105	30	-	25	10	5	-	-
+452	Aurich	Ost- und Zentralasien	490	120	345	10	335	155	180	25	5	15	5
+452	Aurich	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+452	Aurich	Sonstige Ausprägungen	70	15	45	10	30	30	5	5	5	-	-
+453	Cloppenburg	Insgesamt	6760	1060	5460	540	4920	2035	2885	240	200	20	25
+453	Cloppenburg	Europa	3300	275	2960	185	2775	45	2730	70	60	5	5
+453	Cloppenburg	Afrika	405	215	150	5	140	100	40	40	35	5	5
+453	Cloppenburg	Nordafrika	10	5	5	-	5	-	-	-	-	-	-
+453	Cloppenburg	Westafrika	130	90	20	5	15	10	5	20	20	-	-
+453	Cloppenburg	Zentralafrika	55	10	40	-	40	30	15	-	-	-	-
+453	Cloppenburg	Ostafrika	180	100	75	-	75	60	15	10	5	-	-
+453	Cloppenburg	Südliches Afrika	30	10	10	-	5	-	5	10	10	-	-
+453	Cloppenburg	Amerika	180	155	-	-	-	-	-	25	15	-	10
+453	Cloppenburg	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+453	Cloppenburg	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+453	Cloppenburg	Südamerika	180	155	-	-	-	-	-	25	15	-	10
+453	Cloppenburg	Asien	2835	410	2325	340	1985	1875	110	100	85	10	10
+453	Cloppenburg	Vorderasien	2185	305	1795	250	1545	1480	65	80	75	-	5
+453	Cloppenburg	Süd- und Südostasien	105	15	85	65	20	5	15	5	-	-	-
+453	Cloppenburg	Ost- und Zentralasien	545	90	440	20	420	390	30	15	10	5	-
+453	Cloppenburg	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+453	Cloppenburg	Sonstige Ausprägungen	40	10	25	5	20	15	5	5	5	-	-
+454	Emsland	Insgesamt	12230	1550	10140	1055	9080	4200	4880	545	415	65	60
+454	Emsland	Europa	5125	245	4765	375	4390	55	4335	115	70	20	25
+454	Emsland	Afrika	800	275	415	45	370	305	65	110	100	5	10
+454	Emsland	Nordafrika	50	10	30	5	25	15	10	10	5	-	5
+454	Emsland	Westafrika	295	125	95	10	85	55	30	75	70	5	5
+454	Emsland	Zentralafrika	95	15	70	5	65	55	10	10	10	-	-
+454	Emsland	Ostafrika	320	110	195	15	180	170	10	15	10	-	-
+454	Emsland	Südliches Afrika	40	10	25	10	15	15	5	5	5	-	-
+454	Emsland	Amerika	50	35	5	-	5	-	5	5	-	-	-
+454	Emsland	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+454	Emsland	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+454	Emsland	Südamerika	45	35	5	-	5	-	5	5	-	-	-
+454	Emsland	Asien	6155	980	4870	605	4265	3800	465	305	235	40	30
+454	Emsland	Vorderasien	4545	720	3595	395	3195	2890	310	230	200	5	25
+454	Emsland	Süd- und Südostasien	180	5	170	125	45	10	35	5	-	-	5
+454	Emsland	Ost- und Zentralasien	1430	250	1110	90	1020	900	120	70	35	35	-
+454	Emsland	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+454	Emsland	Sonstige Ausprägungen	100	10	80	30	50	40	10	10	10	-	-
+455	Friesland	Insgesamt	3285	555	2520	185	2335	1095	1235	210	175	15	20
+455	Friesland	Europa	1480	130	1250	95	1160	15	1145	100	85	5	5
+455	Friesland	Afrika	195	130	35	5	35	25	5	30	20	-	5
+455	Friesland	Nordafrika	5	-	-	-	-	-	-	-	-	-	-
+455	Friesland	Westafrika	75	45	5	-	5	5	-	25	20	-	5
+455	Friesland	Zentralafrika	10	5	5	-	5	5	-	-	-	-	-
+455	Friesland	Ostafrika	100	70	25	-	25	20	5	-	-	-	-
+455	Friesland	Südliches Afrika	5	5	-	-	-	-	-	-	-	-	-
+455	Friesland	Amerika	140	120	-	-	-	-	-	15	10	-	5
+455	Friesland	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+455	Friesland	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+455	Friesland	Südamerika	135	120	-	-	-	-	-	15	10	-	5
+455	Friesland	Asien	1405	175	1175	70	1100	1020	80	60	50	5	-
+455	Friesland	Vorderasien	1085	140	910	55	850	810	40	40	35	-	-
+455	Friesland	Süd- und Südostasien	40	10	20	5	15	10	5	10	10	-	-
+455	Friesland	Ost- und Zentralasien	280	25	245	10	235	195	35	10	5	5	-
+455	Friesland	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+455	Friesland	Sonstige Ausprägungen	70	-	60	20	40	35	5	10	5	-	-
+456	Grafschaft Bentheim	Insgesamt	5000	745	4035	190	3845	1350	2495	220	180	15	25
+456	Grafschaft Bentheim	Europa	2485	195	2210	45	2165	80	2090	80	60	-	15
+456	Grafschaft Bentheim	Afrika	315	85	190	10	180	145	35	35	30	5	5
+456	Grafschaft Bentheim	Nordafrika	25	10	10	-	10	5	5	5	5	5	-
+456	Grafschaft Bentheim	Westafrika	105	40	45	-	45	30	15	20	15	-	5
+456	Grafschaft Bentheim	Zentralafrika	40	10	30	-	30	25	5	-	-	-	-
+456	Grafschaft Bentheim	Ostafrika	130	20	100	10	90	80	10	10	5	-	-
+456	Grafschaft Bentheim	Südliches Afrika	10	5	10	-	5	5	-	-	-	-	-
+456	Grafschaft Bentheim	Amerika	135	125	10	-	10	-	5	5	5	-	-
+456	Grafschaft Bentheim	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+456	Grafschaft Bentheim	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+456	Grafschaft Bentheim	Südamerika	135	125	10	-	10	-	5	5	5	-	-
+456	Grafschaft Bentheim	Asien	1995	315	1575	125	1450	1100	355	100	90	10	5
+456	Grafschaft Bentheim	Vorderasien	1480	240	1160	100	1060	880	185	80	75	-	5
+456	Grafschaft Bentheim	Süd- und Südostasien	85	15	65	5	60	15	40	5	5	-	-
+456	Grafschaft Bentheim	Ost- und Zentralasien	430	65	350	20	330	205	130	15	5	5	-
+456	Grafschaft Bentheim	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+456	Grafschaft Bentheim	Sonstige Ausprägungen	70	20	45	10	40	25	10	-	-	-	-
+457	Leer	Insgesamt	6895	1345	5150	495	4655	2460	2195	400	350	25	25
+457	Leer	Europa	2390	455	1850	145	1705	20	1685	90	70	10	5
+457	Leer	Afrika	655	150	370	40	325	230	95	140	130	5	5
+457	Leer	Nordafrika	10	5	5	-	-	-	-	5	5	-	-
+457	Leer	Westafrika	270	70	90	5	85	30	55	110	105	5	5
+457	Leer	Zentralafrika	60	5	45	5	35	30	5	10	10	-	-
+457	Leer	Ostafrika	280	65	205	25	180	165	20	5	5	-	-
+457	Leer	Südliches Afrika	35	5	25	5	20	5	15	5	5	-	-
+457	Leer	Amerika	165	135	5	-	5	-	5	25	20	-	5
+457	Leer	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+457	Leer	Mittelamerika und Karibik	5	-	5	-	5	-	5	-	-	-	-
+457	Leer	Südamerika	160	135	-	-	-	-	-	25	20	-	5
+457	Leer	Asien	3570	580	2845	290	2555	2155	400	145	130	10	5
+457	Leer	Vorderasien	2775	460	2180	245	1935	1740	195	135	125	-	5
+457	Leer	Süd- und Südostasien	45	-	45	10	35	-	35	-	-	-	-
+457	Leer	Ost- und Zentralasien	745	120	620	30	585	415	175	10	5	5	-
+457	Leer	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+457	Leer	Sonstige Ausprägungen	115	25	85	20	60	55	5	5	5	-	-
+458	Oldenburg	Insgesamt	4815	955	3690	445	3245	1875	1370	170	140	10	25
+458	Oldenburg	Europa	1610	285	1305	105	1200	30	1170	25	20	-	5
+458	Oldenburg	Afrika	205	70	120	10	110	60	45	15	15	-	-
+458	Oldenburg	Nordafrika	20	5	15	-	15	-	10	-	-	-	-
+458	Oldenburg	Westafrika	45	25	10	-	10	5	5	10	10	-	-
+458	Oldenburg	Zentralafrika	50	5	45	5	40	15	25	-	-	-	-
+458	Oldenburg	Ostafrika	80	35	45	5	40	40	-	-	-	-	-
+458	Oldenburg	Südliches Afrika	5	-	5	-	5	-	5	-	-	-	-
+458	Oldenburg	Amerika	175	160	5	-	5	-	-	10	5	-	5
+458	Oldenburg	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+458	Oldenburg	Mittelamerika und Karibik	5	-	-	-	-	-	-	-	-	-	-
+458	Oldenburg	Südamerika	170	160	-	-	-	-	-	10	5	-	5
+458	Oldenburg	Asien	2755	430	2215	320	1890	1740	150	115	95	10	10
+458	Oldenburg	Vorderasien	2220	340	1780	200	1580	1510	70	100	90	5	10
+458	Oldenburg	Süd- und Südostasien	190	30	155	110	40	-	40	5	5	-	-
+458	Oldenburg	Ost- und Zentralasien	345	65	275	10	265	230	40	5	-	5	-
+458	Oldenburg	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+458	Oldenburg	Sonstige Ausprägungen	70	10	50	5	40	35	5	10	10	-	-
+459	Osnabrück	Insgesamt	9260	935	7845	805	7040	2220	4820	475	340	55	75
+459	Osnabrück	Europa	5480	305	4990	395	4595	125	4470	185	120	20	45
+459	Osnabrück	Afrika	420	140	205	30	175	135	45	70	55	5	10
+459	Osnabrück	Nordafrika	20	5	5	-	5	-	5	10	5	-	5
+459	Osnabrück	Westafrika	200	80	75	10	65	50	15	40	30	5	5
+459	Osnabrück	Zentralafrika	50	5	40	5	35	25	10	5	5	-	-
+459	Osnabrück	Ostafrika	115	35	70	5	60	55	5	10	10	-	-
+459	Osnabrück	Südliches Afrika	35	20	10	5	5	-	5	5	5	-	-
+459	Osnabrück	Amerika	80	65	-	-	-	-	-	15	15	-	-
+459	Osnabrück	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+459	Osnabrück	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+459	Osnabrück	Südamerika	80	65	-	-	-	-	-	15	10	-	-
+459	Osnabrück	Asien	3105	395	2520	350	2170	1870	300	190	140	30	20
+459	Osnabrück	Vorderasien	2480	315	2025	230	1795	1595	205	140	115	10	15
+459	Osnabrück	Süd- und Südostasien	100	15	70	55	15	10	5	15	15	-	-
+459	Osnabrück	Ost- und Zentralasien	525	70	425	70	355	270	90	30	10	20	-
+459	Osnabrück	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+459	Osnabrück	Sonstige Ausprägungen	175	30	125	25	100	90	10	20	15	5	-
+460	Vechta	Insgesamt	6335	360	5855	545	5305	2750	2555	125	95	10	15
+460	Vechta	Europa	2700	105	2550	145	2405	35	2375	45	30	5	10
+460	Vechta	Afrika	160	30	125	10	115	80	30	10	5	-	-
+460	Vechta	Nordafrika	15	-	10	-	10	5	5	-	-	-	-
+460	Vechta	Westafrika	35	10	25	-	20	10	15	5	5	-	-
+460	Vechta	Zentralafrika	30	5	20	5	15	10	10	5	5	-	-
+460	Vechta	Ostafrika	75	10	65	-	60	60	5	-	-	-	-
+460	Vechta	Südliches Afrika	5	-	5	5	-	-	-	-	-	-	-
+460	Vechta	Amerika	15	15	-	-	-	-	-	-	-	-	-
+460	Vechta	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+460	Vechta	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+460	Vechta	Südamerika	15	15	-	-	-	-	-	-	-	-	-
+460	Vechta	Asien	3365	205	3090	375	2715	2565	150	65	55	5	5
+460	Vechta	Vorderasien	2960	180	2725	245	2480	2370	105	55	45	-	5
+460	Vechta	Süd- und Südostasien	135	5	130	100	30	5	25	5	5	-	-
+460	Vechta	Ost- und Zentralasien	270	25	240	25	210	190	20	10	5	5	-
+460	Vechta	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+460	Vechta	Sonstige Ausprägungen	95	-	90	20	70	70	-	5	-	-	-
+461	Wesermarsch	Insgesamt	3435	640	2605	220	2385	1235	1150	185	155	10	25
+461	Wesermarsch	Europa	1370	195	1120	110	1015	35	980	55	40	5	10
+461	Wesermarsch	Afrika	140	35	90	10	80	75	5	10	10	-	-
+461	Wesermarsch	Nordafrika	15	-	10	5	5	5	-	-	-	-	-
+461	Wesermarsch	Westafrika	40	15	15	-	15	15	-	5	5	-	-
+461	Wesermarsch	Zentralafrika	15	-	15	-	15	10	5	-	-	-	-
+461	Wesermarsch	Ostafrika	65	15	45	5	45	45	-	-	-	-	-
+461	Wesermarsch	Südliches Afrika	5	-	-	-	-	-	-	-	-	-	-
+461	Wesermarsch	Amerika	145	130	10	-	10	-	10	10	5	-	-
+461	Wesermarsch	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+461	Wesermarsch	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+461	Wesermarsch	Südamerika	145	130	10	-	10	-	10	10	5	-	-
+461	Wesermarsch	Asien	1710	280	1325	95	1230	1080	150	110	95	-	10
+461	Wesermarsch	Vorderasien	1335	210	1030	60	970	865	105	95	90	-	5
+461	Wesermarsch	Süd- und Südostasien	75	15	50	25	30	10	15	10	5	-	5
+461	Wesermarsch	Ost- und Zentralasien	305	55	245	10	235	200	30	5	5	-	-
+461	Wesermarsch	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+461	Wesermarsch	Sonstige Ausprägungen	65	5	60	10	50	45	5	-	-	-	-
+462	Wittmund	Insgesamt	2135	440	1565	145	1420	580	840	130	110	-	20
+462	Wittmund	Europa	890	80	775	55	720	10	710	35	25	-	10
+462	Wittmund	Afrika	85	20	55	-	55	25	25	15	10	-	-
+462	Wittmund	Nordafrika	15	5	5	-	5	5	5	5	5	-	-
+462	Wittmund	Westafrika	25	10	5	-	5	-	5	10	10	-	-
+462	Wittmund	Zentralafrika	25	-	20	-	20	10	10	-	-	-	-
+462	Wittmund	Ostafrika	20	-	20	-	20	10	5	-	-	-	-
+462	Wittmund	Südliches Afrika	-	-	-	-	-	-	-	-	-	-	-
+462	Wittmund	Amerika	175	150	-	-	-	-	-	25	20	-	5
+462	Wittmund	Nordamerika	-	-	-	-	-	-	-	-	-	-	-
+462	Wittmund	Mittelamerika und Karibik	-	-	-	-	-	-	-	-	-	-	-
+462	Wittmund	Südamerika	175	150	-	-	-	-	-	25	20	-	5
+462	Wittmund	Asien	955	180	725	90	635	530	100	55	50	-	-
+462	Wittmund	Vorderasien	740	140	555	50	505	440	65	45	40	-	-
+462	Wittmund	Süd- und Südostasien	45	10	35	30	-	-	-	-	-	-	-
+462	Wittmund	Ost- und Zentralasien	170	30	130	5	125	95	35	10	10	-	-
+462	Wittmund	Australien und Ozeanien	-	-	-	-	-	-	-	-	-	-	-
+462	Wittmund	Sonstige Ausprägungen	30	10	15	-	15	10	5	5	5	-	-

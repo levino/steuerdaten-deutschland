@@ -1,1 +1,271 @@
-region	name
+region	name	kategorie	s0	s1	s2	s3	s4	s5	s6
+0	Niedersachsen	Insgesamt	479312	28372	74802	40151	41841	37915	256231
+0	Niedersachsen	Männlich	251975	14978	36955	19492	20957	19607	139986
+0	Niedersachsen	Weiblich	227337	13394	37847	20659	20884	18308	116245
+0	Niedersachsen	Ledig, verw., gesch.	263213	21066	50392	25301	24411	22075	119968
+0	Niedersachsen	Verheiratet	216099	7306	24410	14850	17430	15840	136263
+1	Braunschweig	Insgesamt	103525	6980	16421	8052	7820	7359	56893
+1	Braunschweig	Männlich	54729	3811	8393	3897	3812	3598	31218
+1	Braunschweig	Weiblich	48796	3169	8028	4155	4008	3761	25675
+1	Braunschweig	Ledig, verw., gesch.	54759	5097	11124	5209	4570	4209	24550
+1	Braunschweig	Verheiratet	48766	1883	5297	2843	3250	3150	32343
+101	Braunschweig,Stadt	Insgesamt	18340	1197	3032	1561	1270	1100	10180
+101	Braunschweig,Stadt	Männlich	9753	663	1527	766	638	537	5622
+101	Braunschweig,Stadt	Weiblich	8587	534	1505	795	632	563	4558
+101	Braunschweig,Stadt	Ledig, verw., gesch.	9713	989	2177	950	675	571	4351
+101	Braunschweig,Stadt	Verheiratet	8627	208	855	611	595	529	5829
+102	Salzgitter,Stadt	Insgesamt	11133	349	1219	847	864	782	7072
+102	Salzgitter,Stadt	Männlich	5871	187	605	393	411	374	3901
+102	Salzgitter,Stadt	Weiblich	5262	162	614	454	453	408	3171
+102	Salzgitter,Stadt	Ledig, verw., gesch.	5997	287	914	632	547	481	3136
+102	Salzgitter,Stadt	Verheiratet	5136	62	305	215	317	301	3936
+103	Wolfsburg,Stadt	Insgesamt	12575	805	1692	743	870	718	7747
+103	Wolfsburg,Stadt	Männlich	7051	463	983	383	403	347	4472
+103	Wolfsburg,Stadt	Weiblich	5524	342	709	360	467	371	3275
+103	Wolfsburg,Stadt	Ledig, verw., gesch.	6522	468	1051	442	515	435	3611
+103	Wolfsburg,Stadt	Verheiratet	6053	337	641	301	355	283	4136
+151	Gifhorn	Insgesamt	8298	406	1217	714	672	715	4574
+151	Gifhorn	Männlich	4250	168	572	353	336	368	2453
+151	Gifhorn	Weiblich	4048	238	645	361	336	347	2121
+151	Gifhorn	Ledig, verw., gesch.	4372	275	775	455	386	414	2067
+151	Gifhorn	Verheiratet	3926	131	442	259	286	301	2507
+153	Goslar	Insgesamt	7570	558	1315	529	465	517	4186
+153	Goslar	Männlich	4054	329	702	251	229	251	2292
+153	Goslar	Weiblich	3516	229	613	278	236	266	1894
+153	Goslar	Ledig, verw., gesch.	3719	423	852	337	258	275	1574
+153	Goslar	Verheiratet	3851	135	463	192	207	242	2612
+154	Helmstedt	Insgesamt	3832	191	544	259	288	342	2208
+154	Helmstedt	Männlich	2092	117	316	128	152	161	1218
+154	Helmstedt	Weiblich	1740	74	228	131	136	181	990
+154	Helmstedt	Ledig, verw., gesch.	1697	112	316	159	154	183	773
+154	Helmstedt	Verheiratet	2135	79	228	100	134	159	1435
+155	Northeim	Insgesamt	6240	436	912	474	557	570	3291
+155	Northeim	Männlich	3144	237	423	208	266	290	1720
+155	Northeim	Weiblich	3096	199	489	266	291	280	1571
+155	Northeim	Ledig, verw., gesch.	3139	259	552	288	320	313	1407
+155	Northeim	Verheiratet	3101	177	360	186	237	257	1884
+157	Peine	Insgesamt	7705	305	956	587	634	662	4561
+157	Peine	Männlich	4085	172	506	291	292	328	2496
+157	Peine	Weiblich	3620	133	450	296	342	334	2065
+157	Peine	Ledig, verw., gesch.	4234	198	657	419	411	437	2112
+157	Peine	Verheiratet	3471	107	299	168	223	225	2449
+158	Wolfenbüttel	Insgesamt	5059	237	836	419	346	411	2810
+158	Wolfenbüttel	Männlich	2672	123	441	208	176	207	1517
+158	Wolfenbüttel	Weiblich	2387	114	395	211	170	204	1293
+158	Wolfenbüttel	Ledig, verw., gesch.	2535	158	542	264	209	240	1122
+158	Wolfenbüttel	Verheiratet	2524	79	294	155	137	171	1688
+159	Göttingen	Insgesamt	21842	1819	4588	1896	1823	1504	10212
+159	Göttingen	Männlich	11145	907	2245	901	886	711	5495
+159	Göttingen	Weiblich	10697	912	2343	995	937	793	4717
+159	Göttingen	Ledig, verw., gesch.	12068	1373	3195	1245	1067	831	4357
+159	Göttingen	Verheiratet	9774	446	1393	651	756	673	5855
+199	Unter d. Verw. d. Bez.Reg	Insgesamt	931	677	110	23	31	38	52
+199	Unter d. Verw. d. Bez.Reg	Männlich	612	445	73	15	23	24	32
+199	Unter d. Verw. d. Bez.Reg	Weiblich	319	232	37	8	8	14	20
+199	Unter d. Verw. d. Bez.Reg	Ledig, verw., gesch.	763	555	93	18	28	29	40
+199	Unter d. Verw. d. Bez.Reg	Verheiratet	168	122	17	5	3	9	12
+2	Hannover	Insgesamt	181291	7625	25265	15575	16776	15057	100993
+2	Hannover	Männlich	93856	3665	11753	7374	8427	7842	54795
+2	Hannover	Weiblich	87435	3960	13512	8201	8349	7215	46198
+2	Hannover	Ledig, verw., gesch.	100713	5725	17142	9910	9756	8914	49266
+2	Hannover	Verheiratet	80578	1900	8123	5665	7020	6143	51727
+241	Hannover,Region	Insgesamt	126362	5137	17792	10923	11651	10092	70767
+241	Hannover,Region	Männlich	65586	2483	8257	5153	5882	5287	38524
+241	Hannover,Region	Weiblich	60776	2654	9535	5770	5769	4805	32243
+241	Hannover,Region	Ledig, verw., gesch.	72343	3926	12243	6926	6756	6046	36446
+241	Hannover,Region	Verheiratet	54019	1211	5549	3997	4895	4046	34321
+241001	Hannover,Landeshauptstadt	Insgesamt	86897	4104	12669	7632	8253	6800	47439
+241001	Hannover,Landeshauptstadt	Männlich	45322	1996	5930	3607	4230	3594	25965
+241001	Hannover,Landeshauptstadt	Weiblich	41575	2108	6739	4025	4023	3206	21474
+241001	Hannover,Landeshauptstadt	Ledig, verw., gesch.	50212	3025	8832	4845	4714	4006	24790
+241001	Hannover,Landeshauptstadt	Verheiratet	36685	1079	3837	2787	3539	2794	22649
+251	Diepholz	Insgesamt	8288	434	1256	810	790	923	4075
+251	Diepholz	Männlich	4194	222	570	381	380	478	2163
+251	Diepholz	Weiblich	4094	212	686	429	410	445	1912
+251	Diepholz	Ledig, verw., gesch.	4465	313	857	519	464	540	1772
+251	Diepholz	Verheiratet	3823	121	399	291	326	383	2303
+252	Hameln-Pyrmont	Insgesamt	11794	389	1362	1038	1318	1066	6621
+252	Hameln-Pyrmont	Männlich	6079	171	630	486	646	557	3589
+252	Hameln-Pyrmont	Weiblich	5715	218	732	552	672	509	3032
+252	Hameln-Pyrmont	Ledig, verw., gesch.	6003	277	936	660	743	600	2787
+252	Hameln-Pyrmont	Verheiratet	5791	112	426	378	575	466	3834
+254	Hildesheim	Insgesamt	14847	801	2306	1255	1324	1145	8016
+254	Hildesheim	Männlich	7525	356	1076	624	670	571	4228
+254	Hildesheim	Weiblich	7322	445	1230	631	654	574	3788
+254	Hildesheim	Ledig, verw., gesch.	7794	559	1492	799	779	692	3473
+254	Hildesheim	Verheiratet	7053	242	814	456	545	453	4543
+255	Holzminden	Insgesamt	3706	150	527	268	303	297	2161
+255	Holzminden	Männlich	1924	78	250	123	153	150	1170
+255	Holzminden	Weiblich	1782	72	277	145	150	147	991
+255	Holzminden	Ledig, verw., gesch.	1709	103	313	181	168	150	794
+255	Holzminden	Verheiratet	1997	47	214	87	135	147	1367
+256	Nienburg (Weser)	Insgesamt	5673	239	800	489	520	574	3051
+256	Nienburg (Weser)	Männlich	2989	119	392	240	260	296	1682
+256	Nienburg (Weser)	Weiblich	2684	120	408	249	260	278	1369
+256	Nienburg (Weser)	Ledig, verw., gesch.	2945	182	498	320	323	322	1300
+256	Nienburg (Weser)	Verheiratet	2728	57	302	169	197	252	1751
+257	Schaumburg	Insgesamt	10606	475	1222	789	862	957	6301
+257	Schaumburg	Männlich	5545	236	578	365	428	500	3438
+257	Schaumburg	Weiblich	5061	239	644	424	434	457	2863
+257	Schaumburg	Ledig, verw., gesch.	5443	365	803	503	518	561	2693
+257	Schaumburg	Verheiratet	5163	110	419	286	344	396	3608
+299	Unter d. Verw. d. Bez.Reg	Insgesamt	15	-	-	3	8	3	1
+299	Unter d. Verw. d. Bez.Reg	Männlich	14	-	-	2	8	3	1
+299	Unter d. Verw. d. Bez.Reg	Weiblich	1	-	-	1	-	-	-
+299	Unter d. Verw. d. Bez.Reg	Ledig, verw., gesch.	11	-	-	2	5	3	1
+299	Unter d. Verw. d. Bez.Reg	Verheiratet	4	-	-	1	3	-	-
+3	Lüneburg	Insgesamt	73304	4411	11592	6053	6811	6068	38369
+3	Lüneburg	Männlich	38019	2176	5742	2880	3357	3195	20669
+3	Lüneburg	Weiblich	35285	2235	5850	3173	3454	2873	17700
+3	Lüneburg	Ledig, verw., gesch.	39388	3172	7410	3654	3931	3376	17845
+3	Lüneburg	Verheiratet	33916	1239	4182	2399	2880	2692	20524
+351	Celle	Insgesamt	8775	552	1173	707	573	748	5022
+351	Celle	Männlich	4629	267	558	344	277	392	2791
+351	Celle	Weiblich	4146	285	615	363	296	356	2231
+351	Celle	Ledig, verw., gesch.	4630	429	778	436	325	417	2245
+351	Celle	Verheiratet	4145	123	395	271	248	331	2777
+352	Cuxhaven	Insgesamt	9382	488	1296	687	877	729	5305
+352	Cuxhaven	Männlich	4841	240	694	327	457	388	2735
+352	Cuxhaven	Weiblich	4541	248	602	360	420	341	2570
+352	Cuxhaven	Ledig, verw., gesch.	4866	354	858	416	544	390	2304
+352	Cuxhaven	Verheiratet	4516	134	438	271	333	339	3001
+353	Harburg	Insgesamt	11277	557	1897	787	1097	901	6038
+353	Harburg	Männlich	5705	263	901	342	534	472	3193
+353	Harburg	Weiblich	5572	294	996	445	563	429	2845
+353	Harburg	Ledig, verw., gesch.	6053	383	1204	456	632	486	2892
+353	Harburg	Verheiratet	5224	174	693	331	465	415	3146
+354	Lüchow-Dannenberg	Insgesamt	1308	126	227	116	148	102	589
+354	Lüchow-Dannenberg	Männlich	663	75	109	55	71	56	297
+354	Lüchow-Dannenberg	Weiblich	645	51	118	61	77	46	292
+354	Lüchow-Dannenberg	Ledig, verw., gesch.	751	101	133	70	87	63	297
+354	Lüchow-Dannenberg	Verheiratet	557	25	94	46	61	39	292
+355	Lüneburg	Insgesamt	7203	540	1333	681	803	545	3301
+355	Lüneburg	Männlich	3653	222	656	318	392	284	1781
+355	Lüneburg	Weiblich	3550	318	677	363	411	261	1520
+355	Lüneburg	Ledig, verw., gesch.	4010	412	884	413	458	279	1564
+355	Lüneburg	Verheiratet	3193	128	449	268	345	266	1737
+356	Osterholz	Insgesamt	4244	247	605	356	439	358	2239
+356	Osterholz	Männlich	2061	92	252	158	199	189	1171
+356	Osterholz	Weiblich	2183	155	353	198	240	169	1068
+356	Osterholz	Ledig, verw., gesch.	2366	166	384	222	259	227	1108
+356	Osterholz	Verheiratet	1878	81	221	134	180	131	1131
+357	Rotenburg (Wümme)	Insgesamt	6527	464	1192	560	674	571	3066
+357	Rotenburg (Wümme)	Männlich	3520	277	589	281	340	300	1733
+357	Rotenburg (Wümme)	Weiblich	3007	187	603	279	334	271	1333
+357	Rotenburg (Wümme)	Ledig, verw., gesch.	3542	345	762	334	371	320	1410
+357	Rotenburg (Wümme)	Verheiratet	2985	119	430	226	303	251	1656
+358	Heidekreis	Insgesamt	6362	344	967	560	596	623	3272
+358	Heidekreis	Männlich	3366	159	455	283	298	322	1849
+358	Heidekreis	Weiblich	2996	185	512	277	298	301	1423
+358	Heidekreis	Ledig, verw., gesch.	3308	236	578	316	336	339	1503
+358	Heidekreis	Verheiratet	3054	108	389	244	260	284	1769
+359	Stade	Insgesamt	8212	498	1316	797	808	616	4177
+359	Stade	Männlich	4386	271	693	398	415	326	2283
+359	Stade	Weiblich	3826	227	623	399	393	290	1894
+359	Stade	Ledig, verw., gesch.	4204	333	757	468	431	326	1889
+359	Stade	Verheiratet	4008	165	559	329	377	290	2288
+360	Uelzen	Insgesamt	2918	280	576	231	241	267	1323
+360	Uelzen	Männlich	1546	160	307	115	117	148	699
+360	Uelzen	Weiblich	1372	120	269	116	124	119	624
+360	Uelzen	Ledig, verw., gesch.	1502	189	312	117	135	147	602
+360	Uelzen	Verheiratet	1416	91	264	114	106	120	721
+361	Verden	Insgesamt	7096	315	1010	571	555	608	4037
+361	Verden	Männlich	3649	150	528	259	257	318	2137
+361	Verden	Weiblich	3447	165	482	312	298	290	1900
+361	Verden	Ledig, verw., gesch.	4156	224	760	406	353	382	2031
+361	Verden	Verheiratet	2940	91	250	165	202	226	2006
+4	Weser-Ems	Insgesamt	121192	9356	21524	10471	10434	9431	59976
+4	Weser-Ems	Männlich	65371	5326	11067	5341	5361	4972	33304
+4	Weser-Ems	Weiblich	55821	4030	10457	5130	5073	4459	26672
+4	Weser-Ems	Ledig, verw., gesch.	68353	7072	14716	6528	6154	5576	28307
+4	Weser-Ems	Verheiratet	52839	2284	6808	3943	4280	3855	31669
+401	Delmenhorst,Stadt	Insgesamt	6953	242	797	588	748	698	3880
+401	Delmenhorst,Stadt	Männlich	3552	106	358	289	362	343	2094
+401	Delmenhorst,Stadt	Weiblich	3401	136	439	299	386	355	1786
+401	Delmenhorst,Stadt	Ledig, verw., gesch.	3407	109	407	348	417	395	1731
+401	Delmenhorst,Stadt	Verheiratet	3546	133	390	240	331	303	2149
+402	Emden,Stadt	Insgesamt	2518	171	450	190	152	250	1305
+402	Emden,Stadt	Männlich	1467	118	247	116	76	142	768
+402	Emden,Stadt	Weiblich	1051	53	203	74	76	108	537
+402	Emden,Stadt	Ledig, verw., gesch.	1406	140	296	115	102	151	602
+402	Emden,Stadt	Verheiratet	1112	31	154	75	50	99	703
+403	Oldenburg(Oldb),Stadt	Insgesamt	9632	837	1949	957	864	628	4397
+403	Oldenburg(Oldb),Stadt	Männlich	5042	442	956	480	430	324	2410
+403	Oldenburg(Oldb),Stadt	Weiblich	4590	395	993	477	434	304	1987
+403	Oldenburg(Oldb),Stadt	Ledig, verw., gesch.	5479	701	1346	523	450	302	2157
+403	Oldenburg(Oldb),Stadt	Verheiratet	4153	136	603	434	414	326	2240
+404	Osnabrück,Stadt	Insgesamt	15877	1180	2743	1399	1287	1146	8122
+404	Osnabrück,Stadt	Männlich	8398	586	1282	670	648	602	4610
+404	Osnabrück,Stadt	Weiblich	7479	594	1461	729	639	544	3512
+404	Osnabrück,Stadt	Ledig, verw., gesch.	9107	953	1922	879	768	657	3928
+404	Osnabrück,Stadt	Verheiratet	6770	227	821	520	519	489	4194
+405	Wilhelmshaven,Stadt	Insgesamt	4186	239	644	337	303	350	2313
+405	Wilhelmshaven,Stadt	Männlich	2070	121	292	157	143	174	1183
+405	Wilhelmshaven,Stadt	Weiblich	2116	118	352	180	160	176	1130
+405	Wilhelmshaven,Stadt	Ledig, verw., gesch.	2140	124	403	201	169	192	1051
+405	Wilhelmshaven,Stadt	Verheiratet	2046	115	241	136	134	158	1262
+451	Ammerland	Insgesamt	3359	259	673	296	260	246	1625
+451	Ammerland	Männlich	1773	149	375	157	121	121	850
+451	Ammerland	Weiblich	1586	110	298	139	139	125	775
+451	Ammerland	Ledig, verw., gesch.	1844	219	481	167	139	126	712
+451	Ammerland	Verheiratet	1515	40	192	129	121	120	913
+452	Aurich	Insgesamt	5689	286	1135	527	530	600	2611
+452	Aurich	Männlich	2983	130	546	256	286	334	1431
+452	Aurich	Weiblich	2706	156	589	271	244	266	1180
+452	Aurich	Ledig, verw., gesch.	3519	223	829	374	355	366	1372
+452	Aurich	Verheiratet	2170	63	306	153	175	234	1239
+453	Cloppenburg	Insgesamt	5327	410	1163	517	529	491	2217
+453	Cloppenburg	Männlich	2879	231	595	287	281	269	1216
+453	Cloppenburg	Weiblich	2448	179	568	230	248	222	1001
+453	Cloppenburg	Ledig, verw., gesch.	2633	280	662	254	253	268	916
+453	Cloppenburg	Verheiratet	2694	130	501	263	276	223	1301
+454	Emsland	Insgesamt	10959	1330	2090	921	941	831	4846
+454	Emsland	Männlich	6308	948	1208	490	507	443	2712
+454	Emsland	Weiblich	4651	382	882	431	434	388	2134
+454	Emsland	Ledig, verw., gesch.	6143	866	1326	580	563	502	2306
+454	Emsland	Verheiratet	4816	464	764	341	378	329	2540
+455	Friesland	Insgesamt	2884	149	440	258	183	231	1623
+455	Friesland	Männlich	1469	70	201	125	92	116	865
+455	Friesland	Weiblich	1415	79	239	133	91	115	758
+455	Friesland	Ledig, verw., gesch.	1550	105	255	172	117	147	754
+455	Friesland	Verheiratet	1334	44	185	86	66	84	869
+456	Grafschaft Bentheim	Insgesamt	10940	1096	2021	653	601	525	6044
+456	Grafschaft Bentheim	Männlich	5954	611	1090	342	323	254	3334
+456	Grafschaft Bentheim	Weiblich	4986	485	931	311	278	271	2710
+456	Grafschaft Bentheim	Ledig, verw., gesch.	6535	1082	1768	394	390	341	2560
+456	Grafschaft Bentheim	Verheiratet	4405	14	253	259	211	184	3484
+457	Leer	Insgesamt	6249	482	1307	602	761	515	2582
+457	Leer	Männlich	3404	260	705	335	389	270	1445
+457	Leer	Weiblich	2845	222	602	267	372	245	1137
+457	Leer	Ledig, verw., gesch.	3715	359	950	375	478	313	1240
+457	Leer	Verheiratet	2534	123	357	227	283	202	1342
+458	Oldenburg	Insgesamt	4040	304	767	355	344	316	1954
+458	Oldenburg	Männlich	2058	157	375	178	161	135	1052
+458	Oldenburg	Weiblich	1982	147	392	177	183	181	902
+458	Oldenburg	Ledig, verw., gesch.	2010	202	452	195	184	177	800
+458	Oldenburg	Verheiratet	2030	102	315	160	160	139	1154
+459	Osnabrück	Insgesamt	16666	1003	2579	1447	1420	1313	8904
+459	Osnabrück	Männlich	9195	608	1352	743	745	724	5023
+459	Osnabrück	Weiblich	7471	395	1227	704	675	589	3881
+459	Osnabrück	Ledig, verw., gesch.	9471	628	1627	999	879	809	4529
+459	Osnabrück	Verheiratet	7195	375	952	448	541	504	4375
+460	Vechta	Insgesamt	8504	502	1580	832	942	764	3884
+460	Vechta	Männlich	4725	277	838	426	537	440	2207
+460	Vechta	Weiblich	3779	225	742	406	405	324	1677
+460	Vechta	Ledig, verw., gesch.	5059	398	1130	556	567	499	1909
+460	Vechta	Verheiratet	3445	104	450	276	375	265	1975
+461	Wesermarsch	Insgesamt	5026	219	850	389	443	362	2763
+461	Wesermarsch	Männlich	2727	107	474	185	200	174	1587
+461	Wesermarsch	Weiblich	2299	112	376	204	243	188	1176
+461	Wesermarsch	Ledig, verw., gesch.	2791	184	623	254	239	220	1271
+461	Wesermarsch	Verheiratet	2235	35	227	135	204	142	1492
+462	Wittmund	Insgesamt	1474	76	238	158	93	104	805
+462	Wittmund	Männlich	745	33	104	77	34	58	439
+462	Wittmund	Weiblich	729	43	134	81	59	46	366
+462	Wittmund	Ledig, verw., gesch.	853	57	167	107	58	70	394
+462	Wittmund	Verheiratet	621	19	71	51	35	34	411
+499	Unter d. Verw. d. Bez.Reg	Insgesamt	909	571	98	45	33	61	101
+499	Unter d. Verw. d. Bez.Reg	Männlich	622	372	69	28	26	49	78
+499	Unter d. Verw. d. Bez.Reg	Weiblich	287	199	29	17	7	12	23
+499	Unter d. Verw. d. Bez.Reg	Ledig, verw., gesch.	691	442	72	35	26	41	75
+499	Unter d. Verw. d. Bez.Reg	Verheiratet	218	129	26	10	7	20	26
