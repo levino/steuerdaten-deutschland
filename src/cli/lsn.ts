@@ -4,6 +4,8 @@
  *   pnpm lsn katalog                         Tabellenverzeichnis nach data/lsn/katalog.tsv
  *   pnpm lsn abruf --tabelle K9200002        eine oder mehrere Tabellen (Komma-getrennt)
  *   pnpm lsn abruf --alle                    alle Tabellen des Katalogs (dauert Tage)
+ *   pnpm lsn neu-einlesen [--tabelle CODE]   TSV aus den archivierten Rohantworten neu erzeugen (ohne Netz),
+ *                                            z. B. nach einer Verbesserung des Parsers
  *   Optionen: --parallel 6 (Sitzungen gleichzeitig, je eine Tabelle), --pause 500 (ms zwischen
  *   Anfragen je Sitzung), --max-zeiten 5 (nur die neuesten n)
  *   Lasttest 18.12.2026: bis 8 parallele Sitzungen ohne Fehler und ohne längere Antwortzeiten,
@@ -15,9 +17,9 @@
  */
 import { access, mkdir, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
-import { gzipSync } from "node:zlib";
+import { gunzipSync, gzipSync } from "node:zlib";
 import { sha256 } from "../lib/hash.ts";
-import { neueSitzung, type Sitzung } from "../lsn/sitzung.ts";
+import { dekodiere, neueSitzung, type Sitzung } from "../lsn/sitzung.ts";
 import {
   downloadAus,
   ergebnisAus,
@@ -150,6 +152,30 @@ if (befehl === "katalog") {
       }
     }),
   );
+} else if (befehl === "neu-einlesen") {
+  const { readdir } = await import("node:fs/promises");
+  const wahl = argument("tabelle")?.split(",");
+  const codes = (await readdir(LSN, { withFileTypes: true })).filter((d) => d.isDirectory() && (!wahl || wahl.includes(d.name))).map((d) => d.name).sort();
+  let geaendert = 0;
+  let leer = 0;
+  for (const code of codes) {
+    const metaPfad = join(LSN, code, "meta.json");
+    if (!(await existiert(metaPfad))) continue;
+    const meta = await leseJson<Tabellenmeta>(metaPfad);
+    for (const [zeit, m] of Object.entries(meta.abrufe)) {
+      const datei = join(LSN, code, `${zeit}.tsv`);
+      const html = dekodiere(gunzipSync(await readFile(join(WURZEL, m.archivpfad))), "");
+      const neu = ergebnisTsv(ergebnisAus(html));
+      const alt = (await existiert(datei)) ? await readFile(datei, "utf8") : "";
+      if (neu.split("\n").length <= 2) leer++;
+      if (neu !== alt) {
+        await writeFile(datei, neu);
+        geaendert++;
+        console.log(`  ${code} ${zeit}: ${alt.split("\n").length - 2} -> ${neu.split("\n").length - 2} Zeilen`);
+      }
+    }
+  }
+  console.log(`${geaendert} Dateien neu geschrieben, ${leer} weiterhin ohne Zeilen`);
 } else {
-  console.log("Befehle: katalog | abruf --tabelle CODE[,CODE] | abruf --alle");
+  console.log("Befehle: katalog | abruf --tabelle CODE[,CODE] | abruf --alle | neu-einlesen [--tabelle CODE]");
 }

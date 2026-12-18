@@ -44,6 +44,8 @@ bedient die ASP-Formulare mit Sitzungscookie (Ablauf in `src/lsn/sitzung.ts` und
   `lsn_daten` verbindet alles (Zahl als `zahl`, Statistikzeichen wie „-“ als `zeichen`). Schlüssel werden aus den
   Spaltennamen gebildet; für wichtige Tabellen gepflegte Schlüssel in `data/lsn/merkmale.json`.
 - `pnpm lsn katalog`, `pnpm lsn abruf --tabelle K9200002`, `pnpm lsn abruf --alle` (Tage).
+- Nach Änderungen am Parser: `pnpm lsn neu-einlesen [--tabelle CODE]` erzeugt die TSV aus dem Archiv neu (ohne Netz).
+- Tabellen mit Kategorien je Region (Kopfzeile je Region, darunter z. B. Altersgruppen) bekommen in der TSV eine Spalte `kategorie`.
 - Rohantworten gzip-komprimiert in `archiv/lsn/` mit SHA-256.
 - Fortsetzbar: vorhandene Dateien werden übersprungen. Standard: 6 parallele Sitzungen (`--parallel`), 0,5 s Pause je Sitzung (`--pause`).
   Lasttest 18.12.2026: bis 8 parallel ohne Fehler, ab 16 deutlich langsamer. Nicht über 8 gehen.

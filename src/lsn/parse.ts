@@ -96,28 +96,72 @@ export const weiterleitungAus = (html: string): string | null =>
 
 export const downloadAus = (html: string): string | null => /id=["']?tab_download["']?[^>]*href=["']([^"']+)/i.exec(html)?.[1] ?? null;
 
+export interface Ergebniszeile {
+  readonly region: string;
+  readonly name: string;
+  /**
+   * Nur bei Tabellen, die je Region mehrere Zeilen haben (Kopfzeile „0 Niedersachsen“, darunter
+   * Kategorien wie „Europa“, „20 - 25“): Zeilenbeschriftung wie veröffentlicht; kommt sie in der Region
+   * zweimal vor, mit den übergeordneten Zeilen davor („Afrika – Sonstige“).
+   */
+  readonly kategorie?: string;
+  readonly werte: readonly string[];
+}
+
+/** Führende Leerzeichen (&nbsp;) einer Zelle: zeigt die Gliederungstiefe der Kategorie. */
+const einrueckung = (html: string): number => (/^(?:\s|&nbsp;?)*/.exec(html.replace(/<[^>]*>/g, ""))?.[0].match(/&nbsp;?/g)?.length ?? 0);
+
+/** Bindewörter, die nur eine Unterliste einleiten („darunter“, „davon“). */
+const istUeberleitung = (t: string): boolean => t === "" || /^(darunter|davon|und zwar|dar\.)\s*:?$/i.test(t);
+
 export interface Ergebnistabelle {
   readonly titel: readonly string[];
   readonly kopf: readonly (readonly string[])[];
   readonly spalten: number;
-  readonly zeilen: ReadonlyArray<{ readonly region: string; readonly name: string; readonly werte: readonly string[] }>;
+  readonly zeilen: ReadonlyArray<Ergebniszeile>;
   readonly fussnoten: readonly string[];
 }
 
 /** Liest die Ergebnistabelle (DABANK-HTML) in Kopf und Zeilen. */
 export const ergebnisAus = (html: string): Ergebnistabelle => {
   const zeilenHtml = html.replace(/\r/g, "").split(/<tr\b/i).slice(1);
-  const zellen = zeilenHtml.map((z) => [...z.matchAll(/<t([dh])\b([^>]*)>([\s\S]*?)<\/t[dh]>/gi)].map((c) => ({ th: c[1]!.toLowerCase() === "h", attr: c[2]!, text: text(c[3]!) })));
+  const zellen = zeilenHtml.map((z) =>
+    [...z.matchAll(/<t([dh])\b([^>]*)>([\s\S]*?)<\/t[dh]>/gi)].map((c) => ({ th: c[1]!.toLowerCase() === "h", attr: c[2]!, roh: c[3]!, text: text(c[3]!) })),
+  );
   const nummernIndex = zellen.findIndex((z) => z.length > 1 && z.every((c, i) => c.text === String(i + 1)));
   const spalten = nummernIndex >= 0 ? zellen[nummernIndex]!.length : 0;
   const kopf = (nummernIndex >= 0 ? zellen.slice(0, nummernIndex) : []).map((z) => z.map((c) => c.text)).filter((z) => z.some((t) => t));
-  const daten = (nummernIndex >= 0 ? zellen.slice(nummernIndex + 1) : zellen).filter((z) => z.length >= 2 && !z[0]!.th);
-  const zeilen = daten.flatMap((z) => {
+  const daten = (nummernIndex >= 0 ? zellen.slice(nummernIndex + 1) : zellen).filter((z) => z.length >= 1 && !z[0]!.th);
+  // Zwei Formen: (a) je Zeile „<Schlüssel> <Name>“ und Werte; (b) eine Kopfzeile je Region
+  // (eine Zelle mit COLSPAN) und darunter Kategoriezeilen mit Werten.
+  const zeilen: Ergebniszeile[] = [];
+  let region: { region: string; name: string } | null = null;
+  let pfad: { tiefe: number; name: string }[] = [];
+  let vergeben = new Set<string>();
+  for (const z of daten) {
     const erste = z[0]!.text;
     const m = /^(\d+)\s+(.*)$/.exec(erste);
-    if (!m) return [];
-    return [{ region: m[1]!, name: m[2]!.trim(), werte: z.slice(1).map((c) => c.text) }];
-  });
+    if (z.length === 1) {
+      if (m && /colspan/i.test(z[0]!.attr)) {
+        region = { region: m[1]!, name: m[2]!.trim() };
+        pfad = [];
+        vergeben = new Set();
+      }
+      continue;
+    }
+    // Innerhalb eines Regionsblocks ist jede Zeile eine Kategorie, auch wenn sie mit Ziffern beginnt („20 - 25“).
+    if (!region) {
+      if (m) zeilen.push({ region: m[1]!, name: m[2]!.trim(), werte: z.slice(1).map((c) => c.text) });
+      continue;
+    }
+    if (istUeberleitung(erste)) continue;
+    const tiefe = einrueckung(z[0]!.roh);
+    pfad = [...pfad.filter((p) => p.tiefe < tiefe), { tiefe, name: erste }];
+    // Die Einrückung ist bei LSN nicht streng hierarchisch; der Pfad dient nur zur Unterscheidung gleichnamiger Kategorien.
+    const kategorie = vergeben.has(erste) ? pfad.map((p) => p.name).join(" – ") : erste;
+    vergeben.add(kategorie);
+    zeilen.push({ ...region, kategorie, werte: z.slice(1).map((c) => c.text) });
+  }
   const ohneSkript = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, "");
   const vorErsterZeile = text(ohneSkript.split(/<tr\b/i)[0] ?? "");
   const ab = vorErsterZeile.indexOf("LSN-Online: Tabelle");

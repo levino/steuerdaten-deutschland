@@ -89,9 +89,12 @@ Wallmoden). Für Zeitreihen über Fusionen hinweg fehlt noch eine Tabelle der Ge
 - Fortsetzen von einem anderen Rechner: derselbe Befehl, vorhandene Dateien werden übersprungen
   (eine angefangene Tabelle wird nur um die fehlenden Stichtage ergänzt).
 - Lasttest: bis 8 parallele Sitzungen unauffällig, ab 16 deutlich langsamer (Durchsatz sinkt). Kein Rate-Limit gesehen.
-- **Offen, Parser:** 377 der 1.019 Stichtage ergaben 0 Zeilen. Das sind Tabellen mit zweiter Gliederung:
-  eine Kopfzeile je Region (`<TD COLSPAN=…>0 Niedersachsen</TD>`), darunter Zeilen je Kategorie
-  (z. B. Staatsangehörigkeit). `ergebnisAus` erwartet in jeder Zeile einen Regionalschlüssel.
-  Die Rohantworten liegen im Archiv; nach dem Fix aus dem Archiv neu einlesen statt neu abzurufen
-  (eigener Befehl, noch zu bauen). Diese TSV-Dateien enthalten bis dahin nur die Kopfzeile.
+- **Erledigt (18.12.2026), Parser für Kategorien:** Tabellen mit einer Kopfzeile je Region
+  (`<TD COLSPAN=…>0 Niedersachsen</TD>`) und darunter Zeilen je Kategorie (Staatsangehörigkeit, Altersgruppe …)
+  werden jetzt gelesen. Die TSV bekommt dann eine Spalte `kategorie` (Zeilenbeschriftung wie veröffentlicht,
+  bei Doppelungen mit übergeordneter Zeile, z. B. „Asien – Sonstige“); in der SQLite `lsn_werte.kategorie` und
+  `lsn_daten.kategorie`. Dabei behoben: Altersgruppen wie „20 - 25“ wurden vorher als Region „20“ gelesen
+  (z. B. K1101031, K1101041). Neu eingelesen mit `pnpm lsn neu-einlesen` aus dem Archiv, ohne Netz.
+  Weiterhin leer: 13 Stichtage (K1062011 und K1062041 für 1994–1999, K1010013), dort liefert LSN-Online
+  selbst nur eine Fehlermeldung („Datei … nicht gefunden“, „Anweisung ungültig“).
 - In solchen Tabellen stehen Tausender mit Leerzeichen („8 785“); `zahl()` entfernt Leerzeichen bereits.

@@ -17,7 +17,7 @@ export interface Antwort {
 const warte = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /** LSN liefert ISO-8859-1, außer wenn die Seite UTF-8 deklariert. */
-const dekodiere = (b: Uint8Array, contentType: string): string => {
+export const dekodiere = (b: Uint8Array, contentType: string): string => {
   const kopf = new TextDecoder("latin1").decode(b.slice(0, 2048));
   const utf8 = /charset=utf-?8/i.test(contentType) || /<meta[^>]+charset=["']?utf-?8/i.test(kopf);
   return new TextDecoder(utf8 ? "utf-8" : "latin1").decode(b);
