@@ -2,3 +2,4 @@ archiv/**/*.pdf filter=lfs diff=lfs merge=lfs -text
 archiv/**/*.html filter=lfs diff=lfs merge=lfs -text
 archiv/**/*.csv filter=lfs diff=lfs merge=lfs -text
 archiv/**/*.gz filter=lfs diff=lfs merge=lfs -text
+archiv/**/*.zip filter=lfs diff=lfs merge=lfs -text

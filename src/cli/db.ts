@@ -59,8 +59,7 @@ CREATE VIEW lsn_hebesaetze AS
     MAX(CASE WHEN merkmal = 'hebesatz_grundsteuer_b' THEN zahl END) AS grundsteuer_b,
     MAX(CASE WHEN merkmal = 'hebesatz_gewerbesteuer' THEN zahl END) AS gewerbesteuer
   FROM lsn_daten WHERE tabelle = 'K9200002' GROUP BY ags, name, typ, jahr;
-CREATE TABLE genesis_abrufe (datenbank TEXT, tabelle TEXT, abgerufen TEXT, url TEXT, formular TEXT, sha256 TEXT, archivpfad TEXT,
-  PRIMARY KEY (datenbank, tabelle));
+CREATE TABLE genesis_abrufe (datenbank TEXT, tabelle TEXT, regionalkey TEXT, abgerufen TEXT, url TEXT, formular TEXT, sha256 TEXT, archivpfad TEXT);
 CREATE TABLE genesis_werte (datenbank TEXT, tabelle TEXT, zeit TEXT, jahr INTEGER, ebene TEXT, region TEXT, ags TEXT, name TEXT,
   kategorie TEXT NOT NULL DEFAULT '', merkmal TEXT, bezeichnung TEXT, einheit TEXT, wert TEXT, zahl REAL, q TEXT,
   PRIMARY KEY (datenbank, tabelle, zeit, ebene, region, kategorie, merkmal));
@@ -129,12 +128,12 @@ const genesis = join(DATEN, "genesis");
 let gWerte = 0;
 if (existsSync(genesis)) {
   db.exec("BEGIN");
-  const insGA = db.prepare("INSERT INTO genesis_abrufe VALUES (?, ?, ?, ?, ?, ?, ?)");
+  const insGA = db.prepare("INSERT INTO genesis_abrufe VALUES (?, ?, ?, ?, ?, ?, ?, ?)");
   const insGW = db.prepare("INSERT OR REPLACE INTO genesis_werte VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)");
   for (const dbName of (await readdir(genesis, { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name).sort()) {
     for (const t of (await readdir(join(genesis, dbName), { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name).sort()) {
       const m = await leseJson<GenesisMeta>(join(genesis, dbName, t, "meta.json"));
-      insGA.run(dbName, t, m.abgerufen, m.url, JSON.stringify(m.formular), m.sha256, m.archivpfad);
+      for (const q of m.quellen) insGA.run(dbName, t, q.formular.regionalkey ?? null, q.abgerufen, q.url, JSON.stringify(q.formular), q.sha256, q.archivpfad);
       for (const w of werteAusTsv(await readFile(join(genesis, dbName, t, "werte.tsv"), "utf8"))) {
         insGW.run(dbName, t, w.zeit, jahrAus(w.zeit), w.ebene, w.region, agsAusSchluessel(w.ebene, w.region), w.name, w.kategorie,
           w.merkmal, w.bezeichnung, w.einheit, w.wert, zahl(w.wert), w.q);
